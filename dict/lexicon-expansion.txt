@@ -24,7 +24,7 @@
 财管	50	cai guan
 踩盘	50	cai pan
 餐吧	50	can ba
-拆单	50	chai dan
+拆单	10400	chai dan
 拆旧	50	chai jiu
 产线	50	chan xian
 产证	50	chan zheng
@@ -46,7 +46,7 @@
 代账	50	dai zhang
 单台	50	dan tai
 道闸	50	dao zha
-底单	50	di dan
+底单	1100	di dan
 地柜	50	di gui
 订饭	50	ding fan
 顶面	50	ding mian
@@ -61,7 +61,7 @@
 返单	50	fan dan
 返费	50	fan fei
 返货	50	fan huo
-返款	50	fan kuan
+返款	2200	fan kuan
 返图	50	fan tu
 房态	50	fang tai
 封层	50	feng ceng
@@ -110,7 +110,7 @@
 斤数	50	jin shu
 局麻	50	ju ma
 卡面	50	ka mian
-烤翅	50	kao chi
+烤翅	5000	kao chi
 课包	50	ke bao
 客单	50	ke dan
 客片	50	ke pian
@@ -121,7 +121,7 @@
 款号	50	kuan hao
 拉毛	50	la mao
 拉群	50	la qun
-揽件	50	lan jian
+揽件	4600	lan jian
 镭雕	50	lei diao
 礼袋	50	li dai
 立杆	50	li gan
@@ -208,7 +208,7 @@
 团单	50	tuan dan
 团险	50	tuan xian
 退单	4200	tui dan
-退件	50	tui jian
+退件	5200	tui jian
 退宿	50	tui su
 托班	50	tuo ban
 瓦数	50	wa shu
@@ -247,7 +247,7 @@
 原箱	50	yuan xiang
 月休	50	yue xiu
 孕妈	50	yun ma
-早八	50	zao ba
+早八	10300	zao ba
 增项	50	zeng xiang
 增员	50	zeng yuan
 账期	50	zhang qi
@@ -1507,7 +1507,7 @@
 换做是我	50	huan zuo shi wo
 恢复好了	50	hui fu hao le
 回复了吗	50	hui fu le ma
-回复一下	50	hui fu yi xia
+回复一下	350	hui fu yi xia
 回个信息	50	hui ge xin xi
 会好一些	50	hui hao yi xie
 回来一次	50	hui lai yi ci
@@ -3183,7 +3183,7 @@
 白夜班	50	bai ye ban
 包厢号	50	bao xiang hao
 别墨迹	50	bie mo ji
-菠萝蜜	50	bo luo mi
+菠萝蜜	10900	bo luo mi
 不充了	50	bu chong le
 不练车	50	bu lian che
 充电款	50	chong dian kuan
@@ -3244,7 +3244,7 @@
 起早了	50	qi zao le
 钱到了	50	qian dao le
 签到码	50	qian dao ma
-签一下	50	qian yi xia
+签一下	1000	qian yi xia
 请教你	50	qing jiao ni
 请天假	50	qing tian jia
 取货码	50	qu huo ma
@@ -3326,7 +3326,7 @@
 赶不回去	50	gan bu hui qu
 搞七搞八	2000	gao qi gao ba
 告诉我呀	50	gao su wo ya
-隔三差五	50	ge san cha wu
+隔三差五	7500	ge san cha wu
 给我单号	50	gei wo dan hao
 恭喜贺喜	50	gong xi he xi
 过来这边	50	guo lai zhe bian
@@ -3346,7 +3346,7 @@
 换一下吧	50	huan yi xia ba
 回忆起来	50	hui yi qi lai
 寄回来了	50	ji hui lai le
-煎饼果子	50	jian bing guo zi
+煎饼果子	4400	jian bing guo zi
 叫我起来	50	jiao wo qi lai
 结不了账	50	jie bu liao zhang
 尽量早点	50	jin liang zao dian
@@ -3815,7 +3815,7 @@
 途锐	50	tu rui
 退库	50	tui ku
 退完	50	tui wan
-托育	50	tuo yu
+托育	11000	tuo yu
 外检	20000	wai jian
 外审	50	wai shen
 万和	20000	wan he
@@ -4198,7 +4198,7 @@
 水稳	50	shui wen
 碎屏	50	sui ping
 套卷	50	tao juan
-填单	6000	tian dan
+填单	17500	tian dan
 桶面	50	tong mian
 头层	50	tou ceng
 图斑	50	tu ban
@@ -5978,7 +5978,7 @@
 胶佬	300	jiao lao
 唯粉	300	wei fen
 男德	300	nan de
-厨余	300	chu yu
+厨余	5200	chu yu
 租好	300	zu hao
 脑暴	300	nao bao
 外裤	300	wai ku
@@ -8835,3 +8835,331 @@
 收到啦	800	shou dao la
 辛苦啦	800	xin ku la
 我来吧	800	wo lai ba
+
+# 2026-11-30 日常用语、餐饮和到店办事；对照收录与同音候选后独立定权。
+一人一个	700	yi ren yi ge
+几点睡的	700	ji dian shui de
+这两个月	700	zhe liang ge yue
+直接过去	100	zhi jie guo qu
+叫啥来着	700	jiao sha lai zhe
+我们小区	80	wo men xiao qu
+这个月底	700	zhe ge yue di
+怎么来的	700	zen me lai de
+我去你家	70	wo qu ni jia
+给你了吗	700	gei ni le ma
+还睡不着	700	hai shui bu zhao
+多少来着	700	duo shao lai zhe
+我就在这	70	wo jiu zai zhe
+这家公司	160	zhe jia gong si
+四点左右	50	si dian zuo you
+要睡了吗	700	yao shui le ma
+五点四十	700	wu dian si shi
+这两三天	100	zhe liang san tian
+六点以后	700	liu dian yi hou
+四点下班	700	si dian xia ban
+人还没来	110	ren hai mei lai
+周二晚上	700	zhou er wan shang
+周一晚上	700	zhou yi wan shang
+周六早上	50	zhou liu zao shang
+周六见	400	zhou liu jian
+六七分钟	85	liu qi fen zhong
+几点见	400	ji dian jian
+打过来吧	700	da guo lai ba
+下楼吗	400	xia lou ma
+上午过去	700	shang wu guo qu
+电话说吧	700	dian hua shuo ba
+要吃饭吗	700	yao chi fan ma
+先别说话	700	xian bie shuo hua
+有空再去	700	you kong zai qu
+前几个星期	700	qian ji ge xing qi
+有空联系	700	you kong lian xi
+有空聊聊	80	you kong liao liao
+有空聊天	700	you kong liao tian
+有空聊吧	45	you kong liao ba
+过来好吗	700	guo lai hao ma
+这周不行	700	zhe zhou bu xing
+中午到	400	zhong wu dao
+慢点骑	400	man dian qi
+早上到	400	zao shang dao
+晚上走	50	wan shang zou
+邮回来	400	you hui lai
+来开门	50	lai kai men
+我明天走	70	wo ming tian zou
+刚才回家	700	gang cai hui jia
+刚才不在	700	gang cai bu zai
+保存好了	700	bao cun hao le
+突然忘了	700	tu ran wang le
+明天拿	50	ming tian na
+先说好了	700	xian shuo hao le
+起了没	400	qi le mei
+中午起床	700	zhong wu qi chuang
+这两个星期	700	zhe liang ge xing qi
+一起约	400	yi qi yue
+这个周日	55	zhe ge zhou ri
+我拿回家	700	wo na hui jia
+你带回家	700	ni dai hui jia
+收不收到	700	shou bu shou dao
+我去洗碗	70	wo qu xi wan
+有空调吗	700	you kong tiao ma
+下礼拜一	80	xia li bai yi
+下星期天	700	xia xing qi tian
+要一起去	700	yao yi qi qu
+早忘了	400	zao wang le
+这周四	400	zhe zhou si
+你拿过去	700	ni na guo qu
+正好回家	700	zheng hao hui jia
+你刚回家	700	ni gang hui jia
+起床了么	700	qi chuang le me
+没收到吧	75	mei shou dao ba
+发过来呀	700	fa guo lai ya
+我睡觉去	700	wo shui jiao qu
+早睡觉吧	700	zao shui jiao ba
+上班来着	700	shang ban lai zhe
+这礼拜	400	zhe li bai
+买哪个	125	mai na ge
+穿多大	400	chuan duo da
+刚起床吧	700	gang qi chuang ba
+约过来	30	yue guo lai
+有空我去	700	you kong wo qu
+你拿回家	700	ni na hui jia
+那就吃饭	75	na jiu chi fan
+早一点点	100	zao yi dian dian
+去你们那	60	qu ni men na
+几点开	60	ji dian kai
+几点醒	400	ji dian xing
+门口等	95	men kou deng
+用不用去	700	yong bu yong qu
+等会见	50	deng hui jian
+该下班	400	gai xia ban
+该上班	50	gai shang ban
+晾完衣服	60	liang wan yi fu
+带水杯	400	dai shui bei
+寄衣服	400	ji yi fu
+土豆肉丝	110	tu dou rou si
+吸管刷	400	xi guan shua
+牛肉松	70	niu rou song
+采购科	400	cai gou ke
+凉拌青瓜	80	liang ban qing gua
+采购处	400	cai gou chu
+玻璃胶枪	700	bo li jiao qiang
+周转区	400	zhou zhuan qu
+发票机	400	fa piao ji
+升降开关	700	sheng jiang kai guan
+取电开关	700	qu dian kai guan
+咖喱土豆鸡	700	ga li tu dou ji
+青椒鸡蛋	700	qing jiao ji dan
+未签收	400	wei qian shou
+螺丝杆	400	luo si gan
+打印部	400	da yin bu
+烩豆腐	400	hui dou fu
+手撕豆腐	700	shou si dou fu
+鱼头豆腐	700	yu tou dou fu
+包装区	400	bao zhuang qu
+红烧丸子	700	hong shao wan zi
+维修科	400	wei xiu ke
+多用电表	700	duo yong dian biao
+白玉豆腐	700	bai yu dou fu
+桌面助手	700	zhuo mian zhu shou
+维修工程部	700	wei xiu gong cheng bu
+生活服务部	700	sheng huo fu wu bu
+生产计划部	700	sheng chan ji hua bu
+答复意见书	700	da fu yi jian shu
+腕式血压计	700	wan shi xue ya ji
+设备管理部	700	she bei guan li bu
+技术管理部	700	ji shu guan li bu
+加法交换律	700	jia fa jiao huan lv
+销售管理部	700	xiao shou guan li bu
+拌菜	60	ban cai
+儿菜	60	er cai
+涮菜	60	shuan cai
+炭烤	60	tan kao
+菜卷	60	cai juan
+菜盆	60	cai pen
+回签	60	hui qian
+纸碗	60	zhi wan
+锅具	60	guo ju
+烤馍	60	kao mo
+插接	60	cha jie
+焊渣	60	han zha
+阻焊	300	zu han
+颈托	60	jing tuo
+糊锅	60	hu guo
+退菜	60	tui cai
+开焊	60	kai han
+辅食锅	400	fu shi guo
+收货部	400	shou huo bu
+传菜部	400	chuan cai bu
+负库存	400	fu ku cun
+辣椒炒蛋	700	la jiao chao dan
+焊台	60	han tai
+锡焊	400	xi han
+墙插	60	qiang cha
+热水卡	400	re shui ka
+烧焊	400	shao han
+对焊	60	dui han
+顶托	60	ding tuo
+迟点	60	chi dian
+原车	60	yuan che
+吃呗	60	chi bei
+冷吗	60	leng ma
+发走	60	fa zou
+这单	60	zhe dan
+已拍	60	yi pai
+啥价	60	sha jia
+用吸管	75	yong xi guan
+要换衣服	700	yao huan yi fu
+换衣服吧	700	huan yi fu ba
+明天吗	280	ming tian ma
+周六晚上	280	zhou liu wan shang
+床笠	5900	chuang li
+韭菜盒子	450	jiu cai he zi
+本帮菜	11000	ben bang cai
+扶手箱	2700	fu shou xiang
+试菜	13000	shi cai
+餐食	26500	can shi
+备菜	6000	bei cai
+花螺	3300	hua luo
+现烤	1400	xian kao
+工具盒	1200	gong ju he
+管钳	1300	guan qian
+餐费	26000	can fei
+补货	69000	bu huo
+地垫	32200	di dian
+水阀	17000	shui fa
+续杯	4500	xu bei
+寄回	48000	ji hui
+补发	138000	bu fa
+打款	23500	da kuan
+对账	14500	dui zhang
+转单	1300	zhuan dan
+换乘	46500	huan cheng
+进站	61000	jin zhan
+叫号	11500	jiao hao
+少冰	19700	shao bing
+寄出	83000	ji chu
+
+# 2026-11-30 出行、取件与办事用语；在上批基础上复核同音排序。
+医院吗	220	yi yuan ma
+打上车	220	da shang che
+那个快递	380	na ge kuai di
+没下车	220	mei xia che
+要刷卡	220	yao shua ka
+借钥匙	220	jie yao shi
+会过期	220	hui guo qi
+送上车	220	song shang che
+我搬家了	180	wo ban jia le
+邮费多少	380	you fei duo shao
+这款手机	380	zhe kuan shou ji
+值不值班	380	zhi bu zhi ban
+还没面试	380	hai mei mian shi
+火车站吗	380	huo che zhan ma
+不用面试	380	bu yong mian shi
+安宽带	220	an kuan dai
+租房子吧	380	zu fang zi ba
+社保科	50	she bao ke
+班车站	220	ban che zhan
+加上邮费	380	jia shang you fei
+到汽车站	380	dao qi che zhan
+都有密码	380	dou you mi ma
+导航卡	220	dao hang ka
+社保站	220	she bao zhan
+交通办	220	jiao tong ban
+人货电梯	380	ren huo dian ti
+交费处	220	jiao fei chu
+刷卡处	220	shua ka chu
+现金收据	380	xian jin shou ju
+买单了	220	mai dan le
+没发我	220	mei fa wo
+去楼上	220	qu lou shang
+先退了	220	xian tui le
+大马路上	380	da ma lu shang
+全退了	70	quan tui le
+发没发	220	fa mei fa
+店在哪	220	dian zai na
+别退了	60	bie tui le
+站门口	220	zhan men kou
+您在哪	140	nin zai na
+送到吗	220	song dao ma
+回楼上	220	hui lou shang
+在哪见	220	zai na jian
+七点开始	380	qi dian kai shi
+楼下见	90	lou xia jian
+好好找	75	hao hao zhao
+看看几点	380	kan kan ji dian
+帮我翻译	380	bang wo fan yi
+买票吧	220	mai piao ba
+刚看过	220	gang kan guo
+在马路上	380	zai ma lu shang
+在哪领	220	zai na ling
+你帮我拿	380	ni bang wo na
+好不好找	45	hao bu hao zhao
+帮我介绍	380	bang wo jie shao
+发给谁了	380	fa gei shui le
+下没下雨	380	xia mei xia yu
+等不等你	380	deng bu deng ni
+改成什么	380	gai cheng shen me
+接不接我	45	jie bu jie wo
+昨天几点	380	zuo tian ji dian
+挺好找的	25	ting hao zhao de
+看完再说	380	kan wan zai shuo
+等不等我	380	deng bu deng wo
+帮不帮我	380	bang bu bang wo
+寄到你家	380	ji dao ni jia
+退了房	220	tui le fang
+又来电话	380	you lai dian hua
+等我上线	380	deng wo shang xian
+等你回信	380	deng ni hui xin
+早就看过	380	zao jiu kan guo
+您在吗	650	nin zai ma
+我参加了	620	wo can jia le
+劝退了	450	quan tui le
+撤退了	520	che tui le
+楼下了	480	lou xia le
+待会	105000	dai hui
+同城	75000	tong cheng
+收纳	43000	shou na
+下课	229000	xia ke
+几号	37500	ji hao
+采购	9500	cai gou
+柜子	47000	gui zi
+包邮	39200	bao you
+自费	123000	zi fei
+骑手	38000	qi shou
+尾款	21000	wei kuan
+没货	18500	mei huo
+驿站	39500	yi zhan
+查收	103000	cha shou
+报表	11800	bao biao
+试驾	94500	shi jia
+尾号	75500	wei hao
+工位	23000	gong wei
+下架	14300	xia jia
+车里	59000	che li
+卷子	37000	juan zi
+开麦	4700	kai mai
+话费	155000	hua fei
+一箱	40000	yi xiang
+上夜班	15000	shang ye ban
+拿东西	18800	na dong xi
+打不出来	3400	da bu chu lai
+还没发	175	hai mei fa
+再联系	12900	zai lian xi
+没意见	36500	mei yi jian
+工作号	500	gong zuo hao
+问了一下	900	wen le yi xia
+发不出去	1800	fa bu chu qu
+完不成	90000	wan bu cheng
+去之前	300	qu zhi qian
+不得已	114000	bu de yi
+再安排	10500	zai an pai
+油麦菜	11000	you mai cai
+异地恋	5200	yi di lian
+着凉了	15800	zhao liang le
+保安亭	1100	bao an ting
+这个价	29900	zhe ge jia
+要学习	2050	yao xue xi
+没拿	10000	mei na
+没接	37000	mei jie
+首付	10800	shou fu
+午安	9400	wu an
+短剧	12000	duan ju

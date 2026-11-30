@@ -113,3 +113,7 @@ Chinese ee249d04 adds 155 Ninan original everyday expressions and adjusts 16 wei
 ## 2026-11-27 T9 initials ranking
 
 The independent T9 update includes Ninan original word selection and editorial weights. The existing base data, Tatoeba and OpenCC notices apply. The generator checks word forms and readings against the separately distributed GPL-3.0 ee249d04 Chinese dictionary. Frozen inputs and the generator are in updates/2026-11-27-t9-initials.
+
+## 2026-12-01 everyday Chinese input
+
+The two curated layers use WeType and Doubao vocabulary as references and Sogou Wubi for spelling corroboration. Ninan calibrated the weights. The Chinese dictionary retains rime-ice attribution and GPL-3.0. See [the release notes](updates/2026-12-01-everyday-pinyin/README.md).

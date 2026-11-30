@@ -203,3 +203,7 @@ Chinese ee249d04 adds 155 Ninan original everyday expressions and adjusts 16 wei
 ## 2026-11-27 T9 initials ranking
 
 The standalone T9 update improves initials-only rankings for 72 everyday expressions. [Frozen source and reproduction instructions](updates/2026-11-27-t9-initials/README.md).
+
+## 2026-12-01 everyday Chinese input
+
+The Chinese dictionary adds 250 word–reading pairs and revises 89 weights. For the frozen inputs and both reproduction commands, see [the release notes](updates/2026-12-01-everyday-pinyin/README.md).

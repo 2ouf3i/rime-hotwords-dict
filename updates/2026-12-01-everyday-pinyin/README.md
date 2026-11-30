@@ -1,0 +1,5 @@
+# Everyday Chinese input, 2026-12-01
+
+The Chinese OTA dictionary adds 250 reviewed word–reading pairs and revises 89 existing weights relative to ee249d04. Ninan curated reads and weights for everyday travel, parcels and conversation. WeType and Doubao dictionaries served as vocabulary references, with Sogou Wubi used to cross-check spelling. This release contains the edited dictionary and its frozen build inputs. The underlying rime-ice snapshot is 927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6. The Chinese dictionary continues under GPL-3.0. See NOTICE.md for component attribution.
+
+From the repository root run bash scripts/reproduce-f102ec47.sh PINNED_CN_DICTS NEW_OUTPUT. This verifies the Chinese dictionary, auxiliary dictionary, calibration report and manifest. For the paired T9 index, install the pinned dependencies in updates/2026-11-27-t9-initials/toolchain/backend, then run bash updates/2026-12-01-everyday-pinyin/reproduce.sh NEW_T9_OUTPUT NEW_OUTPUT/out/hotwords.dict.yaml with OpenCC installed. All T9 data rows match revision 9; the header identifies the new main dictionary.
