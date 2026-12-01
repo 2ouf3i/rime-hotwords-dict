@@ -125,3 +125,7 @@ Ninan calibrated the weights after checking everyday vocabulary against WeType a
 ## 2026-12-01 Everyday Chinese expressions and nine-key initials
 
 Ninan edited the new everyday expressions and calibrated the nine-key preferences. The full Chinese table retains its rime-ice attribution and GPL-3.0 distribution. [Frozen inputs and reproduction instructions](updates/2026-12-01-household-and-initials/README.md).
+
+## 2026-12-01 Short conversations, household supplies and nine-key initials
+
+Ninan edited the new everyday expressions and calibrated the nine-key preferences. The full Chinese table retains its rime-ice attribution and GPL-3.0 distribution. [Frozen inputs and reproduction instructions](updates/2026-12-01-short-chat-and-supplies/README.md).

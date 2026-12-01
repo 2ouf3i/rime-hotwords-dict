@@ -3703,3 +3703,416 @@
 不差	501	bu cha	ota	bundled-cutoff	保留既有补全
 中锋	501	zhong feng	ota	bundled-cutoff	保留既有补全
 零售商	502	ling shou shang	ota	bundled-cutoff	保留既有补全
+
+# 2026-12-01 短对话与日用品的纯声母候选；按两端回放确定编辑权重。
+一会儿说吧	450	yi hui er shuo ba	ota	ninan-editorial	日常沟通
+一会见面	450	yi hui jian mian	ota	ninan-editorial	日常沟通
+一起吃点	450	yi qi chi dian	ota	ninan-editorial	日常沟通
+上班去了	450	shang ban qu le	ota	ninan-editorial	日常沟通
+上车说一声	450	shang che shuo yi sheng	ota	ninan-editorial	日常沟通
+下楼吧	450	xia lou ba	ota	ninan-editorial	日常沟通
+下楼拿一下	450	xia lou na yi xia	ota	ninan-editorial	日常沟通
+下班见吧	450	xia ban jian ba	ota	ninan-editorial	日常沟通
+下礼拜再约	450	xia li bai zai yue	ota	ninan-editorial	日常沟通
+不想下楼	450	bu xiang xia lou	ota	ninan-editorial	日常沟通
+不想复习	40	bu xiang fu xi	ota	ninan-editorial	日常沟通
+不用你跑	450	bu yong ni pao	ota	ninan-editorial	日常沟通
+不用复习	40	bu yong fu xi	ota	ninan-editorial	日常沟通
+不用等我们	450	bu yong deng wo men	ota	ninan-editorial	日常沟通
+中午一起吃吗	450	zhong wu yi qi chi ma	ota	ninan-editorial	日常沟通
+买东西了	450	mai dong xi le	ota	ninan-editorial	日常沟通
+买东西去了	450	mai dong xi qu le	ota	ninan-editorial	日常沟通
+买东西呢	450	mai dong xi ne	ota	ninan-editorial	日常沟通
+买单了	450	mai dan le	ota	ninan-editorial	日常沟通
+买药了吗	450	mai yao le ma	ota	ninan-editorial	日常沟通
+交作业了	450	jiao zuo ye le	ota	ninan-editorial	日常沟通
+交学费了	450	jiao xue fei le	ota	ninan-editorial	日常沟通
+今天还顺利吗	450	jin tian hai shun li ma	ota	ninan-editorial	日常沟通
+今天顺路吗	450	jin tian shun lu ma	ota	ninan-editorial	日常沟通
+付款凭证	450	fu kuan ping zheng	ota	ninan-editorial	日常沟通
+付款吗	450	fu kuan ma	ota	ninan-editorial	日常沟通
+付款吧	450	fu kuan ba	ota	ninan-editorial	日常沟通
+付款呢	450	fu kuan ne	ota	ninan-editorial	日常沟通
+付款的时候	450	fu kuan de shi hou	ota	ninan-editorial	日常沟通
+体检了	450	ti jian le	ota	ninan-editorial	日常沟通
+体检吗	450	ti jian ma	ota	ninan-editorial	日常沟通
+体检呢	450	ti jian ne	ota	ninan-editorial	日常沟通
+你下楼了	450	ni xia lou le	ota	ninan-editorial	日常沟通
+你下楼吧	450	ni xia lou ba	ota	ninan-editorial	日常沟通
+你们先吃吧	450	ni men xian chi ba	ota	ninan-editorial	日常沟通
+你们到了没	450	ni men dao le mei	ota	ninan-editorial	日常沟通
+你充话费了	450	ni chong hua fei le	ota	ninan-editorial	日常沟通
+你先拿上楼	450	ni xian na shang lou	ota	ninan-editorial	日常沟通
+你先说吧	450	ni xian shuo ba	ota	ninan-editorial	日常沟通
+你再发一次	450	ni zai fa yi ci	ota	ninan-editorial	日常沟通
+你写作业吧	450	ni xie zuo ye ba	ota	ninan-editorial	日常沟通
+你出门了吗	40	ni chu men le ma	ota	ninan-editorial	日常沟通
+你到哪啦	450	ni dao na la	ota	ninan-editorial	日常沟通
+你发给我吧	450	ni fa gei wo ba	ota	ninan-editorial	日常沟通
+你吃了再走吧	450	ni chi le zai zou ba	ota	ninan-editorial	日常沟通
+你吃早饭了吗	450	ni chi zao fan le ma	ota	ninan-editorial	日常沟通
+你回宿舍了	450	ni hui su she le	ota	ninan-editorial	日常沟通
+你回来了没	450	ni hui lai le mei	ota	ninan-editorial	日常沟通
+你忙好再说	450	ni mang hao zai shuo	ota	ninan-editorial	日常沟通
+你想喝啥	450	ni xiang he sha	ota	ninan-editorial	日常沟通
+你打电话吧	450	ni da dian hua ba	ota	ninan-editorial	日常沟通
+你扫我的码	450	ni sao wo de ma	ota	ninan-editorial	日常沟通
+你收到了吗	450	ni shou dao le ma	ota	ninan-editorial	日常沟通
+你洗澡吧	450	ni xi zao ba	ota	ninan-editorial	日常沟通
+你看书吧	450	ni kan shu ba	ota	ninan-editorial	日常沟通
+你能看见吗	450	ni neng kan jian ma	ota	ninan-editorial	日常沟通
+你说吧	40	ni shuo ba	ota	ninan-editorial	日常沟通
+你请假了	450	ni qing jia le	ota	ninan-editorial	日常沟通
+你走到哪儿了	450	ni zou dao na er le	ota	ninan-editorial	日常沟通
+充电去了	450	chong dian qu le	ota	ninan-editorial	日常沟通
+充电吗	450	chong dian ma	ota	ninan-editorial	日常沟通
+充电呢	450	chong dian ne	ota	ninan-editorial	日常沟通
+充话费吧	450	chong hua fei ba	ota	ninan-editorial	日常沟通
+先别给我回电	450	xian bie gei wo hui dian	ota	ninan-editorial	日常沟通
+先帮我占个位	450	xian bang wo zhan ge wei	ota	ninan-editorial	日常沟通
+先忙你的事	450	xian mang ni de shi	ota	ninan-editorial	日常沟通
+先过来坐会儿	450	xian guo lai zuo hui er	ota	ninan-editorial	日常沟通
+写作业去了	450	xie zuo ye qu le	ota	ninan-editorial	日常沟通
+写作业去吧	450	xie zuo ye qu ba	ota	ninan-editorial	日常沟通
+写作业吧	450	xie zuo ye ba	ota	ninan-editorial	日常沟通
+准备出门了	450	zhun bei chu men le	ota	ninan-editorial	日常沟通
+准备开会	450	zhun bei kai hui	ota	ninan-editorial	日常沟通
+出门了没	450	chu men le mei	ota	ninan-editorial	日常沟通
+出门回来	450	chu men hui lai	ota	ninan-editorial	日常沟通
+出门没有	450	chu men mei you	ota	ninan-editorial	日常沟通
+出门的时候	450	chu men de shi hou	ota	ninan-editorial	日常沟通
+刚刚出门	450	gang gang chu men	ota	ninan-editorial	日常沟通
+刚刚开会	450	gang gang kai hui	ota	ninan-editorial	日常沟通
+刚刚打电话	450	gang gang da dian hua	ota	ninan-editorial	日常沟通
+刚刚洗澡	450	gang gang xi zao	ota	ninan-editorial	日常沟通
+刚在开车	450	gang zai kai che	ota	ninan-editorial	日常沟通
+刚洗澡了	450	gang xi zao le	ota	ninan-editorial	日常沟通
+刚睡着了	450	gang shui zhao le	ota	ninan-editorial	日常沟通
+到楼下了	450	dao lou xia le	ota	ninan-editorial	日常沟通
+刷牙去了	450	shua ya qu le	ota	ninan-editorial	日常沟通
+刷牙呢	450	shua ya ne	ota	ninan-editorial	日常沟通
+剪头发了	450	jian tou fa le	ota	ninan-editorial	日常沟通
+去买东西	450	qu mai dong xi	ota	ninan-editorial	日常沟通
+去吃早饭	450	qu chi zao fan	ota	ninan-editorial	日常沟通
+去开会	450	qu kai hui	ota	ninan-editorial	日常沟通
+去收衣服	450	qu shou yi fu	ota	ninan-editorial	日常沟通
+去洗衣服	450	qu xi yi fu	ota	ninan-editorial	日常沟通
+去理发	450	qu li fa	ota	ninan-editorial	日常沟通
+去看牙	450	qu kan ya	ota	ninan-editorial	日常沟通
+去遛狗了	450	qu liu gou le	ota	ninan-editorial	日常沟通
+发语音了	450	fa yu yin le	ota	ninan-editorial	日常沟通
+发语音吧	450	fa yu yin ba	ota	ninan-editorial	日常沟通
+发邮件了	450	fa you jian le	ota	ninan-editorial	日常沟通
+取件号码	450	qu jian hao ma	ota	ninan-editorial	日常沟通
+取快递了	450	qu kuai di le	ota	ninan-editorial	日常沟通
+取钱去了	450	qu qian qu le	ota	ninan-editorial	日常沟通
+叫物业开下门	450	jiao wu ye kai xia men	ota	ninan-editorial	日常沟通
+可以上来了	450	ke yi shang lai le	ota	ninan-editorial	日常沟通
+可以看房	450	ke yi kan fang	ota	ninan-editorial	日常沟通
+可以请假	450	ke yi qing jia	ota	ninan-editorial	日常沟通
+可以调休	450	ke yi tiao xiu	ota	ninan-editorial	日常沟通
+吃啥都行	450	chi sha dou xing	ota	ninan-editorial	日常沟通
+吃早饭了	450	chi zao fan le	ota	ninan-editorial	日常沟通
+吃早饭了吗	450	chi zao fan le ma	ota	ninan-editorial	日常沟通
+吃早饭了没	450	chi zao fan le mei	ota	ninan-editorial	日常沟通
+吃早饭吗	450	chi zao fan ma	ota	ninan-editorial	日常沟通
+吃点东西吧	450	chi dian dong xi ba	ota	ninan-editorial	日常沟通
+吃面条吗	450	chi mian tiao ma	ota	ninan-editorial	日常沟通
+后面还有一班	450	hou mian hai you yi ban	ota	ninan-editorial	日常沟通
+吹头发了	450	chui tou fa le	ota	ninan-editorial	日常沟通
+周末见吧	450	zhou mo jian ba	ota	ninan-editorial	日常沟通
+哪天比较方便	450	na tian bi jiao fang bian	ota	ninan-editorial	日常沟通
+喝粥吧	450	he zhou ba	ota	ninan-editorial	日常沟通
+回宿舍了	450	hui su she le	ota	ninan-editorial	日常沟通
+回消息了	450	hui xiao xi le	ota	ninan-editorial	日常沟通
+回电话了	450	hui dian hua le	ota	ninan-editorial	日常沟通
+在买东西	450	zai mai dong xi	ota	ninan-editorial	日常沟通
+在剪头发	450	zai jian tou fa	ota	ninan-editorial	日常沟通
+在吃早饭	450	zai chi zao fan	ota	ninan-editorial	日常沟通
+在吹头发	450	zai chui tou fa	ota	ninan-editorial	日常沟通
+在大厅碰面	450	zai da ting peng mian	ota	ninan-editorial	日常沟通
+在打电话	450	zai da dian hua	ota	ninan-editorial	日常沟通
+在接电话	450	zai jie dian hua	ota	ninan-editorial	日常沟通
+在敷面膜	450	zai fu mian mo	ota	ninan-editorial	日常沟通
+在看电影	450	zai kan dian ying	ota	ninan-editorial	日常沟通
+在看直播	450	zai kan zhi bo	ota	ninan-editorial	日常沟通
+在看视频	450	zai kan shi pin	ota	ninan-editorial	日常沟通
+在穿衣服	450	zai chuan yi fu	ota	ninan-editorial	日常沟通
+在聊天	450	zai liao tian	ota	ninan-editorial	日常沟通
+坐车了吗	450	zuo che le ma	ota	ninan-editorial	日常沟通
+复习去了	450	fu xi qu le	ota	ninan-editorial	日常沟通
+复习吧	450	fu xi ba	ota	ninan-editorial	日常沟通
+大家先吃	450	da jia xian chi	ota	ninan-editorial	日常沟通
+大点声说	450	da dian sheng shuo	ota	ninan-editorial	日常沟通
+好好骑车	450	hao hao qi che	ota	ninan-editorial	日常沟通
+安检要排多久	450	an jian yao pai duo jiu	ota	ninan-editorial	日常沟通
+家里来客人了	450	jia li lai ke ren le	ota	ninan-editorial	日常沟通
+帮忙提个袋子	450	bang mang ti ge dai zi	ota	ninan-editorial	日常沟通
+帮我充电	450	bang wo chong dian	ota	ninan-editorial	日常沟通
+帮我开门	450	bang wo kai men	ota	ninan-editorial	日常沟通
+帮我拿快递	450	bang wo na kuai di	ota	ninan-editorial	日常沟通
+帮我挂号	450	bang wo gua hao	ota	ninan-editorial	日常沟通
+帮我看着	450	bang wo kan zhe	ota	ninan-editorial	日常沟通
+帮我请假	450	bang wo qing jia	ota	ninan-editorial	日常沟通
+开会了吗	450	kai hui le ma	ota	ninan-editorial	日常沟通
+开会去了	450	kai hui qu le	ota	ninan-editorial	日常沟通
+开会回来	450	kai hui hui lai	ota	ninan-editorial	日常沟通
+开票抬头	450	kai piao tai tou	ota	ninan-editorial	日常沟通
+开视频了	450	kai shi pin le	ota	ninan-editorial	日常沟通
+开视频吗	450	kai shi pin ma	ota	ninan-editorial	日常沟通
+开视频吧	450	kai shi pin ba	ota	ninan-editorial	日常沟通
+开门了	450	kai men le	ota	ninan-editorial	日常沟通
+开门了喊我	450	kai men le han wo	ota	ninan-editorial	日常沟通
+开门吗	450	kai men ma	ota	ninan-editorial	日常沟通
+开门没有	450	kai men mei you	ota	ninan-editorial	日常沟通
+快到了叫我	450	kuai dao le jiao wo	ota	ninan-editorial	日常沟通
+快去洗澡吧	450	kuai qu xi zao ba	ota	ninan-editorial	日常沟通
+快点来吧	450	kuai dian lai ba	ota	ninan-editorial	日常沟通
+快递到门卫了	450	kuai di dao men wei le	ota	ninan-editorial	日常沟通
+快递放鞋柜旁	450	kuai di fang xie gui pang	ota	ninan-editorial	日常沟通
+怎么会这样	450	zen me hui zhe yang	ota	ninan-editorial	日常沟通
+怎么回事呀	450	zen me hui shi ya	ota	ninan-editorial	日常沟通
+怎么弄的	450	zen me nong de	ota	ninan-editorial	日常沟通
+我上去找你	450	wo shang qu zhao ni	ota	ninan-editorial	日常沟通
+我下楼了	450	wo xia lou le	ota	ninan-editorial	日常沟通
+我也才到家	450	wo ye cai dao jia	ota	ninan-editorial	日常沟通
+我付款了	450	wo fu kuan le	ota	ninan-editorial	日常沟通
+我停地下一层	450	wo ting di xia yi ceng	ota	ninan-editorial	日常沟通
+我充电了	450	wo chong dian le	ota	ninan-editorial	日常沟通
+我充话费了	450	wo chong hua fei le	ota	ninan-editorial	日常沟通
+我再洗个杯子	450	wo zai xi ge bei zi	ota	ninan-editorial	日常沟通
+我写作业了	450	wo xie zuo ye le	ota	ninan-editorial	日常沟通
+我准备出门	450	wo zhun bei chu men	ota	ninan-editorial	日常沟通
+我到公司了	450	wo dao gong si le	ota	ninan-editorial	日常沟通
+我到楼下了	450	wo dao lou xia le	ota	ninan-editorial	日常沟通
+我到门口了	450	wo dao men kou le	ota	ninan-editorial	日常沟通
+我到门岗了	450	wo dao men gang le	ota	ninan-editorial	日常沟通
+我去买东西	450	wo qu mai dong xi	ota	ninan-editorial	日常沟通
+我去买水果	450	wo qu mai shui guo	ota	ninan-editorial	日常沟通
+我去充电	450	wo qu chong dian	ota	ninan-editorial	日常沟通
+我去刷牙	450	wo qu shua ya	ota	ninan-editorial	日常沟通
+我去刷碗	450	wo qu shua wan	ota	ninan-editorial	日常沟通
+我去吃点东西	450	wo qu chi dian dong xi	ota	ninan-editorial	日常沟通
+我去打球	450	wo qu da qiu	ota	ninan-editorial	日常沟通
+我去找他	450	wo qu zhao ta	ota	ninan-editorial	日常沟通
+我去拿快递	450	wo qu na kuai di	ota	ninan-editorial	日常沟通
+我去洗头	450	wo qu xi tou	ota	ninan-editorial	日常沟通
+我去洗脸	450	wo qu xi lian	ota	ninan-editorial	日常沟通
+我去洗衣服	450	wo qu xi yi fu	ota	ninan-editorial	日常沟通
+我去看电影	450	wo qu kan dian ying	ota	ninan-editorial	日常沟通
+我听到了	450	wo ting dao le	ota	ninan-editorial	日常沟通
+我回宿舍了	450	wo hui su she le	ota	ninan-editorial	日常沟通
+我在充电	450	wo zai chong dian	ota	ninan-editorial	日常沟通
+我在写作业	450	wo zai xie zuo ye	ota	ninan-editorial	日常沟通
+我在刷牙	450	wo zai shua ya	ota	ninan-editorial	日常沟通
+我在剪头发	450	wo zai jian tou fa	ota	ninan-editorial	日常沟通
+我在吃早饭	450	wo zai chi zao fan	ota	ninan-editorial	日常沟通
+我在听呢	450	wo zai ting ne	ota	ninan-editorial	日常沟通
+我在吹头发	450	wo zai chui tou fa	ota	ninan-editorial	日常沟通
+我在打球	450	wo zai da qiu	ota	ninan-editorial	日常沟通
+我在打电话	450	wo zai da dian hua	ota	ninan-editorial	日常沟通
+我在换衣服	450	wo zai huan yi fu	ota	ninan-editorial	日常沟通
+我在收拾东西	450	wo zai shou shi dong xi	ota	ninan-editorial	日常沟通
+我在洗衣服	450	wo zai xi yi fu	ota	ninan-editorial	日常沟通
+我在理发	450	wo zai li fa	ota	ninan-editorial	日常沟通
+我在看书	450	wo zai kan shu	ota	ninan-editorial	日常沟通
+我在看电影	450	wo zai kan dian ying	ota	ninan-editorial	日常沟通
+我在看视频	450	wo zai kan shi pin	ota	ninan-editorial	日常沟通
+我在背书	450	wo zai bei shu	ota	ninan-editorial	日常沟通
+我坐下一趟	450	wo zuo xia yi tang	ota	ninan-editorial	日常沟通
+我坐车了	450	wo zuo che le	ota	ninan-editorial	日常沟通
+我复习了	450	wo fu xi le	ota	ninan-editorial	日常沟通
+我已经付过款	450	wo yi jing fu guo kuan	ota	ninan-editorial	日常沟通
+我带上了	450	wo dai shang le	ota	ninan-editorial	日常沟通
+我开会了	450	wo kai hui le	ota	ninan-editorial	日常沟通
+我开会呢	450	wo kai hui ne	ota	ninan-editorial	日常沟通
+我想买东西	450	wo xiang mai dong xi	ota	ninan-editorial	日常沟通
+我想吃面	450	wo xiang chi mian	ota	ninan-editorial	日常沟通
+我想听歌	40	wo xiang ting ge	ota	ninan-editorial	日常沟通
+我想洗头	450	wo xiang xi tou	ota	ninan-editorial	日常沟通
+我想看电影	450	wo xiang kan dian ying	ota	ninan-editorial	日常沟通
+我打电话了	450	wo da dian hua le	ota	ninan-editorial	日常沟通
+我打电话呢	450	wo da dian hua ne	ota	ninan-editorial	日常沟通
+我扫错码了	450	wo sao cuo ma le	ota	ninan-editorial	日常沟通
+我找车位呢	450	wo zhao che wei ne	ota	ninan-editorial	日常沟通
+我把菜热一热	450	wo ba cai re yi re	ota	ninan-editorial	日常沟通
+我把钱转过去	450	wo ba qian zhuan guo qu	ota	ninan-editorial	日常沟通
+我来找你	450	wo lai zhao ni	ota	ninan-editorial	日常沟通
+我来搬吧	450	wo lai ban ba	ota	ninan-editorial	日常沟通
+我正好有空	450	wo zheng hao you kong	ota	ninan-editorial	日常沟通
+我正好路过	450	wo zheng hao lu guo	ota	ninan-editorial	日常沟通
+我没带钱	450	wo mei dai qian	ota	ninan-editorial	日常沟通
+我没看清	450	wo mei kan qing	ota	ninan-editorial	日常沟通
+我洗头了	450	wo xi tou le	ota	ninan-editorial	日常沟通
+我洗澡去了	450	wo xi zao qu le	ota	ninan-editorial	日常沟通
+我洗脸了	450	wo xi lian le	ota	ninan-editorial	日常沟通
+我洗脸去了	450	wo xi lian qu le	ota	ninan-editorial	日常沟通
+我洗衣服去了	450	wo xi yi fu qu le	ota	ninan-editorial	日常沟通
+我洗衣服呢	450	wo xi yi fu ne	ota	ninan-editorial	日常沟通
+我看书了	450	wo kan shu le	ota	ninan-editorial	日常沟通
+我看电影了	450	wo kan dian ying le	ota	ninan-editorial	日常沟通
+我看电影呢	450	wo kan dian ying ne	ota	ninan-editorial	日常沟通
+我空了给你回	450	wo kong le gei ni hui	ota	ninan-editorial	日常沟通
+我穿衣服了	450	wo chuan yi fu le	ota	ninan-editorial	日常沟通
+我等会儿来	450	wo deng hui er lai	ota	ninan-editorial	日常沟通
+我约好了	450	wo yue hao le	ota	ninan-editorial	日常沟通
+我要买东西	450	wo yao mai dong xi	ota	ninan-editorial	日常沟通
+我要写作业	450	wo yao xie zuo ye	ota	ninan-editorial	日常沟通
+我要出门	450	wo yao chu men	ota	ninan-editorial	日常沟通
+我要办卡	450	wo yao ban ka	ota	ninan-editorial	日常沟通
+我要坐车	450	wo yao zuo che	ota	ninan-editorial	日常沟通
+我要复习	450	wo yao fu xi	ota	ninan-editorial	日常沟通
+我要开会	450	wo yao kai hui	ota	ninan-editorial	日常沟通
+我要打电话	450	wo yao da dian hua	ota	ninan-editorial	日常沟通
+我要洗头	450	wo yao xi tou	ota	ninan-editorial	日常沟通
+我要洗澡了	450	wo yao xi zao le	ota	ninan-editorial	日常沟通
+我要洗衣服	450	wo yao xi yi fu	ota	ninan-editorial	日常沟通
+我要看书	450	wo yao kan shu	ota	ninan-editorial	日常沟通
+我试过了	450	wo shi guo le	ota	ninan-editorial	日常沟通
+我起晚了	450	wo qi wan le	ota	ninan-editorial	日常沟通
+我还没出门	450	wo hai mei chu men	ota	ninan-editorial	日常沟通
+我还没洗澡	450	wo hai mei xi zao	ota	ninan-editorial	日常沟通
+我问过了	450	wo wen guo le	ota	ninan-editorial	日常沟通
+我马上下去	450	wo ma shang xia qu	ota	ninan-editorial	日常沟通
+戴口罩了	450	dai kou zhao le	ota	ninan-editorial	日常沟通
+戴眼镜了	450	dai yan jing le	ota	ninan-editorial	日常沟通
+打包袋漏了	450	da bao dai lou le	ota	ninan-editorial	日常沟通
+打印了吗	40	da yin le ma	ota	ninan-editorial	日常沟通
+打印的时候	450	da yin de shi hou	ota	ninan-editorial	日常沟通
+打球去了	450	da qiu qu le	ota	ninan-editorial	日常沟通
+打球回来	450	da qiu hui lai	ota	ninan-editorial	日常沟通
+打电话了	450	da dian hua le	ota	ninan-editorial	日常沟通
+打电话了吗	450	da dian hua le ma	ota	ninan-editorial	日常沟通
+打电话了没	450	da dian hua le mei	ota	ninan-editorial	日常沟通
+打电话去了	450	da dian hua qu le	ota	ninan-editorial	日常沟通
+打电话的时候	450	da dian hua de shi hou	ota	ninan-editorial	日常沟通
+折叠支架	450	zhe die zhi jia	ota	ninan-editorial	日常沟通
+报名的时候	450	bao ming de shi hou	ota	ninan-editorial	日常沟通
+拖地了	450	tuo di le	ota	ninan-editorial	日常沟通
+挂号了	450	gua hao le	ota	ninan-editorial	日常沟通
+按原尺寸发我	450	an yuan chi cun fa wo	ota	ninan-editorial	日常沟通
+换班了	450	huan ban le	ota	ninan-editorial	日常沟通
+换衣服了	450	huan yi fu le	ota	ninan-editorial	日常沟通
+换衣服吧	450	huan yi fu ba	ota	ninan-editorial	日常沟通
+换衣服呢	450	huan yi fu ne	ota	ninan-editorial	日常沟通
+排队要很久吗	450	pai dui yao hen jiu ma	ota	ninan-editorial	日常沟通
+接你了	450	jie ni le	ota	ninan-editorial	日常沟通
+接你去了	450	jie ni qu le	ota	ninan-editorial	日常沟通
+接你吗	450	jie ni ma	ota	ninan-editorial	日常沟通
+接你吧	450	jie ni ba	ota	ninan-editorial	日常沟通
+接孩子了	450	jie hai zi le	ota	ninan-editorial	日常沟通
+接电话了	450	jie dian hua le	ota	ninan-editorial	日常沟通
+接电话吗	450	jie dian hua ma	ota	ninan-editorial	日常沟通
+支付页面	450	zhi fu ye mian	ota	ninan-editorial	日常沟通
+收拾东西了	450	shou shi dong xi le	ota	ninan-editorial	日常沟通
+收款截图	450	shou kuan jie tu	ota	ninan-editorial	日常沟通
+收纳袋	450	shou na dai	ota	ninan-editorial	日常沟通
+早就到了	450	zao jiu dao le	ota	ninan-editorial	日常沟通
+早点出门	450	zao dian chu men	ota	ninan-editorial	日常沟通
+早点洗澡	40	zao dian xi zao	ota	ninan-editorial	日常沟通
+明天开会	450	ming tian kai hui	ota	ninan-editorial	日常沟通
+明天聊吧	450	ming tian liao ba	ota	ninan-editorial	日常沟通
+是这样啊	450	shi zhe yang a	ota	ninan-editorial	日常沟通
+晚上打球	450	wan shang da qiu	ota	ninan-editorial	日常沟通
+晚上打电话	450	wan shang da dian hua	ota	ninan-editorial	日常沟通
+晚点再回你	450	wan dian zai hui ni	ota	ninan-editorial	日常沟通
+晚点给我留言	450	wan dian gei wo liu yan	ota	ninan-editorial	日常沟通
+晚点还能取吗	450	wan dian hai neng qu ma	ota	ninan-editorial	日常沟通
+有人不吃辣	450	you ren bu chi la	ota	ninan-editorial	日常沟通
+有啥安排	450	you sha an pai	ota	ninan-editorial	日常沟通
+汤要另外装	450	tang yao ling wai zhuang	ota	ninan-editorial	日常沟通
+没听清楚	450	mei ting qing chu	ota	ninan-editorial	日常沟通
+洗头去了	450	xi tou qu le	ota	ninan-editorial	日常沟通
+洗澡了吗	450	xi zao le ma	ota	ninan-editorial	日常沟通
+洗澡了没	450	xi zao le mei	ota	ninan-editorial	日常沟通
+洗澡去了	450	xi zao qu le	ota	ninan-editorial	日常沟通
+洗澡去吧	450	xi zao qu ba	ota	ninan-editorial	日常沟通
+洗澡的时候	450	xi zao de shi hou	ota	ninan-editorial	日常沟通
+洗脸去了	450	xi lian qu le	ota	ninan-editorial	日常沟通
+洗衣服去了	450	xi yi fu qu le	ota	ninan-editorial	日常沟通
+洗衣服吧	450	xi yi fu ba	ota	ninan-editorial	日常沟通
+洗衣服呢	450	xi yi fu ne	ota	ninan-editorial	日常沟通
+炒菜了	450	chao cai le	ota	ninan-editorial	日常沟通
+煮饭了吗	450	zhu fan le ma	ota	ninan-editorial	日常沟通
+煮饭去了	450	zhu fan qu le	ota	ninan-editorial	日常沟通
+猫粮没了	450	mao liang mei le	ota	ninan-editorial	日常沟通
+现在能检票吗	450	xian zai neng jian piao ma	ota	ninan-editorial	日常沟通
+直接说吧	450	zhi jie shuo ba	ota	ninan-editorial	日常沟通
+看书去了	450	kan shu qu le	ota	ninan-editorial	日常沟通
+看书吗	450	kan shu ma	ota	ninan-editorial	日常沟通
+看书呢	450	kan shu ne	ota	ninan-editorial	日常沟通
+看到了没	450	kan dao le mei	ota	ninan-editorial	日常沟通
+看最后一张图	450	kan zui hou yi zhang tu	ota	ninan-editorial	日常沟通
+看电影了	450	kan dian ying le	ota	ninan-editorial	日常沟通
+看电影去了	450	kan dian ying qu le	ota	ninan-editorial	日常沟通
+看电影呢	450	kan dian ying ne	ota	ninan-editorial	日常沟通
+看病去了	450	kan bing qu le	ota	ninan-editorial	日常沟通
+看直播呢	450	kan zhi bo ne	ota	ninan-editorial	日常沟通
+看视频呢	450	kan shi pin ne	ota	ninan-editorial	日常沟通
+穿衣服了	450	chuan yi fu le	ota	ninan-editorial	日常沟通
+穿衣服吧	450	chuan yi fu ba	ota	ninan-editorial	日常沟通
+穿衣服呢	450	chuan yi fu ne	ota	ninan-editorial	日常沟通
+窗户关好	450	chuang hu guan hao	ota	ninan-editorial	日常沟通
+等你消息	450	deng ni xiao xi	ota	ninan-editorial	日常沟通
+等我回宿舍	450	deng wo hui su she	ota	ninan-editorial	日常沟通
+签字吗	450	qian zi ma	ota	ninan-editorial	日常沟通
+签收了吗	450	qian shou le ma	ota	ninan-editorial	日常沟通
+给你发过去	450	gei ni fa guo qu	ota	ninan-editorial	日常沟通
+给我留点	450	gei wo liu dian	ota	ninan-editorial	日常沟通
+给我留门	450	gei wo liu men	ota	ninan-editorial	日常沟通
+老地方吧	450	lao di fang ba	ota	ninan-editorial	日常沟通
+老地方碰面吧	450	lao di fang peng mian ba	ota	ninan-editorial	日常沟通
+聊天吗	450	liao tian ma	ota	ninan-editorial	日常沟通
+聊天的时候	450	liao tian de shi hou	ota	ninan-editorial	日常沟通
+背书了	450	bei shu le	ota	ninan-editorial	日常沟通
+能不能插个座	450	neng bu neng cha ge zuo	ota	ninan-editorial	日常沟通
+能听到声音吗	450	neng ting dao sheng yin ma	ota	ninan-editorial	日常沟通
+能晚点吗	450	neng wan dian ma	ota	ninan-editorial	日常沟通
+营业时间	450	ying ye shi jian	ota	ninan-editorial	日常沟通
+西门那边等你	450	xi men na bian deng ni	ota	ninan-editorial	日常沟通
+要开会了	450	yao kai hui le	ota	ninan-editorial	日常沟通
+让他回电	450	rang ta hui dian	ota	ninan-editorial	日常沟通
+记得充电	450	ji de chong dian	ota	ninan-editorial	日常沟通
+记得吃早饭	450	ji de chi zao fan	ota	ninan-editorial	日常沟通
+记得戴口罩	450	ji de dai kou zhao	ota	ninan-editorial	日常沟通
+说一声吧	450	shuo yi sheng ba	ota	ninan-editorial	日常沟通
+说不定呢	450	shuo bu ding ne	ota	ninan-editorial	日常沟通
+请假呢	450	qing jia ne	ota	ninan-editorial	日常沟通
+谁顺路过来	450	shui shun lu guo lai	ota	ninan-editorial	日常沟通
+调休了	450	tiao xiu le	ota	ninan-editorial	日常沟通
+赶得上末班车	450	gan de shang mo ban che	ota	ninan-editorial	日常沟通
+跑步去了	450	pao bu qu le	ota	ninan-editorial	日常沟通
+跑步回来	450	pao bu hui lai	ota	ninan-editorial	日常沟通
+还差一站	450	hai cha yi zhan	ota	ninan-editorial	日常沟通
+还有人在等吗	450	hai you ren zai deng ma	ota	ninan-editorial	日常沟通
+还有号可取吗	450	hai you hao ke qu ma	ota	ninan-editorial	日常沟通
+还没出门	40	hai mei chu men	ota	ninan-editorial	日常沟通
+还没刷牙	450	hai mei shua ya	ota	ninan-editorial	日常沟通
+还没开门	450	hai mei kai men	ota	ninan-editorial	日常沟通
+还没洗头	450	hai mei xi tou	ota	ninan-editorial	日常沟通
+还没洗澡	40	hai mei xi zao	ota	ninan-editorial	日常沟通
+还没洗脸	450	hai mei xi lian	ota	ninan-editorial	日常沟通
+还没穿衣服	450	hai mei chuan yi fu	ota	ninan-editorial	日常沟通
+还没签字	450	hai mei qian zi	ota	ninan-editorial	日常沟通
+这周我值班	450	zhe zhou wo zhi ban	ota	ninan-editorial	日常沟通
+这就过去	450	zhe jiu guo qu	ota	ninan-editorial	日常沟通
+退货吗	450	tui huo ma	ota	ninan-editorial	日常沟通
+逛街去了	450	guang jie qu le	ota	ninan-editorial	日常沟通
+那倒也是	450	na dao ye shi	ota	ninan-editorial	日常沟通
+都安排好了	450	dou an pai hao le	ota	ninan-editorial	日常沟通
+都开门了	450	dou kai men le	ota	ninan-editorial	日常沟通
+都请假了	450	dou qing jia le	ota	ninan-editorial	日常沟通
+重新加一下群	450	chong xin jia yi xia qun	ota	ninan-editorial	日常沟通
+门别反锁	450	men bie fan suo	ota	ninan-editorial	日常沟通
+门禁刷不开了	450	men jin shua bu kai le	ota	ninan-editorial	日常沟通
+随身物品	450	sui shen wu pin	ota	ninan-editorial	日常沟通
+需要签字	450	xu yao qian zi	ota	ninan-editorial	日常沟通
+靠窗还有位吗	450	kao chuang hai you wei ma	ota	ninan-editorial	日常沟通
+靠走廊的位置	450	kao zou lang de wei zhi	ota	ninan-editorial	日常沟通
+顺路带一下	450	shun lu dai yi xia	ota	ninan-editorial	日常沟通
+饮料洒出来了	450	yin liao sa chu lai le	ota	ninan-editorial	日常沟通
+骑车去吧	450	qi che qu ba	ota	ninan-editorial	日常沟通
+骑车吗	450	qi che ma	ota	ninan-editorial	日常沟通
+骑车吧	450	qi che ba	ota	ninan-editorial	日常沟通
+骑车呢	450	qi che ne	ota	ninan-editorial	日常沟通
+麻烦取消静音	450	ma fan qu xiao jing yin	ota	ninan-editorial	日常沟通

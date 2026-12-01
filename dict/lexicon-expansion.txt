@@ -11282,3 +11282,983 @@
 作业本记得带回家	5	zuo ye ben ji de dai hui jia
 作业本交上去了没	5	zuo ye ben jiao shang qu le mei
 作业要求是什么	5	zuo ye yao qiu shi shen me
+
+# 2026-12-01 日用品、饮食与短对话；核对已有词表、读音与实际候选。
+安检要排多久	5	an jian yao pai duo jiu
+按扣文件袋	5	an kou wen jian dai
+安全带护肩	5	an quan dai hu jian
+安全座椅接口	5	an quan zuo yi jie kou
+按原尺寸发我	5	an yuan chi cun fa wo
+把充电线放我包里	5	ba chong dian xian fang wo bao li
+把门禁卡放我包里	5	ba men jin ka fang wo bao li
+把停车卡放我包里	5	ba ting che ka fang wo bao li
+把钥匙放到鞋柜上	5	ba yao shi fang dao xie gui shang
+把钥匙放前台就行	5	ba yao shi fang qian tai jiu xing
+把钥匙放我包里	5	ba yao shi fang wo bao li
+把钥匙给我带过来	5	ba yao shi gei wo dai guo lai
+白板擦拭布	5	bai ban ca shi bu
+班会几点结束	5	ban hui ji dian jie shu
+磅蛋糕模具	5	bang dan gao mu ju
+帮忙把批注保留	5	bang mang ba pi zhu bao liu
+帮忙把文件打个包	5	bang mang ba wen jian da ge bao
+帮忙提个袋子	5	bang mang ti ge dai zi
+帮我把狗绳拿上	5	bang wo ba gou sheng na shang
+帮我把辣椒分开装	5	bang wo ba la jiao fen kai zhuang
+帮我把汤分开装	5	bang wo ba tang fen kai zhuang
+帮我给狗倒水	5	bang wo gei gou dao shui
+帮我给猫加水	5	bang wo gei mao jia shui
+帮我换一下猫砂	5	bang wo huan yi xia mao sha
+帮我看着	5	bang wo kan zhe
+帮我另外拿个碗	5	bang wo ling wai na ge wan
+帮我留一份原味的	5	bang wo liu yi fen yuan wei de
+帮我添点猫粮	5	bang wo tian dian mao liang
+宝宝围兜	5	bao bao wei dou
+保冷冰袋	5	bao leng bing dai
+报名的时候	5	bao ming de shi hou
+保温餐袋	5	bao wen can dai
+保温辅食碗	5	bao wen fu shi wan
+背包防雨罩	5	bei bao fang yu zhao
+背书吧	5	bei shu ba
+背书了	5	bei shu le
+背诵打卡表	5	bei song da ka biao
+壁挂晾衣架	5	bi gua liang yi jia
+壁挂收纳架	5	bi gua shou na jia
+笔记本内胆包	5	bi ji ben nei dan bao
+便当分隔盒	5	bian dang fen ge he
+便携裁纸刀	5	bian xie cai zhi dao
+便携充电盒	5	bian xie chong dian he
+便携充电头	5	bian xie chong dian tou
+便携辅食碗	5	bian xie fu shi wan
+便携颈枕	5	bian xie jing zhen
+便携快充头	5	bian xie kuai chong tou
+便携晾衣绳	5	bian xie liang yi sheng
+便携领夹麦克风	5	bian xie ling jia mai ke feng
+便携拾便袋	5	bian xie shi bian dai
+便携数字键盘	5	bian xie shu zi jian pan
+便携洗漱包	5	bian xie xi shu bao
+便携牙刷盒	5	bian xie ya shua he
+便携药盒	5	bian xie yao he
+便携游戏耳机	5	bian xie you xi er ji
+冰块模具	5	bing kuai mu ju
+冰美式咖啡	5	bing mei shi ka fei
+冰箱侧挂架	5	bing xiang ce gua jia
+冰箱除臭剂	5	bing xiang chu chou ji
+冰箱分隔盒	5	bing xiang fen ge he
+冰箱收纳架	5	bing xiang shou na jia
+冰袖防晒衣	5	bing xiu fang shai yi
+补办社保卡要多久	5	bu ban she bao ka yao duo jiu
+补办身份证要多久	5	bu ban shen fen zheng yao duo jiu
+补办需要哪些资料	5	bu ban xu yao na xie zi liao
+不想下楼	5	bu xiang xia lou
+不锈钢保鲜盒	5	bu xiu gang bao xian he
+不锈钢锅铲	5	bu xiu gang guo chan
+不锈钢夹子	5	bu xiu gang jia zi
+不锈钢漏勺	5	bu xiu gang lou shao
+不锈钢密封罐	5	bu xiu gang mi feng guan
+不锈钢盆架	5	bu xiu gang pen jia
+不锈钢汤勺	5	bu xiu gang tang shao
+不锈钢调料罐	5	bu xiu gang tiao liao guan
+不用等我们	5	bu yong deng wo men
+不用复习	5	bu yong fu xi
+不用你跑	5	bu yong ni pao
+不沾油抹布	5	bu zhan you ma bu
+插排固定器	5	cha pai gu ding qi
+炒菜了	5	chao cai le
+车到地下车库了	5	che dao di xia che ku le
+车到路口边上了	5	che dao lu kou bian shang le
+车到停车场入口了	5	che dao ting che chang ru kou le
+车到小区门口了	5	che dao xiao qu men kou le
+车里还有湿巾吗	5	che li hai you shi jin ma
+车里还有纸巾吗	5	che li hai you zhi jin ma
+车里有备用钥匙吗	5	che li you bei yong yao shi ma
+车里有充电头吗	5	che li you chong dian tou ma
+车门防撞贴	5	che men fang zhuang tie
+车钥匙放在鞋柜上	5	che yao shi fang zai xie gui shang
+车钥匙在我包里	5	che yao shi zai wo bao li
+车载充电头	5	che zai chong dian tou
+车载充电座	5	che zai chong dian zuo
+车载纸巾盒	5	che zai zhi jin he
+吃面条吗	5	chi mian tiao ma
+吃啥都行	5	chi sha dou xing
+充电吗	5	chong dian ma
+充电呢	5	chong dian ne
+充电线保护套	5	chong dian xian bao hu tao
+充电线放在鞋柜上	5	chong dian xian fang zai xie gui shang
+充电线在我包里	5	chong dian xian zai wo bao li
+充话费吧	5	chong hua fei ba
+宠物储粮桶	5	chong wu chu liang tong
+宠物梳毛器	5	chong wu shu mao qi
+宠物外出包	5	chong wu wai chu bao
+宠物饮水机	5	chong wu yin shui ji
+重新加一下群	5	chong xin jia yi xia qun
+冲牙器喷头	5	chong ya qi pen tou
+抽绳垃圾袋	5	chou sheng la ji dai
+抽绳束口袋	5	chou sheng shu kou dai
+抽屉防潮包	5	chou ti fang chao bao
+抽屉防滑垫	5	chou ti fang hua dian
+抽屉分隔盒	5	chou ti fen ge he
+抽屉干燥剂	5	chou ti gan zao ji
+抽屉收纳盒	5	chou ti shou na he
+抽屉收纳架	5	chou ti shou na jia
+抽纸收纳盒	5	chou zhi shou na he
+厨房电子秤	5	chu fang dian zi cheng
+厨房刮刀	5	chu fang gua dao
+厨房量杯	5	chu fang liang bei
+厨房量勺	5	chu fang liang shao
+厨房水槽过滤网	5	chu fang shui cao guo lv wang
+厨房水槽排水管	5	chu fang shui cao pai shui guan
+橱柜分隔盒	5	chu gui fen ge he
+橱柜收纳盒	5	chu gui shou na he
+橱柜收纳架	5	chu gui shou na jia
+除静电喷雾	5	chu jing dian pen wu
+出门的时候	5	chu men de shi hou
+厨余滤水袋	5	chu yu lv shui dai
+出租车上客点	5	chu zu che shang ke dian
+穿衣服了	5	chuan yi fu le
+床单固定夹	5	chuang dan gu ding jia
+窗户关好	5	chuang hu guan hao
+窗帘绑带	5	chuang lian bang dai
+吹头发了	5	chui tou fa le
+磁吸充电座	5	ci xi chong dian zuo
+磁吸手机支架	5	ci xi shou ji zhi jia
+打包袋漏了	5	da bao dai lou le
+大点声说	5	da dian sheng shuo
+大号垃圾袋	5	da hao la ji dai
+大家先吃	5	da jia xian chi
+打球吧	5	da qiu ba
+打球回来	5	da qiu hui lai
+打球呢	5	da qiu ne
+打印的时候	5	da yin de shi hou
+打印了	5	da yin le
+带盖收纳筐	5	dai gai shou na kuang
+带盖洗衣篮	5	dai gai xi yi lan
+带盖脏衣篮	5	dai gai zang yi lan
+戴口罩了	5	dai kou zhao le
+戴眼镜了	5	dai yan jing le
+单耳播放	5	dan er bo fang
+单耳佩戴	5	dan er pei dai
+蛋糕分切器	5	dan gao fen qie qi
+到店了喊我一下	5	dao dian le han wo yi xia
+导航音量	5	dao hang yin liang
+等会儿把被套换了	5	deng hui er ba bei tao huan le
+等会儿晾一下衣服	5	deng hui er liang yi xia yi fu
+等你取完行李再走	5	deng ni qu wan xing li zai zou
+等你停好车再说	5	deng ni ting hao che zai shuo
+登山腰包	5	deng shan yao bao
+登山杖杖尖	5	deng shan zhang zhang jian
+等我取完行李再走	5	deng wo qu wan xing li zai zou
+等我停好车再说	5	deng wo ting hao che zai shuo
+地漏防臭芯	5	di lou fang chou xin
+低糖面包片	5	di tang mian bao pian
+低糖苏打饼干	5	di tang su da bing gan
+低糖燕麦片	5	di tang yan mai pian
+地铁换乘通道	5	di tie huan cheng tong dao
+地铁站出口见	5	di tie zhan chu kou jian
+地铁站出来往哪走	5	di tie zhan chu lai wang na zou
+地铁站出来往右拐	5	di tie zhan chu lai wang you guai
+地铁站哪边好停车	5	di tie zhan na bian hao ting che
+低脂希腊酸奶	5	di zhi xi la suan nai
+低脂芝士片	5	di zhi zhi shi pian
+点餐了	5	dian can le
+电动牙刷替换头	5	dian dong ya shua ti huan tou
+电饭煲蒸屉	5	dian fan bao zheng ti
+电饭锅量杯	5	dian fan guo liang bei
+点好了喊我一下	5	dian hao le han wo yi xia
+电脑电源适配器	5	dian nao dian yuan shi pei qi
+电脑电源线	5	dian nao dian yuan xian
+电线收纳槽	5	dian xian shou na cao
+电子乘车凭证	5	dian zi cheng che ping zheng
+电子行李牌	5	dian zi xing li pai
+定时喂食器	5	ding shi wei shi qi
+订书钉起钉器	5	ding shu ding qi ding qi
+订正记录本	5	ding zheng ji lu ben
+冬阴功汤底	5	dong yin gong tang di
+多层裤架	5	duo ceng ku jia
+多功能读卡器	5	duo gong neng du ka qi
+多口充电头	5	duo kou chong dian tou
+多口快充头	5	duo kou kuai chong tou
+耳机保护壳	5	er ji bao hu ke
+耳机保护套	5	er ji bao hu tao
+耳机硅胶套	5	er ji gui jiao tao
+儿童乘车码	5	er tong cheng che ma
+儿童辅食碗	5	er tong fu shi wan
+儿童增高垫	5	er tong zeng gao dian
+发酵黄油	5	fa jiao huang you
+发语音吧	5	fa yu yin ba
+发语音了	5	fa yu yin le
+番茄汤底	5	fan qie tang di
+防潮睡垫	5	fang chao shui dian
+防风长裤	5	fang feng chang ku
+防风面料	5	fang feng mian liao
+防风骑行镜	5	fang feng qi xing jing
+防近视坐姿矫正器	5	fang jin shi zuo zi jiao zheng qi
+防呛学饮杯	5	fang qiang xue yin bei
+防染色片	5	fang ran se pian
+防晒长裤	5	fang shai chang ku
+防摔保护壳	5	fang shuai bao hu ke
+防水长裤	5	fang shui chang ku
+防水手机袋	5	fang shui shou ji dai
+防水收纳袋	5	fang shui shou na dai
+防走失手环	5	fang zou shi shou huan
+付款吧	5	fu kuan ba
+付款了	5	fu kuan le
+付款呢	5	fu kuan ne
+辅食冻存盒	5	fu shi dong cun he
+辅食研磨碗	5	fu shi yan mo wan
+服务台下午几点开	5	fu wu tai xia wu ji dian kai
+服务台中午休息吗	5	fu wu tai zhong wu xiu xi ma
+复习吧	5	fu xi ba
+改完后抄送我一下	5	gai wan hou chao song wo yi xia
+改完后发到项目群	5	gai wan hou fa dao xiang mu qun
+改完后请回个消息	5	gai wan hou qing hui ge xiao xi
+赶得上末班车	5	gan de shang mo ban che
+干湿分离袋	5	gan shi fen li dai
+刚睡着了	5	gang shui zhao le
+刚在开车	5	gang zai kai che
+高筋小麦粉	5	gao jin xiao mai fen
+高铁站出口见	5	gao tie zhan chu kou jian
+高铁站出来往哪走	5	gao tie zhan chu lai wang na zou
+高铁站出来往右拐	5	gao tie zhan chu lai wang you guai
+高铁站哪边好停车	5	gao tie zhan na bian hao ting che
+隔音门底条	5	ge yin men di tiao
+给孩子带了点水果	5	gei hai zi dai le dian shui guo
+给孩子带了份点心	5	gei hai zi dai le fen dian xin
+给孩子留了块蛋糕	5	gei hai zi liu le kuai dan gao
+给家里带了点水果	5	gei jia li dai le dian shui guo
+给家里带了份点心	5	gei jia li dai le fen dian xin
+给家里留了块蛋糕	5	gei jia li liu le kuai dan gao
+给你带了点水果	5	gei ni dai le dian shui guo
+给你带了份点心	5	gei ni dai le fen dian xin
+给你留了块蛋糕	5	gei ni liu le kuai dan gao
+给我留门	5	gei wo liu men
+公交站出来往哪走	5	gong jiao zhan chu lai wang na zou
+公交站出来往右拐	5	gong jiao zhan chu lai wang you guai
+公交站哪边好停车	5	gong jiao zhan na bian hao ting che
+共享画面卡住了	5	gong xiang hua mian ka zhu le
+狗狗航空箱	5	gou gou hang kong xiang
+狗狗牵引胸背带	5	gou gou qian yin xiong bei dai
+狗狗外出包	5	gou gou wai chu bao
+狗狗饮水机	5	gou gou yin shui ji
+狗粮放在哪了	5	gou liang fang zai na le
+狗粮还有多少	5	gou liang hai you duo shao
+挂号了	5	gua hao le
+挂式晾衣架	5	gua shi liang yi jia
+挂式收纳架	5	gua shi shou na jia
+硅胶保鲜盖	5	gui jiao bao xian gai
+硅胶餐垫	5	gui jiao can dian
+硅胶隔热垫	5	gui jiao ge re dian
+硅胶锅铲	5	gui jiao guo chan
+硅胶烘焙垫	5	gui jiao hong bei dian
+硅胶漏勺	5	gui jiao lou shao
+硅胶汤勺	5	gui jiao tang shao
+滚筒除毛器	5	gun tong chu mao qi
+过号还能排吗	5	guo hao hai neng pai ma
+还差一站	5	hai cha yi zhan
+还没穿衣服	5	hai mei chuan yi fu
+海盐可颂	5	hai yan ke song
+还有号可取吗	5	hai you hao ke qu ma
+还有人在等吗	5	hai you ren zai deng ma
+还有谁要带杯咖啡	5	hai you shui yao dai bei ka fei
+还有谁要加份水果	5	hai you shui yao jia fen shui guo
+喝粥吧	5	he zhou ba
+喝粥了	5	he zhou le
+黑麦吐司	5	hei mai tu si
+黑芝麻餐包	5	hei zhi ma can bao
+黑芝麻蛋黄酥	5	hei zhi ma dan huang su
+黑芝麻吐司	5	hei zhi ma tu si
+烘焙电子秤	5	hong bei dian zi cheng
+烘焙刮刀	5	hong bei gua dao
+烘焙量杯	5	hong bei liang bei
+烘焙量勺	5	hong bei liang shao
+烘焙油纸	5	hong bei you zhi
+红豆餐包	5	hong dou can bao
+红豆蛋黄酥	5	hong dou dan huang su
+后备箱收纳盒	5	hou bei xiang shou na he
+后面还有一班	5	hou mian hai you yi ban
+厚切酸奶	5	hou qie suan nai
+户外驱蚊贴	5	hu wai qu wen tie
+换班了	5	huan ban le
+换领社保卡要多久	5	huan ling she bao ka yao duo jiu
+换领身份证要多久	5	huan ling shen fen zheng yao duo jiu
+换领需要哪些资料	5	huan ling xu yao na xie zi liao
+换衣服了	5	huan yi fu le
+黄油可颂	5	huang you ke song
+回电话了	5	hui dian hua le
+回宿舍了	5	hui su she le
+回消息了	5	hui xiao xi le
+会议要带笔记本吗	5	hui yi yao dai bi ji ben ma
+火锅蘸碟	5	huo guo zhan die
+活页收纳夹	5	huo ye shou na jia
+活页替芯	5	huo ye ti xin
+记得把附件勾选上	5	ji de ba fu jian gou xuan shang
+记得把狗绳拿上	5	ji de ba gou sheng na shang
+记得把落款对齐	5	ji de ba luo kuan dui qi
+记得把日期改一下	5	ji de ba ri qi gai yi xia
+记得把页码补一下	5	ji de ba ye ma bu yi xia
+记得给狗倒水	5	ji de gei gou dao shui
+记得给猫加水	5	ji de gei mao jia shui
+记得换一下猫砂	5	ji de huan yi xia mao sha
+记得添点猫粮	5	ji de tian dian mao liang
+即食鸡胸肉	5	ji shi ji xiong rou
+鸡胸肉肠	5	ji xiong rou chang
+记忆棉头枕	5	ji yi mian tou zhen
+家里还有湿巾吗	5	jia li hai you shi jin ma
+家里还有纸巾吗	5	jia li hai you zhi jin ma
+家里来客人了	5	jia li lai ke ren le
+家里有备用钥匙吗	5	jia li you bei yong yao shi ma
+家里有充电头吗	5	jia li you chong dian tou ma
+键盘保护壳	5	jian pan bao hu ke
+键盘收纳包	5	jian pan shou na bao
+键盘腕托	5	jian pan wan tuo
+健身了	5	jian shen le
+健身腰包	5	jian shen yao bao
+剪头发了	5	jian tou fa le
+奖励贴纸	5	jiang li tie zhi
+酱料分装盒	5	jiang liao fen zhuang he
+降噪开关	5	jiang zao kai guan
+降噪无线耳机	5	jiang zao wu xian er ji
+叫物业开下门	5	jiao wu ye kai xia men
+交学费了	5	jiao xue fei le
+椒盐鸡柳	5	jiao yan ji liu
+椒盐鸡软骨	5	jiao yan ji ruan gu
+椒盐虾球	5	jiao yan xia qiu
+交作业了	5	jiao zuo ye le
+接电话了	5	jie dian hua le
+接孩子了	5	jie hai zi le
+接你吧	5	jie ni ba
+接你了	5	jie ni le
+今天还顺利吗	5	jin tian hai shun li ma
+今天顺路吗	5	jin tian shun lu ma
+进站了	5	jin zhan le
+镜片防雾喷剂	5	jing pian fang wu pen ji
+镜头清洁笔	5	jing tou qing jie bi
+静音脚垫	5	jing yin jiao dian
+菌汤锅底	5	jun tang guo di
+卡包挂绳	5	ka bao gua sheng
+咖啡拉花杯	5	ka fei la hua bei
+咖啡滤纸架	5	ka fei lv zhi jia
+咖啡浓缩液	5	ka fei nong suo ye
+开背虾仁	5	kai bei xia ren
+开放日几点结束	5	kai fang ri ji dian jie shu
+开放日需要报名吗	5	kai fang ri xu yao bao ming ma
+开会的时候	5	kai hui de shi hou
+开会要带笔记本吗	5	kai hui yao dai bi ji ben ma
+开会要提前多久到	5	kai hui yao ti qian duo jiu dao
+开门了	5	kai men le
+开门了喊我	5	kai men le han wo
+开票抬头	5	kai piao tai tou
+开视频吧	5	kai shi pin ba
+开视频了	5	kai shi pin le
+看房吗	5	kan fang ma
+看视频了	5	kan shi pin le
+看书了	5	kan shu le
+看书吗	5	kan shu ma
+看书呢	5	kan shu ne
+看书去了	5	kan shu qu le
+看直播呢	5	kan zhi bo ne
+看最后一张图	5	kan zui hou yi zhang tu
+靠窗还有位吗	5	kao chuang hai you wei ma
+烤箱隔热手套	5	kao xiang ge re shou tao
+靠走廊的位置	5	kao zou lang de wei zhi
+可拆卸键盘	5	ke chai xie jian pan
+可可碎	5	ke ke sui
+可可脂巧克力	5	ke ke zhi qiao ke li
+可微波饭盒	5	ke wei bo fan he
+可以把面单发我吗	5	ke yi ba mian dan fa wo ma
+可以看房	5	ke yi kan fang
+可以上来了	5	ke yi shang lai le
+可折叠脏衣篮	5	ke zhe die zang yi lan
+空气炸锅烤盘	5	kong qi zha guo kao pan
+口算练习本	5	kou suan lian xi ben
+裤腰调节扣	5	ku yao tiao jie kou
+快出门了	5	kuai chu men le
+快到了叫我	5	kuai dao le jiao wo
+快递到门卫了	5	kuai di dao men wei le
+快递放鞋柜旁	5	kuai di fang xie gui pang
+快去洗澡吧	5	kuai qu xi zao ba
+拉杆箱保护套	5	la gan xiang bao hu tao
+拉链保护袋	5	la lian bao hu dai
+拉链文件袋	5	la lian wen jian dai
+老地方吧	5	lao di fang ba
+老地方碰面吧	5	lao di fang peng mian ba
+老师明天几点返校	5	lao shi ming tian ji dian fan xiao
+理发了	5	li fa le
+理线夹	5	li xian jia
+料理机刀头	5	liao li ji dao tou
+聊天的时候	5	liao tian de shi hou
+零乳糖牛奶	5	ling ru tang niu nai
+领证了	5	ling zheng le
+楼道感应灯	5	lou dao gan ying deng
+露营地垫	5	lu ying di dian
+露营折叠椅	5	lu ying zhe die yi
+路由器电源线	5	lu you qi dian yuan xian
+落地收纳架	5	luo di shou na jia
+滤水置物架	5	lv shui zhi wu jia
+旅行分装瓶	5	lv xing fen zhuang ping
+旅行隔脏睡袋	5	lv xing ge zang shui dai
+旅行洗漱包	5	lv xing xi shu bao
+旅行洗漱袋	5	lv xing xi shu dai
+旅行牙刷盒	5	lv xing ya shua he
+旅行压缩袋	5	lv xing ya suo dai
+旅行药盒	5	lv xing yao he
+滤油勺	5	lv you shao
+麻烦把辣椒分开装	5	ma fan ba la jiao fen kai zhuang
+麻烦把批注保留	5	ma fan ba pi zhu bao liu
+麻烦把汤分开装	5	ma fan ba tang fen kai zhuang
+麻烦把文件打个包	5	ma fan ba wen jian da ge bao
+麻烦帮我加把椅子	5	ma fan bang wo jia ba yi zi
+麻烦帮我加副碗筷	5	ma fan bang wo jia fu wan kuai
+麻烦帮我留个包间	5	ma fan bang wo liu ge bao jian
+麻烦另外拿个碗	5	ma fan ling wai na ge wan
+麻烦留一份原味的	5	ma fan liu yi fen yuan wei de
+麻烦取消静音	5	ma fan qu xiao jing yin
+麻烦问下还剩几桌	5	ma fan wen xia hai sheng ji zhuo
+麻酱蘸料	5	ma jiang zhan liao
+麻薯面包	5	ma shu mian bao
+买东西了	5	mai dong xi le
+买药了吗	5	mai yao le ma
+猫粮快用完了	5	mao liang kuai yong wan le
+猫粮没了	5	mao liang mei le
+猫咪航空箱	5	mao mi hang kong xiang
+猫咪外出包	5	mao mi wai chu bao
+猫砂铲子	5	mao sha chan zi
+猫砂还有多少	5	mao sha hai you duo shao
+猫砂快用完了	5	mao sha kuai yong wan le
+门把手防撞套	5	men ba shou fang zhuang tao
+门别反锁	5	men bie fan suo
+门禁刷不开了	5	men jin shua bu kai le
+蜜桃冰淇淋	5	mi tao bing qi lin
+蜜桃冰沙	5	mi tao bing sha
+蜜桃奶昔	5	mi tao nai xi
+免钉挂钩	5	mian ding gua gou
+棉麻餐垫	5	mian ma can dian
+棉麻隔热垫	5	mian ma ge re dian
+棉质开衫	5	mian zhi kai shan
+棉质围脖	5	mian zhi wei bo
+免煮燕麦片	5	mian zhu yan mai pian
+那家可以拼桌吗	5	na jia ke yi pin zhuo ma
+那家能订位吗	5	na jia neng ding wei ma
+那家要排位吗	5	na jia yao pai wei ma
+那家有宝宝椅吗	5	na jia you bao bao yi ma
+那家有儿童椅吗	5	na jia you er tong yi ma
+那家有靠窗位吗	5	na jia you kao chuang wei ma
+哪天比较方便	5	na tian bi jiao fang bian
+奶瓶保温套	5	nai ping bao wen tao
+奶瓶晾干架	5	nai ping liang gan jia
+奶瓶清洁剂	5	nai ping qing jie ji
+耐热玻璃保鲜盒	5	nai re bo li bao xian he
+耐热玻璃饭盒	5	nai re bo li fan he
+耐热玻璃密封罐	5	nai re bo li mi feng guan
+耐热玻璃调料罐	5	nai re bo li tiao liao guan
+耐热锅铲	5	nai re guo chan
+耐热夹子	5	nai re jia zi
+耐热漏勺	5	nai re lou shao
+耐热汤勺	5	nai re tang shao
+奶酥面包	5	nai su mian bao
+南瓜餐包	5	nan gua can bao
+南瓜蛋黄酥	5	nan gua dan huang su
+南瓜吐司	5	nan gua tu si
+内衣洗衣袋	5	nei yi xi yi dai
+能不能把汤分开装	5	neng bu neng ba tang fen kai zhuang
+能不能插个座	5	neng bu neng cha ge zuo
+能不能另外拿个碗	5	neng bu neng ling wai na ge wan
+能听到声音吗	5	neng ting dao sheng yin ma
+能晚点吗	5	neng wan dian ma
+你吃了再走吧	5	ni chi le zai zou ba
+你充话费了	5	ni chong hua fei le
+你出站了往右边走	5	ni chu zhan le wang you bian zou
+你从北门绕过去	5	ni cong bei men rao guo qu
+你从地库入口进来	5	ni cong di ku ru kou jin lai
+你从地下通道走	5	ni cong di xia tong dao zou
+你从一号口出来	5	ni cong yi hao kou chu lai
+你到了把定位发我	5	ni dao le ba ding wei fa wo
+你到了去门口等我	5	ni dao le qu men kou deng wo
+你到了往右边走	5	ni dao le wang you bian zou
+你记得把插头拔了	5	ni ji de ba cha tou ba le
+你记得把窗户带上	5	ni ji de ba chuang hu dai shang
+你今天怎么样	5	ni jin tian zen me yang
+你忙好再说	5	ni mang hao zai shuo
+你们到了没	5	ni men dao le mei
+你们先吃吧	5	ni men xian chi ba
+你那边能看见吗	5	ni na bian neng kan jian ma
+你那儿还有湿巾吗	5	ni na er hai you shi jin ma
+你那儿还有纸巾吗	5	ni na er hai you zhi jin ma
+你那儿有充电头吗	5	ni na er you chong dian tou ma
+你能看见吗	5	ni neng kan jian ma
+你扫我的码	5	ni sao wo de ma
+你下车了往右边走	5	ni xia che le wang you bian zou
+你先拿上楼	5	ni xian na shang lou
+你想喝啥	5	ni xiang he sha
+你要不要带杯咖啡	5	ni yao bu yao dai bei ka fei
+你要不要带个饭团	5	ni yao bu yao dai ge fan tuan
+你要不要加份水果	5	ni yao bu yao jia fen shui guo
+你要不要买个面包	5	ni yao bu yao mai ge mian bao
+你再发一次	5	ni zai fa yi ci
+你走到哪儿了	5	ni zou dao na er le
+粘毛滚筒	5	nian mao gun tong
+牛肉卷片	5	niu rou juan pian
+排到了喊我一下	5	pai dao le han wo yi xia
+排队要很久吗	5	pai dui yao hen jiu ma
+跑步背心	5	pao bu bei xin
+跑步回来	5	pao bu hui lai
+跑步了	5	pao bu le
+跑步呢	5	pao bu ne
+跑步手机臂包	5	pao bu shou ji bi bao
+跑步手套	5	pao bu shou tao
+跑步水壶	5	pao bu shui hu
+跑步腰包	5	pao bu yao bao
+泡沫滚轴	5	pao mo gun zhou
+披萨滚刀	5	pi sa gun dao
+平板保护壳	5	ping ban bao hu ke
+平板补光灯	5	ping ban bu guang deng
+平板防水袋	5	ping ban fang shui dai
+瓶盖开启器	5	ping gai kai qi qi
+骑车吧	5	qi che ba
+骑车了	5	qi che le
+骑车吗	5	qi che ma
+骑车呢	5	qi che ne
+骑车去吧	5	qi che qu ba
+骑行腰包	5	qi xing yao bao
+签字了	5	qian zi le
+强力磁吸挂钩	5	qiang li ci xi gua gou
+荞麦挂面	5	qiao mai gua mian
+请把附件勾选上	5	qing ba fu jian gou xuan shang
+请把链接权限打开	5	qing ba lian jie quan xian da kai
+请把批注保留	5	qing ba pi zhu bao liu
+请把日期改一下	5	qing ba ri qi gai yi xia
+请把文件打个包	5	qing ba wen jian da ge bao
+请带好缴费凭证	5	qing dai hao jiao fei ping zheng
+请带好申请回执	5	qing dai hao shen qing hui zhi
+请假吧	5	qing jia ba
+请假呢	5	qing jia ne
+请问过号了怎么办	5	qing wen guo hao le zen me ban
+请问还剩几桌	5	qing wen hai sheng ji zhuo
+请问能提前点餐吗	5	qing wen neng ti qian dian can ma
+请问现在排几号	5	qing wen xian zai pai ji hao
+取号之后要去哪等	5	qu hao zhi hou yao qu na deng
+取件号码	5	qu jian hao ma
+去看牙	5	qu kan ya
+去遛狗了	5	qu liu gou le
+取钱了	5	qu qian le
+取钱去了	5	qu qian qu le
+去收衣服	5	qu shou yi fu
+去洗衣服	5	qu xi yi fu
+去值班	5	qu zhi ban
+去坐车	5	qu zuo che
+全麦面包片	5	quan mai mian bao pian
+全麦苏打饼干	5	quan mai su da bing gan
+全麦燕麦片	5	quan mai yan mai pian
+确认后把原件留好	5	que ren hou ba yuan jian liu hao
+确认后抄送我一下	5	que ren hou chao song wo yi xia
+确认后发到项目群	5	que ren hou fa dao xiang mu qun
+确认后请回个消息	5	que ren hou qing hui ge xiao xi
+让他回电	5	rang ta hui dian
+入耳式无线耳机	5	ru er shi wu xian er ji
+软木杯垫	5	ruan mu bei dian
+软木餐垫	5	ruan mu can dian
+软木隔热垫	5	ruan mu ge re dian
+扫地了	5	sao di le
+上车说一声	5	shang che shuo yi sheng
+上楼了	5	shang lou le
+上楼呢	5	shang lou ne
+伸缩晾衣杆	5	shen suo liang yi gan
+师傅等我两分钟	5	shi fu deng wo liang fen zhong
+师傅放在门岗就行	5	shi fu fang zai men gang jiu xing
+师傅靠边停一下	5	shi fu kao bian ting yi xia
+师傅在西门接我	5	shi fu zai xi men jie wo
+湿巾忘在办公室了	5	shi jin wang zai ban gong shi le
+湿巾在我包里	5	shi jin zai wo bao li
+手柄保护壳	5	shou bing bao hu ke
+手柄保护套	5	shou bing bao hu tao
+手柄收纳包	5	shou bing shou na bao
+手持打蛋器	5	shou chi da dan qi
+收到后把原件留好	5	shou dao hou ba yuan jian liu hao
+收到后抄送我一下	5	shou dao hou chao song wo yi xia
+收到后发到项目群	5	shou dao hou fa dao xiang mu qun
+收到后请回个消息	5	shou dao hou qing hui ge xiao xi
+手机补光灯	5	shou ji bu guang deng
+手机防丢绳	5	shou ji fang diu sheng
+手机防窥膜	5	shou ji fang kui mo
+手机挂脖绳	5	shou ji gua bo sheng
+手机夹具	5	shou ji jia ju
+手机清洁套装	5	shou ji qing jie tao zhuang
+手机收纳包	5	shou ji shou na bao
+收款截图	5	shou kuan jie tu
+收拾东西了	5	shou shi dong xi le
+手撕吐司	5	shou si tu si
+鼠标脚贴	5	shu biao jiao tie
+蔬菜甩干篮	5	shu cai shuai gan lan
+熟冻虾仁	5	shu dong xia ren
+漱口水便携装	5	shu kou shui bian xie zhuang
+竖屏拍摄	5	shu ping pai she
+刷牙呢	5	shua ya ne
+双层纱布浴巾	5	shuang ceng sha bu yu jin
+双击唤醒	5	shuang ji huan xing
+双口快充头	5	shuang kou kuai chong tou
+双面粘钩	5	shuang mian nian gou
+水槽过滤篮	5	shui cao guo lv lan
+水槽清洁刷	5	shui cao qing jie shua
+水槽置物架	5	shui cao zhi wu jia
+谁顺路过来	5	shui shun lu guo lai
+顺便把狗绳拿上	5	shun bian ba gou sheng na shang
+顺便给狗倒水	5	shun bian gei gou dao shui
+顺便给猫加水	5	shun bian gei mao jia shui
+顺便换一下猫砂	5	shun bian huan yi xia mao sha
+顺便添点猫粮	5	shun bian tian dian mao liang
+顺路带一下	5	shun lu dai yi xia
+说不定呢	5	shuo bu ding ne
+说一声吧	5	shuo yi sheng ba
+速干长裤	5	su gan chang ku
+速干外套	5	su gan wai tao
+速干运动巾	5	su gan yun dong jin
+酸奶冰沙	5	suan nai bing sha
+蒜香鸡翅根	5	suan xiang ji chi gen
+蒜香鸡柳	5	suan xiang ji liu
+蒜香鸡软骨	5	suan xiang ji ruan gu
+蒜香虾球	5	suan xiang xia qiu
+随身零钱包	5	sui shen ling qian bao
+随身行李额	5	sui shen xing li e
+锁屏快捷键	5	suo ping kuai jie jian
+弹力拉伸带	5	tan li la shen dai
+汤要另外装	5	tang yao ling wai zhuang
+藤椒鸡柳	5	teng jiao ji liu
+藤椒鸡排	5	teng jiao ji pai
+藤椒鸡软骨	5	teng jiao ji ruan gu
+藤椒虾球	5	teng jiao xia qiu
+替换笔芯	5	ti huan bi xin
+体检呢	5	ti jian ne
+踢脚线贴	5	ti jiao xian tie
+体温计探头	5	ti wen ji tan tou
+天妇罗粉	5	tian fu luo fen
+调休了	5	tiao xiu le
+停车要扫码吗	5	ting che yao sao ma ma
+头戴式无线耳机	5	tou dai shi wu xian er ji
+头盔内衬	5	tou kui nei chen
+透明票据袋	5	tou ming piao ju dai
+透明书皮	5	tou ming shu pi
+投影仪电源适配器	5	tou ying yi dian yuan shi pei qi
+投影仪电源线	5	tou ying yi dian yuan xian
+推车遮阳罩	5	tui che zhe yang zhao
+退货吗	5	tui huo ma
+拖地了	5	tuo di le
+托运行李额	5	tuo yun xing li e
+晚点给我留言	5	wan dian gei wo liu yan
+晚点还能取吗	5	wan dian hai neng qu ma
+晚点再回你	5	wan dian zai hui ni
+网格笔袋	5	wang ge bi dai
+网约车等候区	5	wang yue che deng hou qu
+喂狗了	5	wei gou le
+卫生间除味剂	5	wei sheng jian chu wei ji
+文件链接过期了	5	wen jian lian jie guo qi le
+我把菜热一热	5	wo ba cai re yi re
+我把付款截图发你	5	wo ba fu kuan jie tu fa ni
+我把钱转过去	5	wo ba qian zhuan guo qu
+我把详细地址发你	5	wo ba xiang xi di zhi fa ni
+我帮你转告一下	5	wo bang ni zhuan gao yi xia
+我充话费了	5	wo chong hua fei le
+我从北门绕过去	5	wo cong bei men rao guo qu
+我从地库入口进来	5	wo cong di ku ru kou jin lai
+我从地下通道走	5	wo cong di xia tong dao zou
+我从一号口出来	5	wo cong yi hao kou chu lai
+我带了缴费凭证	5	wo dai le jiao fei ping zheng
+我带了申请回执	5	wo dai le shen qing hui zhi
+我带上了	5	wo dai shang le
+我到地下车库了	5	wo dao di xia che ku le
+我到路口边上了	5	wo dao lu kou bian shang le
+我到门岗了	5	wo dao men gang le
+我到停车场入口了	5	wo dao ting che chang ru kou le
+我到小区门口了	5	wo dao xiao qu men kou le
+我等会儿来	5	wo deng hui er lai
+我刚把被子晒了	5	wo gang ba bei zi shai le
+我刚擦完地了	5	wo gang ca wan di le
+我刚关好阳台门了	5	wo gang guan hao yang tai men le
+我刚铺好床单了	5	wo gang pu hao chuang dan le
+我今天去菜场买菜	5	wo jin tian qu cai chang mai cai
+我今天在家煮面	5	wo jin tian zai jia zhu mian
+我今天自己带午饭	5	wo jin tian zi ji dai wu fan
+我看书了	5	wo kan shu le
+我空了给你回	5	wo kong le gei ni hui
+我来把车开过来	5	wo lai ba che kai guo lai
+我来搬吧	5	wo lai ban ba
+我来接孩子放学	5	wo lai jie hai zi fang xue
+我来看看车到了没	5	wo lai kan kan che dao le mei
+我来看看排到几号	5	wo lai kan kan pai dao ji hao
+我来问问还有几桌	5	wo lai wen wen hai you ji zhuo
+我来问下物业	5	wo lai wen xia wu ye
+我马上下去	5	wo ma shang xia qu
+我没带钱	5	wo mei dai qian
+我没看清	5	wo mei kan qing
+我们想加把椅子	5	wo men xiang jia ba yi zi
+我们想加副碗筷	5	wo men xiang jia fu wan kuai
+我们想留个包间	5	wo men xiang liu ge bao jian
+我们想留个靠窗位	5	wo men xiang liu ge kao chuang wei
+我们周末在家煮面	5	wo men zhou mo zai jia zhu mian
+我明天在家煮面	5	wo ming tian zai jia zhu mian
+我明天自己带午饭	5	wo ming tian zi ji dai wu fan
+我去把车开过来	5	wo qu ba che kai guo lai
+我去吃点东西	5	wo qu chi dian dong xi
+我去打球	5	wo qu da qiu
+我去等叫号	5	wo qu deng jiao hao
+我去跟他说一声	5	wo qu gen ta shuo yi sheng
+我去接孩子放学	5	wo qu jie hai zi fang xue
+我去看看车到了没	5	wo qu kan kan che dao le mei
+我去看看排到几号	5	wo qu kan kan pai dao ji hao
+我去楼下拿一下	5	wo qu lou xia na yi xia
+我去买水果	5	wo qu mai shui guo
+我去问问还有几桌	5	wo qu wen wen hai you ji zhuo
+我去问下物业	5	wo qu wen xia wu ye
+我去找他	5	wo qu zhao ta
+我扫错码了	5	wo sao cuo ma le
+我上去找你	5	wo shang qu zhao ni
+我顺便把被套换了	5	wo shun bian ba bei tao huan le
+我顺便晾一下衣服	5	wo shun bian liang yi xia yi fu
+我停地下一层	5	wo ting di xia yi ceng
+我问过了	5	wo wen guo le
+我洗碗呢	5	wo xi wan ne
+我洗衣服去了	5	wo xi yi fu qu le
+我先去把被套换了	5	wo xian qu ba bei tao huan le
+我先去把车开过来	5	wo xian qu ba che kai guo lai
+我先去接孩子放学	5	wo xian qu jie hai zi fang xue
+我先去晾一下衣服	5	wo xian qu liang yi xia yi fu
+我先去问下物业	5	wo xian qu wen xia wu ye
+我想吃面	5	wo xiang chi mian
+我想买东西	5	wo xiang mai dong xi
+我想听歌	5	wo xiang ting ge
+我想洗澡	5	wo xiang xi zao
+我要办卡	5	wo yao ban ka
+我要打电话	5	wo yao da dian hua
+我要复习	5	wo yao fu xi
+我要看书	5	wo yao kan shu
+我要买东西	5	wo yao mai dong xi
+我要洗头	5	wo yao xi tou
+我要洗衣服	5	wo yao xi yi fu
+我要写作业	5	wo yao xie zuo ye
+我要坐车	5	wo yao zuo che
+我也才到家	5	wo ye cai dao jia
+我已经把被子晒了	5	wo yi jing ba bei zi shai le
+我已经擦完地了	5	wo yi jing ca wan di le
+我已经付过款	5	wo yi jing fu guo kuan
+我已经铺好床单了	5	wo yi jing pu hao chuang dan le
+我约好了	5	wo yue hao le
+我在背书	5	wo zai bei shu
+我在吃早饭	5	wo zai chi zao fan
+我在吹头发	5	wo zai chui tou fa
+我在打球	5	wo zai da qiu
+我在换衣服	5	wo zai huan yi fu
+我在剪头发	5	wo zai jian tou fa
+我在看视频	5	wo zai kan shi pin
+我在理发	5	wo zai li fa
+我在收拾东西	5	wo zai shou shi dong xi
+我在刷牙	5	wo zai shua ya
+我在听呢	5	wo zai ting ne
+我再洗个杯子	5	wo zai xi ge bei zi
+我在洗脸	5	wo zai xi lian
+我在煮饭	5	wo zai zhu fan
+我找车位呢	5	wo zhao che wei ne
+我正好路过	5	wo zheng hao lu guo
+我正好有空	5	wo zheng hao you kong
+我坐下一趟	5	wo zuo xia yi tang
+无痕衣架	5	wu hen yi jia
+无绳跳绳	5	wu sheng tiao sheng
+无糖发酵乳	5	wu tang fa jiao ru
+无糖面包片	5	wu tang mian bao pian
+无糖苏打饼干	5	wu tang su da bing gan
+无糖希腊酸奶	5	wu tang xi la suan nai
+无糖燕麦片	5	wu tang yan mai pian
+无线领夹麦克风	5	wu xian ling jia mai ke feng
+无蔗糖酸奶	5	wu zhe tang suan nai
+膝盖护套	5	xi gai hu tao
+洗脸了	5	xi lian le
+洗脸呢	5	xi lian ne
+西门那边等你	5	xi men na bian deng ni
+吸盘餐盘	5	xi pan can pan
+洗手台清洁刷	5	xi shou tai qing jie shua
+洗手台置物架	5	xi shou tai zhi wu jia
+洗手液替换装	5	xi shou ye ti huan zhuang
+吸水干发帽	5	xi shui gan fa mao
+洗头吧	5	xi tou ba
+洗头了	5	xi tou le
+洗头呢	5	xi tou ne
+洗鞋袋	5	xi xie dai
+洗衣服吧	5	xi yi fu ba
+洗衣机过滤网	5	xi yi ji guo lv wang
+洗澡的时候	5	xi zao de shi hou
+洗澡去吧	5	xi zao qu ba
+下班见吧	5	xia ban jian ba
+虾滑丸子	5	xia hua wan zi
+下礼拜再约	5	xia li bai zai yue
+下楼拿一下	5	xia lou na yi xia
+虾仁鸡蛋饼	5	xia ren ji dan bing
+先把付款截图发你	5	xian ba fu kuan jie tu fa ni
+先把取件码发你	5	xian ba qu jian ma fa ni
+先把详细地址发你	5	xian ba xiang xi di zhi fa ni
+先帮我占个位	5	xian bang wo zhan ge wei
+先别给我回电	5	xian bie gei wo hui dian
+先别关门	5	xian bie guan men
+先过来坐会儿	5	xian guo lai zuo hui er
+先忙你的事	5	xian mang ni de shi
+鲜切牛肉	5	xian qie niu rou
+显示器电源适配器	5	xian shi qi dian yuan shi pei qi
+显示器电源线	5	xian shi qi dian yuan xian
+显示器挂灯	5	xian shi qi gua deng
+先洗澡了	5	xian xi zao le
+现在能检票吗	5	xian zai neng jian piao ma
+香菇鸡蛋饼	5	xiang gu ji dan bing
+香菇鸡肉丸	5	xiang gu ji rou wan
+相机补光灯	5	xiang ji bu guang deng
+相机防水袋	5	xiang ji fang shui dai
+香辣鸡翅根	5	xiang la ji chi gen
+香辣鸡柳	5	xiang la ji liu
+香辣鸡软骨	5	xiang la ji ruan gu
+香辣虾球	5	xiang la xia qiu
+小号垃圾袋	5	xiao hao la ji dai
+鞋柜除臭盒	5	xie gui chu chou he
+鞋柜除臭剂	5	xie gui chu chou ji
+鞋柜除味剂	5	xie gui chu wei ji
+鞋盒防潮包	5	xie he fang chao bao
+鞋盒干燥剂	5	xie he gan zao ji
+写作业吧	5	xie zuo ye ba
+写作业了	5	xie zuo ye le
+写作业去吧	5	xie zuo ye qu ba
+行李箱绑带	5	xing li xiang bang dai
+行李箱防雨罩	5	xing li xiang fang yu zhao
+行李箱轮套	5	xing li xiang lun tao
+旋转拖把桶	5	xuan zhuan tuo ba tong
+牙胶安抚巾	5	ya jiao an fu jin
+牙刷保护盒	5	ya shua bao hu he
+羊毛打底衫	5	yang mao da di shan
+羊毛围脖	5	yang mao wei bo
+钥匙收纳盘	5	yao shi shou na pan
+要洗澡了	5	yao xi zao le
+要写作业了	5	yao xie zuo ye le
+椰奶冰淇淋	5	ye nai bing qi lin
+椰奶冰沙	5	ye nai bing sha
+椰子脆片	5	ye zi cui pian
+一次性滤袋	5	yi ci xing lv dai
+一次性压缩毛巾	5	yi ci xing ya suo mao jin
+一次性浴巾	5	yi ci xing yu jin
+衣柜除臭剂	5	yi gui chu chou ji
+衣柜除味剂	5	yi gui chu wei ji
+衣柜防潮包	5	yi gui fang chao bao
+衣柜分层架	5	yi gui fen ceng jia
+衣柜分隔盒	5	yi gui fen ge he
+衣柜干燥剂	5	yi gui gan zao ji
+衣柜收纳盒	5	yi gui shou na he
+衣柜收纳架	5	yi gui shou na jia
+一会儿说吧	5	yi hui er shuo ba
+一会见面	5	yi hui jian mian
+衣领去渍剂	5	yi ling qu zi ji
+一起吃点	5	yi qi chi dian
+衣物去渍笔	5	yi wu qu zi bi
+隐藏式号码牌	5	yin cang shi hao ma pai
+饮料洒出来了	5	yin liao sa chu lai le
+隐形眼镜伴侣盒	5	yin xing yan jing ban lv he
+婴儿辅食碗	5	ying er fu shi wan
+婴儿推车挂钩	5	ying er tui che gua gou
+油醋喷瓶	5	you cu pen ping
+有单号了	5	you dan hao le
+优格碗	5	you ge wan
+有人不吃辣	5	you ren bu chi la
+有啥安排	5	you sha an pai
+有线领夹麦克风	5	you xian ling jia mai ke feng
+有线数字键盘	5	you xian shu zi jian pan
+有线游戏耳机	5	you xian you xi er ji
+油烟机去油喷雾	5	you yan ji qu you pen wu
+游泳去了	5	you yong qu le
+浴帘挂环	5	yu lian gua huan
+鱼鳞抹布	5	yu lin ma bu
+玉米鸡肉丸	5	yu mi ji rou wan
+芋泥餐包	5	yu ni can bao
+芋泥蛋黄酥	5	yu ni dan huang su
+芋泥吐司	5	yu ni tu si
+雨伞放在鞋柜上	5	yu san fang zai xie gui shang
+雨伞忘在办公室了	5	yu san wang zai ban gong shi le
+雨伞在我包里	5	yu san zai wo bao li
+浴室地漏排水管	5	yu shi di lou pai shui guan
+浴室刮水器	5	yu shi gua shui qi
+浴室清洁刷	5	yu shi qing jie shua
+预习了	5	yu xi le
+语音播报开关	5	yu yin bo bao kai guan
+远程快门	5	yuan cheng kuai men
+原味发酵乳	5	yuan wei fa jiao ru
+原味希腊酸奶	5	yuan wei xi la suan nai
+运动补水壶	5	yun dong bu shui hu
+运动会几点结束	5	yun dong hui ji dian jie shu
+运动相机支架	5	yun dong xiang ji zhi jia
+在背书	5	zai bei shu
+在穿衣服	5	zai chuan yi fu
+在吹头发	5	zai chui tou fa
+在打包	5	zai da bao
+在大厅碰面	5	zai da ting peng mian
+在敷面膜	5	zai fu mian mo
+在复习	5	zai fu xi
+在换衣服	5	zai huan yi fu
+在剪头发	5	zai jian tou fa
+在接电话	5	zai jie dian hua
+在结账	5	zai jie zhang
+在看视频	5	zai kan shi pin
+在看书	5	zai kan shu
+在看直播	5	zai kan zhi bo
+在买东西	5	zai mai dong xi
+在拍照	5	zai pai zhao
+在跑步	5	zai pao bu
+在刷牙	5	zai shua ya
+在听歌	5	zai ting ge
+在洗脸	5	zai xi lian
+在洗衣服	5	zai xi yi fu
+在修车	5	zai xiu che
+在煮饭	5	zai zhu fan
+在坐车	5	zai zuo che
+早出门了	5	zao chu men le
+早就到了	5	zao jiu dao le
+灶台清洁湿巾	5	zao tai qing jie shi jin
+灶台去油喷雾	5	zao tai qu you pen wu
+灶台去油湿巾	5	zao tai qu you shi jin
+炸鸡裹粉	5	zha ji guo fen
+占座了	5	zhan zuo le
+帐篷地钉	5	zhang peng di ding
+掌心充电宝	5	zhang xin chong dian bao
+照相了	5	zhao xiang le
+折叠充电座	5	zhe die chong dian zuo
+折叠沥水篮	5	zhe die li shui lan
+折叠手机支架	5	zhe die shou ji zhi jia
+折叠收纳筐	5	zhe die shou na kuang
+折叠洗衣篮	5	zhe die xi yi lan
+折叠野餐桌	5	zhe die ye can zhuo
+折叠脏衣篮	5	zhe die zang yi lan
+这家可以拼桌吗	5	zhe jia ke yi pin zhuo ma
+这家能订位吗	5	zhe jia neng ding wei ma
+这家要排位吗	5	zhe jia yao pai wei ma
+这家有宝宝椅吗	5	zhe jia you bao bao yi ma
+这家有儿童椅吗	5	zhe jia you er tong yi ma
+这家有靠窗位吗	5	zhe jia you kao chuang wei ma
+这就过去	5	zhe jiu guo qu
+遮阳空顶帽	5	zhe yang kong ding mao
+这周我值班	5	zhe zhou wo zhi ban
+针织围脖	5	zhen zhi wei bo
+纸巾忘在办公室了	5	zhi jin wang zai ban gong shi le
+纸巾在我包里	5	zhi jin zai wo bao li
+智能喂食器	5	zhi neng wei shi qi
+重力吸管杯	5	zhong li xi guan bei
+中午一起吃吗	5	zhong wu yi qi chi ma
+周末见吧	5	zhou mo jian ba
+煮饭了	5	zhu fan le
+助眠眼罩	5	zhu mian yan zhao
+转接数据线	5	zhuan jie shu ju xian
+转账吧	5	zhuan zhang ba
+转账了	5	zhuan zhang le
+桌面插线板	5	zhuo mian cha xian ban
+桌面充电座	5	zhuo mian chong dian zuo
+桌面理线器	5	zhuo mian li xian qi
+桌面手机支架	5	zhuo mian shou ji zhi jia
+桌面收纳架	5	zhuo mian shou na jia
+桌面增高架	5	zhuo mian zeng gao jia
+自动铅笔芯	5	zi dong qian bi xin
+紫薯餐包	5	zi shu can bao
+紫薯蛋黄酥	5	zi shu dan huang su
+紫薯吐司	5	zi shu tu si
+自行车码表	5	zi xing che ma biao
+自行车驮包	5	zi xing che tuo bao
+自助值机柜台	5	zi zhu zhi ji gui tai
+坐车了	5	zuo che le
+作业登记本	5	zuo ye deng ji ben
