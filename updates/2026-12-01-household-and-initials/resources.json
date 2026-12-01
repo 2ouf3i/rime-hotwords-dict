@@ -1,0 +1,16 @@
+{
+  "mainVersion": "8641ad40",
+  "mainSHA256": "e1cdc184a8a24c4f58b9cf63ceb0a8e6705c863e0181064cb9b15da9478b2b38",
+  "upstreamRef": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+  "keys": 17052,
+  "resources": {
+    "t9Completions": {
+      "url": "https://dl.ninan.cloud/dict/t9Completions-0a6d9cf8a6fc3efe0f85a414dab17a3fbee0df9ec6c9d74f13ffccb0be518069.txt",
+      "sha256": "0a6d9cf8a6fc3efe0f85a414dab17a3fbee0df9ec6c9d74f13ffccb0be518069",
+      "bytes": 1288135,
+      "entries": 24823,
+      "formatVersion": 1,
+      "source": "Ninan T9 v3, Apache-2.0 base and reviewed phrases with Ninan editorial weights, checked against Chinese dictionary e1cdc184a8a24c4f58b9cf63ceb0a8e6705c863e0181064cb9b15da9478b2b38 (GPL-3.0)"
+    }
+  }
+}

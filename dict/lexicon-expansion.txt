@@ -10325,3 +10325,960 @@
 昨天刚到	150	zuo tian gang dao
 作业登记	150	zuo ye deng ji
 作业写完没	5	zuo ye xie wan mei
+
+# 2026-12-01 居家、出行、办事与协作常用语。Ninan 编辑整理，按实际候选复核。
+把共享关了	5	ba gong xiang guan le
+把文件打包发给我	5	ba wen jian da bao fa gei wo
+把文件发到工作群	5	ba wen jian fa dao gong zuo qun
+把文件放到共享盘	5	ba wen jian fang dao gong xiang pan
+把文件另存一份	5	ba wen jian ling cun yi fen
+把文件压缩后发我	5	ba wen jian ya suo hou fa wo
+把衣服叠好放起来	5	ba yi fu die hao fang qi lai
+把衣服翻过来晒	5	ba yi fu fan guo lai shai
+把衣服放进洗衣机	5	ba yi fu fang jin xi yi ji
+把衣服挂到阳台上	5	ba yi fu gua dao yang tai shang
+把原图发我	5	ba yuan tu fa wo
+办理进度查询	5	ban li jin du cha xun
+帮忙保存会议记录	5	bang mang bao cun hui yi ji lu
+帮忙查看群公告	5	bang mang cha kan qun gong gao
+帮忙抄送财务	5	bang mang chao song cai wu
+帮忙抄送给同事	5	bang mang chao song gei tong shi
+帮忙签收快递	5	bang mang qian shou kuai di
+帮我把窗户关好	5	bang wo ba chuang hu guan hao
+帮我把快递拿上来	5	bang wo ba kuai di na shang lai
+帮我把垃圾带下楼	5	bang wo ba la ji dai xia lou
+帮我把门口擦一下	5	bang wo ba men kou ca yi xia
+帮我把纱窗关上	5	bang wo ba sha chuang guan shang
+帮我把阳台门关好	5	bang wo ba yang tai men guan hao
+帮我把衣服收回来	5	bang wo ba yi fu shou hui lai
+帮我查下保修期限	5	bang wo cha xia bao xiu qi xian
+帮我查下返现记录	5	bang wo cha xia fan xian ji lu
+帮我查下换货进度	5	bang wo cha xia huan huo jin du
+帮我查下退货地址	5	bang wo cha xia tui huo di zhi
+帮我查下退货进度	5	bang wo cha xia tui huo jin du
+帮我查下退款进度	5	bang wo cha xia tui kuan jin du
+帮我查下物流轨迹	5	bang wo cha xia wu liu gui ji
+帮我撤回一下	5	bang wo che hui yi xia
+帮我量下裤长	5	bang wo liang xia ku chang
+帮我量下胸围	5	bang wo liang xia xiong wei
+帮我量下袖长	5	bang wo liang xia xiu chang
+帮我量下衣长	5	bang wo liang xia yi chang
+帮我留碗饭	5	bang wo liu wan fan
+帮我热一下包子	5	bang wo re yi xia bao zi
+帮我热一下饭菜	5	bang wo re yi xia fan cai
+帮我热一下馒头	5	bang wo re yi xia man tou
+帮我热一下牛奶	5	bang wo re yi xia niu nai
+包裹停了好几天	5	bao guo ting le hao ji tian
+备份到网盘	5	bei fen dao wang pan
+别忘了拔掉插头	5	bie wang le ba diao cha tou
+别忘了带上门禁卡	5	bie wang le dai shang men jin ka
+别忘了关好门窗	5	bie wang le guan hao men chuang
+别忘了关好燃气	5	bie wang le guan hao ran qi
+别忘了锁好自行车	5	bie wang le suo hao zi xing che
+冰箱里有淡奶油	5	bing xiang li you dan nai you
+冰箱里有豆腐	5	bing xiang li you dou fu
+冰箱里有鸡胸肉	5	bing xiang li you ji xiong rou
+冰箱里有牛奶	5	bing xiang li you niu nai
+冰箱里有生菜	5	bing xiang li you sheng cai
+冰箱里有酸奶	5	bing xiang li you suan nai
+冰箱里有西兰花	5	bing xiang li you xi lan hua
+冰箱里有虾仁	5	bing xiang li you xia ren
+冰箱门没关严	5	bing xiang men mei guan yan
+补开发票申请	5	bu kai fa piao shen qing
+不要一次性餐具	5	bu yao yi ci xing can ju
+菜还没炒好吗	5	cai hai mei chao hao ma
+菜还没端上来	5	cai hai mei duan shang lai
+菜还没上齐吗	5	cai hai mei shang qi ma
+菜还没上齐呢	5	cai hai mei shang qi ne
+菜还没洗完呢	5	cai hai mei xi wan ne
+查不到物流信息	5	cha bu dao wu liu xin xi
+插排还能用吗	5	cha pai hai neng yong ma
+插排坏掉了	5	cha pai huai diao le
+插排接触不良	5	cha pai jie chu bu liang
+插排没插牢	5	cha pai mei cha lao
+插座还能用吗	5	cha zuo hai neng yong ma
+插座坏掉了	5	cha zuo huai diao le
+插座接触不良	5	cha zuo jie chu bu liang
+插座没插牢	5	cha zuo mei cha lao
+尝尝够不够辣	5	chang chang gou bu gou la
+车牌尾号多少	5	che pai wei hao duo shao
+车停在哪一层	5	che ting zai na yi ceng
+吃不完放保鲜盒里	5	chi bu wan fang bao xian he li
+吃不完放冰箱冷藏	5	chi bu wan fang bing xiang leng cang
+吃不完放冰箱冷冻	5	chi bu wan fang bing xiang leng dong
+充电头还能用吗	5	chong dian tou hai neng yong ma
+充电头坏掉了	5	chong dian tou huai diao le
+充电头接触不良	5	chong dian tou jie chu bu liang
+充电头没插牢	5	chong dian tou mei cha lao
+重新配对一下	5	chong xin pei dui yi xia
+厨房的灯不亮了	5	chu fang de deng bu liang le
+厨房的灯坏了	5	chu fang de deng huai le
+厨房的地漏堵了	5	chu fang de di lou du le
+厨房的下水道堵了	5	chu fang de xia shui dao du le
+厨房防溅贴	5	chu fang fang jian tie
+出了小区靠右走	5	chu le xiao qu kao you zou
+出了小区靠左走	5	chu le xiao qu kao zuo zou
+出了小区往右拐	5	chu le xiao qu wang you guai
+出了小区往左拐	5	chu le xiao qu wang zuo guai
+出门前把水杯装满	5	chu men qian ba shui bei zhuang man
+出门前把雨衣带上	5	chu men qian ba yu yi dai shang
+出门前记得涂防晒	5	chu men qian ji de tu fang shai
+出示一下电子凭证	5	chu shi yi xia dian zi ping zheng
+出示一下付款记录	5	chu shi yi xia fu kuan ji lu
+出示一下缴费记录	5	chu shi yi xia jiao fei ji lu
+出示一下取件码	5	chu shi yi xia qu jian ma
+出示一下预约记录	5	chu shi yi xia yu yue ji lu
+出示一下预约码	5	chu shi yi xia yu yue ma
+出租车候车点	5	chu zu che hou che dian
+窗户密封条	5	chuang hu mi feng tiao
+磁吸充电线	5	ci xi chong dian xian
+从哪个口换乘	5	cong na ge kou huan cheng
+从哪个口检票	5	cong na ge kou jian piao
+从哪个口进停车场	5	cong na ge kou jin ting che chang
+从哪个口进小区	5	cong na ge kou jin xiao qu
+从哪个站口进站	5	cong na ge zhan kou jin zhan
+从哪个站口上车	5	cong na ge zhan kou shang che
+葱油拌面酱	5	cong you ban mian jiang
+从左边数第二个	5	cong zuo bian shu di er ge
+脆皮烤鸡腿	5	cui pi kao ji tui
+错过了检票时间	5	cuo guo le jian piao shi jian
+错过了末班地铁	5	cuo guo le mo ban di tie
+错过了末班公交	5	cuo guo le mo ban gong jiao
+错过了这趟车	5	cuo guo le zhe tang che
+错过了最后一班车	5	cuo guo le zui hou yi ban che
+打开原图看看	5	da kai yuan tu kan kan
+打双闪的那辆	5	da shuang shan de na liang
+待会给你回电话	5	dai hui gei ni hui dian hua
+蛋糕可以提前订吗	5	dan gao ke yi ti qian ding ma
+蛋糕可以外送吗	5	dan gao ke yi wai song ma
+蛋糕可以自取吗	5	dan gao ke yi zi qu ma
+到达层等我	5	dao da ceng deng wo
+到地方再说	5	dao di fang zai shuo
+到店取货时间	5	dao dian qu huo shi jian
+到店自提地址	5	dao dian zi ti di zhi
+导航显示道路封闭	5	dao hang xian shi dao lu feng bi
+导航显示前方施工	5	dao hang xian shi qian fang shi gong
+导航显示前面堵车	5	dao hang xian shi qian mian du che
+到了路口靠右走	5	dao le lu kou kao you zou
+到了路口靠左走	5	dao le lu kou kao zuo zou
+到了路口往右拐	5	dao le lu kou wang you guai
+到了路口往左拐	5	dao le lu kou wang zuo guai
+到期自动续订	5	dao qi zi dong xu ding
+等你回来再慢慢聊	5	deng ni hui lai zai man man liao
+等你回来再约时间	5	deng ni hui lai zai yue shi jian
+地铁换乘口	5	di tie huan cheng kou
+地图显示道路封闭	5	di tu xian shi dao lu feng bi
+地图显示前方施工	5	di tu xian shi qian fang shi gong
+地图显示前面堵车	5	di tu xian shi qian mian du che
+电磁炉关好了没	5	dian ci lu guan hao le mei
+电磁炉怎么开机	5	dian ci lu zen me kai ji
+电磁炉怎么清洗	5	dian ci lu zen me qing xi
+电脑还在更新	5	dian nao hai zai geng xin
+电脑识别不到耳机	5	dian nao shi bie bu dao er ji
+电脑收不到验证码	5	dian nao shou bu dao yan zheng ma
+电脑搜不到设备	5	dian nao sou bu dao she bei
+电脑一直连不上网	5	dian nao yi zhi lian bu shang wang
+电脑一直在加载	5	dian nao yi zhi zai jia zai
+电视遥控没电了	5	dian shi yao kong mei dian le
+电子回执单	5	dian zi hui zhi dan
+发票验真码	5	fa piao yan zhen ma
+发群里问问	5	fa qun li wen wen
+防风密封条	5	fang feng mi feng tiao
+放学时间变了	5	fang xue shi jian bian le
+防油挡板	5	fang you dang ban
+附件还有效吗	5	fu jian hai you xiao ma
+附件可以重新发吗	5	fu jian ke yi chong xin fa ma
+附件能再发一次吗	5	fu jian neng zai fa yi ci ma
+附件需要密码吗	5	fu jian xu yao mi ma ma
+附件有报名表	5	fu jian you bao ming biao
+该换电动牙刷头	5	gai huan dian dong ya shua tou
+该换净水器滤芯	5	gai huan jing shui qi lv xin
+该换空调滤网	5	gai huan kong tiao lv wang
+该换门锁电池	5	gai huan men suo dian chi
+该换扫地机尘袋	5	gai huan sao di ji chen dai
+该换遥控器电池	5	gai huan yao kong qi dian chi
+刚交了车位费	5	gang jiao le che wei fei
+刚交了取暖费	5	gang jiao le qu nuan fei
+刚交了燃气费	5	gang jiao le ran qi fei
+刚交了水电费	5	gang jiao le shui dian fei
+刚交了停车费	5	gang jiao le ting che fei
+刚交了物业费	5	gang jiao le wu ye fei
+刚走到安检口	5	gang zou dao an jian kou
+刚走到出站闸机	5	gang zou dao chu zhan zha ji
+刚走到候车大厅	5	gang zou dao hou che da ting
+刚走到换乘通道	5	gang zou dao huan cheng tong dao
+刚走到售票窗口	5	gang zou dao shou piao chuang kou
+给你留了个位	5	gei ni liu le ge wei
+公开课几点开始	5	gong kai ke ji dian kai shi
+公开课能参加吗	5	gong kai ke neng can jia ma
+公开课是明天吗	5	gong kai ke shi ming tian ma
+公开课需要报名吗	5	gong kai ke xu yao bao ming ma
+公开课在哪集合	5	gong kai ke zai na ji he
+共享一下屏幕	5	gong xiang yi xia ping mu
+工作日几点关门	5	gong zuo ri ji dian guan men
+工作日几点开门	5	gong zuo ri ji dian kai men
+工作日可以预约吗	5	gong zuo ri ke yi yu yue ma
+挂墙收纳盒	5	gua qiang shou na he
+关闭自动扣款	5	guan bi zi dong kou kuan
+关一下副驾车窗	5	guan yi xia fu jia che chuang
+关一下后备厢	5	guan yi xia hou bei xiang
+关一下后车窗	5	guan yi xia hou che chuang
+关一下双闪灯	5	guan yi xia shuang shan deng
+关一下阅读灯	5	guan yi xia yue du deng
+光猫指示灯	5	guang mao zhi shi deng
+过了路口靠右走	5	guo le lu kou kao you zou
+过了路口靠左走	5	guo le lu kou kao zuo zou
+过了路口往右拐	5	guo le lu kou wang you guai
+过了路口往左拐	5	guo le lu kou wang zuo guai
+还剩一点淡奶油	5	hai sheng yi dian dan nai you
+还剩一点豆腐	5	hai sheng yi dian dou fu
+还剩一点鸡胸肉	5	hai sheng yi dian ji xiong rou
+还剩一点牛奶	5	hai sheng yi dian niu nai
+还剩一点生菜	5	hai sheng yi dian sheng cai
+还剩一点酸奶	5	hai sheng yi dian suan nai
+还剩一点西兰花	5	hai sheng yi dian xi lan hua
+还剩一点虾仁	5	hai sheng yi dian xia ren
+还要带什么	5	hai yao dai shen me
+还有空车位吗	5	hai you kong che wei ma
+还有没有葱花	5	hai you mei you cong hua
+还有没有番茄酱	5	hai you mei you fan qie jiang
+还有没有胡椒粉	5	hai you mei you hu jiao fen
+还有没有辣椒面	5	hai you mei you la jiao mian
+还有没有酸豆角	5	hai you mei you suan dou jiao
+还有没有蒜末	5	hai you mei you suan mo
+还有没有香醋	5	hai you mei you xiang cu
+还有没有芝麻酱	5	hai you mei you zhi ma jiang
+烘干机滤网	5	hong gan ji lv wang
+换乘走哪边	5	huan cheng zou na bian
+换货时要带吊牌吗	5	huan huo shi yao dai diao pai ma
+换货物流单号	5	huan huo wu liu dan hao
+机场巴士站点	5	ji chang ba shi zhan dian
+记得把定位打开	5	ji de ba ding wei da kai
+记得把静音关掉	5	ji de ba jing yin guan diao
+记得把蓝牙打开	5	ji de ba lan ya da kai
+记得把麦克风打开	5	ji de ba mai ke feng da kai
+记得把通知打开	5	ji de ba tong zhi da kai
+记得保存会议记录	5	ji de bao cun hui yi ji lu
+记得查看群公告	5	ji de cha kan qun gong gao
+记得抄送财务	5	ji de chao song cai wu
+记得抄送给同事	5	ji de chao song gei tong shi
+记得带个饭盒	5	ji de dai ge fan he
+记得带上扳手	5	ji de dai shang ban shou
+记得带上备用口罩	5	ji de dai shang bei yong kou zhao
+记得带上备用钥匙	5	ji de dai shang bei yong yao shi
+记得带上充电宝	5	ji de dai shang chong dian bao
+记得带上公交卡	5	ji de dai shang gong jiao ka
+记得带上工具箱	5	ji de dai shang gong ju xiang
+记得带上交通卡	5	ji de dai shang jiao tong ka
+记得带上卷尺	5	ji de dai shang juan chi
+记得带上练习册	5	ji de dai shang lian xi ce
+记得带上螺丝刀	5	ji de dai shang luo si dao
+记得带上身份证	5	ji de dai shang shen fen zheng
+记得带上水彩笔	5	ji de dai shang shui cai bi
+记得带上姓名贴	5	ji de dai shang xing ming tie
+记得带上学生卡	5	ji de dai shang xue sheng ka
+记得带上雨衣	5	ji de dai shang yu yi
+记得带上遮阳伞	5	ji de dai shang zhe yang san
+记得带上纸巾	5	ji de dai shang zhi jin
+记得带原件	5	ji de dai yuan jian
+记得放回保鲜盒里	5	ji de fang hui bao xian he li
+记得放回冰箱冷藏	5	ji de fang hui bing xiang leng cang
+记得放回冰箱冷冻	5	ji de fang hui bing xiang leng dong
+记得关车窗	5	ji de guan che chuang
+记得关车灯	5	ji de guan che deng
+记得关后备厢	5	ji de guan hou bei xiang
+记得关天窗	5	ji de guan tian chuang
+记得换电动牙刷头	5	ji de huan dian dong ya shua tou
+记得换净水器滤芯	5	ji de huan jing shui qi lv xin
+记得换空调滤网	5	ji de huan kong tiao lv wang
+记得换门锁电池	5	ji de huan men suo dian chi
+记得换扫地机尘袋	5	ji de huan sao di ji chen dai
+记得换遥控器电池	5	ji de huan yao kong qi dian chi
+记得签收快递	5	ji de qian shou kuai di
+记得热一下包子	5	ji de re yi xia bao zi
+记得热一下饭菜	5	ji de re yi xia fan cai
+记得热一下馒头	5	ji de re yi xia man tou
+记得热一下牛奶	5	ji de re yi xia niu nai
+记得先把菜洗好	5	ji de xian ba cai xi hao
+记得先把米淘好	5	ji de xian ba mi tao hao
+记得先把皮削掉	5	ji de xian ba pi xiao diao
+记得先把肉解冻	5	ji de xian ba rou jie dong
+记得在群里接个龙	5	ji de zai qun li jie ge long
+记得在群里说一声	5	ji de zai qun li shuo yi sheng
+加份煎蛋	5	jia fen jian dan
+家里的插座没电了	5	jia li de cha zuo mei dian le
+家里的灯泡坏了	5	jia li de deng pao huai le
+家里的空调不制冷	5	jia li de kong tiao bu zhi leng
+家里的空调不制热	5	jia li de kong tiao bu zhi re
+家里的空调漏水了	5	jia li de kong tiao lou shui le
+家里跳闸了	5	jia li tiao zha le
+家长会几点开始	5	jia zhang hui ji dian kai shi
+家长会能参加吗	5	jia zhang hui neng can jia ma
+家长会是明天吗	5	jia zhang hui shi ming tian ma
+家长会需要报名吗	5	jia zhang hui xu yao bao ming ma
+检验报告查询	5	jian yan bao gao cha xun
+缴费流水号	5	jiao fei liu shui hao
+节假日几点关门	5	jie jia ri ji dian guan men
+节假日几点开门	5	jie jia ri ji dian kai men
+节假日可以预约吗	5	jie jia ri ke yi yu yue ma
+截图截全一点	5	jie tu jie quan yi dian
+进门右手边	5	jin men you shou bian
+今天几点到校门口	5	jin tian ji dian dao xiao men kou
+今天几点放学集合	5	jin tian ji dian fang xue ji he
+今天几点接孩子	5	jin tian ji dian jie hai zi
+今天几点去接人	5	jin tian ji dian qu jie ren
+今天要带饭盒吗	5	jin tian yao dai fan he ma
+今天要带练习本吗	5	jin tian yao dai lian xi ben ma
+今天要带水彩笔吗	5	jin tian yao dai shui cai bi ma
+今天要带运动服吗	5	jin tian yao dai yun dong fu ma
+旧设备解绑	5	jiu she bei jie bang
+就在安检口	5	jiu zai an jian kou
+就在出站闸机	5	jiu zai chu zhan zha ji
+就在换乘通道	5	jiu zai huan cheng tong dao
+就在售票窗口	5	jiu zai shou piao chuang kou
+就诊人管理	5	jiu zhen ren guan li
+就诊人信息	5	jiu zhen ren xin xi
+咖啡可以提前订吗	5	ka fei ke yi ti qian ding ma
+咖啡可以外送吗	5	ka fei ke yi wai song ma
+咖啡可以自取吗	5	ka fei ke yi zi qu ma
+开不了机了	5	kai bu liao ji le
+开一下副驾车窗	5	kai yi xia fu jia che chuang
+开一下后备厢	5	kai yi xia hou bei xiang
+开一下后车窗	5	kai yi xia hou che chuang
+开一下双闪灯	5	kai yi xia shuang shan deng
+看得到我的屏幕吗	5	kan de dao wo de ping mu ma
+看得到我发的图吗	5	kan de dao wo fa de tu ma
+看得到演示画面吗	5	kan de dao yan shi hua mian ma
+烤箱关好了没	5	kao xiang guan hao le mei
+烤箱怎么开机	5	kao xiang zen me kai ji
+烤箱怎么清洗	5	kao xiang zen me qing xi
+课后服务报名	5	ke hou fu wu bao ming
+客厅的插座没电了	5	ke ting de cha zuo mei dian le
+客厅的灯泡坏了	5	ke ting de deng pao huai le
+客厅的空调不制冷	5	ke ting de kong tiao bu zhi leng
+客厅的空调不制热	5	ke ting de kong tiao bu zhi re
+客厅的空调漏水了	5	ke ting de kong tiao lou shui le
+可以多给点葱花	5	ke yi duo gei dian cong hua
+可以多给点花生碎	5	ke yi duo gei dian hua sheng sui
+可以多给点辣椒油	5	ke yi duo gei dian la jiao you
+可以多给点香菜	5	ke yi duo gei dian xiang cai
+可以多给点蘸料	5	ke yi duo gei dian zhan liao
+可以多给点芝麻酱	5	ke yi duo gei dian zhi ma jiang
+可以换成常温的吗	5	ke yi huan cheng chang wen de ma
+可以换成大杯吗	5	ke yi huan cheng da bei ma
+可以换成低脂奶吗	5	ke yi huan cheng di zhi nai ma
+可以换成热的吗	5	ke yi huan cheng re de ma
+可以换成无糖的吗	5	ke yi huan cheng wu tang de ma
+可以换成小杯吗	5	ke yi huan cheng xiao bei ma
+可以换成燕麦奶吗	5	ke yi huan cheng yan mai nai ma
+可以试穿长一点的	5	ke yi shi chuan chang yi dian de
+可以试穿大一码的	5	ke yi shi chuan da yi ma de
+可以试穿短一点的	5	ke yi shi chuan duan yi dian de
+可以试穿小一码的	5	ke yi shi chuan xiao yi ma de
+可以试试重新配对	5	ke yi shi shi chong xin pei dui
+可以在线查报告吗	5	ke yi zai xian cha bao gao ma
+可以在线改预约吗	5	ke yi zai xian gai yu yue ma
+裤脚可以改小吗	5	ku jiao ke yi gai xiao ma
+裤脚能改大一点吗	5	ku jiao neng gai da yi dian ma
+裤脚有点紧	5	ku jiao you dian jin
+裤脚有点松	5	ku jiao you dian song
+裤腰可以改小吗	5	ku yao ke yi gai xiao ma
+裤腰能改大一点吗	5	ku yao neng gai da yi dian ma
+裤腰有点紧	5	ku yao you dian jin
+裤腰有点松	5	ku yao you dian song
+快充插头	5	kuai chong cha tou
+快递拒收了	5	kuai di ju shou le
+快走到安检口	5	kuai zou dao an jian kou
+快走到出站闸机	5	kuai zou dao chu zhan zha ji
+快走到候车大厅	5	kuai zou dao hou che da ting
+快走到换乘通道	5	kuai zou dao huan cheng tong dao
+快走到检票口	5	kuai zou dao jian piao kou
+快走到售票窗口	5	kuai zou dao shou piao chuang kou
+来一份番茄炖牛腩	5	lai yi fen fan qie dun niu nan
+来一份鸡蛋炒河粉	5	lai yi fen ji dan chao he fen
+来一份凉拌豆腐丝	5	lai yi fen liang ban dou fu si
+来一份凉拌木耳	5	lai yi fen liang ban mu er
+来一份清炒油麦菜	5	lai yi fen qing chao you mai cai
+来一份蒜蓉西兰花	5	lai yi fen suan rong xi lan hua
+来一份西葫芦炒蛋	5	lai yi fen xi hu lu chao dan
+来一份虾仁蒸蛋	5	lai yi fen xia ren zheng dan
+来一份香菇蒸鸡	5	lai yi fen xiang gu zheng ji
+来一碗米粉	5	lai yi wan mi fen
+冷藏保鲜盒	5	leng cang bao xian he
+离车站还有两站地	5	li che zhan hai you liang zhan di
+离车站还有一站地	5	li che zhan hai you yi zhan di
+离车站走路十分钟	5	li che zhan zou lu shi fen zhong
+离车站走路五分钟	5	li che zhan zou lu wu fen zhong
+离公司还有两站地	5	li gong si hai you liang zhan di
+离公司还有一站地	5	li gong si hai you yi zhan di
+离公司走路十分钟	5	li gong si zou lu shi fen zhong
+离公司走路五分钟	5	li gong si zou lu wu fen zhong
+离门诊步行几分钟	5	li men zhen bu xing ji fen zhong
+离门诊打车要多久	5	li men zhen da che yao duo jiu
+离我家还有两站地	5	li wo jia hai you liang zhan di
+离我家还有一站地	5	li wo jia hai you yi zhan di
+离我家走路十分钟	5	li wo jia zou lu shi fen zhong
+离我家走路五分钟	5	li wo jia zou lu wu fen zhong
+离医院步行几分钟	5	li yi yuan bu xing ji fen zhong
+离医院打车要多久	5	li yi yuan da che yao duo jiu
+链接可以重新发吗	5	lian jie ke yi chong xin fa ma
+链接能再发一次吗	5	lian jie neng zai fa yi ci ma
+链接需要密码吗	5	lian jie xu yao mi ma ma
+练习册记得带回家	5	lian xi ce ji de dai hui jia
+练习册交上去了没	5	lian xi ce jiao shang qu le mei
+临时上下客区	5	lin shi shang xia ke qu
+楼下门禁坏了	5	lou xia men jin huai le
+路上有积水	5	lu shang you ji shui
+麻烦把附件发过来	5	ma fan ba fu jian fa guo lai
+麻烦把链接发群里	5	ma fan ba lian jie fa qun li
+麻烦把图片发原图	5	ma fan ba tu pian fa yuan tu
+麻烦帮我查下单号	5	ma fan bang wo cha xia dan hao
+麻烦帮我拆单发货	5	ma fan bang wo chai dan fa huo
+麻烦帮我催下物流	5	ma fan bang wo cui xia wu liu
+麻烦帮我改成到付	5	ma fan bang wo gai cheng dao fu
+麻烦帮我改成自提	5	ma fan bang wo gai cheng zi ti
+麻烦帮我合并发货	5	ma fan bang wo he bing fa huo
+麻烦帮我拦截快递	5	ma fan bang wo lan jie kuai di
+麻烦出示电子凭证	5	ma fan chu shi dian zi ping zheng
+麻烦出示付款记录	5	ma fan chu shi fu kuan ji lu
+麻烦出示缴费记录	5	ma fan chu shi jiao fei ji lu
+麻烦出示取件码	5	ma fan chu shi qu jian ma
+麻烦出示预约记录	5	ma fan chu shi yu yue ji lu
+麻烦出示预约码	5	ma fan chu shi yu yue ma
+麻烦带上扳手	5	ma fan dai shang ban shou
+麻烦带上备用钥匙	5	ma fan dai shang bei yong yao shi
+麻烦带上工具箱	5	ma fan dai shang gong ju xiang
+麻烦带上卷尺	5	ma fan dai shang juan chi
+麻烦带上螺丝刀	5	ma fan dai shang luo si dao
+麻烦发个会议号	5	ma fan fa ge hui yi hao
+麻烦发个色卡	5	ma fan fa ge se ka
+麻烦核对开户地址	5	ma fan he dui kai hu di zhi
+麻烦核对开票抬头	5	ma fan he dui kai piao tai tou
+麻烦核对申请信息	5	ma fan he dui shen qing xin xi
+麻烦核对收款账号	5	ma fan he dui shou kuan zhang hao
+麻烦核对预留电话	5	ma fan he dui yu liu dian hua
+麻烦核对证件号码	5	ma fan he dui zheng jian hao ma
+麻烦核对转账金额	5	ma fan he dui zhuan zhang jin e
+麻烦量下肩宽	5	ma fan liang xia jian kuan
+麻烦量下裤长	5	ma fan liang xia ku chang
+麻烦量下胸围	5	ma fan liang xia xiong wei
+麻烦量下袖长	5	ma fan liang xia xiu chang
+麻烦量下腰围	5	ma fan liang xia yao wei
+麻烦量下衣长	5	ma fan liang xia yi chang
+麻烦少放点葱花	5	ma fan shao fang dian cong hua
+麻烦少放点花生碎	5	ma fan shao fang dian hua sheng sui
+麻烦少放点黄瓜丝	5	ma fan shao fang dian huang gua si
+麻烦少放点辣椒油	5	ma fan shao fang dian la jiao you
+麻烦少放点香菜	5	ma fan shao fang dian xiang cai
+麻烦少放点蘸料	5	ma fan shao fang dian zhan liao
+麻烦少放点芝麻酱	5	ma fan shao fang dian zhi ma jiang
+麻烦在群里接个龙	5	ma fan zai qun li jie ge long
+麻烦在群里说一声	5	ma fan zai qun li shuo yi sheng
+马桶进水阀	5	ma tong jin shui fa
+满电能用多久	5	man dian neng yong duo jiu
+门缝挡风条	5	men feng dang feng tiao
+门口鞋柜上	5	men kou xie gui shang
+门诊报到机	5	men zhen bao dao ji
+门诊取药窗口	5	men zhen qu yao chuang kou
+米饭不够可以加吗	5	mi fan bu gou ke yi jia ma
+米饭单独打包	5	mi fan dan du da bao
+米饭还有半份吗	5	mi fan hai you ban fen ma
+米饭另外打包	5	mi fan ling wai da bao
+米饭要大份的	5	mi fan yao da fen de
+米饭要小份的	5	mi fan yao xiao fen de
+米饭蒸好了	5	mi fan zheng hao le
+米粉单独打包	5	mi fen dan du da bao
+米粉还有半份吗	5	mi fen hai you ban fen ma
+米粉另外打包	5	mi fen ling wai da bao
+米粉要大份的	5	mi fen yao da fen de
+米粉要小份的	5	mi fen yao xiao fen de
+密封保鲜袋	5	mi feng bao xian dai
+面条单独打包	5	mian tiao dan du da bao
+面条还有半份吗	5	mian tiao hai you ban fen ma
+面条另外打包	5	mian tiao ling wai da bao
+面条要大份的	5	mian tiao yao da fen de
+面条要小份的	5	mian tiao yao xiao fen de
+面要煮多久	5	mian yao zhu duo jiu
+明天几点到校门口	5	ming tian ji dian dao xiao men kou
+明天几点放学集合	5	ming tian ji dian fang xue ji he
+明天几点接孩子	5	ming tian ji dian jie hai zi
+明天几点去接人	5	ming tian ji dian qu jie ren
+明天几点送孩子	5	ming tian ji dian song hai zi
+明天要带饭盒吗	5	ming tian yao dai fan he ma
+明天要带练习本吗	5	ming tian yao dai lian xi ben ma
+明天要带水彩笔吗	5	ming tian yao dai shui cai bi ma
+明天要带运动服吗	5	ming tian yao dai yun dong fu ma
+拿个餐盒	5	na ge can he
+奶茶可以提前订吗	5	nai cha ke yi ti qian ding ma
+奶茶可以外送吗	5	nai cha ke yi wai song ma
+奶茶可以自取吗	5	nai cha ke yi zi qu ma
+能帮我把酱汁分装	5	neng bang wo ba jiang zhi fen zhuang
+能帮我加一双筷子	5	neng bang wo jia yi shuang kuai zi
+能帮我叫辆车吗	5	neng bang wo jiao liang che ma
+能帮我拿个打包盒	5	neng bang wo na ge da bao he
+能补发一个配件吗	5	neng bu fa yi ge pei jian ma
+能补发一张发票吗	5	neng bu fa yi zhang fa piao ma
+能不能查下单号	5	neng bu neng cha xia dan hao
+能不能拆单发货	5	neng bu neng chai dan fa huo
+能不能催下物流	5	neng bu neng cui xia wu liu
+能不能改成到付	5	neng bu neng gai cheng dao fu
+能不能改成自提	5	neng bu neng gai cheng zi ti
+能不能合并发货	5	neng bu neng he bing fa huo
+能不能换个下铺	5	neng bu neng huan ge xia pu
+能不能拦截快递	5	neng bu neng lan jie kuai di
+能否重新打印回执	5	neng fou chong xin da yin hui zhi
+能否重新打印凭条	5	neng fou chong xin da yin ping tiao
+能否重新开具证明	5	neng fou chong xin kai ju zheng ming
+能否重新预约时间	5	neng fou chong xin yu yue shi jian
+能换小一码吗	5	neng huan xiao yi ma ma
+能加点葱花	5	neng jia dian cong hua
+能加点胡椒粉	5	neng jia dian hu jiao fen
+能加点辣椒面	5	neng jia dian la jiao mian
+能加点蒜末	5	neng jia dian suan mo
+能加点香醋	5	neng jia dian xiang cu
+能加点芝麻酱	5	neng jia dian zhi ma jiang
+能看到我发的图吗	5	neng kan dao wo fa de tu ma
+能看到演示画面吗	5	neng kan dao yan shi hua mian ma
+你们先走吧	5	ni men xian zou ba
+你试一下重新配对	5	ni shi yi xia chong xin pei dui
+平板识别不到耳机	5	ping ban shi bie bu dao er ji
+平板收不到验证码	5	ping ban shou bu dao yan zheng ma
+平板搜不到设备	5	ping ban sou bu dao she bei
+平板拖把头	5	ping ban tuo ba tou
+平板一直连不上网	5	ping ban yi zhi lian bu shang wang
+平板一直在加载	5	ping ban yi zhi zai jia zai
+签收以后发现破损	5	qian shou yi hou fa xian po sun
+签收以后发现少件	5	qian shou yi hou fa xian shao jian
+签收以后还能退吗	5	qian shou yi hou hai neng tui ma
+请把附件发过来	5	qing ba fu jian fa guo lai
+请把链接发群里	5	qing ba lian jie fa qun li
+请把图片发原图	5	qing ba tu pian fa yuan tu
+请把文件名改一下	5	qing ba wen jian ming gai yi xia
+请把修改处标出来	5	qing ba xiu gai chu biao chu lai
+请把照片压缩一下	5	qing ba zhao pian ya suo yi xia
+请带上病历本	5	qing dai shang bing li ben
+请带上检查报告	5	qing dai shang jian cha bao gao
+请带上接种本	5	qing dai shang jie zhong ben
+请带上就诊卡	5	qing dai shang jiu zhen ka
+请带上体检报告	5	qing dai shang ti jian bao gao
+请核对开户地址	5	qing he dui kai hu di zhi
+请核对开票抬头	5	qing he dui kai piao tai tou
+请核对申请信息	5	qing he dui shen qing xin xi
+请核对收款账号	5	qing he dui shou kuan zhang hao
+请核对预留电话	5	qing he dui yu liu dian hua
+请核对证件号码	5	qing he dui zheng jian hao ma
+请核对转账金额	5	qing he dui zhuan zhang jin e
+请留一下备用电话	5	qing liu yi xia bei yong dian hua
+请留一下联系地址	5	qing liu yi xia lian xi di zhi
+请留一下收件电话	5	qing liu yi xia shou jian dian hua
+请留一下邮寄地址	5	qing liu yi xia you ji di zhi
+请问周末能取件吗	5	qing wen zhou mo neng qu jian ma
+去哪个航站楼	5	qu na ge hang zhan lou
+取消免密支付	5	qu xiao mian mi zhi fu
+群公告更新了	5	qun gong gao geng xin le
+群里接龙了没	5	qun li jie long le mei
+燃气灶关好了没	5	ran qi zao guan hao le mei
+燃气灶怎么开机	5	ran qi zao zen me kai ji
+燃气灶怎么清洗	5	ran qi zao zen me qing xi
+入户光纤	5	ru hu guang xian
+上个月的报销凭证	5	shang ge yue de bao xiao ping zheng
+上个月的电子账单	5	shang ge yue de dian zi zhang dan
+上个月的缴费明细	5	shang ge yue de jiao fei ming xi
+上门取件时间	5	shang men qu jian shi jian
+少放点酱油	5	shao fang dian jiang you
+深浅色不要混洗	5	shen qian se bu yao hun xi
+深浅色分开晾	5	shen qian se fen kai liang
+深浅色分开洗	5	shen qian se fen kai xi
+是按件数收费吗	5	shi an jian shu shou fei ma
+是按实际重量算吗	5	shi an shi ji zhong liang suan ma
+是按体积收费吗	5	shi an ti ji shou fei ma
+是按重量收费吗	5	shi an zhong liang shou fei ma
+试穿了一下	5	shi chuan le yi xia
+师傅到了没	5	shi fu dao le mei
+师傅几点到我家	5	shi fu ji dian dao wo jia
+师傅几点可以来装	5	shi fu ji dian ke yi lai zhuang
+师傅几点来维修	5	shi fu ji dian lai wei xiu
+师傅几点能过来	5	shi fu ji dian neng guo lai
+师傅几点能上门	5	shi fu ji dian neng shang men
+师傅能上门安装吗	5	shi fu neng shang men an zhuang ma
+师傅能上门测量吗	5	shi fu neng shang men ce liang ma
+师傅能上门清洗吗	5	shi fu neng shang men qing xi ma
+师傅能上门取件吗	5	shi fu neng shang men qu jian ma
+师傅能上门维修吗	5	shi fu neng shang men wei xiu ma
+食品夹链袋	5	shi pin jia lian dai
+试一下够不够辣	5	shi yi xia gou bu gou la
+试一下咸淡	5	shi yi xia xian dan
+收到以后发现破损	5	shou dao yi hou fa xian po sun
+收到以后发现少件	5	shou dao yi hou fa xian shao jian
+收到以后还能退吗	5	shou dao yi hou hai neng tui ma
+售后申请单	5	shou hou shen qing dan
+手机识别不到耳机	5	shou ji shi bie bu dao er ji
+手机收不到验证码	5	shou ji shou bu dao yan zheng ma
+手机搜不到设备	5	shou ji sou bu dao she bei
+手机提示欠费	5	shou ji ti shi qian fei
+手机一直连不上网	5	shou ji yi zhi lian bu shang wang
+手机一直在加载	5	shou ji yi zhi zai jia zai
+书包里放了练习册	5	shu bao li fang le lian xi ce
+书包里放了水彩笔	5	shu bao li fang le shui cai bi
+书包里放了跳绳	5	shu bao li fang le tiao sheng
+书包里放了姓名贴	5	shu bao li fang le xing ming tie
+书包里放了雨衣	5	shu bao li fang le yu yi
+书包里放了纸巾	5	shu bao li fang le zhi jin
+刷不出乘车码	5	shua bu chu cheng che ma
+刷卡进站了	5	shua ka jin zhan le
+水槽沥水架	5	shui cao li shui jia
+水压有点低	5	shui ya you dian di
+顺手把窗户关好	5	shun shou ba chuang hu guan hao
+顺手把快递拿上来	5	shun shou ba kuai di na shang lai
+顺手把垃圾带下楼	5	shun shou ba la ji dai xia lou
+顺手把门口擦一下	5	shun shou ba men kou ca yi xia
+顺手把纱窗关上	5	shun shou ba sha chuang guan shang
+顺手把阳台门关好	5	shun shou ba yang tai men guan hao
+顺手把衣服收回来	5	shun shou ba yi fu shou hui lai
+随手把灯关了	5	sui shou ba deng guan le
+汤单独装	5	tang dan du zhuang
+提示版本过低	5	ti shi ban ben guo di
+提示磁盘空间不足	5	ti shi ci pan kong jian bu zu
+提示连接已断开	5	ti shi lian jie yi duan kai
+提示设备未连接	5	ti shi she bei wei lian jie
+提示文件已损坏	5	ti shi wen jian yi sun huai
+提示需要重新登录	5	ti shi xu yao chong xin deng lu
+提示账号已过期	5	ti shi zhang hao yi guo qi
+停车场缴费码	5	ting che chang jiao fei ma
+退货上门取件	5	tui huo shang men qu jian
+退货时要带吊牌吗	5	tui huo shi yao dai diao pai ma
+推拉窗锁	5	tui la chuang suo
+忘带充电宝	5	wang dai chong dian bao
+忘带公交卡	5	wang dai gong jiao ka
+忘带学生卡	5	wang dai xue sheng ka
+忘带遮阳伞	5	wang dai zhe yang san
+忘记关车灯	5	wang ji guan che deng
+忘记关后备厢	5	wang ji guan hou bei xiang
+忘记关天窗	5	wang ji guan tian chuang
+忘拿充电宝	5	wang na chong dian bao
+忘拿交通卡	5	wang na jiao tong ka
+忘拿学生卡	5	wang na xue sheng ka
+忘拿遮阳伞	5	wang na zhe yang san
+网线没插紧	5	wang xian mei cha jin
+网约车候车区	5	wang yue che hou che qu
+微波炉关好了没	5	wei bo lu guan hao le mei
+微波炉怎么开机	5	wei bo lu zen me kai ji
+微波炉怎么清洗	5	wei bo lu zen me qing xi
+卫生间的灯不亮了	5	wei sheng jian de deng bu liang le
+卫生间的灯坏了	5	wei sheng jian de deng huai le
+卫生间的地漏堵了	5	wei sheng jian de di lou du le
+文件重新传了	5	wen jian chong xin chuan le
+文件还有效吗	5	wen jian hai you xiao ma
+文件可以重新发吗	5	wen jian ke yi chong xin fa ma
+文件能再发一次吗	5	wen jian neng zai fa yi ci ma
+文件需要密码吗	5	wen jian xu yao mi ma ma
+问下班主任	5	wen xia ban zhu ren
+我去地下车库出口	5	wo qu di xia che ku chu kou
+我去地下车库入口	5	wo qu di xia che ku ru kou
+我去临时停车区	5	wo qu lin shi ting che qu
+我去排队安检	5	wo qu pai dui an jian
+我去排队检票	5	wo qu pai dui jian piao
+我去取车票	5	wo qu qu che piao
+我去取行李	5	wo qu qu xing li
+我去停车场出口	5	wo qu ting che chang chu kou
+我去停车场入口	5	wo qu ting che chang ru kou
+我去网约车上车点	5	wo qu wang yue che shang che dian
+我去问问站务员	5	wo qu wen wen zhan wu yuan
+我去找座位	5	wo qu zhao zuo wei
+卧室的插座没电了	5	wo shi de cha zuo mei dian le
+卧室的灯泡坏了	5	wo shi de deng pao huai le
+卧室的空调不制冷	5	wo shi de kong tiao bu zhi leng
+卧室的空调不制热	5	wo shi de kong tiao bu zhi re
+卧室的空调漏水了	5	wo shi de kong tiao lou shui le
+我忘了带病历本	5	wo wang le dai bing li ben
+我忘了带检查报告	5	wo wang le dai jian cha bao gao
+我忘了带接种本	5	wo wang le dai jie zhong ben
+我忘了带就诊卡	5	wo wang le dai jiu zhen ka
+我忘了带体检报告	5	wo wang le dai ti jian bao gao
+我忘了带医保卡	5	wo wang le dai yi bao ka
+我下楼买菜	5	wo xia lou mai cai
+我先去排队安检	5	wo xian qu pai dui an jian
+我先去排队检票	5	wo xian qu pai dui jian piao
+我先去取车票	5	wo xian qu qu che piao
+我先去取行李	5	wo xian qu qu xing li
+我先去问问站务员	5	wo xian qu wen wen zhan wu yuan
+我先去找座位	5	wo xian qu zhao zuo wei
+我想确认复诊时间	5	wo xiang que ren fu zhen shi jian
+我想确认挂号时间	5	wo xiang que ren gua hao shi jian
+我想预约复诊时间	5	wo xiang yu yue fu zhen shi jian
+我想预约口腔检查	5	wo xiang yu yue kou qiang jian cha
+我想预约年度体检	5	wo xiang yu yue nian du ti jian
+我想预约视力检查	5	wo xiang yu yue shi li jian cha
+我想预约牙齿洁治	5	wo xiang yu yue ya chi jie zhi
+我想预约疫苗接种	5	wo xiang yu yue yi miao jie zhong
+我在出发层	5	wo zai chu fa ceng
+我在地下车库出口	5	wo zai di xia che ku chu kou
+我在地下车库入口	5	wo zai di xia che ku ru kou
+我在临时停车区	5	wo zai lin shi ting che qu
+我在三号口	5	wo zai san hao kou
+我在停车场出口	5	wo zai ting che chang chu kou
+我在停车场入口	5	wo zai ting che chang ru kou
+我在网约车上车点	5	wo zai wang yue che shang che dian
+物业来电话了	5	wu ye lai dian hua le
+无障碍进站口	5	wu zhang ai jin zhan kou
+洗手池下水管	5	xi shou chi xia shui guan
+洗衣机进不了水	5	xi yi ji jin bu liao shui
+洗衣机门打不开	5	xi yi ji men da bu kai
+洗衣机排水口	5	xi yi ji pai shui kou
+洗衣机脱不了水	5	xi yi ji tuo bu liao shui
+洗衣机洗完了吗	5	xi yi ji xi wan le ma
+洗衣机洗完了没	5	xi yi ji xi wan le mei
+下车前拿好手机	5	xia che qian na hao shou ji
+下车时拿好手机	5	xia che shi na hao shou ji
+下次见面再慢慢聊	5	xia ci jian mian zai man man liao
+下次见面再约时间	5	xia ci jian mian zai yue shi jian
+下个月再续	5	xia ge yue zai xu
+虾滑豆腐汤	5	xia hua dou fu tang
+下水管接头	5	xia shui guan jie tou
+下午可以拍片吗	5	xia wu ke yi pai pian ma
+下午可以取报告吗	5	xia wu ke yi qu bao gao ma
+下午可以做体检吗	5	xia wu ke yi zuo ti jian ma
+下周要调课	5	xia zhou yao tiao ke
+先把定位打开	5	xian ba ding wei da kai
+先把蓝牙打开	5	xian ba lan ya da kai
+先把麦克风打开	5	xian ba mai ke feng da kai
+先把通知打开	5	xian ba tong zhi da kai
+先把相机权限打开	5	xian ba xiang ji quan xian da kai
+先别把包装扔掉	5	xian bie ba bao zhuang reng diao
+先别取消订单	5	xian bie qu xiao ding dan
+先别确认收货	5	xian bie que ren shou huo
+先别申请退款	5	xian bie shen qing tui kuan
+先别着急发货	5	xian bie zhao ji fa huo
+先去窗口取号	5	xian qu chuang kou qu hao
+鲜肉小笼包	5	xian rou xiao long bao
+线上办理能代办吗	5	xian shang ban li neng dai ban ma
+线上办理需要多久	5	xian shang ban li xu yao duo jiu
+线上办理要几天	5	xian shang ban li yao ji tian
+线下办理能代办吗	5	xian xia ban li neng dai ban ma
+线下办理需要多久	5	xian xia ban li xu yao duo jiu
+线下办理要几天	5	xian xia ban li yao ji tian
+鲜虾小馄饨	5	xian xia xiao hun tun
+先写完作业	5	xian xie wan zuo ye
+想吃番茄炖牛腩	5	xiang chi fan qie dun niu nan
+想吃鸡蛋炒河粉	5	xiang chi ji dan chao he fen
+想吃凉拌豆腐丝	5	xiang chi liang ban dou fu si
+想吃凉拌木耳	5	xiang chi liang ban mu er
+想吃清炒油麦菜	5	xiang chi qing chao you mai cai
+想吃蒜蓉西兰花	5	xiang chi suan rong xi lan hua
+想吃西葫芦炒蛋	5	xiang chi xi hu lu chao dan
+想吃虾仁蒸蛋	5	xiang chi xia ren zheng dan
+想吃香菇蒸鸡	5	xiang chi xiang gu zheng ji
+想换个靠窗的座位	5	xiang huan ge kao chuang de zuo wei
+想换个靠前的座位	5	xiang huan ge kao qian de zuo wei
+想换个下铺	5	xiang huan ge xia pu
+想试一下长一点的	5	xiang shi yi xia chang yi dian de
+想试一下大一码的	5	xiang shi yi xia da yi ma de
+想试一下短一点的	5	xiang shi yi xia duan yi dian de
+想试一下小一码的	5	xiang shi yi xia xiao yi ma de
+校门口停车位	5	xiao men kou ting che wei
+行李放不下	5	xing li fang bu xia
+行李转盘在哪	5	xing li zhuan pan zai na
+袖口可以改小吗	5	xiu kou ke yi gai xiao ma
+袖口能改大一点吗	5	xiu kou neng gai da yi dian ma
+袖口有点紧	5	xiu kou you dian jin
+袖口有点松	5	xiu kou you dian song
+需要带上病历本	5	xu yao dai shang bing li ben
+需要带上检查报告	5	xu yao dai shang jian cha bao gao
+需要带上接种本	5	xu yao dai shang jie zhong ben
+需要带上就诊卡	5	xu yao dai shang jiu zhen ka
+需要带上体检报告	5	xu yao dai shang ti jian bao gao
+需要带上医保卡	5	xu yao dai shang yi bao ka
+需要更换过滤网	5	xu yao geng huan guo lv wang
+需要更换空调滤网	5	xu yao geng huan kong tiao lv wang
+需要清洗过滤网	5	xu yao qing xi guo lv wang
+需要双面复印吗	5	xu yao shuang mian fu yin ma
+需要提供缴费凭证	5	xu yao ti gong jiao fei ping zheng
+需要提供申请材料	5	xu yao ti gong shen qing cai liao
+需要提供收入证明	5	xu yao ti gong shou ru zheng ming
+需要提供银行流水	5	xu yao ti gong yin hang liu shui
+需要提供在职证明	5	xu yao ti gong zai zhi zheng ming
+需要提供住址证明	5	xu yao ti gong zhu zhi zheng ming
+需要提前解冻吗	5	xu yao ti qian jie dong ma
+需要提前泡发吗	5	xu yao ti qian pao fa ma
+需要提前醒面吗	5	xu yao ti qian xing mian ma
+需要先把菜洗好	5	xu yao xian ba cai xi hao
+需要先把米淘好	5	xu yao xian ba mi tao hao
+需要先把皮削掉	5	xu yao xian ba pi xiao diao
+需要先把肉解冻	5	xu yao xian ba rou jie dong
+需要先把水烧开	5	xu yao xian ba shui shao kai
+验证码过期了	5	yan zheng ma guo qi le
+阳台的灯不亮了	5	yang tai de deng bu liang le
+阳台的灯坏了	5	yang tai de deng huai le
+阳台的地漏堵了	5	yang tai de di lou du le
+阳台的下水道堵了	5	yang tai de xia shui dao du le
+要换几趟车	5	yao huan ji tang che
+要先报到吗	5	yao xian bao dao ma
+一次性打包碗	5	yi ci xing da bao wan
+一次性抹布	5	yi ci xing ma bu
+隐形地漏	5	yin xing di lou
+有备用电池吗	5	you bei yong dian chi ma
+有别的付款方式吗	5	you bie de fu kuan fang shi ma
+有别的配送方式吗	5	you bie de pei song fang shi ma
+有别的取件方式吗	5	you bie de qu jian fang shi ma
+有别的收货方式吗	5	you bie de shou huo fang shi ma
+油醋汁拌菜	5	you cu zhi ban cai
+有空过来吃个便饭	5	you kong guo lai chi ge bian fan
+有空过来喝杯茶	5	you kong guo lai he bei cha
+有空过来一起聊聊	5	you kong guo lai yi qi liao liao
+有空过来坐一会儿	5	you kong guo lai zuo yi hui er
+有没有便携装	5	you mei you bian xie zhuang
+有没有补充装	5	you mei you bu chong zhuang
+有没有家庭装	5	you mei you jia ting zhuang
+有没有旅行装	5	you mei you lv xing zhuang
+有没有替换装	5	you mei you ti huan zhuang
+有没有小样可以试	5	you mei you xiao yang ke yi shi
+预留网口	5	yu liu wang kou
+预约的号还能退吗	5	yu yue de hao hai neng tui ma
+预约的时间能改吗	5	yu yue de shi jian neng gai ma
+预约的时间是几点	5	yu yue de shi jian shi ji dian
+预约的医生是哪位	5	yu yue de yi sheng shi na wei
+预约取号机	5	yu yue qu hao ji
+运动会几点开始	5	yun dong hui ji dian kai shi
+运动会能参加吗	5	yun dong hui neng can jia ma
+运动会是明天吗	5	yun dong hui shi ming tian ma
+运动会需要报名吗	5	yun dong hui xu yao bao ming ma
+运动会在哪集合	5	yun dong hui zai na ji he
+运费补差链接	5	yun fei bu cha lian jie
+再翻个面	5	zai fan ge mian
+在红绿灯那边	5	zai hong lv deng na bian
+在哪里交车位费	5	zai na li jiao che wei fei
+在哪里交取暖费	5	zai na li jiao qu nuan fei
+在哪里交燃气费	5	zai na li jiao ran qi fei
+在哪里交水电费	5	zai na li jiao shui dian fei
+在哪里交停车费	5	zai na li jiao ting che fei
+在哪里交物业费	5	zai na li jiao wu ye fei
+在哪里看保修期限	5	zai na li kan bao xiu qi xian
+在哪里看返现记录	5	zai na li kan fan xian ji lu
+在哪里看换货进度	5	zai na li kan huan huo jin du
+在哪里看退货地址	5	zai na li kan tui huo di zhi
+在哪里看退货进度	5	zai na li kan tui huo jin du
+在哪里看退款进度	5	zai na li kan tui kuan jin du
+在哪里看物流轨迹	5	zai na li kan wu liu gui ji
+在哪里取电子处方	5	zai na li qu dian zi chu fang
+在哪里取化验单	5	zai na li qu hua yan dan
+在哪里取检查结果	5	zai na li qu jian cha jie guo
+在哪里取缴费凭证	5	zai na li qu jiao fei ping zheng
+在哪里取体检报告	5	zai na li qu ti jian bao gao
+在群里发张合照	5	zai qun li fa zhang he zhao
+在群里接龙报名	5	zai qun li jie long bao ming
+在群里看一下通知	5	zai qun li kan yi xia tong zhi
+在群里填一下名字	5	zai qun li tian yi xia ming zi
+怎么查车位费	5	zen me cha che wei fei
+怎么查电子处方	5	zen me cha dian zi chu fang
+怎么查化验单	5	zen me cha hua yan dan
+怎么查检查结果	5	zen me cha jian cha jie guo
+怎么查缴费凭证	5	zen me cha jiao fei ping zheng
+怎么查取暖费	5	zen me cha qu nuan fei
+怎么查燃气费	5	zen me cha ran qi fei
+怎么查水电费	5	zen me cha shui dian fei
+怎么查体检报告	5	zen me cha ti jian bao gao
+怎么查停车费	5	zen me cha ting che fei
+怎么查物业费	5	zen me cha wu ye fei
+怎么拆感应灯	5	zen me chai gan ying deng
+怎么拆过滤网	5	zen me chai guo lv wang
+怎么拆花洒头	5	zen me chai hua sa tou
+怎么拆滤芯	5	zen me chai lv xin
+怎么拆门把手	5	zen me chai men ba shou
+怎么拆密封圈	5	zen me chai mi feng quan
+怎么拆起泡器	5	zen me chai qi pao qi
+怎么拆纱窗	5	zen me chai sha chuang
+怎么打开后台刷新	5	zen me da kai hou tai shua xin
+怎么打开来电提醒	5	zen me da kai lai dian ti xing
+怎么打开屏幕共享	5	zen me da kai ping mu gong xiang
+怎么打开屏幕录制	5	zen me da kai ping mu lu zhi
+怎么打开自动亮度	5	zen me da kai zi dong liang du
+怎么打开自动续费	5	zen me da kai zi dong xu fei
+怎么关闭后台刷新	5	zen me guan bi hou tai shua xin
+怎么关闭来电提醒	5	zen me guan bi lai dian ti xing
+怎么关闭屏幕共享	5	zen me guan bi ping mu gong xiang
+怎么关闭屏幕录制	5	zen me guan bi ping mu lu zhi
+怎么关闭自动亮度	5	zen me guan bi zi dong liang du
+怎么关闭自动续费	5	zen me guan bi zi dong xu fei
+怎么换感应灯	5	zen me huan gan ying deng
+怎么换过滤网	5	zen me huan guo lv wang
+怎么换花洒头	5	zen me huan hua sa tou
+怎么换门把手	5	zen me huan men ba shou
+怎么换密封圈	5	zen me huan mi feng quan
+怎么换起泡器	5	zen me huan qi pao qi
+怎么换纱窗	5	zen me huan sha chuang
+怎么看保修期限	5	zen me kan bao xiu qi xian
+怎么看返现记录	5	zen me kan fan xian ji lu
+怎么看换货进度	5	zen me kan huan huo jin du
+怎么看退货地址	5	zen me kan tui huo di zhi
+怎么看退货进度	5	zen me kan tui huo jin du
+怎么看退款进度	5	zen me kan tui kuan jin du
+怎么看物流轨迹	5	zen me kan wu liu gui ji
+怎么上传缴费凭证	5	zen me shang chuan jiao fei ping zheng
+怎么上传申请材料	5	zen me shang chuan shen qing cai liao
+怎么上传收入证明	5	zen me shang chuan shou ru zheng ming
+怎么上传银行流水	5	zen me shang chuan yin hang liu shui
+怎么上传在职证明	5	zen me shang chuan zai zhi zheng ming
+怎么上传住址证明	5	zen me shang chuan zhu zhi zheng ming
+怎么修改车牌号码	5	zen me xiu gai che pai hao ma
+怎么修改开票信息	5	zen me xiu gai kai piao xin xi
+怎么修改预约信息	5	zen me xiu gai yu yue xin xi
+怎么预约复诊时间	5	zen me yu yue fu zhen shi jian
+怎么预约口腔检查	5	zen me yu yue kou qiang jian cha
+怎么预约年度体检	5	zen me yu yue nian du ti jian
+怎么预约视力检查	5	zen me yu yue shi li jian cha
+怎么预约牙齿洁治	5	zen me yu yue ya chi jie zhi
+怎么预约疫苗接种	5	zen me yu yue yi miao jie zhong
+怎么装感应灯	5	zen me zhuang gan ying deng
+怎么装过滤网	5	zen me zhuang guo lv wang
+怎么装滤芯	5	zen me zhuang lv xin
+怎么装门把手	5	zen me zhuang men ba shou
+怎么装密封圈	5	zen me zhuang mi feng quan
+怎么装起泡器	5	zen me zhuang qi pao qi
+怎么装纱窗	5	zen me zhuang sha chuang
+闸机扫不出乘车码	5	zha ji sao bu chu cheng che ma
+蘸料不要辣的	5	zhan liao bu yao la de
+站内换乘通道	5	zhan nei huan cheng tong dao
+找到上车点了	5	zhao dao shang che dian le
+找个时间聚聚	5	zhao ge shi jian ju ju
+照片重复了	5	zhao pian chong fu le
+这边画面卡住了	5	zhe bian hua mian ka zhu le
+这边画面有延迟	5	zhe bian hua mian you yan chi
+这边看不到共享	5	zhe bian kan bu dao gong xiang
+这边声音有延迟	5	zhe bian sheng yin you yan chi
+这边听不到你说话	5	zhe bian ting bu dao ni shuo hua
+折叠晾衣杆	5	zhe die liang yi gan
+折叠支架	5	zhe die zhi jia
+这份帮我打包	5	zhe fen bang wo da bao
+这份不要辣油	5	zhe fen bu yao la you
+这份麻烦多点汤	5	zhe fen ma fan duo dian tang
+这份先不要上	5	zhe fen xian bu yao shang
+这份有点太咸了	5	zhe fen you dian tai xian le
+这个包裹包装破了	5	zhe ge bao guo bao zhuang po le
+这个包裹还没到站	5	zhe ge bao guo hai mei dao zhan
+这个包裹还没揽收	5	zhe ge bao guo hai mei lan shou
+这个包裹少了一件	5	zhe ge bao guo shao le yi jian
+这个月的报销凭证	5	zhe ge yue de bao xiao ping zheng
+这个月的电子账单	5	zhe ge yue de dian zi zhang dan
+这个月的缴费明细	5	zhe ge yue de jiao fei ming xi
+这个月交过了	5	zhe ge yue jiao guo le
+这件外套能机洗吗	5	zhe jian wai tao neng ji xi ma
+这款偏大吗	5	zhe kuan pian da ma
+这条裤子能机洗吗	5	zhe tiao ku zi neng ji xi ma
+纸盒扔掉了	5	zhi he reng diao le
+周末可以拍片吗	5	zhou mo ke yi pai pian ma
+周末可以取报告吗	5	zhou mo ke yi qu bao gao ma
+周末可以做体检吗	5	zhou mo ke yi zuo ti jian ma
+转接短线	5	zhuan jie duan xian
+紫菜虾皮汤	5	zi cai xia pi tang
+自动回弹门吸	5	zi dong hui tan men xi
+自提点地址	5	zi ti dian di zhi
+自提柜取件码	5	zi ti gui qu jian ma
+自助报告打印机	5	zi zhu bao gao da yin ji
+自助缴费区	5	zi zhu jiao fei qu
+自助取号区	5	zi zhu qu hao qu
+自助填单机	5	zi zhu tian dan ji
+走人行天桥	5	zou ren xing tian qiao
+左边第二个路口	5	zuo bian di er ge lu kou
+作业本记得带回家	5	zuo ye ben ji de dai hui jia
+作业本交上去了没	5	zuo ye ben jiao shang qu le mei
+作业要求是什么	5	zuo ye yao qiu shi shen me
