@@ -8828,7 +8828,7 @@
 寄件	14500	ji jian
 取件	18000	qu jian
 叫车	8500	jiao che
-到店	6500	dao dian
+到店	14900	dao dian
 改寄	1600	gai ji
 到楼下了	1000	dao lou xia le
 饭在锅里	650	fan zai guo li
@@ -9163,3 +9163,1165 @@
 首付	10800	shou fu
 午安	9400	wu an
 短剧	12000	duan ju
+
+# 2026-12-01 日常点单、购物和居家用语。
+哪家的	220	na jia de
+没会员	220	mei hui yuan
+蛋糕胚	220	dan gao pei
+不放辣	220	bu fang la
+没打扫	220	mei da sao
+拿蛋糕	220	na dan gao
+午饭吗	220	wu fan ma
+在买菜	220	zai mai cai
+没打折	220	mei da zhe
+一个蛋糕	380	yi ge dan gao
+没快递	220	mei kuai di
+要去洗澡	380	yao qu xi zao
+就去洗澡	380	jiu qu xi zao
+去超市买	380	qu chao shi mai
+都在家吗	380	dou zai jia ma
+穿衣服吧	380	chuan yi fu ba
+可以打折	380	ke yi da zhe
+穿点衣服	380	chuan dian yi fu
+昨天问你	380	zuo tian wen ni
+我是会员	380	wo shi hui yuan
+一杯就倒	380	yi bei jiu dao
+冷咖啡	220	leng ka fei
+没电没水	380	mei dian mei shui
+没电没网	380	mei dian mei wang
+续杯咖啡	380	xu bei ka fei
+卖水果的	380	mai shui guo de
+有超市	220	you chao shi
+泡奶茶	220	pao nai cha
+点半	6200	dian ban
+号楼	11900	hao lou
+室友	134000	shi you
+白班	19100	bai ban
+那么久	94000	na me jiu
+鸡腿	26100	ji tui
+通宵	23800	tong xiao
+炒饭	35200	chao fan
+十块	27400	shi kuai
+收钱	53700	shou qian
+校服	49300	xiao fu
+想喝	30200	xiang he
+下播	15700	xia bo
+蛋挞	12800	dan ta
+主卧	16900	zhu wo
+一桶	28700	yi tong
+不辣	11900	bu la
+少油	5400	shao you
+
+# 2026-12-01 日常表达批量扩充；日常沟通、办事、餐饮、通勤。逐词来源见同期交接。
+按不动	60	an bu dong
+安好了	60	an hao le
+安全绩效	5	an quan ji xiao
+熬一下	60	ao yi xia
+摆一下	60	bai yi xia
+白灼大虾	150	bai zhuo da xia
+班级日志	150	ban ji ri zhi
+搬家了吗	5	ban jia le ma
+办了吗	60	ban le ma
+办理吗	60	ban li ma
+办入职	60	ban ru zhi
+斑鱼火锅	5	ban yu huo guo
+帮我打印	5	bang wo da yin
+帮我挂号	5	bang wo gua hao
+帮我申请	150	bang wo shen qing
+帮我问问	150	bang wo wen wen
+帮我转发	5	bang wo zhuan fa
+包个红包	150	bao ge hong bao
+包好了	60	bao hao le
+包容一下	5	bao rong yi xia
+报销审批单	200	bao xiao shen pi dan
+北停车场	150	bei ting che chang
+别睡着	60	bie shui zhao
+别做饭	60	bie zuo fan
+病历复印	150	bing li fu yin
+不带饭	60	bu dai fan
+布丁奶茶	150	bu ding nai cha
+不会回去	150	bu hui hui qu
+补货吗	60	bu huo ma
+补课吗	60	bu ke ma
+不想吃饭了	200	bu xiang chi fan le
+不想出门了	200	bu xiang chu men le
+不想复习	150	bu xiang fu xi
+不想开车	150	bu xiang kai che
+不想考研	5	bu xiang kao yan
+不想听课	5	bu xiang ting ke
+不用叫我	150	bu yong jiao wo
+不用截图	150	bu yong jie tu
+不用接我	150	bu yong jie wo
+补运费	60	bu yun fei
+餐费报销	150	can fei bao xiao
+常德牛肉粉	200	chang de niu rou fen
+炒好了	60	chao hao le
+车门锁块	5	che men suo kuai
+称了一下	5	cheng le yi xia
+吃点糖	60	chi dian tang
+吃午饭没	5	chi wu fan mei
+吃药吗	60	chi yao ma
+吃夜宵呢	5	chi ye xiao ne
+吃夜宵去	150	chi ye xiao qu
+吃早餐了吗	200	chi zao can le ma
+吃早餐了没	200	chi zao can le mei
+吃早餐没	150	chi zao can mei
+吃早饭吗	150	chi zao fan ma
+吃早饭去	150	chi zao fan qu
+冲杯咖啡	150	chong bei ka fei
+充电去了	150	chong dian qu le
+除了周末	5	chu le zhou mo
+出门没有	5	chu men mei you
+穿衣服呢	5	chuan yi fu ne
+传真过去	5	chuan zhen guo qu
+脆皮鸡翅	5	cui pi ji chi
+搓一下	60	cuo yi xia
+打车吗	60	da che ma
+打电话吗	5	da dian hua ma
+打电话去	5	da dian hua qu
+打电话去了	200	da dian hua qu le
+打开一下	150	da kai yi xia
+大码短袖	5	da ma duan xiu
+打扫完了	150	da sao wan le
+打扫一下	150	da sao yi xia
+打印好了	5	da yin hao le
+打印了吗	150	da yin le ma
+打印完了	150	da yin wan le
+打印一下	150	da yin yi xia
+打针了吗	150	da zhen le ma
+打针去了	150	da zhen qu le
+打字吗	60	da zi ma
+带点菜	60	dai dian cai
+带饭吗	60	dai fan ma
+带伞了吗	150	dai san le ma
+带伞了没	150	dai san le mei
+带学生证	150	dai xue sheng zheng
+带早饭	60	dai zao fan
+单号发我	150	dan hao fa wo
+单号呢	60	dan hao ne
+蛋黄羹	60	dan huang geng
+耽误上课	5	dan wu shang ke
+等段时间	150	deng duan shi jian
+等会打	60	deng hui da
+等会睡	60	deng hui shui
+登录一下	150	deng lu yi xia
+等你毕业	5	deng ni bi ye
+等你放假	5	deng ni fang jia
+等你过来	150	deng ni guo lai
+等你上班	150	deng ni shang ban
+等你睡醒	5	deng ni shui xing
+等我毕业	150	deng wo bi ye
+等我发工资	200	deng wo fa gong zi
+等我放假	5	deng wo fang jia
+等我回宿舍	5	deng wo hui su she
+等我开学	5	deng wo kai xue
+等我起床	150	deng wo qi chuang
+等我睡醒	150	deng wo shui xing
+等我问问	150	deng wo wen wen
+灯影牛肉丝	5	deng ying niu rou si
+地插座	60	di cha zuo
+地漏盖	60	di lou gai
+地铁费	60	di tie fei
+电池架	60	dian chi jia
+电池校准	150	dian chi jiao zhun
+电话发给我	5	dian hua fa gei wo
+电话发我	150	dian hua fa wo
+电路接线	150	dian lu jie xian
+电源机箱	150	dian yuan ji xiang
+电子版发我	200	dian zi ban fa wo
+都不开车	150	dou bu kai che
+都吃饭了	5	dou chi fan le
+都打开了	5	dou da kai le
+都发烧了	150	dou fa shao le
+都放假了	5	dou fang jia le
+都更新了	150	dou geng xin le
+都工作了	150	dou gong zuo le
+都关灯了	5	dou guan deng le
+都过来了	150	dou guo lai le
+都开门了	5	dou kai men le
+都开学了	5	dou kai xue le
+都起床了	150	dou qi chuang le
+都上车了	150	dou shang che le
+都上学了	150	dou shang xue le
+都是同事	150	dou shi tong shi
+都收拾好了	200	dou shou shi hao le
+都睡醒了	150	dou shui xing le
+都提交了	150	dou ti jiao le
+都下课了	5	dou xia ke le
+都找到了	150	dou zhao dao le
+肚子饿吗	150	du zi e ma
+肚子疼吗	150	du zi teng ma
+锻炼一下	150	duan lian yi xia
+短信备份	5	duan xin bei fen
+对面车道	5	dui mian che dao
+多少单	60	duo shao dan
+多少件	60	duo shao jian
+发个定位	150	fa ge ding wei
+发工资没	150	fa gong zi mei
+发过来吗	5	fa guo lai ma
+发过吗	60	fa guo ma
+发过去吗	150	fa guo qu ma
+发过去呢	5	fa guo qu ne
+发好了	60	fa hao le
+发红包了	150	fa hong bao le
+发红包吗	150	fa hong bao ma
+发回去了	5	fa hui qu le
+发货没	60	fa huo mei
+发了一遍	150	fa le yi bian
+发烧了吗	150	fa shao le ma
+发烧吗	60	fa shao ma
+发视频了	150	fa shi pin le
+发通知了	5	fa tong zhi le
+发消息了	150	fa xiao xi le
+发信息了	150	fa xin xi le
+发照片了	5	fa zhao pian le
+发作业了	150	fa zuo ye le
+番茄菜花	150	fan qie cai hua
+番茄炒饭	5	fan qie chao fan
+番茄大虾	150	fan qie da xia
+番茄炖牛肉	5	fan qie dun niu rou
+番茄肥牛	5	fan qie fei niu
+放假了吧	150	fang jia le ba
+防晒乳霜	150	fang shai ru shuang
+防晒散粉	150	fang shai san fen
+防晒袖	60	fang shai xiu
+防晒泳衣	150	fang shai yong yi
+防晒啫喱	150	fang shai zhe li
+防水创可贴	200	fang shui chuang ke tie
+防水喷雾	150	fang shui pen wu
+防水塞	60	fang shui sai
+防水液	60	fang shui ye
+防水雨衣	150	fang shui yu yi
+防烫手套	150	fang tang shou tao
+放学了吧	5	fang xue le ba
+放学了没	5	fang xue le mei
+放学吗	60	fang xue ma
+放学没	60	fang xue mei
+附件信息	150	fu jian xin xi
+付款申请书	200	fu kuan shen qing shu
+复习去了	150	fu xi qu le
+复习完了	5	fu xi wan le
+复习一下	5	fu xi yi xia
+复诊卡	60	fu zhen ka
+改了密码	5	gai le mi ma
+改下密码	5	gai xia mi ma
+赶紧毕业	150	gan jin bi ye
+赶紧吃饭吧	5	gan jin chi fan ba
+赶紧过去	150	gan jin guo qu
+赶紧收拾	150	gan jin shou shi
+赶紧休息吧	200	gan jin xiu xi ba
+赶快吃药	150	gan kuai chi yao
+感冒好了	5	gan mao hao le
+刚报名	60	gang bao ming
+刚辞职	60	gang ci zhi
+刚打电话	150	gang da dian hua
+刚打扫	60	gang da sao
+刚到宿舍	150	gang dao su she
+刚到站	60	gang dao zhan
+刚发工资	150	gang fa gong zi
+刚发过去	5	gang fa guo qu
+刚发货	60	gang fa huo
+刚刚打电话	5	gang gang da dian hua
+刚刚下课	5	gang gang xia ke
+刚关机	60	gang guan ji
+刚回家吗	150	gang hui jia ma
+刚进小区	150	gang jin xiao qu
+刚买菜	60	gang mai cai
+刚上楼	60	gang shang lou
+刚上学	60	gang shang xue
+刚收拾	60	gang shou shi
+刚洗脸	60	gang xi lian
+刚洗漱	60	gang xi shu
+刚洗头	60	gang xi tou
+刚洗澡去了	200	gang xi zao qu le
+刚写完作业	200	gang xie wan zuo ye
+刚休息	60	gang xiu xi
+刚找到	60	gang zhao dao
+刚坐车	60	gang zuo che
+刚做饭	60	gang zuo fan
+高铁费	60	gao tie fei
+给客户退款	200	gei ke hu tui kuan
+给送过去	150	gei song guo qu
+给我发个位置	200	gei wo fa ge wei zhi
+跟您汇报	150	gen nin hui bao
+更换电源	5	geng huan dian yuan
+宫保虾仁	150	gong bao xia ren
+工资审批表	200	gong zi shen pi biao
+工作了吧	150	gong zuo le ba
+工作去了	150	gong zuo qu le
+挂号室	60	gua hao shi
+罐焖牛肉	5	guan men niu rou
+逛街去了	150	guang jie qu le
+轨道插座	150	gui dao cha zuo
+过来了没	5	guo lai le mei
+过来没有	150	guo lai mei you
+过去一点	150	guo qu yi dian
+过生日吗	5	guo sheng ri ma
+过生日呢	150	guo sheng ri ne
+还不发货吗	5	hai bu fa huo ma
+还不睡觉呢	5	hai bu shui jiao ne
+还开吗	60	hai kai ma
+还困吗	60	hai kun ma
+还没安装	150	hai mei an zhuang
+还没报名	5	hai mei bao ming
+还没毕业	5	hai mei bi ye
+还没打卡	5	hai mei da ka
+还没打印	150	hai mei da yin
+还没发工资	200	hai mei fa gong zi
+还没放学	5	hai mei fang xue
+还没见面	5	hai mei jian mian
+还没开工	150	hai mei kai gong
+还没开学呢	200	hai mei kai xue ne
+还没签字	150	hai mei qian zi
+还没确认	150	hai mei que ren
+还没上传	150	hai mei shang chuan
+还没刷牙	150	hai mei shua ya
+还没提交	5	hai mei ti jiao
+还没洗脸	5	hai mei xi lian
+还没洗漱	150	hai mei xi shu
+还没洗头	5	hai mei xi tou
+还没下课	5	hai mei xia ke
+还没下载	150	hai mei xia zai
+还没写作业	200	hai mei xie zuo ye
+还没休息	5	hai mei xiu xi
+还没有确认	200	hai mei you que ren
+还听不到	5	hai ting bu dao
+海鲜饼	60	hai xian bing
+海鲜寿司	150	hai xian shou si
+海鲜水饺	150	hai xian shui jiao
+还要补课	150	hai yao bu ke
+还要出门	150	hai yao chu men
+还要更新	5	hai yao geng xin
+还要回家	150	hai yao hui jia
+还要排队	150	hai yao pai dui
+还要上班呢	200	hai yao shang ban ne
+还要上课	5	hai yao shang ke
+还要收拾	150	hai yao shou shi
+还要体检	150	hai yao ti jian
+还要洗漱	150	hai yao xi shu
+还要洗头	150	hai yao xi tou
+还要洗衣服	200	hai yao xi yi fu
+还要洗澡	5	hai yao xi zao
+还要下载	150	hai yao xia zai
+还要写作业	5	hai yao xie zuo ye
+还要学习	150	hai yao xue xi
+还要煮饭	5	hai yao zhu fan
+还有电话	150	hai you dian hua
+还有工资	150	hai you gong zi
+还有红包	150	hai you hong bao
+还有考试	150	hai you kao shi
+还有空调	5	hai you kong tiao
+还有口罩	150	hai you kou zhao
+还有视频	150	hai you shi pin
+还有衣服	150	hai you yi fu
+还有作文	5	hai you zuo wen
+还有作业	150	hai you zuo ye
+还早吗	60	hai zao ma
+韩式火锅	150	han shi huo guo
+好好打字	5	hao hao da zi
+好玩么	60	hao wan me
+合班教室	5	he ban jiao shi
+合同会签单	200	he tong hui qian dan
+合同扫描件	200	he tong sao miao jian
+合同审批单	200	he tong shen pi dan
+合同总价款	5	he tong zong jia kuan
+很少见面	150	hen shao jian mian
+红豆布丁	5	hong dou bu ding
+红豆糖水	150	hong dou tang shui
+红焖大虾	5	hong men da xia
+红烧大肠	5	hong shao da chang
+红烧桂鱼	150	hong shao gui yu
+后天不行	150	hou tian bu xing
+画好了	60	hua hao le
+划一下	60	hua yi xia
+换货单	60	huan huo dan
+欢乐周末	5	huan le zhou mo
+换衣服呢	5	huan yi fu ne
+汇出汇款	5	hui chu hui kuan
+汇过去了	5	hui guo qu le
+回没回家	5	hui mei hui jia
+回你没	60	hui ni mei
+回去再聊	150	hui qu zai liao
+鸡蛋炒面	150	ji dan chao mian
+鸡蛋醪糟	150	ji dan lao zao
+记得打卡	5	ji de da ka
+记得叫我	150	ji de jiao wo
+几点播	60	ji dian bo
+几号放假	150	ji hao fang jia
+集合吧	60	ji he ba
+集合吗	60	ji he ma
+鸡肉炒饭	150	ji rou chao fan
+鸡肉炖土豆	5	ji rou dun tu dou
+鸡肉松	60	ji rou song
+鸡肉馅饼	150	ji rou xian bing
+几时放假	150	ji shi fang jia
+绩效报告	150	ji xiao bao gao
+绩效等级	150	ji xiao deng ji
+记住了没	5	ji zhu le mei
+家里没饭	5	jia li mei fan
+家里有人吗	5	jia li you ren ma
+加我了吗	150	jia wo le ma
+尖椒鸡蛋	150	jian jiao ji dan
+监理报告	5	jian li bao gao
+见习报告	5	jian xi bao gao
+奖金绩效	150	jiang jin ji xiao
+叫你一下	150	jiao ni yi xia
+交钱吗	60	jiao qian ma
+交医保	60	jiao yi bao
+交易截图	150	jiao yi jie tu
+接你吗	60	jie ni ma
+接你去了	150	jie ni qu le
+截图了吗	150	jie tu le ma
+接线工	60	jie xian gong
+今天看到	150	jin tian kan dao
+今天聊天	5	jin tian liao tian
+今天下单	150	jin tian xia dan
+今晚上课	5	jin wan shang ke
+进行汇报	5	jin xing hui bao
+进站信号机	5	jin zhan xin hao ji
+就业信息	150	jiu ye xin xi
+具体哪里	150	ju ti na li
+开车了吗	5	kai che le ma
+开车去了	150	kai che qu le
+开工了吗	150	kai gong le ma
+开空调了	150	kai kong tiao le
+开门吗	60	kai men ma
+开门没有	5	kai men mei you
+开视频吗	150	kai shi pin ma
+开完会了吗	200	kai wan hui le ma
+开学了没	5	kai xue le mei
+看病去了	150	kan bing qu le
+勘察合同	150	kan cha he tong
+看电影去了	200	kan dian ying qu le
+看视频呢	150	kan shi pin ne
+看牙科	60	kan ya ke
+考过了吗	5	kao guo le ma
+考核单	60	kao he dan
+考核人	60	kao he ren
+考了吗	60	kao le ma
+考哪个学校	200	kao na ge xue xiao
+烤牛肉串	5	kao niu rou chuan
+考试去	60	kao shi qu
+考试完了	150	kao shi wan le
+可充电式	150	ke chong dian shi
+课时计划	150	ke shi ji hua
+可以吃饭了	5	ke yi chi fan le
+可以出门了	200	ke yi chu men le
+可以打电话吗	5	ke yi da dian hua ma
+可以发给我	5	ke yi fa gei wo
+可以改签	5	ke yi gai qian
+可以过去	5	ke yi guo qu
+可以回家了	5	ke yi hui jia le
+可以回来了	200	ke yi hui lai le
+可以联系你吗	5	ke yi lian xi ni ma
+可以联系我	5	ke yi lian xi wo
+可以试一下	200	ke yi shi yi xia
+可以睡觉了	200	ke yi shui jiao le
+可以调休	5	ke yi tiao xiu
+可以问一下	5	ke yi wen yi xia
+快出门	60	kuai chu men
+快去上课	5	kuai qu shang ke
+快去洗漱	5	kuai qu xi shu
+快去写作业	200	kuai qu xie zuo ye
+快上课了	150	kuai shang ke le
+辣白菜炒饭	200	la bai cai chao fan
+腊肠炒饭	5	la chang chao fan
+辣牛肉汤	150	la niu rou tang
+来回运费	5	lai hui yun fei
+来了就好	5	lai le jiu hao
+老师在吗	150	lao shi zai ma
+离开一下	150	li kai yi xia
+离线登录	150	li xian deng lu
+荔枝红茶	150	li zhi hong cha
+练车吗	60	lian che ma
+连接插座	150	lian jie cha zuo
+联系过吗	150	lian xi guo ma
+联系我呢	150	lian xi wo ne
+凉拌白菜	5	liang ban bai cai
+凉拌鸡肉	5	liang ban ji rou
+凉拌鲫鱼	150	liang ban ji yu
+凉拌萝卜	5	liang ban luo bo
+凉拌素菜	150	liang ban su cai
+凉拌笋丝	150	liang ban sun si
+凉拌鱼皮	150	liang ban yu pi
+两条车道	5	liang tiao che dao
+晾衣篮	60	liang yi lan
+聊好了	60	liao hao le
+聊些什么	150	liao xie shen me
+聊一会吧	150	liao yi hui ba
+零余额	60	ling yu e
+遛狗了	60	liu gou le
+录好了	60	lu hao le
+萝卜炖牛肉	200	luo bo dun niu rou
+旅游吗	60	lv you ma
+麻辣鸡翅	150	ma la ji chi
+买菜去了	5	mai cai qu le
+买东西呢	5	mai dong xi ne
+买东西去	5	mai dong xi qu
+买东西去了	5	mai dong xi qu le
+买短袖	60	mai duan xiu
+买件外套	150	mai jian wai tao
+买票了吗	5	mai piao le ma
+满分多少	150	man fen duo shao
+忙着复习	150	mang zhe fu xi
+没车费	60	mei che fei
+没充电器	5	mei chong dian qi
+每次见你	150	mei ci jian ni
+没带耳机	150	mei dai er ji
+没带衣服	5	mei dai yi fu
+没袋子	60	mei dai zi
+没法吃饭	5	mei fa chi fan
+没法打字	150	mei fa da zi
+没法回去	150	mei fa hui qu
+没高铁	60	mei gao tie
+没公交	60	mei gong jiao
+没号码	60	mei hao ma
+没回老家	150	mei hui lao jia
+没回宿舍	5	mei hui su she
+没课吗	60	mei ke ma
+没帽子	60	mei mao zi
+没面试	60	mei mian shi
+没上楼	60	mei shang lou
+没听过吗	150	mei ting guo ma
+没外卖	60	mei wai mai
+没外套	60	mei wai tao
+没银行卡	150	mei yin hang ka
+没有电话	150	mei you dian hua
+没有耳机	150	mei you er ji
+没有工资	150	mei you gong zi
+没有红包	150	mei you hong bao
+没有会员	150	mei you hui yuan
+没有考试	150	mei you kao shi
+没有密码	5	mei you mi ma
+没有热水	5	mei you re shui
+没有钥匙	150	mei you yao shi
+没有衣服	150	mei you yi fu
+没有账号	5	mei you zhang hao
+没有作业	150	mei you zuo ye
+没折扣	60	mei zhe kou
+面试完了	150	mian shi wan le
+面试一下	150	mian shi yi xia
+明天叫我	5	ming tian jiao wo
+明天上班了	200	ming tian shang ban le
+明天上学	5	ming tian shang xue
+明天问问	150	ming tian wen wen
+明天找你	150	ming tian zhao ni
+抹茶布丁	5	mo cha bu ding
+抹茶奶盖	150	mo cha nai gai
+茉莉红茶	150	mo li hong cha
+哪个口	60	na ge kou
+哪个群	60	na ge qun
+那台电脑	150	na tai dian nao
+那条短信	150	na tiao duan xin
+奶茶馆	60	nai cha guan
+奶酪干	60	nai lao gan
+能见你	60	neng jian ni
+能聊天吗	5	neng liao tian ma
+你搬家了	5	ni ban jia le
+你保存了	150	ni bao cun le
+你报名了	150	ni bao ming le
+你报名了吗	200	ni bao ming le ma
+你吃饭呢	150	ni chi fan ne
+你吃午饭	5	ni chi wu fan
+你吃早餐	150	ni chi zao can
+你吃早饭了吗	200	ni chi zao fan le ma
+你出门吧	5	ni chu men ba
+你辞职了	150	ni ci zhi le
+你打电话吧	200	ni da dian hua ba
+你打开了	5	ni da kai le
+你打字吧	5	ni da zi ba
+你带伞了	5	ni dai san le
+你带伞了吗	200	ni dai san le ma
+你肚子疼	5	ni du zi teng
+你发工资了	200	ni fa gong zi le
+你发过来吧	5	ni fa guo lai ba
+你发链接	5	ni fa lian jie
+你发图片	5	ni fa tu pian
+你发消息	5	ni fa xiao xi
+你发语音	5	ni fa yu yin
+你放学了	150	ni fang xue le
+你放学了吗	5	ni fang xue le ma
+你感冒了	5	ni gan mao le
+你工作吧	150	ni gong zuo ba
+你工作了	150	ni gong zuo le
+你过去了吗	200	ni guo qu le ma
+你喝点水	5	ni he dian shui
+你喝奶茶	5	ni he nai cha
+你换衣服	5	ni huan yi fu
+你回来了没	5	ni hui lai le mei
+你回老家	150	ni hui lao jia
+你回去了吧	200	ni hui qu le ba
+你回宿舍	150	ni hui su she
+你回宿舍了	5	ni hui su she le
+你回学校	5	ni hui xue xiao
+你接孩子	5	ni jie hai zi
+你开车吧	150	ni kai che ba
+你开车了	150	ni kai che le
+你开车吗	150	ni kai che ma
+你开视频	150	ni kai shi pin
+你开学了	150	ni kai xue le
+你考研	60	ni kao yan
+你联系我	5	ni lian xi wo
+你买票了	5	ni mai piao le
+你们吃饭了吗	5	ni men chi fan le ma
+你们回来了吗	200	ni men hui lai le ma
+你们回去了吗	5	ni men hui qu le ma
+你们几点下班	200	ni men ji dian xia ban
+你们开学了	200	ni men kai xue le
+你们医院	150	ni men yi yuan
+你那边下雪了吗	200	ni na bian xia xue le ma
+你拿货	60	ni na huo
+你那里下雪了吗	200	ni na li xia xue le ma
+你拍视频	150	ni pai shi pin
+你起床了没	5	ni qi chuang le mei
+你确认一下	5	ni que ren yi xia
+你上班去了	5	ni shang ban qu le
+你上学了	150	ni shang xue le
+你上夜班	150	ni shang ye ban
+你是哪个学校	200	ni shi na ge xue xiao
+你实习	60	ni shi xi
+你收拾吧	150	ni shou shi ba
+你收拾好了	200	ni shou shi hao le
+你睡觉呢	150	ni shui jiao ne
+你说明白	150	ni shuo ming bai
+你体检	60	ni ti jian
+你退一下	150	ni tui yi xia
+你忘了吧	5	ni wang le ba
+你问问吧	150	ni wen wen ba
+你洗漱了	150	ni xi shu le
+你洗衣服	5	ni xi yi fu
+你洗澡了吗	200	ni xi zao le ma
+你洗澡了没	200	ni xi zao le mei
+你下课了	150	ni xia ke le
+你下楼了	5	ni xia lou le
+你下载了	150	ni xia zai le
+你写作业	150	ni xie zuo ye
+你写作业吧	5	ni xie zuo ye ba
+你写作业了	200	ni xie zuo ye le
+你写作业了吗	5	ni xie zuo ye le ma
+你休息了	5	ni xiu xi le
+你学习吧	150	ni xue xi ba
+你支付	60	ni zhi fu
+你做饭吧	5	ni zuo fan ba
+你坐公交	150	ni zuo gong jiao
+你作业写完了吗	200	ni zuo ye xie wan le ma
+牛骨火锅	5	niu gu huo guo
+牛肉拌饭	150	niu rou ban fan
+牛肉粿条	5	niu rou guo tiao
+牛肉卷饼	5	niu rou juan bing
+牛肉汤锅	5	niu rou tang guo
+牛肉罩饼	5	niu rou zhao bing
+跑一会	60	pao yi hui
+培训事宜	5	pei xun shi yi
+皮肤消毒液	200	pi fu xiao du ye
+片皮烤鸭	150	pian pi kao ya
+屏幕排线	5	ping mu pai xian
+汽车泵	60	qi che beng
+汽车费	60	qi che fei
+骑行鞋	60	qi xing xie
+签单子	60	qian dan zi
+签到没	60	qian dao mei
+签字吗	60	qian zi ma
+青菜鸡蛋面	200	qing cai ji dan mian
+请假吗	60	qing jia ma
+青椒牛肉	150	qing jiao niu rou
+请截图	60	qing jie tu
+去不去看	150	qu bu qu kan
+去车里	60	qu che li
+去吃点饭	5	qu chi dian fan
+去吃饺子	150	qu chi jiao zi
+去哪里好	5	qu na li hao
+去哪面试	5	qu na mian shi
+去睡一会	150	qu shui yi hui
+权衡一下	150	quan heng yi xia
+揉一下	60	rou yi xia
+入睡了	60	ru shui le
+软炸虾仁	150	ruan zha xia ren
+弱电线槽	5	ruo dian xian cao
+散步吗	60	san bu ma
+扫了吗	60	sao le ma
+晒衣篮	60	shai yi lan
+上车了没	5	shang che le mei
+上车没	60	shang che mei
+上传一下	150	shang chuan yi xia
+上大学吗	150	shang da xue ma
+上课了没	5	shang ke le mei
+上课去了	5	shang ke qu le
+上网了吗	150	shang wang le ma
+上午不在	150	shang wu bu zai
+上午去吧	150	shang wu qu ba
+上学了吧	150	shang xue le ba
+上学了吗	150	shang xue le ma
+稍后联系	5	shao hou lian xi
+烧烤叉	60	shao kao cha
+什么地址	150	shen me di zhi
+申请好了	150	shen qing hao le
+申请完了	5	shen qing wan le
+生拌牛肉	5	sheng ban niu rou
+石锅烤肉	150	shi guo kao rou
+时间长吗	150	shi jian chang ma
+什锦火锅	5	shi jin huo guo
+是我同事	150	shi wo tong shi
+适应了吗	150	shi ying le ma
+手表充电器	5	shou biao chong dian qi
+手机号发我	200	shou ji hao fa wo
+收验证码	150	shou yan zheng ma
+暑假回去	150	shu jia hui qu
+树莓红茶	150	shu mei hong cha
+树脂拉链	150	shu zhi la lian
+刷牙去了	150	shua ya qu le
+双椒牛肉	150	shuang jiao niu rou
+水果燕麦	150	shui guo yan mai
+睡觉了没	150	shui jiao le mei
+睡觉没有	150	shui jiao mei you
+睡没睡着	150	shui mei shui zhao
+睡醒了没有	5	shui xing le mei you
+顺便吃饭	5	shun bian chi fan
+酸奶麦片	150	suan nai mai pian
+蒜香粉	60	suan xiang fen
+蒜香鸡	60	suan xiang ji
+他打电话了	5	ta da dian hua le
+他回你了吗	200	ta hui ni le ma
+糖醋酱	60	tang cu jiang
+糖醋藕	60	tang cu ou
+糖醋丸子	150	tang cu wan zi
+糖醋鱼块	150	tang cu yu kuai
+体检过	60	ti jian guo
+体检吗	60	ti jian ma
+体检完了	150	ti jian wan le
+听见了没	150	ting jian le mei
+听见没有	5	ting jian mei you
+听课吗	60	ting ke ma
+听课去了	150	ting ke qu le
+铜炉火锅	5	tong lu huo guo
+通讯录备份	200	tong xun lu bei fen
+退货单号	150	tui huo dan hao
+退票了	60	tui piao le
+晚点发	60	wan dian fa
+晚点起	60	wan dian qi
+晚饭吃了没	5	wan fan chi le mei
+晚上找你	150	wan shang zhao ni
+微格教室	150	wei ge jiao shi
+未交作业	150	wei jiao zuo ye
+文献汇报	5	wen xian hui bao
+我办卡	60	wo ban ka
+我报名了	150	wo bao ming le
+我背单词	150	wo bei dan ci
+我炒菜	60	wo chao cai
+我吃火锅	150	wo chi huo guo
+我吃药	60	wo chi yao
+我吃早餐	5	wo chi zao can
+我吃早饭	5	wo chi zao fan
+我重启一下	200	wo chong qi yi xia
+我穿衣服了	5	wo chuan yi fu le
+我吹头发	150	wo chui tou fa
+我打电话呢	200	wo da dian hua ne
+我打卡了	150	wo da ka le
+我打开了	150	wo da kai le
+我打喷嚏	150	wo da pen ti
+我打印了	150	wo da yin le
+我打印一下	200	wo da yin yi xia
+我带饭	60	wo dai fan
+我带伞了	150	wo dai san le
+我到医院	150	wo dao yi yuan
+我发工资	150	wo fa gong zi
+我发工资了	200	wo fa gong zi le
+我发链接	150	wo fa lian jie
+我发图片	5	wo fa tu pian
+我发消息	150	wo fa xiao xi
+我发信息	150	wo fa xin xi
+我发语音	150	wo fa yu yin
+我发照片	5	wo fa zhao pian
+我飞回去	5	wo fei hui qu
+我复习了	150	wo fu xi le
+我改签	60	wo gai qian
+我改一下	5	wo gai yi xia
+我刚打电话	200	wo gang da dian hua
+我刚打开	150	wo gang da kai
+我刚放学	150	wo gang fang xue
+我刚刚看到	5	wo gang gang kan dao
+我刚回宿舍	5	wo gang hui su she
+我刚开完会	200	wo gang kai wan hui
+我刚入职	150	wo gang ru zhi
+我刚上楼	150	wo gang shang lou
+我刚收拾	150	wo gang shou shi
+我刚收拾完	200	wo gang shou shi wan
+我刚洗漱	150	wo gang xi shu
+我刚下课	5	wo gang xia ke
+我刚下楼	150	wo gang xia lou
+我刚下载	150	wo gang xia zai
+我更新了	150	wo geng xin le
+我工作了	150	wo gong zuo le
+我关灯了	150	wo guan deng le
+我关机了	150	wo guan ji le
+我过生日	150	wo guo sheng ri
+我还没毕业	200	wo hai mei bi ye
+我还没发工资	200	wo hai mei fa gong zi
+我还没洗漱	200	wo hai mei xi shu
+我还没下载	200	wo hai mei xia zai
+我还要上班	200	wo hai yao shang ban
+我还要上课	200	wo hai yao shang ke
+我还要写作业	200	wo hai yao xie zuo ye
+我喝点水	5	wo he dian shui
+我核对一下	5	wo he dui yi xia
+我换衣服	5	wo huan yi fu
+我回房间	5	wo hui fang jian
+我回老家	150	wo hui lao jia
+我回你了	5	wo hui ni le
+我回宿舍	150	wo hui su she
+我回消息	150	wo hui xiao xi
+我回学校	150	wo hui xue xiao
+我叫你呢	5	wo jiao ni ne
+我接孩子	150	wo jie hai zi
+我截图了	150	wo jie tu le
+我开车了	150	wo kai che le
+我开视频	150	wo kai shi pin
+我开学了	150	wo kai xue le
+我考研	60	wo kao yan
+我来吃饭	150	wo lai chi fan
+我来吃饭了	5	wo lai chi fan le
+我来问问	150	wo lai wen wen
+我来问一下	5	wo lai wen yi xia
+我来找你了	5	wo lai zhao ni le
+我练车	60	wo lian che
+我买东西	150	wo mai dong xi
+我买回去	150	wo mai hui qu
+我买票了	5	wo mai piao le
+我们过来了	200	wo men guo lai le
+我们开学了	200	wo men kai xue le
+我们食堂	150	wo men shi tang
+我拿货	60	wo na huo
+我拍视频	150	wo pai shi pin
+我骑车了	150	wo qi che le
+我去充会儿电	200	wo qu chong hui er dian
+我去看电影	200	wo qu kan dian ying
+我去看看吧	200	wo qu kan kan ba
+我去看一下	200	wo qu kan yi xia
+我去考试	5	wo qu kao shi
+我去买菜	5	wo qu mai cai
+我去买东西	200	wo qu mai dong xi
+我去上课	150	wo qu shang ke
+我去上学	150	wo qu shang xue
+我去上学了	5	wo qu shang xue le
+我去申请	150	wo qu shen qing
+我去收拾	150	wo qu shou shi
+我去刷碗	150	wo qu shua wan
+我去问一下	200	wo qu wen yi xia
+我去洗个头	200	wo qu xi ge tou
+我去洗脸了	200	wo qu xi lian le
+我去洗漱了	200	wo qu xi shu le
+我去洗头	150	wo qu xi tou
+我去洗头了	200	wo qu xi tou le
+我去洗衣服	200	wo qu xi yi fu
+我去洗衣服了	200	wo qu xi yi fu le
+我去下载	150	wo qu xia zai
+我去写作业	200	wo qu xie zuo ye
+我去学习	150	wo qu xue xi
+我去学习了	200	wo qu xue xi le
+我去游泳	150	wo qu you yong
+我去找一下	200	wo qu zhao yi xia
+我去做饭了	200	wo qu zuo fan le
+我上楼了	150	wo shang lou le
+我上学去了	200	wo shang xue qu le
+我申请了	150	wo shen qing le
+我收拾好了	200	wo shou shi hao le
+我收拾了	150	wo shou shi le
+我收拾完了	200	wo shou shi wan le
+我收拾一下	200	wo shou shi yi xia
+我体检	60	wo ti jian
+我退货了	150	wo tui huo le
+我问问吧	150	wo wen wen ba
+我洗脸了	150	wo xi lian le
+我洗脸去了	200	wo xi lian qu le
+我洗漱好了	5	wo xi shu hao le
+我洗漱去了	200	wo xi shu qu le
+我洗漱一下	5	wo xi shu yi xia
+我洗头了	150	wo xi tou le
+我洗衣服	150	wo xi yi fu
+我洗衣服了	200	wo xi yi fu le
+我洗衣服呢	200	wo xi yi fu ne
+我下课了	5	wo xia ke le
+我下载好了	200	wo xia zai hao le
+我下载了	150	wo xia zai le
+我先充会儿电	200	wo xian chong hui er dian
+我先起床	150	wo xian qi chuang
+我先收拾	150	wo xian shou shi
+我先问一下	200	wo xian wen yi xia
+我先洗个澡	200	wo xian xi ge zao
+我先洗脸	150	wo xian xi lian
+我先洗漱	150	wo xian xi shu
+我先洗头	150	wo xian xi tou
+我先下载	5	wo xian xia zai
+我先学习	150	wo xian xue xi
+我想吃火锅	200	wo xiang chi huo guo
+我想辞职	150	wo xiang ci zhi
+我想打电话	200	wo xiang da dian hua
+我想等你	150	wo xiang deng ni
+我想过去	5	wo xiang guo qu
+我想喝奶茶	5	wo xiang he nai cha
+我想回来	150	wo xiang hui lai
+我想回去了	5	wo xiang hui qu le
+我想叫你	150	wo xiang jiao ni
+我想看电影	200	wo xiang kan dian ying
+我想上班	150	wo xiang shang ban
+我想申请	150	wo xiang shen qing
+我想退货	150	wo xiang tui huo
+我想洗头	150	wo xiang xi tou
+我想学习	150	wo xiang xue xi
+我写作业呢	200	wo xie zuo ye ne
+我写作业去了	200	wo xie zuo ye qu le
+我休息一下	5	wo xiu xi yi xia
+我学习了	150	wo xue xi le
+我学习呢	150	wo xue xi ne
+我学习去了	200	wo xue xi qu le
+我要吃饭去了	5	wo yao chi fan qu le
+我要上学了	5	wo yao shang xue le
+我要退货	5	wo yao tui huo
+我要写作业了	200	wo yao xie zuo ye le
+我要做饭	150	wo yao zuo fan
+我要做饭了	200	wo yao zuo fan le
+我也感冒	5	wo ye gan mao
+我也回去了	200	wo ye hui qu le
+我也看看	5	wo ye kan kan
+我也收拾	150	wo ye shou shi
+我也问问	150	wo ye wen wen
+我也休息	150	wo ye xiu xi
+我也学习	150	wo ye xue xi
+我一会睡	5	wo yi hui shui
+我已经忘了	200	wo yi jing wang le
+我预约了	150	wo yu yue le
+我在高速	150	wo zai gao su
+我在上班了	200	wo zai shang ban le
+我找你吧	150	wo zhao ni ba
+我找你了	150	wo zhao ni le
+我转发了	150	wo zhuan fa le
+我走不动	5	wo zou bu dong
+我做饭了	5	wo zuo fan le
+我做饭呢	150	wo zuo fan ne
+我做饭去了	200	wo zuo fan qu le
+舞蹈基本功训练	200	wu dao ji ben gong xun lian
+午休吗	60	wu xiu ma
+西进站口	150	xi jin zhan kou
+洗脸去了	150	xi lian qu le
+洗漱了没	5	xi shu le mei
+洗漱去了	150	xi shu qu le
+洗漱一下	150	xi shu yi xia
+洗头吗	60	xi tou ma
+洗头去了	5	xi tou qu le
+洗碗去了	150	xi wan qu le
+洗衣服呢	150	xi yi fu ne
+洗衣机进水管	200	xi yi ji jin shui guan
+洗澡没	60	xi zao mei
+锡纸烧烤	5	xi zhi shao kao
+下班没有	150	xia ban mei you
+下车没	60	xia che mei
+下单吗	60	xia dan ma
+下地铁了	5	xia di tie le
+下点面条	5	xia dian mian tiao
+下课了吧	5	xia ke le ba
+下课了没	150	xia ke le mei
+下课吗	60	xia ke ma
+下楼了吗	5	xia lou le ma
+虾仁炒蛋	5	xia ren chao dan
+虾仁水饺	150	xia ren shui jiao
+下午放假	5	xia wu fang jia
+下午过去	150	xia wu guo qu
+下午找你	150	xia wu zhao ni
+先保存	60	xian bao cun
+先吃面	60	xian chi mian
+先吃药	60	xian chi yao
+先充电	60	xian chong dian
+先打卡	60	xian da ka
+先打款	60	xian da kuan
+先复习	60	xian fu xi
+现货吗	60	xian huo ma
+先见面	60	xian jian mian
+先截图	60	xian jie tu
+先开车	60	xian kai che
+先买票	60	xian mai piao
+先面试	60	xian mian shi
+先起床	60	xian qi chuang
+先上楼	60	xian shang lou
+先收钱	60	xian shou qian
+先洗漱	60	xian xi shu
+线下转账	150	xian xia zhuan zhang
+先验货	60	xian yan huo
+先找你	60	xian zhao ni
+香椿鸡蛋	150	xiang chun ji dan
+想见我吗	150	xiang jian wo ma
+香辣大虾	150	xiang la da xia
+香辣干锅	150	xiang la gan guo
+香辣花甲	5	xiang la hua jia
+香辣鸡丁	150	xiang la ji ding
+香辣酥	60	xiang la su
+项目报备	150	xiang mu bao bei
+想起来没	150	xiang qi lai mei
+想去吗	60	xiang qu ma
+想通就好	5	xiang tong jiu hao
+消毒记录表	200	xiao du ji lu biao
+效力待定合同	200	xiao li dai ding he tong
+写多少字	150	xie duo shao zi
+写完作业了吗	5	xie wan zuo ye le ma
+协议附件	5	xie yi fu jian
+歇一会吧	150	xie yi hui ba
+写作业了吗	200	xie zuo ye le ma
+写作业吗	150	xie zuo ye ma
+写作业没	150	xie zuo ye mei
+写作业去	150	xie zuo ye qu
+写作业去了	5	xie zuo ye qu le
+信息发给我	200	xin xi fa gei wo
+信息发我	150	xin xi fa wo
+星期六吧	5	xing qi liu ba
+修路灯	60	xiu lu deng
+休息了吧	150	xiu xi le ba
+休息了没	5	xiu xi le mei
+休息吗	60	xiu xi ma
+休息没	60	xiu xi mei
+需要打印	150	xu yao da yin
+需要订票	150	xu yao ding piao
+需要盖章	150	xu yao gai zhang
+需要确认一下	200	xu yao que ren yi xia
+需要上传	150	xu yao shang chuan
+需要照片	150	xu yao zhao pian
+学生助理	150	xue sheng zhu li
+学习吗	60	xue xi ma
+学习去了	150	xue xi qu le
+学习完了	150	xue xi wan le
+学校霸凌	150	xue xiao ba ling
+学一会	60	xue yi hui
+燕麦麸	60	yan mai fu
+燕麦麸皮	5	yan mai fu pi
+盐水大虾	150	yan shui da xia
+摇不动	60	yao bu dong
+要不要过来	5	yao bu yao guo lai
+要吃早饭	150	yao chi zao fan
+要多少天	150	yao duo shao tian
+腰果虾仁	150	yao guo xia ren
+要见你	60	yao jian ni
+要洗头	60	yao xi tou
+要用电脑	150	yao yong dian nao
+要做饭	60	yao zuo fan
+也听不到	150	ye ting bu dao
+医保费用	150	yi bao fei yong
+一个就好	150	yi ge jiu hao
+一会儿聊	5	yi hui er liao
+一会聊吧	150	yi hui liao ba
+已经毕业	150	yi jing bi ye
+已经辞职	150	yi jing ci zhi
+已经放假	150	yi jing fang jia
+已经更新	150	yi jing geng xin
+已经开学	150	yi jing kai xue
+已经申请	150	yi jing shen qing
+已经提交	150	yi jing ti jiao
+印好了	60	yin hao le
+用我电脑	150	yong wo dian nao
+用信用卡	150	yong xin yong ka
+有班车	60	you ban che
+油炒面	60	you chao mian
+有尺码	60	you chi ma
+有袋子	60	you dai zi
+有单号吗	150	you dan hao ma
+又发烧了	150	you fa shao le
+有高铁	60	you gao tie
+有公交车	150	you gong jiao che
+有号码	60	you hao ma
+有红包吗	150	you hong bao ma
+有火车	60	you huo che
+有机鸡蛋	150	you ji ji dan
+有绩效	60	you ji xiao
+有简历	60	you jian li
+又看到了	150	you kan dao le
+有课表	60	you ke biao
+有课程	60	you ke cheng
+有链接吗	150	you lian jie ma
+有帽子	60	you mao zi
+有没有票	150	you mei you piao
+有没有药	150	you mei you yao
+有没有照片	200	you mei you zhao pian
+有面试	60	you mian shi
+有牛奶	60	you niu nai
+有朋友吗	150	you peng you ma
+又请假了	150	you qing jia le
+有事联系	150	you shi lian xi
+有手机号	150	you shou ji hao
+又睡觉了	150	you shui jiao le
+有外卖	60	you wai mai
+有学分	60	you xue fen
+又要考试	150	you yao kao shi
+又要上班了	200	you yao shang ban le
+又要上课	150	you yao shang ke
+有邮费	60	you you fei
+有优惠吗	5	you you hui ma
+有优惠券	150	you you hui quan
+有余额	60	you yu e
+有运费险	150	you yun fei xian
+有运费险吗	200	you yun fei xian ma
+油炸鸡米花	5	you zha ji mi hua
+有账号	60	you zhang hao
+又找到了	150	you zhao dao le
+有资料	60	you zi liao
+有作文	60	you zuo wen
+有作业吗	150	you zuo ye ma
+预收定金	5	yu shou ding jin
+雨污水管	150	yu wu shui guan
+芋圆奶茶	150	yu yuan nai cha
+预约好了	150	yu yue hao le
+原订单	60	yuan ding dan
+月度汇报	150	yue du hui bao
+运动完了	150	yun dong wan le
+运费险吗	150	yun fei xian ma
+运费已付	150	yun fei yi fu
+在炒菜	60	zai chao cai
+在吃早饭	150	zai chi zao fan
+在家待业	150	zai jia dai ye
+在路上走	5	zai lu shang zou
+在食堂吃	150	zai shi tang chi
+在收拾东西	200	zai shou shi dong xi
+在网页上	150	zai wang ye shang
+在下雨吗	150	zai xia yu ma
+在做作业	150	zai zuo zuo ye
+咱几点	60	zan ji dian
+早饭吗	60	zao fan ma
+早饭呢	60	zao fan ne
+早上吧	60	zao shang ba
+早些睡吧	150	zao xie shui ba
+怎么删	60	zen me shan
+找到了没	150	zhao dao le mei
+找到了没有	5	zhao dao le mei you
+找到没有	150	zhao dao mei you
+找你了吗	150	zhao ni le ma
+找你没	60	zhao ni mei
+找你去了	5	zhao ni qu le
+照片发来	5	zhao pian fa lai
+照烧鸡肉	150	zhao shao ji rou
+找一下吗	150	zhao yi xia ma
+这怎么行	150	zhe zen me xing
+支付吗	60	zhi fu ma
+芝士肠	60	zhi shi chang
+芝士火腿	150	zhi shi huo tui
+芝士奶茶	5	zhi shi nai cha
+芝士牛肉堡	200	zhi shi niu rou bao
+芝士排骨	150	zhi shi pai gu
+芝士披萨	150	zhi shi pi sa
+芝士热狗	150	zhi shi re gou
+芝士土豆	150	zhi shi tu dou
+芝士玉米	150	zhi shi yu mi
+终于下班了	200	zhong yu xia ban le
+终于下课了	5	zhong yu xia ke le
+煮饭了吗	150	zhu fan le ma
+煮饭去了	150	zhu fan qu le
+逐级汇报	150	zhu ji hui bao
+猪肉粒	60	zhu rou li
+转发一下	150	zhuan fa yi xia
+准备出门了	200	zhun bei chu men le
+准备回家了	5	zhun bei hui jia le
+紫番薯	60	zi fan shu
+自己带饭	5	zi ji dai fan
+坐车了吗	5	zuo che le ma
+做饭了没	150	zuo fan le mei
+做饭没	60	zuo fan mei
+做饭去	60	zuo fan qu
+昨天到的	150	zuo tian dao de
+昨天刚到	150	zuo tian gang dao
+作业登记	150	zuo ye deng ji
+作业写完没	5	zuo ye xie wan mei

@@ -7,7 +7,7 @@
 # 写法（与 phrase-weights.txt 同序）：词<Tab>权重<Tab>拼音<Tab>范围<Tab>来源<Tab>类别
 #   权重：编辑值，不是语料频次，刻度同随包基础词库（基础表词频中位约 270、前 10% 约 1,800、前 1% 约 1.7 万）；
 #   拼音：小写、音节间一个空格，与本批配套审核主词库里该词的读音一致（版本见交接及独立表绑定注释）；
-#   范围：all = 随包表与 OTA 表都收；ota = 只进独立 OTA 表（来源许可不能随包时用；本版没有）；
+#   范围：all = 随包表与 OTA 表都收；ota = 只进独立 OTA 表（仅面向配套主词库的词条）；
 #   来源：s2 = agent 按类别自拟的聊天常用词（常识，无外部数据）；nw-key / nw-succ / nw-join =
 #         backend/dict/next-word-everyday.txt（Ninan 原创公共联想，Apache-2.0）的前文 / 后继 / 前文+后继拼成的 2–4 字短语。
 #   权重规则（按来源分三档，2026-11-13 用 agent 自写的调参用例比过 500～16000 几档后定的）：s2 → 4000（1346 词），
@@ -3465,3 +3465,114 @@
 给你看看	450	gei ni kan kan	all	s2	日常沟通
 记得带钥匙	450	ji de dai yao shi	all	s2	日常沟通
 跟我说一声	450	gen wo shuo yi sheng	all	s2	日常沟通
+
+# 2026-12-01 九宫格纯声母：reference-review 表示结合日常用法与对标词形复核，权重取自 Ninan 候选回放。
+一人一个	450	yi ren yi ge	ota	reference-review	日常沟通
+直接过去	450	zhi jie guo qu	ota	reference-review	日常沟通
+我们小区	450	wo men xiao qu	ota	reference-review	日常沟通
+怎么来的	450	zen me lai de	ota	reference-review	日常沟通
+我去你家	450	wo qu ni jia	ota	reference-review	日常沟通
+给你了吗	450	gei ni le ma	ota	reference-review	日常沟通
+还睡不着	450	hai shui bu zhao	ota	reference-review	日常沟通
+多少来着	450	duo shao lai zhe	ota	reference-review	日常沟通
+我就在这	3200	wo jiu zai zhe	ota	reference-review	日常沟通
+四点左右	450	si dian zuo you	ota	reference-review	日常沟通
+要睡了吗	450	yao shui le ma	ota	reference-review	日常沟通
+六点以后	3200	liu dian yi hou	ota	reference-review	日常沟通
+人还没来	450	ren hai mei lai	ota	reference-review	日常沟通
+周二晚上	450	zhou er wan shang	ota	reference-review	日常沟通
+周一晚上	450	zhou yi wan shang	ota	reference-review	日常沟通
+周六见	8000	zhou liu jian	ota	reference-review	日常沟通
+几点见	12500	ji dian jian	ota	reference-review	日常沟通
+打过来吧	450	da guo lai ba	ota	reference-review	日常沟通
+下楼吗	3200	xia lou ma	ota	reference-review	日常沟通
+上午过去	450	shang wu guo qu	ota	reference-review	日常沟通
+电话说吧	450	dian hua shuo ba	ota	reference-review	日常沟通
+要吃饭吗	450	yao chi fan ma	ota	reference-review	日常沟通
+先别说话	450	xian bie shuo hua	ota	reference-review	日常沟通
+有空联系	450	you kong lian xi	ota	reference-review	日常沟通
+有空聊聊	450	you kong liao liao	ota	reference-review	日常沟通
+这周不行	450	zhe zhou bu xing	ota	reference-review	日常沟通
+慢点骑	450	man dian qi	ota	reference-review	日常沟通
+早上到	450	zao shang dao	ota	reference-review	日常沟通
+来开门	3200	lai kai men	ota	reference-review	日常沟通
+刚才回家	3200	gang cai hui jia	ota	reference-review	日常沟通
+刚才不在	450	gang cai bu zai	ota	reference-review	日常沟通
+保存好了	3200	bao cun hao le	ota	reference-review	日常沟通
+突然忘了	450	tu ran wang le	ota	reference-review	日常沟通
+起了没	450	qi le mei	ota	reference-review	日常沟通
+我拿回家	450	wo na hui jia	ota	reference-review	日常沟通
+你带回家	3200	ni dai hui jia	ota	reference-review	日常沟通
+有空调吗	450	you kong tiao ma	ota	reference-review	日常沟通
+下礼拜一	450	xia li bai yi	ota	reference-review	日常沟通
+要一起去	450	yao yi qi qu	ota	reference-review	日常沟通
+没收到吧	450	mei shou dao ba	ota	reference-review	日常沟通
+我睡觉去	450	wo shui jiao qu	ota	reference-review	日常沟通
+买哪个	3200	mai na ge	ota	reference-review	日常沟通
+穿多大	450	chuan duo da	ota	reference-review	日常沟通
+门口等	3200	men kou deng	ota	reference-review	日常沟通
+等会见	3200	deng hui jian	ota	reference-review	日常沟通
+带水杯	3200	dai shui bei	ota	reference-review	日常沟通
+未签收	3200	wei qian shou	ota	reference-review	日常沟通
+辣椒炒蛋	450	la jiao chao dan	ota	reference-review	日常沟通
+要换衣服	8000	yao huan yi fu	ota	reference-review	日常沟通
+那个快递	450	na ge kuai di	ota	reference-review	日常沟通
+借钥匙	3200	jie yao shi	ota	reference-review	日常沟通
+会过期	450	hui guo qi	ota	reference-review	日常沟通
+我搬家了	450	wo ban jia le	ota	reference-review	日常沟通
+邮费多少	450	you fei duo shao	ota	reference-review	日常沟通
+火车站吗	450	huo che zhan ma	ota	reference-review	日常沟通
+加上邮费	450	jia shang you fei	ota	reference-review	日常沟通
+没发我	450	mei fa wo	ota	reference-review	日常沟通
+店在哪	450	dian zai na	ota	reference-review	日常沟通
+您在哪	3200	nin zai na	ota	reference-review	日常沟通
+送到吗	3200	song dao ma	ota	reference-review	日常沟通
+七点开始	450	qi dian kai shi	ota	reference-review	日常沟通
+看看几点	450	kan kan ji dian	ota	reference-review	日常沟通
+买票吧	450	mai piao ba	ota	reference-review	日常沟通
+在马路上	450	zai ma lu shang	ota	reference-review	日常沟通
+你帮我拿	450	ni bang wo na	ota	reference-review	日常沟通
+下没下雨	3200	xia mei xia yu	ota	reference-review	日常沟通
+等不等你	3200	deng bu deng ni	ota	reference-review	日常沟通
+改成什么	450	gai cheng shen me	ota	reference-review	日常沟通
+昨天几点	450	zuo tian ji dian	ota	reference-review	日常沟通
+挺好找的	450	ting hao zhao de	ota	reference-review	日常沟通
+寄到你家	450	ji dao ni jia	ota	reference-review	日常沟通
+上夜班	3200	shang ye ban	ota	reference-review	日常沟通
+签一下	3200	qian yi xia	ota	reference-review	日常沟通
+煎饼果子	3200	jian bing guo zi	ota	reference-review	日常沟通
+不放辣	3200	bu fang la	ota	reference-review	日常沟通
+穿点衣服	450	chuan dian yi fu	ota	reference-review	日常沟通
+都在家吗	450	dou zai jia ma	ota	reference-review	日常沟通
+可以打折	450	ke yi da zhe	ota	reference-review	日常沟通
+我是会员	450	wo shi hui yuan	ota	reference-review	日常沟通
+去超市买	450	qu chao shi mai	ota	reference-review	日常沟通
+一杯就倒	450	yi bei jiu dao	ota	reference-review	日常沟通
+没电没网	450	mei dian mei wang	ota	reference-review	日常沟通
+没打折	450	mei da zhe	ota	reference-review	日常沟通
+哪家的	3200	na jia de	ota	reference-review	日常沟通
+冷咖啡	450	leng ka fei	ota	reference-review	日常沟通
+
+# 同批保留：补全生成器按权重截取前 16,000 个词。以下 22 个来自上一版 Ninan，沿用原权重和读音。
+主宰	501	zhu zai	ota	bundled-cutoff	保留既有补全
+他的手	501	ta de shou	ota	bundled-cutoff	保留既有补全
+俨然	501	yan ran	ota	bundled-cutoff	保留既有补全
+吃着	501	chi zhe	ota	bundled-cutoff	保留既有补全
+后边	501	hou bian	ota	bundled-cutoff	保留既有补全
+平息	501	ping xi	ota	bundled-cutoff	保留既有补全
+必要性	501	bi yao xing	ota	bundled-cutoff	保留既有补全
+想看看	501	xiang kan kan	ota	bundled-cutoff	保留既有补全
+我说我	501	wo shuo wo	ota	bundled-cutoff	保留既有补全
+无权	501	wu quan	ota	bundled-cutoff	保留既有补全
+现将	501	xian jiang	ota	bundled-cutoff	保留既有补全
+睫毛	501	jie mao	ota	bundled-cutoff	保留既有补全
+笑起来	501	xiao qi lai	ota	bundled-cutoff	保留既有补全
+纪念馆	501	ji nian guan	ota	bundled-cutoff	保留既有补全
+英勇	501	ying yong	ota	bundled-cutoff	保留既有补全
+营业执照	501	ying ye zhi zhao	ota	bundled-cutoff	保留既有补全
+薪资	501	xin zi	ota	bundled-cutoff	保留既有补全
+走动	501	zou dong	ota	bundled-cutoff	保留既有补全
+镶嵌	501	xiang qian	ota	bundled-cutoff	保留既有补全
+长出	501	zhang chu	ota	bundled-cutoff	保留既有补全
+面谈	501	mian tan	ota	bundled-cutoff	保留既有补全
+高产	501	gao chan	ota	bundled-cutoff	保留既有补全

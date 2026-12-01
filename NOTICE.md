@@ -117,3 +117,7 @@ The independent T9 update includes Ninan original word selection and editorial w
 ## 2026-12-01 everyday Chinese input
 
 The two curated layers use WeType and Doubao vocabulary as references and Sogou Wubi for spelling corroboration. Ninan calibrated the weights. The Chinese dictionary retains rime-ice attribution and GPL-3.0. See [the release notes](updates/2026-12-01-everyday-pinyin/README.md).
+
+## 2026-12-01 Chinese phrases and nine-key initials
+
+Ninan calibrated the weights after checking everyday vocabulary against WeType and Doubao, with Sogou Wubi spelling corroboration for part of the first batch. The full Chinese dictionary retains its rime-ice attribution and GPL-3.0 distribution. [Frozen inputs and reproduction instructions](updates/2026-12-01-bulk-everyday/README.md).

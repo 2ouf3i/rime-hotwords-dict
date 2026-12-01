@@ -1,0 +1,12 @@
+{
+  "version": "4f87a7c9",
+  "sha256": "7df751505bb80df11cbc7c89adbbf73410730179f86d00f6cb29a4920e25b7ff",
+  "bytes": 28632212,
+  "entries": 903737,
+  "upstreamRef": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+  "auto": {
+    "sha256": "1c2b05e8c795e50febf702f2d7d222ee939c8dd5422df09e3988010368f6d121",
+    "bytes": 17340655,
+    "entries": 981639
+  }
+}
