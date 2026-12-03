@@ -4116,3 +4116,138 @@
 骑车吧	450	qi che ba	ota	ninan-editorial	日常沟通
 骑车呢	450	qi che ne	ota	ninan-editorial	日常沟通
 麻烦取消静音	450	ma fan qu xiao jing yin	ota	ninan-editorial	日常沟通
+
+# 2026-12-03：可接续的日常短语，纯声母回放筛选。
+放门口了	450	fang men kou le	ota	ninan-editorial	日常对话与接续
+转账截图	450	zhuan zhang jie tu	ota	ninan-editorial	日常对话与接续
+报销材料	450	bao xiao cai liao	ota	ninan-editorial	日常对话与接续
+支付失败	450	zhi fu shi bai	ota	ninan-editorial	日常对话与接续
+发我一份	450	fa wo yi fen	ota	ninan-editorial	日常对话与接续
+我坐地铁	450	wo zuo di tie	ota	ninan-editorial	日常对话与接续
+在地铁站	450	zai di tie zhan	ota	ninan-editorial	日常对话与接续
+你到哪儿了	450	ni dao na er le	ota	ninan-editorial	日常对话与接续
+想吃点什么	450	xiang chi dian shen me	ota	ninan-editorial	日常对话与接续
+扫码点餐	450	sao ma dian can	ota	ninan-editorial	日常对话与接续
+还有几个人	450	hai you ji ge ren	ota	ninan-editorial	日常对话与接续
+等我吃完	450	deng wo chi wan	ota	ninan-editorial	日常对话与接续
+晚上吃什么	450	wan shang chi shen me	ota	ninan-editorial	日常对话与接续
+屏幕共享	450	ping mu gong xiang	ota	ninan-editorial	日常对话与接续
+没有声音	450	mei you sheng yin	ota	ninan-editorial	日常对话与接续
+重新连接	450	chong xin lian jie	ota	ninan-editorial	日常对话与接续
+再发一份	450	zai fa yi fen	ota	ninan-editorial	日常对话与接续
+我发错了	450	wo fa cuo le	ota	ninan-editorial	日常对话与接续
+没收到吗	450	mei shou dao ma	ota	ninan-editorial	日常对话与接续
+你还在吗	450	ni hai zai ma	ota	ninan-editorial	日常对话与接续
+门禁卡	450	men jin ka	ota	ninan-editorial	日常对话与接续
+行李转盘	450	xing li zhuan pan	ota	ninan-editorial	日常对话与接续
+行李寄存	450	xing li ji cun	ota	ninan-editorial	日常对话与接续
+我先回家	450	wo xian hui jia	ota	ninan-editorial	日常对话与接续
+你忙完了	450	ni mang wan le	ota	ninan-editorial	日常对话与接续
+我来安排	450	wo lai an pai	ota	ninan-editorial	日常对话与接续
+冷不冷啊	450	leng bu leng a	ota	ninan-editorial	日常对话与接续
+别忘带钥匙	450	bie wang dai yao shi	ota	ninan-editorial	日常对话与接续
+你到家没	450	ni dao jia mei	ota	ninan-editorial	日常对话与接续
+到家了没	450	dao jia le mei	ota	ninan-editorial	日常对话与接续
+看见了没	450	kan jian le mei	ota	ninan-editorial	日常对话与接续
+吃饱了吗	450	chi bao le ma	ota	ninan-editorial	日常对话与接续
+记得打卡	450	ji de da ka	ota	ninan-editorial	日常对话与接续
+开工了吗	450	kai gong le ma	ota	ninan-editorial	日常对话与接续
+快去上课	450	kuai qu shang ke	ota	ninan-editorial	日常对话与接续
+我去申请	450	wo qu shen qing	ota	ninan-editorial	日常对话与接续
+照片发来	450	zhao pian fa lai	ota	ninan-editorial	日常对话与接续
+还没安装	450	hai mei an zhuang	ota	ninan-editorial	日常对话与接续
+家里有人吗	450	jia li you ren ma	ota	ninan-editorial	日常对话与接续
+来了就好	450	lai le jiu hao	ota	ninan-editorial	日常对话与接续
+明天问问	450	ming tian wen wen	ota	ninan-editorial	日常对话与接续
+你开视频	450	ni kai shi pin	ota	ninan-editorial	日常对话与接续
+我发图片	450	wo fa tu pian	ota	ninan-editorial	日常对话与接续
+需要上传	450	xu yao shang chuan	ota	ninan-editorial	日常对话与接续
+还没见面	450	hai mei jian mian	ota	ninan-editorial	日常对话与接续
+可以回家了	450	ke yi hui jia le	ota	ninan-editorial	日常对话与接续
+我来找你了	450	wo lai zhao ni le	ota	ninan-editorial	日常对话与接续
+吃早餐没	450	chi zao can mei	ota	ninan-editorial	日常对话与接续
+你带伞了吗	450	ni dai san le ma	ota	ninan-editorial	日常对话与接续
+我刚收拾	450	wo gang shou shi	ota	ninan-editorial	日常对话与接续
+我洗漱一下	450	wo xi shu yi xia	ota	ninan-editorial	日常对话与接续
+我要做饭了	450	wo yao zuo fan le	ota	ninan-editorial	日常对话与接续
+发群里问问	450	fa qun li wen wen	ota	ninan-editorial	日常对话与接续
+随手把灯关了	450	sui shou ba deng guan le	ota	ninan-editorial	日常对话与接续
+有备用电池吗	450	you bei yong dian chi ma	ota	ninan-editorial	日常对话与接续
+电子回执单	450	dian zi hui zhi dan	ota	ninan-editorial	日常对话与接续
+要先报到吗	450	yao xian bao dao ma	ota	ninan-editorial	日常对话与接续
+自助缴费区	450	zi zhu jiao fei qu	ota	ninan-editorial	日常对话与接续
+裤腰有点紧	450	ku yao you dian jin	ota	ninan-editorial	日常对话与接续
+到店自提地址	450	dao dian zi ti di zhi	ota	ninan-editorial	日常对话与接续
+这款偏大吗	450	zhe kuan pian da ma	ota	ninan-editorial	日常对话与接续
+到达层等我	450	dao da ceng deng wo	ota	ninan-editorial	日常对话与接续
+记得关车窗	450	ji de guan che chuang	ota	ninan-editorial	日常对话与接续
+就在换乘通道	450	jiu zai huan cheng tong dao	ota	ninan-editorial	日常对话与接续
+忘带学生卡	450	wang dai xue sheng ka	ota	ninan-editorial	日常对话与接续
+我去取车票	450	wo qu qu che piao	ota	ninan-editorial	日常对话与接续
+想换个下铺	450	xiang huan ge xia pu	ota	ninan-editorial	日常对话与接续
+菜还没端上来	450	cai hai mei duan shang lai	ota	ninan-editorial	日常对话与接续
+折叠手机支架	450	zhe die shou ji zhi jia	ota	ninan-editorial	日常对话与接续
+托运行李额	450	tuo yun xing li e	ota	ninan-editorial	日常对话与接续
+无糖面包片	450	wu tang mian bao pian	ota	ninan-editorial	日常对话与接续
+扫码支付	450	sao ma zhi fu	ota	ninan-editorial	日常对话与接续
+发个快递	450	fa ge kuai di	ota	ninan-editorial	日常对话与接续
+提前预约	450	ti qian yu yue	ota	ninan-editorial	日常对话与接续
+自动续费	450	zi dong xu fei	ota	ninan-editorial	日常对话与接续
+催发货	450	cui fa huo	ota	ninan-editorial	日常对话与接续
+开通会员	450	kai tong hui yuan	ota	ninan-editorial	日常对话与接续
+验证失败	450	yan zheng shi bai	ota	ninan-editorial	日常对话与接续
+到楼下	450	dao lou xia	ota	ninan-editorial	日常对话与接续
+老地方见	450	lao di fang jian	ota	ninan-editorial	日常对话与接续
+就快到了	450	jiu kuai dao le	ota	ninan-editorial	日常对话与接续
+出了地铁	450	chu le di tie	ota	ninan-editorial	日常对话与接续
+末班地铁	450	mo ban di tie	ota	ninan-editorial	日常对话与接续
+临时停车	450	lin shi ting che	ota	ninan-editorial	日常对话与接续
+听不清楚	450	ting bu qing chu	ota	ninan-editorial	日常对话与接续
+
+# 2026-12-03：可接续的日常短语，纯声母回放筛选。
+开不了门	450	kai bu liao men	ota	ninan-editorial	日常对话与接续
+早餐吃什么	450	zao can chi shen me	ota	ninan-editorial	日常对话与接续
+离店日期	450	li dian ri qi	ota	ninan-editorial	日常对话与接续
+提前一天	450	ti qian yi tian	ota	ninan-editorial	日常对话与接续
+订酒店了吗	450	ding jiu dian le ma	ota	ninan-editorial	日常对话与接续
+上门安装	450	shang men an zhuang	ota	ninan-editorial	日常对话与接续
+电热水器	450	dian re shui qi	ota	ninan-editorial	日常对话与接续
+图书借还	450	tu shu jie huan	ota	ninan-editorial	日常对话与接续
+借我用用	450	jie wo yong yong	ota	ninan-editorial	日常对话与接续
+还给你了	450	huan gei ni le	ota	ninan-editorial	日常对话与接续
+还有两站	450	hai you liang zhan	ota	ninan-editorial	日常对话与接续
+换乘地铁	450	huan cheng di tie	ota	ninan-editorial	日常对话与接续
+开始检票	450	kai shi jian piao	ota	ninan-editorial	日常对话与接续
+可以改签	450	ke yi gai qian	ota	ninan-editorial	日常对话与接续
+我跟师傅约好了	450	wo gen shi fu yue hao le	ota	ninan-editorial	日常对话与接续
+我预约好门诊了	450	wo yu yue hao men zhen le	ota	ninan-editorial	日常对话与接续
+充电头还能用吗	450	chong dian tou hai neng yong ma	ota	ninan-editorial	日常对话与接续
+错过了末班地铁	450	cuo guo le mo ban di tie	ota	ninan-editorial	日常对话与接续
+记得带上充电宝	450	ji de dai shang chong dian bao	ota	ninan-editorial	日常对话与接续
+记得换门锁电池	450	ji de huan men suo dian chi	ota	ninan-editorial	日常对话与接续
+师傅几点能上门	450	shi fu ji dian neng shang men	ota	ninan-editorial	日常对话与接续
+水龙头堵住了	450	shui long tou du zhu le	ota	ninan-editorial	日常对话与接续
+找了个座位	450	zhao le ge zuo wei	ota	ninan-editorial	日常对话与接续
+把钥匙给我	450	ba yao shi gei wo	ota	ninan-editorial	日常对话与接续
+到火车站了	450	dao huo che zhan le	ota	ninan-editorial	日常对话与接续
+到了火车站	450	dao le huo che zhan	ota	ninan-editorial	日常对话与接续
+关上水龙头	450	guan shang shui long tou	ota	ninan-editorial	日常对话与接续
+记得吃早餐	450	ji de chi zao can	ota	ninan-editorial	日常对话与接续
+没有充电器	450	mei you chong dian qi	ota	ninan-editorial	日常对话与接续
+免费的早餐	450	mian fei de zao can	ota	ninan-editorial	日常对话与接续
+末班车来了	450	mo ban che lai le	ota	ninan-editorial	日常对话与接续
+前台跟我说	450	qian tai gen wo shuo	ota	ninan-editorial	日常对话与接续
+请提前预约	450	qing ti qian yu yue	ota	ninan-editorial	日常对话与接续
+水龙头堵了	450	shui long tou du le	ota	ninan-editorial	日常对话与接续
+同站台换乘	450	tong zhan tai huan cheng	ota	ninan-editorial	日常对话与接续
+我的充电宝	450	wo de chong dian bao	ota	ninan-editorial	日常对话与接续
+我没带钥匙	450	wo mei dai yao shi	ota	ninan-editorial	日常对话与接续
+我在火车站	450	wo zai huo che zhan	ota	ninan-editorial	日常对话与接续
+下个路口见	450	xia ge lu kou jian	ota	ninan-editorial	日常对话与接续
+钥匙在哪里	450	yao shi zai na li	ota	ninan-editorial	日常对话与接续
+我有充电宝	450	wo you chong dian bao	ota	ninan-editorial	日常对话与接续
+师傅快到了	450	shi fu kuai dao le	ota	ninan-editorial	日常对话与接续
+寄存行李	450	ji cun xing li	ota	ninan-editorial	日常对话与接续
+叫醒服务	450	jiao xing fu wu	ota	ninan-editorial	日常对话与接续
+停水通知	450	ting shui tong zhi	ota	ninan-editorial	日常对话与接续
+备用钥匙	450	bei yong yao shi	ota	ninan-editorial	日常对话与接续
