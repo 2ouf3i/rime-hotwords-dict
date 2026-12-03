@@ -12262,3 +12262,548 @@
 自助值机柜台	5	zi zhu zhi ji gui tai
 坐车了	5	zuo che le
 作业登记本	5	zuo ye deng ji ben
+
+# 2026-12-04：厨房收纳、出行接送和日常协作；编辑补词，权重经候选回放。
+一次性冰袋	5	yi ci xing bing dai
+一次性蒸笼纸	5	yi ci xing zheng long zhi
+一次性雨披	5	yi ci xing yu pi
+上门安装时间	5	shang men an zhuang shi jian
+下水道防臭盖	5	xia shui dao fang chou gai
+下班顺路买水果	5	xia ban shun lu mai shui guo
+下班顺路买牛奶	5	xia ban shun lu mai niu nai
+下班顺路买菜	5	xia ban shun lu mai cai
+下班顺路买鸡蛋	5	xia ban shun lu mai ji dan
+下班顺路去取件	5	xia ban shun lu qu qu jian
+下班顺路去超市	5	xia ban shun lu qu chao shi
+下班顺路取药	5	xia ban shun lu qu yao
+下班顺路取衣服	5	xia ban shun lu qu yi fu
+下班顺路带点菜	5	xia ban shun lu dai dian cai
+下班顺路拿快递	5	xia ban shun lu na kuai di
+下班顺路接孩子	5	xia ban shun lu jie hai zi
+不锈钢揉面垫	5	bu xiu gang rou mian dian
+不锈钢蒸架	5	bu xiu gang zheng jia
+会议室预订记录	5	hui yi shi yu ding ji lu
+会议邀请邮件	5	hui yi yao qing you jian
+低糖酸奶	5	di tang suan nai
+你先忙正事	5	ni xian mang zheng shi
+你出站了吗	5	ni chu zhan le ma
+你到了喊一声	5	ni dao le han yi sheng
+你到站台了吗	5	ni dao zhan tai le ma
+你想吃啥菜	5	ni xiang chi sha cai
+你把地址留给我	5	ni ba di zhi liu gei wo
+你看得到图吗	5	ni kan de dao tu ma
+你走到哪了	5	ni zou dao na le
+便携帐篷灯	5	bian xie zhang peng deng
+便携洗衣袋	5	bian xie xi yi dai
+便携票据夹	5	bian xie piao ju jia
+便携订书机	5	bian xie ding shu ji
+便携读卡器	5	bian xie du ka qi
+保温焖烧杯	5	bao wen men shao bei
+保鲜膜切割器	5	bao xian mo qie ge qi
+候车室座位号	5	hou che shi zuo wei hao
+借阅到期日	5	jie yue dao qi ri
+借阅登记卡	5	jie yue deng ji ka
+停车楼入口	5	ting che lou ru kou
+停车缴费码	5	ting che jiao fei ma
+儿童遮阳帽	5	er tong zhe yang mao
+儿童防走失手环	5	er tong fang zou shi shou huan
+充气防潮垫	5	chong qi fang chao dian
+充电停车位	5	chong dian ting che wei
+充电头转换插头	5	chong dian tou zhuan huan cha tou
+充电线收纳包	5	chong dian xian shou na bao
+先到先进去	5	xian dao xian jin qu
+先发你一份	5	xian fa ni yi fen
+先找个地方坐	5	xian zhao ge di fang zuo
+先放冷藏室	5	xian fang leng cang shi
+免洗厨房湿巾	5	mian xi chu fang shi jin
+入校预约单	5	ru xiao yu yue dan
+公交临时站点	5	gong jiao lin shi zhan dian
+公交换乘通道	5	gong jiao huan cheng tong dao
+公园导览图	5	gong yuan dao lan tu
+公寓报修单	5	gong yu bao xiu dan
+共享文件权限	5	gong xiang wen jian quan xian
+冰箱收纳抽屉	5	bing xiang shou na chou ti
+冰箱门封条	5	bing xiang men feng tiao
+冰箱除味盒	5	bing xiang chu wei he
+冰美式去冰	5	bing mei shi qu bing
+冷冻分装盒	5	leng dong fen zhuang he
+冷冻密封袋	5	leng dong mi feng dai
+冷冻日期标签	5	leng dong ri qi biao qian
+出门前记得关灯	5	chu men qian ji de guan deng
+出门前记得关窗	5	chu men qian ji de guan chuang
+出门前记得带伞	5	chu men qian ji de dai san
+出门前记得带口罩	5	chu men qian ji de dai kou zhao
+出门前记得带水杯	5	chu men qian ji de dai shui bei
+出门前记得拔插头	5	chu men qian ji de ba cha tou
+出门前记得拿快递	5	chu men qian ji de na kuai di
+出门前记得拿钥匙	5	chu men qian ji de na yao shi
+出门前记得锁门	5	chu men qian ji de suo men
+出门带外套	5	chu men dai wai tao
+出门帮倒垃圾	5	chu men bang dao la ji
+出门记得拿伞	5	chu men ji de na san
+分格保鲜盒	5	fen ge bao xian he
+分装洗漱瓶	5	fen zhuang xi shu ping
+切点水果吃	5	qie dian shui guo chi
+列车停靠站台	5	lie che ting kao zhan tai
+刚没开麦克风	5	gang mei kai mai ke feng
+到了公司告诉我	5	dao le gong si gao su wo
+到了地铁站告诉我	5	dao le di tie zhan gao su wo
+到了学校告诉我	5	dao le xue xiao gao su wo
+到了家里告诉我	5	dao le jia li gao su wo
+到了小区告诉我	5	dao le xiao qu gao su wo
+到了店里告诉我	5	dao le dian li gao su wo
+到了楼下告诉我	5	dao le lou xia gao su wo
+到了登机口告诉我	5	dao le deng ji kou gao su wo
+到了车站告诉我	5	dao le che zhan gao su wo
+到了酒店告诉我	5	dao le jiu dian gao su wo
+到了集合点告诉我	5	dao le ji he dian gao su wo
+剩菜放冰箱	5	sheng cai fang bing xiang
+原文件发下	5	yuan wen jian fa xia
+厨房封口夹	5	chu fang feng kou jia
+厨房滤水网	5	chu fang lv shui wang
+厨房防溅挡板	5	chu fang fang jian dang ban
+厨房隔热手套	5	chu fang ge re shou tao
+双口充电头	5	shuang kou chong dian tou
+双肩包防雨罩	5	shuang jian bao fang yu zhao
+双面打印选项	5	shuang mian da yin xuan xiang
+发一份给大家	5	fa yi fen gei da jia
+发个清晰版	5	fa ge qing xi ban
+取车二维码	5	qu che er wei ma
+可以帮我开下门吗	5	ke yi bang wo kai xia men ma
+可以帮我打个包吗	5	ke yi bang wo da ge bao ma
+可以帮我拍张照吗	5	ke yi bang wo pai zhang zhao ma
+可以帮我留个位吗	5	ke yi bang wo liu ge wei ma
+可以帮我留个座吗	5	ke yi bang wo liu ge zuo ma
+可叠放收纳盒	5	ke die fang shou na he
+可折叠沥水篮	5	ke zhe die li shui lan
+可拆卸吸管	5	ke chai xie xi guan
+可拆锅盖	5	ke chai guo gai
+可擦中性笔	5	ke ca zhong xing bi
+可替换刷头	5	ke ti huan shua tou
+吸油厨房纸巾	5	xi you chu fang zhi jin
+周末一起逛逛	5	zhou mo yi qi guang guang
+咱们分头走	5	zan men fen tou zou
+咱们改天再约	5	zan men gai tian zai yue
+回程发车时间	5	hui cheng fa che shi jian
+图书到期提醒	5	tu shu dao qi ti xing
+图书预约单	5	tu shu yu yue dan
+地库缴费机	5	di ku jiao fei ji
+地铁安检通道	5	di tie an jian tong dao
+地铁换乘大厅	5	di tie huan cheng da ting
+地铁无障碍电梯	5	di tie wu zhang ai dian ti
+地铁末班时间	5	di tie mo ban shi jian
+地铁首班时间	5	di tie shou ban shi jian
+城际候车厅	5	cheng ji hou che ting
+备菜收纳盘	5	bei cai shou na pan
+复印件份数	5	fu yin jian fen shu
+外接屏支架	5	wai jie ping zhi jia
+夜间停车费	5	ye jian ting che fei
+夜间公交站	5	ye jian gong jiao zhan
+头灯备用电池	5	tou deng bei yong dian chi
+安检排着队	5	an jian pai zhe dui
+宠物便携水杯	5	chong wu bian xie shui bei
+密封储粮桶	5	mi feng chu liang tong
+小份分装盒	5	xiao fen fen zhuang he
+山药玉米排骨汤	5	shan yao yu mi pai gu tang
+工单进度查询	5	gong dan jin du cha xun
+带盖冰格	5	dai gai bing ge
+帮我占个座	5	bang wo zhan ge zuo
+帮我把收据收起来	5	bang wo ba shou ju shou qi lai
+帮我把文件收起来	5	bang wo ba wen jian shou qi lai
+帮我把杯子收起来	5	bang wo ba bei zi shou qi lai
+帮我把椅子收起来	5	bang wo ba yi zi shou qi lai
+帮我把玩具收起来	5	bang wo ba wan ju shou qi lai
+帮我把衣服收起来	5	bang wo ba yi fu shou qi lai
+帮我把雨伞收起来	5	bang wo ba yu san shou qi lai
+帮我把餐具收起来	5	bang wo ba can ju shou qi lai
+帮我把餐垫收起来	5	bang wo ba can dian shou qi lai
+帮我报下人数	5	bang wo bao xia ren shu
+帮我留一份	5	bang wo liu yi fen
+帮我留意一下地址	5	bang wo liu yi yi xia di zhi
+帮我留意一下库存	5	bang wo liu yi yi xia ku cun
+帮我留意一下快递	5	bang wo liu yi yi xia kuai di
+帮我留意一下消息	5	bang wo liu yi yi xia xiao xi
+帮我留意一下电话	5	bang wo liu yi yi xia dian hua
+帮我留意一下车位	5	bang wo liu yi yi xia che wei
+帮我留意一下通知	5	bang wo liu yi yi xia tong zhi
+帮我确认一下人数	5	bang wo que ren yi xia ren shu
+帮我确认一下单号	5	bang wo que ren yi xia dan hao
+帮我确认一下地址	5	bang wo que ren yi xia di zhi
+帮我确认一下尺码	5	bang wo que ren yi xia chi ma
+帮我确认一下房号	5	bang wo que ren yi xia fang hao
+帮我确认一下数量	5	bang wo que ren yi xia shu liang
+帮我确认一下日期	5	bang wo que ren yi xia ri qi
+帮我确认一下时间	5	bang wo que ren yi xia shi jian
+帮我确认一下楼层	5	bang wo que ren yi xia lou ceng
+帮我确认一下版本	5	bang wo que ren yi xia ban ben
+帮我确认一下电话	5	bang wo que ren yi xia dian hua
+帮我确认一下订单	5	bang wo que ren yi xia ding dan
+帮我确认一下车次	5	bang wo que ren yi xia che ci
+帮我确认一下金额	5	bang wo que ren yi xia jin e
+帮我确认一下页码	5	bang wo que ren yi xia ye ma
+徒步补水袋	5	tu bu bu shui dai
+徒步路线图	5	tu bu lu xian tu
+微波炉防溅盖	5	wei bo lu fang jian gai
+快递送达凭证	5	kuai di song da ping zheng
+我一会儿回电	5	wo yi hui er hui dian
+我下车喊你	5	wo xia che han ni
+我们门口碰头	5	wo men men kou peng tou
+我先做个备份	5	wo xian zuo ge bei fen
+我先去买瓶水	5	wo xian qu mai ping shui
+我先去交停车费	5	wo xian qu jiao ting che fei
+我先去取个快递	5	wo xian qu qu ge kuai di
+我先去取个餐	5	wo xian qu qu ge can
+我先去取门票	5	wo xian qu qu men piao
+我先去打个电话	5	wo xian qu da ge dian hua
+我先去找车位	5	wo xian qu zhao che wei
+我先去拿个号	5	wo xian qu na ge hao
+我先去换衣服	5	wo xian qu huan yi fu
+我先去排个队	5	wo xian qu pai ge dui
+我先去接杯水	5	wo xian qu jie bei shui
+我先去放下行李	5	wo xian qu fang xia xing li
+我先去洗个手	5	wo xian qu xi ge shou
+我先去看下站牌	5	wo xian qu kan xia zhan pai
+我先去问下前台	5	wo xian qu wen xia qian tai
+我先去问问路	5	wo xian qu wen wen lu
+我先存个地址	5	wo xian cun ge di zhi
+我先找个位置	5	wo xian zhao ge wei zhi
+我先把菜备好	5	wo xian ba cai bei hao
+我先洗个碗	5	wo xian xi ge wan
+我再确认一次	5	wo zai que ren yi ci
+我刚过安检	5	wo gang guo an jian
+我到体育馆门口了	5	wo dao ti yu guan men kou le
+我到出站口了	5	wo dao chu zhan kou le
+我到医院门口了	5	wo dao yi yuan men kou le
+我到取票口了	5	wo dao qu piao kou le
+我到取餐口了	5	wo dao qu can kou le
+我到咖啡店门口了	5	wo dao ka fei dian men kou le
+我到商场楼下了	5	wo dao shang chang lou xia le
+我到商场门口了	5	wo dao shang chang men kou le
+我到地库入口了	5	wo dao di ku ru kou le
+我到学校门口了	5	wo dao xue xiao men kou le
+我到安检口了	5	wo dao an jian kou le
+我到小区北门了	5	wo dao xiao qu bei men le
+我到小区南门了	5	wo dao xiao qu nan men le
+我到站再说	5	wo dao zhan zai shuo
+我到站发你	5	wo dao zhan fa ni
+我到超市门口了	5	wo dao chao shi men kou le
+我到车站门口了	5	wo dao che zhan men kou le
+我到集合地点了	5	wo dao ji he di dian le
+我去倒杯水	5	wo qu dao bei shui
+我去催一下	5	wo qu cui yi xia
+我去拿把伞	5	wo qu na ba san
+我去接个电话	5	wo qu jie ge dian hua
+我去接你们	5	wo qu jie ni men
+我去楼下买菜	5	wo qu lou xia mai cai
+我去问下站务	5	wo qu wen xia zhan wu
+我在东门等你	5	wo zai dong men deng ni
+我在会议室里	5	wo zai hui yi shi li
+我在停车场等你	5	wo zai ting che chang deng ni
+我在公交站台等你	5	wo zai gong jiao zhan tai deng ni
+我在出发层等你	5	wo zai chu fa ceng deng ni
+我在出站层	5	wo zai chu zhan ceng
+我在北门等你	5	wo zai bei men deng ni
+我在南门等你	5	wo zai nan men deng ni
+我在取餐台等你	5	wo zai qu can tai deng ni
+我在地铁口等你	5	wo zai di tie kou deng ni
+我在小区楼下等你	5	wo zai xiao qu lou xia deng ni
+我在换乘口等你	5	wo zai huan cheng kou deng ni
+我在接站口等你	5	wo zai jie zhan kou deng ni
+我在收银台等你	5	wo zai shou yin tai deng ni
+我在服务台等你	5	wo zai fu wu tai deng ni
+我在楼梯口等你	5	wo zai lou ti kou deng ni
+我在电梯旁等你	5	wo zai dian ti pang deng ni
+我在站外等	5	wo zai zhan wai deng
+我在西门等你	5	wo zai xi men deng ni
+我帮你打包	5	wo bang ni da bao
+我开完会回你	5	wo kai wan hui hui ni
+我忘拿筷子了	5	wo wang na kuai zi le
+我快开完了	5	wo kuai kai wan le
+我怕你找不到	5	wo pa ni zhao bu dao
+我把会议号发给你	5	wo ba hui yi hao fa gei ni
+我把会议号发群里	5	wo ba hui yi hao fa qun li
+我把原图发给你	5	wo ba yuan tu fa gei ni
+我把原图发群里	5	wo ba yuan tu fa qun li
+我把取件码发给你	5	wo ba qu jian ma fa gei ni
+我把垃圾带下去	5	wo ba la ji dai xia qu
+我把尺寸量下	5	wo ba chi cun liang xia
+我把房间号发给你	5	wo ba fang jian hao fa gei ni
+我把报名表发群里	5	wo ba bao ming biao fa qun li
+我把时间表发给你	5	wo ba shi jian biao fa gei ni
+我把时间表发群里	5	wo ba shi jian biao fa qun li
+我把时间记下	5	wo ba shi jian ji xia
+我把清单发给你	5	wo ba qing dan fa gei ni
+我把清单发群里	5	wo ba qing dan fa qun li
+我把米淘好	5	wo ba mi tao hao
+我把菜单发给你	5	wo ba cai dan fa gei ni
+我把菜单发群里	5	wo ba cai dan fa qun li
+我把行程单发给你	5	wo ba xing cheng dan fa gei ni
+我把行程单发群里	5	wo ba xing cheng dan fa qun li
+我把订单号发给你	5	wo ba ding dan hao fa gei ni
+我把车次发给你	5	wo ba che ci fa gei ni
+我把链接发给你	5	wo ba lian jie fa gei ni
+我把链接贴上	5	wo ba lian jie tie shang
+我把附件发给你	5	wo ba fu jian fa gei ni
+我改好再发	5	wo gai hao zai fa
+我整理好发你	5	wo zheng li hao fa ni
+我晚点再打	5	wo wan dian zai da
+我晚点回复你	5	wo wan dian hui fu ni
+我来发个通知	5	wo lai fa ge tong zhi
+我来取个号码	5	wo lai qu ge hao ma
+我来开个会议	5	wo lai kai ge hui yi
+我来打印资料	5	wo lai da yin zi liao
+我来收下快递	5	wo lai shou xia kuai di
+我来收拾桌子	5	wo lai shou shi zhuo zi
+我来改下日期	5	wo lai gai xia ri qi
+我来整理文件	5	wo lai zheng li wen jian
+我来查下路线	5	wo lai cha xia lu xian
+我来核对地址	5	wo lai he dui di zhi
+我来核对数量	5	wo lai he dui shu liang
+我来核对订单	5	wo lai he dui ding dan
+我来洗水果	5	wo lai xi shui guo
+我来清点人数	5	wo lai qing dian ren shu
+我来看下地图	5	wo lai kan xia di tu
+我来确认人数	5	wo lai que ren ren shu
+我来确认车次	5	wo lai que ren che ci
+我来记个要点	5	wo lai ji ge yao dian
+我来预约时间	5	wo lai yu yue shi jian
+我来预订位置	5	wo lai yu ding wei zhi
+我核对下数字	5	wo he dui xia shu zi
+我看下时刻表	5	wo kan xia shi ke biao
+我绕了一圈	5	wo rao le yi quan
+我给你发站名	5	wo gei ni fa zhan ming
+我给你带份饭	5	wo gei ni dai fen fan
+我给你热饭	5	wo gei ni re fan
+我给你转过去	5	wo gei ni zhuan guo qu
+我能晚点到吗	5	wo neng wan dian dao ma
+我走过头了	5	wo zou guo tou le
+户外餐具包	5	hu wai can ju bao
+手机挂绳夹片	5	shou ji gua sheng jia pian
+手机支架底座	5	shou ji zhi jia di zuo
+打印排队任务	5	da yin pai dui ren wu
+打印机出纸口	5	da yin ji chu zhi kou
+打印机硒鼓型号	5	da yin ji xi gu xing hao
+打印机进纸盒	5	da yin ji jin zhi he
+打孔文件夹	5	da kong wen jian jia
+把桌子擦一下	5	ba zhuo zi ca yi xia
+把汤热一下	5	ba tang re yi xia
+把盖子拧紧	5	ba gai zi ning jin
+折叠宠物碗	5	zhe die chong wu wan
+折叠衣架	5	zhe die yi jia
+折叠露营桌	5	zhe die lu ying zhuo
+抽屉分隔板	5	chou ti fen ge ban
+按压式油壶	5	an ya shi you hu
+挪到明天上午	5	nuo dao ming tian shang wu
+换乘方向指示牌	5	huan cheng fang xiang zhi shi pai
+排水管接头	5	pai shui guan jie tou
+擀面杖收纳架	5	gan mian zhang shou na jia
+收纳标签贴	5	shou na biao qian tie
+改到周五下午	5	gai dao zhou wu xia wu
+文件夹标签贴	5	wen jian jia biao qian tie
+文件扫描设置	5	wen jian sao miao she zhi
+文件防水袋	5	wen jian fang shui dai
+文印店取件码	5	wen yin dian qu jian ma
+文档历史版本	5	wen dang li shi ban ben
+方形冰块盒	5	fang xing bing kuai he
+旅行压缩收纳袋	5	lv xing ya suo shou na dai
+旅行票据袋	5	lv xing piao ju dai
+无糖茶饮	5	wu tang cha yin
+无糖豆乳	5	wu tang dou ru
+无线键盘接收器	5	wu xian jian pan jie shou qi
+无线鼠标接收器	5	wu xian shu biao jie shou qi
+无障碍出站口	5	wu zhang ai chu zhan kou
+无障碍坡道入口	5	wu zhang ai po dao ru kou
+无障碍换乘通道	5	wu zhang ai huan cheng tong dao
+显示器支架底座	5	xian shi qi zhi jia di zuo
+景区接驳站	5	jing qu jie bo zhan
+景区预约凭证	5	jing qu yu yue ping zheng
+有空再约饭	5	you kong zai yue fan
+木柄锅铲	5	mu bing guo chan
+末班车时刻	5	mo ban che shi ke
+机场快线站台	5	ji chang kuai xian zhan tai
+杂粮饭团	5	za liang fan tuan
+杯盖密封圈	5	bei gai mi feng quan
+果蔬清洗篮	5	guo shu qing xi lan
+校园访客码	5	xiao yuan fang ke ma
+桌底理线架	5	zhuo di li xian jia
+桌面充电底座	5	zhuo mian chong dian di zuo
+桌面文件盘	5	zhuo mian wen jian pan
+桌面理线盒	5	zhuo mian li xian he
+步道终点	5	bu dao zhong dian
+步道起点	5	bu dao qi dian
+水杯密封圈	5	shui bei mi feng quan
+水果洗好了	5	shui guo xi hao le
+水槽排水篮	5	shui cao pai shui lan
+水槽过滤袋	5	shui cao guo lv dai
+水龙头起泡器	5	shui long tou qi pao qi
+汤别装太满	5	tang bie zhuang tai man
+洗碗机亮碟剂	5	xi wan ji liang die ji
+洗碗机清洁块	5	xi wan ji qing jie kuai
+洗菜盆下水管	5	xi cai pen xia shui guan
+活页替换纸	5	huo ye ti huan zhi
+游客中心入口	5	you ke zhong xin ru kou
+火车站出站层	5	huo che zhan chu zhan ceng
+灶台防油贴	5	zao tai fang you tie
+烘焙油纸杯	5	hong bei you zhi bei
+烤红薯块	5	kao hong shu kuai
+热燕麦拿铁	5	re yan mai na tie
+煎蛋模具	5	jian dan mu ju
+煎豆腐块	5	jian dou fu kuai
+煮点热汤面	5	zhu dian re tang mian
+物业报修记录	5	wu ye bao xiu ji lu
+现在接不了	5	xian zai jie bu liao
+玻璃油醋瓶	5	bo li you cu ping
+玻璃调味罐	5	bo li tiao wei guan
+理线魔术贴	5	li xian mo shu tie
+电子签字链接	5	dian zi qian zi lian jie
+电梯检修通知	5	dian ti jian xiu tong zhi
+电梯维保通知	5	dian ti wei bao tong zhi
+电脑防窥膜	5	dian nao fang kui mo
+番茄滑蛋饭	5	fan qie hua dan fan
+相机肩带扣	5	xiang ji jian dai kou
+相机防潮箱	5	xiang ji fang chao xiang
+睡袋收纳袋	5	shui dai shou na dai
+硅胶揉面垫	5	gui jiao rou mian dian
+硅胶烤箱手套	5	gui jiao kao xiang shou tao
+确认下车次	5	que ren xia che ci
+磁吸理线夹	5	ci xi li xian jia
+移动硬盘保护套	5	yi dong ying pan bao hu tao
+竖式文件架	5	shu shi wen jian jia
+笔记本增高架	5	bi ji ben zeng gao jia
+等下一班吧	5	deng xia yi ban ba
+等我下班再说	5	deng wo xia ban zai shuo
+等我到公司再说	5	deng wo dao gong si zai shuo
+等我到家再说	5	deng wo dao jia zai shuo
+等我回去再说	5	deng wo hui qu zai shuo
+等我存好文件发你	5	deng wo cun hao wen jian fa ni
+等我开完会再说	5	deng wo kai wan hui zai shuo
+等我找到再说	5	deng wo zhao dao zai shuo
+等我拍好照片发你	5	deng wo pai hao zhao pian fa ni
+等我拿到单号发你	5	deng wo na dao dan hao fa ni
+等我改好发你	5	deng wo gai hao fa ni
+等我整理好发你	5	deng wo zheng li hao fa ni
+等我查到车次发你	5	deng wo cha dao che ci fa ni
+等我核实一下	5	deng wo he shi yi xia
+等我核对完发你	5	deng wo he dui wan fa ni
+等我看完再说	5	deng wo kan wan zai shuo
+等我确认好再说	5	deng wo que ren hao zai shuo
+等我确认时间发你	5	deng wo que ren shi jian fa ni
+等我试过再说	5	deng wo shi guo zai shuo
+等我问清楚再说	5	deng wo wen qing chu zai shuo
+米桶量杯	5	mi tong liang bei
+米饭装半份	5	mi fan zhuang ban fen
+紫米酸奶	5	zi mi suan nai
+线上参会链接	5	xian shang can hui lian jie
+给你留了菜	5	gei ni liu le cai
+给我个打包盒	5	gei wo ge da bao he
+给我带瓶水	5	gei wo dai ping shui
+给我留个座	5	gei wo liu ge zuo
+维修服务回单	5	wei xiu fu wu hui dan
+缝隙清洁刷	5	feng xi qing jie shua
+网格文件袋	5	wang ge wen jian dai
+网线转接头	5	wang xian zhuan jie tou
+耳塞收纳盒	5	er sai shou na he
+耳机海绵套	5	er ji hai mian tao
+自助还书箱	5	zi zhu hai shu xiang
+自行车停车区	5	zi xing che ting che qu
+芋泥麻薯包	5	yu ni ma shu bao
+荷包蛋面	5	he bao dan mian
+菌菇鸡汤	5	jun gu ji tang
+菜先焯下水	5	cai xian chao xia shui
+蒜蓉炒菜心	5	suan rong chao cai xin
+蒸南瓜块	5	zheng nan gua kuai
+蒸屉垫纸	5	zheng ti dian zhi
+蒸笼硅胶垫	5	zheng long gui jiao dian
+蒸锅隔层	5	zheng guo ge ceng
+蘑菇鸡肉饭	5	mo gu ji rou fan
+虾仁蒸水蛋	5	xia ren zheng shui dan
+行李牌挂绳	5	xing li pai gua sheng
+行李箱保护套	5	xing li xiang bao hu tao
+表格冻结行	5	biao ge dong jie xing
+表格筛选条件	5	biao ge shai xuan tiao jian
+西芹炒虾仁	5	xi qin chao xia ren
+要一副餐具	5	yao yi fu can ju
+要不要再添点	5	yao bu yao zai tian dian
+观光车上车点	5	guan guang che shang che dian
+视频转接线	5	shi pin zhuan jie xian
+视频通话邀请	5	shi pin tong hua yao qing
+触控板保护膜	5	chu kong ban bao hu mo
+触控笔替换笔尖	5	chu kong bi ti huan bi jian
+记得带上垃圾袋	5	ji de dai shang la ji dai
+记得带上外套	5	ji de dai shang wai tao
+记得带上学生证	5	ji de dai shang xue sheng zheng
+记得带上水壶	5	ji de dai shang shui hu
+记得带上水杯	5	ji de dai shang shui bei
+记得带上泳帽	5	ji de dai shang yong mao
+记得带上登机牌	5	ji de dai shang deng ji pai
+记得带上耳机	5	ji de dai shang er ji
+记得带上购物袋	5	ji de dai shang gou wu dai
+记得带上车钥匙	5	ji de dai shang che yao shi
+记得带上遮阳帽	5	ji de dai shang zhe yang mao
+记得带上钥匙	5	ji de dai shang yao shi
+记得带上门禁卡	5	ji de dai shang men jin ka
+记得带上防晒霜	5	ji de dai shang fang shai shuang
+记得带上雨伞	5	ji de dai shang yu san
+记得带水杯	5	ji de dai shui bei
+证件防水袋	5	zheng jian fang shui dai
+课桌收纳篮	5	ke zhuo shou na lan
+调料勺套装	5	tiao liao shao tao zhuang
+调料收纳盒	5	tiao liao shou na he
+资料册内页	5	zi liao ce nei ye
+路上注意保暖	5	lu shang zhu yi bao nuan
+车位引导牌	5	che wei yin dao pai
+车站临时寄存	5	che zhan lin shi ji cun
+车载遮阳挡	5	che zai zhe yang dang
+轮椅升降平台	5	lun yi sheng jiang ping tai
+轻便登山杖	5	qing bian deng shan zhang
+过会儿提醒我	5	guo hui er ti xing wo
+透明索引贴	5	tou ming suo yin tie
+通勤班车站点	5	tong qin ban che zhan dian
+遮阳帽防风绳	5	zhe yang mao fang feng sheng
+那班赶不上	5	na ban gan bu shang
+酱料分开装	5	jiang liao fen kai zhuang
+酸奶燕麦杯	5	suan nai yan mai bei
+酸汤肥牛面	5	suan tang fei niu mian
+野餐保冷包	5	ye can bao leng bao
+量米杯	5	liang mi bei
+金属长尾夹	5	jin shu chang wei jia
+镜头防尘盖	5	jing tou fang chen gai
+长柄杯刷	5	chang bing bei shua
+长柄量勺	5	chang bing liang shao
+门票核销码	5	men piao he xiao ma
+防晒冰袖	5	fang shai bing xiu
+防水野餐布	5	fang shui ye can bu
+防水鞋袋	5	fang shui xie dai
+防漏饭盒	5	fang lou fan he
+防烫取碗夹	5	fang tang qu wan jia
+陶瓷蘸料碟	5	tao ci zhan liao die
+青椒肉丝盖饭	5	qing jiao rou si gai fan
+预约取书码	5	yu yue qu shu ma
+食品密封夹	5	shi pin mi feng jia
+食品标签纸	5	shi pin biao qian zhi
+食材分装袋	5	shi cai fen zhuang dai
+餐盘沥水架	5	can pan li shui jia
+饭好了叫我	5	fan hao le jiao wo
+饭盒保温袋	5	fan he bao wen dai
+首班车时间	5	shou ban che shi jian
+香菇蒸鸡腿	5	xiang gu zheng ji tui
+香葱肉松卷	5	xiang cong rou song juan
+高铁候补订单	5	gao tie hou bu ding dan
+高铁出发层	5	gao tie chu fa ceng
+高铁到达层	5	gao tie dao da ceng
+高铁换乘时间	5	gao tie huan cheng shi jian
+高铁电子客票	5	gao tie dian zi ke piao
+鸡肉蔬菜卷	5	ji rou shu cai juan
+鸡蛋保鲜盒	5	ji dan bao xian he
+麦克风没打开	5	mai ke feng mei da kai
+麻烦发一下会议号	5	ma fan fa yi xia hui yi hao
+麻烦发一下原图	5	ma fan fa yi xia yuan tu
+麻烦发一下取件码	5	ma fan fa yi xia qu jian ma
+麻烦发一下地址	5	ma fan fa yi xia di zhi
+麻烦发一下定位	5	ma fan fa yi xia ding wei
+麻烦发一下房号	5	ma fan fa yi xia fang hao
+麻烦发一下清单	5	ma fan fa yi xia qing dan
+麻烦发一下订单号	5	ma fan fa yi xia ding dan hao
+麻烦发一下车次	5	ma fan fa yi xia che ci
+麻烦发一下链接	5	ma fan fa yi xia lian jie
+黑椒鸡胸肉	5	hei jiao ji xiong rou

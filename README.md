@@ -223,3 +223,7 @@ Ninan edited the new everyday expressions and calibrated the nine-key preference
 ## 2026-12-04 Chinese continuations and nine-key initials
 
 [Release data, reviewed inputs and exact reproduction](updates/2026-12-04-continuations-t9/README.md).
+
+## 2026-12-04 daily essentials
+
+[Chinese main dictionary, continuation and nine-key reproduction instructions](updates/2026-12-04-daily-essentials/README.md).

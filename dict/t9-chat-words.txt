@@ -4251,3 +4251,260 @@
 叫醒服务	450	jiao xing fu wu	ota	ninan-editorial	日常对话与接续
 停水通知	450	ting shui tong zhi	ota	ninan-editorial	日常对话与接续
 备用钥匙	450	bei yong yao shi	ota	ninan-editorial	日常对话与接续
+
+# 2026-12-04：厨房、通勤与协作的日常短语，纯声母回放筛选。
+不锈钢蒸架	450	bu xiu gang zheng jia	ota	ninan-editorial	日常对话与接续
+蒸笼硅胶垫	450	zheng long gui jiao dian	ota	ninan-editorial	日常对话与接续
+煎蛋模具	450	jian dan mu ju	ota	ninan-editorial	日常对话与接续
+不锈钢揉面垫	450	bu xiu gang rou mian dian	ota	ninan-editorial	日常对话与接续
+硅胶揉面垫	450	gui jiao rou mian dian	ota	ninan-editorial	日常对话与接续
+水槽沥水架	450	shui cao li shui jia	ota	ninan-editorial	日常对话与接续
+水槽过滤袋	450	shui cao guo lv dai	ota	ninan-editorial	日常对话与接续
+可替换刷头	450	ke ti huan shua tou	ota	ninan-editorial	日常对话与接续
+长柄杯刷	450	chang bing bei shua	ota	ninan-editorial	日常对话与接续
+缝隙清洁刷	450	feng xi qing jie shua	ota	ninan-editorial	日常对话与接续
+杯盖密封圈	450	bei gai mi feng quan	ota	ninan-editorial	日常对话与接续
+便当分隔盒	450	bian dang fen ge he	ota	ninan-editorial	日常对话与接续
+硅胶保鲜盖	450	gui jiao bao xian gai	ota	ninan-editorial	日常对话与接续
+厨房封口夹	450	chu fang feng kou jia	ota	ninan-editorial	日常对话与接续
+冷冻分装盒	450	leng dong fen zhuang he	ota	ninan-editorial	日常对话与接续
+冷冻密封袋	450	leng dong mi feng dai	ota	ninan-editorial	日常对话与接续
+冷藏保鲜盒	450	leng cang bao xian he	ota	ninan-editorial	日常对话与接续
+冰箱除味盒	450	bing xiang chu wei he	ota	ninan-editorial	日常对话与接续
+可叠放收纳盒	450	ke die fang shou na he	ota	ninan-editorial	日常对话与接续
+带盖冰格	450	dai gai bing ge	ota	ninan-editorial	日常对话与接续
+方形冰块盒	450	fang xing bing kuai he	ota	ninan-editorial	日常对话与接续
+量米杯	450	liang mi bei	ota	ninan-editorial	日常对话与接续
+烘焙油纸杯	450	hong bei you zhi bei	ota	ninan-editorial	日常对话与接续
+硅胶烤箱手套	450	gui jiao kao xiang shou tao	ota	ninan-editorial	日常对话与接续
+防烫取碗夹	450	fang tang qu wan jia	ota	ninan-editorial	日常对话与接续
+玻璃调味罐	450	bo li tiao wei guan	ota	ninan-editorial	日常对话与接续
+一次性冰袋	450	yi ci xing bing dai	ota	ninan-editorial	日常对话与接续
+备菜收纳盘	450	bei cai shou na pan	ota	ninan-editorial	日常对话与接续
+陶瓷蘸料碟	450	tao ci zhan liao die	ota	ninan-editorial	日常对话与接续
+保温焖烧杯	450	bao wen men shao bei	ota	ninan-editorial	日常对话与接续
+灶台防油贴	450	zao tai fang you tie	ota	ninan-editorial	日常对话与接续
+厨房防溅挡板	450	chu fang fang jian dang ban	ota	ninan-editorial	日常对话与接续
+下水道防臭盖	450	xia shui dao fang chou gai	ota	ninan-editorial	日常对话与接续
+水槽排水篮	450	shui cao pai shui lan	ota	ninan-editorial	日常对话与接续
+果蔬清洗篮	450	guo shu qing xi lan	ota	ninan-editorial	日常对话与接续
+餐盘沥水架	450	can pan li shui jia	ota	ninan-editorial	日常对话与接续
+分格保鲜盒	450	fen ge bao xian he	ota	ninan-editorial	日常对话与接续
+防漏饭盒	450	fang lou fan he	ota	ninan-editorial	日常对话与接续
+冰箱门封条	450	bing xiang men feng tiao	ota	ninan-editorial	日常对话与接续
+排水管接头	450	pai shui guan jie tou	ota	ninan-editorial	日常对话与接续
+按压式油壶	450	an ya shi you hu	ota	ninan-editorial	日常对话与接续
+玻璃油醋瓶	450	bo li you cu ping	ota	ninan-editorial	日常对话与接续
+密封储粮桶	450	mi feng chu liang tong	ota	ninan-editorial	日常对话与接续
+米桶量杯	450	mi tong liang bei	ota	ninan-editorial	日常对话与接续
+饭盒保温袋	450	fan he bao wen dai	ota	ninan-editorial	日常对话与接续
+小份分装盒	450	xiao fen fen zhuang he	ota	ninan-editorial	日常对话与接续
+长柄量勺	450	chang bing liang shao	ota	ninan-editorial	日常对话与接续
+紫米酸奶	450	zi mi suan nai	ota	ninan-editorial	日常对话与接续
+芋泥麻薯包	450	yu ni ma shu bao	ota	ninan-editorial	日常对话与接续
+南瓜吐司	450	nan gua tu si	ota	ninan-editorial	日常对话与接续
+胡萝卜餐包	450	hu luo bo can bao	ota	ninan-editorial	日常对话与接续
+香葱肉松卷	450	xiang cong rou song juan	ota	ninan-editorial	日常对话与接续
+杂粮饭团	450	za liang fan tuan	ota	ninan-editorial	日常对话与接续
+鸡肉蔬菜卷	450	ji rou shu cai juan	ota	ninan-editorial	日常对话与接续
+蘑菇鸡肉饭	450	mo gu ji rou fan	ota	ninan-editorial	日常对话与接续
+蒸南瓜块	450	zheng nan gua kuai	ota	ninan-editorial	日常对话与接续
+西芹炒虾仁	450	xi qin chao xia ren	ota	ninan-editorial	日常对话与接续
+蒜蓉炒菜心	450	suan rong chao cai xin	ota	ninan-editorial	日常对话与接续
+菌菇鸡汤	450	jun gu ji tang	ota	ninan-editorial	日常对话与接续
+番茄滑蛋饭	450	fan qie hua dan fan	ota	ninan-editorial	日常对话与接续
+黑椒鸡胸肉	450	hei jiao ji xiong rou	ota	ninan-editorial	日常对话与接续
+香菇蒸鸡腿	450	xiang gu zheng ji tui	ota	ninan-editorial	日常对话与接续
+虾仁蒸水蛋	450	xia ren zheng shui dan	ota	ninan-editorial	日常对话与接续
+酸汤肥牛面	450	suan tang fei niu mian	ota	ninan-editorial	日常对话与接续
+番茄牛腩面	450	fan qie niu nan mian	ota	ninan-editorial	日常对话与接续
+荷包蛋面	450	he bao dan mian	ota	ninan-editorial	日常对话与接续
+冰美式去冰	450	bing mei shi qu bing	ota	ninan-editorial	日常对话与接续
+热燕麦拿铁	450	re yan mai na tie	ota	ninan-editorial	日常对话与接续
+低糖酸奶	450	di tang suan nai	ota	ninan-editorial	日常对话与接续
+无糖茶饮	450	wu tang cha yin	ota	ninan-editorial	日常对话与接续
+公交换乘通道	450	gong jiao huan cheng tong dao	ota	ninan-editorial	日常对话与接续
+网约车等候区	450	wang yue che deng hou qu	ota	ninan-editorial	日常对话与接续
+出租车候车点	450	chu zu che hou che dian	ota	ninan-editorial	日常对话与接续
+夜间公交站	450	ye jian gong jiao zhan	ota	ninan-editorial	日常对话与接续
+景区接驳站	450	jing qu jie bo zhan	ota	ninan-editorial	日常对话与接续
+自行车停车区	450	zi xing che ting che qu	ota	ninan-editorial	日常对话与接续
+电梯检修通知	450	dian ti jian xiu tong zhi	ota	ninan-editorial	日常对话与接续
+末班车时刻	450	mo ban che shi ke	ota	ninan-editorial	日常对话与接续
+首班车时间	450	shou ban che shi jian	ota	ninan-editorial	日常对话与接续
+夜间停车费	450	ye jian ting che fei	ota	ninan-editorial	日常对话与接续
+取车二维码	450	qu che er wei ma	ota	ninan-editorial	日常对话与接续
+充电停车位	450	chong dian ting che wei	ota	ninan-editorial	日常对话与接续
+车位引导牌	450	che wei yin dao pai	ota	ninan-editorial	日常对话与接续
+地库缴费机	450	di ku jiao fei ji	ota	ninan-editorial	日常对话与接续
+地铁安检通道	450	di tie an jian tong dao	ota	ninan-editorial	日常对话与接续
+高铁换乘时间	450	gao tie huan cheng shi jian	ota	ninan-editorial	日常对话与接续
+露营折叠椅	450	lu ying zhe die yi	ota	ninan-editorial	日常对话与接续
+折叠露营桌	450	zhe die lu ying zhuo	ota	ninan-editorial	日常对话与接续
+野餐保冷包	450	ye can bao leng bao	ota	ninan-editorial	日常对话与接续
+户外餐具包	450	hu wai can ju bao	ota	ninan-editorial	日常对话与接续
+防水野餐布	450	fang shui ye can bu	ota	ninan-editorial	日常对话与接续
+便携帐篷灯	450	bian xie zhang peng deng	ota	ninan-editorial	日常对话与接续
+睡袋收纳袋	450	shui dai shou na dai	ota	ninan-editorial	日常对话与接续
+头灯备用电池	450	tou deng bei yong dian chi	ota	ninan-editorial	日常对话与接续
+轻便登山杖	450	qing bian deng shan zhang	ota	ninan-editorial	日常对话与接续
+行李箱保护套	450	xing li xiang bao hu tao	ota	ninan-editorial	日常对话与接续
+行李箱绑带	450	xing li xiang bang dai	ota	ninan-editorial	日常对话与接续
+证件防水袋	450	zheng jian fang shui dai	ota	ninan-editorial	日常对话与接续
+分装洗漱瓶	450	fen zhuang xi shu ping	ota	ninan-editorial	日常对话与接续
+便携晾衣绳	450	bian xie liang yi sheng	ota	ninan-editorial	日常对话与接续
+防水鞋袋	450	fang shui xie dai	ota	ninan-editorial	日常对话与接续
+便携洗衣袋	450	bian xie xi yi dai	ota	ninan-editorial	日常对话与接续
+一次性雨披	450	yi ci xing yu pi	ota	ninan-editorial	日常对话与接续
+车载遮阳挡	450	che zai zhe yang dang	ota	ninan-editorial	日常对话与接续
+防晒冰袖	450	fang shai bing xiu	ota	ninan-editorial	日常对话与接续
+儿童遮阳帽	450	er tong zhe yang mao	ota	ninan-editorial	日常对话与接续
+折叠宠物碗	450	zhe die chong wu wan	ota	ninan-editorial	日常对话与接续
+景区预约凭证	450	jing qu yu yue ping zheng	ota	ninan-editorial	日常对话与接续
+步道起点	450	bu dao qi dian	ota	ninan-editorial	日常对话与接续
+步道终点	450	bu dao zhong dian	ota	ninan-editorial	日常对话与接续
+游客中心入口	450	you ke zhong xin ru kou	ota	ninan-editorial	日常对话与接续
+显示器挂灯	450	xian shi qi gua deng	ota	ninan-editorial	日常对话与接续
+桌面理线盒	450	zhuo mian li xian he	ota	ninan-editorial	日常对话与接续
+桌底理线架	450	zhuo di li xian jia	ota	ninan-editorial	日常对话与接续
+磁吸理线夹	450	ci xi li xian jia	ota	ninan-editorial	日常对话与接续
+网线转接头	450	wang xian zhuan jie tou	ota	ninan-editorial	日常对话与接续
+视频转接线	450	shi pin zhuan jie xian	ota	ninan-editorial	日常对话与接续
+外接屏支架	450	wai jie ping zhi jia	ota	ninan-editorial	日常对话与接续
+手机支架底座	450	shou ji zhi jia di zuo	ota	ninan-editorial	日常对话与接续
+触控板保护膜	450	chu kong ban bao hu mo	ota	ninan-editorial	日常对话与接续
+耳塞收纳盒	450	er sai shou na he	ota	ninan-editorial	日常对话与接续
+相机肩带扣	450	xiang ji jian dai kou	ota	ninan-editorial	日常对话与接续
+镜头防尘盖	450	jing tou fang chen gai	ota	ninan-editorial	日常对话与接续
+相机防潮箱	450	xiang ji fang chao xiang	ota	ninan-editorial	日常对话与接续
+便携读卡器	450	bian xie du ka qi	ota	ninan-editorial	日常对话与接续
+双口充电头	450	shuang kou chong dian tou	ota	ninan-editorial	日常对话与接续
+打印机进纸盒	450	da yin ji jin zhi he	ota	ninan-editorial	日常对话与接续
+打印排队任务	450	da yin pai dui ren wu	ota	ninan-editorial	日常对话与接续
+线上参会链接	450	xian shang can hui lian jie	ota	ninan-editorial	日常对话与接续
+视频通话邀请	450	shi pin tong hua yao qing	ota	ninan-editorial	日常对话与接续
+抽屉分隔板	450	chou ti fen ge ban	ota	ninan-editorial	日常对话与接续
+可擦中性笔	450	ke ca zhong xing bi	ota	ninan-editorial	日常对话与接续
+金属长尾夹	450	jin shu chang wei jia	ota	ninan-editorial	日常对话与接续
+网格文件袋	450	wang ge wen jian dai	ota	ninan-editorial	日常对话与接续
+竖式文件架	450	shu shi wen jian jia	ota	ninan-editorial	日常对话与接续
+打孔文件夹	450	da kong wen jian jia	ota	ninan-editorial	日常对话与接续
+便携票据夹	450	bian xie piao ju jia	ota	ninan-editorial	日常对话与接续
+资料册内页	450	zi liao ce nei ye	ota	ninan-editorial	日常对话与接续
+活页替换纸	450	huo ye ti huan zhi	ota	ninan-editorial	日常对话与接续
+收纳标签贴	450	shou na biao qian tie	ota	ninan-editorial	日常对话与接续
+旅行票据袋	450	lv xing piao ju dai	ota	ninan-editorial	日常对话与接续
+便携订书机	450	bian xie ding shu ji	ota	ninan-editorial	日常对话与接续
+课桌收纳篮	450	ke zhuo shou na lan	ota	ninan-editorial	日常对话与接续
+借阅到期日	450	jie yue dao qi ri	ota	ninan-editorial	日常对话与接续
+自助还书箱	450	zi zhu hai shu xiang	ota	ninan-editorial	日常对话与接续
+借阅登记卡	450	jie yue deng ji ka	ota	ninan-editorial	日常对话与接续
+预约取书码	450	yu yue qu shu ma	ota	ninan-editorial	日常对话与接续
+图书预约单	450	tu shu yu yue dan	ota	ninan-editorial	日常对话与接续
+文印店取件码	450	wen yin dian qu jian ma	ota	ninan-editorial	日常对话与接续
+入校预约单	450	ru xiao yu yue dan	ota	ninan-editorial	日常对话与接续
+公寓报修单	450	gong yu bao xiu dan	ota	ninan-editorial	日常对话与接续
+工单进度查询	450	gong dan jin du cha xun	ota	ninan-editorial	日常对话与接续
+维修服务回单	450	wei xiu fu wu hui dan	ota	ninan-editorial	日常对话与接续
+物业报修记录	450	wu ye bao xiu ji lu	ota	ninan-editorial	日常对话与接续
+电梯维保通知	450	dian ti wei bao tong zhi	ota	ninan-editorial	日常对话与接续
+帮我留一份	450	bang wo liu yi fen	ota	ninan-editorial	日常对话与接续
+我去拿把伞	450	wo qu na ba san	ota	ninan-editorial	日常对话与接续
+我下车喊你	450	wo xia che han ni	ota	ninan-editorial	日常对话与接续
+先到先进去	450	xian dao xian jin qu	ota	ninan-editorial	日常对话与接续
+我给你带份饭	450	wo gei ni dai fen fan	ota	ninan-editorial	日常对话与接续
+我给你热饭	450	wo gei ni re fan	ota	ninan-editorial	日常对话与接续
+我去倒杯水	450	wo qu dao bei shui	ota	ninan-editorial	日常对话与接续
+记得带水杯	450	ji de dai shui bei	ota	ninan-editorial	日常对话与接续
+我去接个电话	450	wo qu jie ge dian hua	ota	ninan-editorial	日常对话与接续
+我晚点再打	450	wo wan dian zai da	ota	ninan-editorial	日常对话与接续
+我一会儿回电	450	wo yi hui er hui dian	ota	ninan-editorial	日常对话与接续
+你走到哪了	450	ni zou dao na le	ota	ninan-editorial	日常对话与接续
+你出站了吗	450	ni chu zhan le ma	ota	ninan-editorial	日常对话与接续
+我刚过安检	450	wo gang guo an jian	ota	ninan-editorial	日常对话与接续
+我走过头了	450	wo zou guo tou le	ota	ninan-editorial	日常对话与接续
+我绕了一圈	450	wo rao le yi quan	ota	ninan-editorial	日常对话与接续
+我去接你们	450	wo qu jie ni men	ota	ninan-editorial	日常对话与接续
+那班赶不上	450	na ban gan bu shang	ota	ninan-editorial	日常对话与接续
+等下一班吧	450	deng xia yi ban ba	ota	ninan-editorial	日常对话与接续
+先找个地方坐	450	xian zhao ge di fang zuo	ota	ninan-editorial	日常对话与接续
+我给你发站名	450	wo gei ni fa zhan ming	ota	ninan-editorial	日常对话与接续
+我去问下站务	450	wo qu wen xia zhan wu	ota	ninan-editorial	日常对话与接续
+我把原图发你	450	wo ba yuan tu fa ni	ota	ninan-editorial	日常对话与接续
+你看得到图吗	450	ni kan de dao tu ma	ota	ninan-editorial	日常对话与接续
+发个清晰版	450	fa ge qing xi ban	ota	ninan-editorial	日常对话与接续
+我给你转过去	450	wo gei ni zhuan guo qu	ota	ninan-editorial	日常对话与接续
+我晚点回复你	450	wo wan dian hui fu ni	ota	ninan-editorial	日常对话与接续
+我改好再发	450	wo gai hao zai fa	ota	ninan-editorial	日常对话与接续
+我整理好发你	450	wo zheng li hao fa ni	ota	ninan-editorial	日常对话与接续
+我核对下数字	450	wo he dui xia shu zi	ota	ninan-editorial	日常对话与接续
+你先忙正事	450	ni xian mang zheng shi	ota	ninan-editorial	日常对话与接续
+我快开完了	450	wo kuai kai wan le	ota	ninan-editorial	日常对话与接续
+我在会议室里	450	wo zai hui yi shi li	ota	ninan-editorial	日常对话与接续
+刚没开麦克风	450	gang mei kai mai ke feng	ota	ninan-editorial	日常对话与接续
+我去催一下	450	wo qu cui yi xia	ota	ninan-editorial	日常对话与接续
+过会儿提醒我	450	guo hui er ti xing wo	ota	ninan-editorial	日常对话与接续
+改到周五下午	450	gai dao zhou wu xia wu	ota	ninan-editorial	日常对话与接续
+挪到明天上午	450	nuo dao ming tian shang wu	ota	ninan-editorial	日常对话与接续
+我能晚点到吗	450	wo neng wan dian dao ma	ota	ninan-editorial	日常对话与接续
+咱们改天再约	450	zan men gai tian zai yue	ota	ninan-editorial	日常对话与接续
+先放冷藏室	450	xian fang leng cang shi	ota	ninan-editorial	日常对话与接续
+我把米淘好	450	wo ba mi tao hao	ota	ninan-editorial	日常对话与接续
+菜先焯下水	450	cai xian chao xia shui	ota	ninan-editorial	日常对话与接续
+饭好了叫我	450	fan hao le jiao wo	ota	ninan-editorial	日常对话与接续
+我先洗个碗	450	wo xian xi ge wan	ota	ninan-editorial	日常对话与接续
+把汤热一下	450	ba tang re yi xia	ota	ninan-editorial	日常对话与接续
+把盖子拧紧	450	ba gai zi ning jin	ota	ninan-editorial	日常对话与接续
+酱料分开装	450	jiang liao fen kai zhuang	ota	ninan-editorial	日常对话与接续
+汤别装太满	450	tang bie zhuang tai man	ota	ninan-editorial	日常对话与接续
+剩菜放冰箱	450	sheng cai fang bing xiang	ota	ninan-editorial	日常对话与接续
+水果洗好了	450	shui guo xi hao le	ota	ninan-editorial	日常对话与接续
+切点水果吃	450	qie dian shui guo chi	ota	ninan-editorial	日常对话与接续
+煮点热汤面	450	zhu dian re tang mian	ota	ninan-editorial	日常对话与接续
+你想吃啥菜	450	ni xiang chi sha cai	ota	ninan-editorial	日常对话与接续
+把桌子擦一下	450	ba zhuo zi ca yi xia	ota	ninan-editorial	日常对话与接续
+记得带上水杯	450	ji de dai shang shui bei	ota	ninan-editorial	日常对话与接续
+记得带上外套	450	ji de dai shang wai tao	ota	ninan-editorial	日常对话与接续
+记得带上泳帽	450	ji de dai shang yong mao	ota	ninan-editorial	日常对话与接续
+记得带上水壶	450	ji de dai shang shui hu	ota	ninan-editorial	日常对话与接续
+我到出站口了	450	wo dao chu zhan kou le	ota	ninan-editorial	日常对话与接续
+我到安检口了	450	wo dao an jian kou le	ota	ninan-editorial	日常对话与接续
+我来核对地址	450	wo lai he dui di zhi	ota	ninan-editorial	日常对话与接续
+我来改下日期	450	wo lai gai xia ri qi	ota	ninan-editorial	日常对话与接续
+我来开个会议	450	wo lai kai ge hui yi	ota	ninan-editorial	日常对话与接续
+我来看下地图	450	wo lai kan xia di tu	ota	ninan-editorial	日常对话与接续
+我来收拾桌子	450	wo lai shou shi zhuo zi	ota	ninan-editorial	日常对话与接续
+我先去取行李	450	wo xian qu qu xing li	ota	ninan-editorial	日常对话与接续
+我先去问问路	450	wo xian qu wen wen lu	ota	ninan-editorial	日常对话与接续
+等我回去再说	450	deng wo hui qu zai shuo	ota	ninan-editorial	日常对话与接续
+等我看完再说	450	deng wo kan wan zai shuo	ota	ninan-editorial	日常对话与接续
+锅盖面	450	guo gai mian	ota	ninan-editorial	日常对话与接续
+多带矛吻海龙	450	duo dai mao wen hai long	ota	ninan-editorial	日常对话与接续
+酱汁排骨	450	jiang zhi pai gu	ota	ninan-editorial	日常对话与接续
+酱汁鸡翅	450	jiang zhi ji chi	ota	ninan-editorial	日常对话与接续
+拐个弯儿	450	guai ge wan er	ota	ninan-editorial	日常对话与接续
+下一趟车	450	xia yi tang che	ota	ninan-editorial	日常对话与接续
+电梯来了	450	dian ti lai le	ota	ninan-editorial	日常对话与接续
+我等你啊	450	wo deng ni a	ota	ninan-editorial	日常对话与接续
+到家就好	450	dao jia jiu hao	ota	ninan-editorial	日常对话与接续
+要下车了	450	yao xia che le	ota	ninan-editorial	日常对话与接续
+快没油了	450	kuai mei you le	ota	ninan-editorial	日常对话与接续
+洗干净了	450	xi gan jing le	ota	ninan-editorial	日常对话与接续
+打开文件	450	da kai wen jian	ota	ninan-editorial	日常对话与接续
+能看到吗	450	neng kan dao ma	ota	ninan-editorial	日常对话与接续
+共享一下	450	gong xiang yi xia	ota	ninan-editorial	日常对话与接续
+开始准备	450	kai shi zhun bei	ota	ninan-editorial	日常对话与接续
+换个地址	450	huan ge di zhi	ota	ninan-editorial	日常对话与接续
+收件电话	450	shou jian dian hua	ota	ninan-editorial	日常对话与接续
+登记一下	450	deng ji yi xia	ota	ninan-editorial	日常对话与接续
+便当盒	450	bian dang he	ota	ninan-editorial	日常对话与接续
+餐具柜	450	can ju gui	ota	ninan-editorial	日常对话与接续
+靠窗座位	450	kao chuang zuo wei	ota	ninan-editorial	日常对话与接续
+上车地点	450	shang che di dian	ota	ninan-editorial	日常对话与接续
+拐个弯	450	guai ge wan	ota	ninan-editorial	日常对话与接续
+参会人员	450	can hui ren yuan	ota	ninan-editorial	日常对话与接续
+电源插头	450	dian yuan cha tou	ota	ninan-editorial	日常对话与接续
+历史版本	450	li shi ban ben	ota	ninan-editorial	日常对话与接续
+最终版本	450	zui zhong ban ben	ota	ninan-editorial	日常对话与接续
+表格模板	450	biao ge mu ban	ota	ninan-editorial	日常对话与接续
+双面打印	450	shuang mian da yin	ota	ninan-editorial	日常对话与接续

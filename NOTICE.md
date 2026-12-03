@@ -131,3 +131,5 @@ Ninan edited the new everyday expressions and calibrated the nine-key preference
 Ninan edited the new everyday expressions and calibrated the nine-key preferences. The full Chinese table retains its rime-ice attribution and GPL-3.0 distribution. [Frozen inputs and reproduction instructions](updates/2026-12-01-short-chat-and-supplies/README.md).
 
 The 2026-12-04 continuation and nine-key release uses the same fixed rime-ice and Chinese main inputs. Sources, reviewed word lists and reproduction scripts are archived in `updates/2026-12-04-continuations-t9/`.
+
+The 2026-12-04 daily essentials release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-04-daily-essentials/` and `updates/2026-12-04-daily-essentials/`.
