@@ -4508,3 +4508,179 @@
 最终版本	450	zui zhong ban ben	ota	ninan-editorial	日常对话与接续
 表格模板	450	biao ge mu ban	ota	ninan-editorial	日常对话与接续
 双面打印	450	shuang mian da yin	ota	ninan-editorial	日常对话与接续
+
+# 2026-12-04：公开例句及对标词形支持的常用口语，纯声母回放筛选。
+他对我说	450	ta dui wo shuo	ota	ninan-editorial	例句与对标词形核对
+我的名字叫	450	wo de ming zi jiao	ota	ninan-editorial	例句与对标词形核对
+怎么会有	450	zen me hui you	ota	ninan-editorial	例句与对标词形核对
+喝药了	450	he yao le	ota	ninan-editorial	例句与对标词形核对
+骗了我	450	pian le wo	ota	ninan-editorial	例句与对标词形核对
+不走吗	450	bu zou ma	ota	ninan-editorial	例句与对标词形核对
+不是他的	450	bu shi ta de	ota	ninan-editorial	例句与对标词形核对
+不只是你	450	bu zhi shi ni	ota	ninan-editorial	例句与对标词形核对
+这首曲子	450	zhe shou qu zi	ota	ninan-editorial	例句与对标词形核对
+不来不行	450	bu lai bu xing	ota	ninan-editorial	例句与对标词形核对
+他说话了	450	ta shuo hua le	ota	ninan-editorial	例句与对标词形核对
+他比我高	450	ta bi wo gao	ota	ninan-editorial	例句与对标词形核对
+我不在的时候	450	wo bu zai de shi hou	ota	ninan-editorial	例句与对标词形核对
+我认识她	450	wo ren shi ta	ota	ninan-editorial	例句与对标词形核对
+你喜欢哪个	450	ni xi huan na ge	ota	ninan-editorial	例句与对标词形核对
+我们就走	450	wo men jiu zou	ota	ninan-editorial	例句与对标词形核对
+但我不确定	450	dan wo bu que ding	ota	ninan-editorial	例句与对标词形核对
+您有空吗	450	nin you kong ma	ota	ninan-editorial	例句与对标词形核对
+在人群中	450	zai ren qun zhong	ota	ninan-editorial	例句与对标词形核对
+让他进来	450	rang ta jin lai	ota	ninan-editorial	例句与对标词形核对
+快点开始	450	kuai dian kai shi	ota	ninan-editorial	例句与对标词形核对
+我全知道	450	wo quan zhi dao	ota	ninan-editorial	例句与对标词形核对
+这是第一步	450	zhe shi di yi bu	ota	ninan-editorial	例句与对标词形核对
+别这么说嘛	450	bie zhe me shuo ma	ota	ninan-editorial	例句与对标词形核对
+我会告诉她	450	wo hui gao su ta	ota	ninan-editorial	例句与对标词形核对
+谢谢您的好意	450	xie xie nin de hao yi	ota	ninan-editorial	例句与对标词形核对
+天气真热	450	tian qi zhen re	ota	ninan-editorial	例句与对标词形核对
+哪儿的话	450	na er de hua	ota	ninan-editorial	例句与对标词形核对
+但没有办法	450	dan mei you ban fa	ota	ninan-editorial	例句与对标词形核对
+也许你说得对	450	ye xu ni shuo de dui	ota	ninan-editorial	例句与对标词形核对
+但与此同时	450	dan yu ci tong shi	ota	ninan-editorial	例句与对标词形核对
+这倒是事实	450	zhe dao shi shi shi	ota	ninan-editorial	例句与对标词形核对
+他很内向	450	ta hen nei xiang	ota	ninan-editorial	例句与对标词形核对
+我跟你一样高	450	wo gen ni yi yang gao	ota	ninan-editorial	例句与对标词形核对
+你出过国吗	450	ni chu guo guo ma	ota	ninan-editorial	例句与对标词形核对
+整个人都懵了	450	zheng ge ren dou meng le	ota	ninan-editorial	例句与对标词形核对
+但不论如何	450	dan bu lun ru he	ota	ninan-editorial	例句与对标词形核对
+但据我观察	450	dan ju wo guan cha	ota	ninan-editorial	例句与对标词形核对
+你可以去	450	ni ke yi qu	ota	ninan-editorial	例句与对标词形核对
+不能出去	450	bu neng chu qu	ota	ninan-editorial	例句与对标词形核对
+我很开心	450	wo hen kai xin	ota	ninan-editorial	例句与对标词形核对
+我才想起来	450	wo cai xiang qi lai	ota	ninan-editorial	例句与对标词形核对
+我朋友说	450	wo peng you shuo	ota	ninan-editorial	例句与对标词形核对
+我太无聊了	450	wo tai wu liao le	ota	ninan-editorial	例句与对标词形核对
+我没吃饭	450	wo mei chi fan	ota	ninan-editorial	例句与对标词形核对
+就告诉我	450	jiu gao su wo	ota	ninan-editorial	例句与对标词形核对
+也不想去	450	ye bu xiang qu	ota	ninan-editorial	例句与对标词形核对
+你吓死我了	450	ni xia si wo le	ota	ninan-editorial	例句与对标词形核对
+在吃东西	450	zai chi dong xi	ota	ninan-editorial	例句与对标词形核对
+和之前一样	450	he zhi qian yi yang	ota	ninan-editorial	例句与对标词形核对
+我啥也没说	450	wo sha ye mei shuo	ota	ninan-editorial	例句与对标词形核对
+不给你了	450	bu gei ni le	ota	ninan-editorial	例句与对标词形核对
+拉我进群	450	la wo jin qun	ota	ninan-editorial	例句与对标词形核对
+暂时不需要	450	zan shi bu xu yao	ota	ninan-editorial	例句与对标词形核对
+我放不下	450	wo fang bu xia	ota	ninan-editorial	例句与对标词形核对
+算我一个	450	suan wo yi ge	ota	ninan-editorial	例句与对标词形核对
+你可以来	450	ni ke yi lai	ota	ninan-editorial	例句与对标词形核对
+我突然想到	450	wo tu ran xiang dao	ota	ninan-editorial	例句与对标词形核对
+怪吓人的	450	guai xia ren de	ota	ninan-editorial	例句与对标词形核对
+你选哪个	450	ni xuan na ge	ota	ninan-editorial	例句与对标词形核对
+他不来了	450	ta bu lai le	ota	ninan-editorial	例句与对标词形核对
+我自己做的	450	wo zi ji zuo de	ota	ninan-editorial	例句与对标词形核对
+再这样下去	450	zai zhe yang xia qu	ota	ninan-editorial	例句与对标词形核对
+很好吃的	450	hen hao chi de	ota	ninan-editorial	例句与对标词形核对
+不够吗	450	bu gou ma	ota	ninan-editorial	例句与对标词形核对
+我很伤心	450	wo hen shang xin	ota	ninan-editorial	例句与对标词形核对
+还下雨吗	450	hai xia yu ma	ota	ninan-editorial	例句与对标词形核对
+我很确定	450	wo hen que ding	ota	ninan-editorial	例句与对标词形核对
+如果方便的话	450	ru guo fang bian de hua	ota	ninan-editorial	例句与对标词形核对
+我差点忘了	450	wo cha dian wang le	ota	ninan-editorial	例句与对标词形核对
+我说错了吗	450	wo shuo cuo le ma	ota	ninan-editorial	例句与对标词形核对
+我在等他	450	wo zai deng ta	ota	ninan-editorial	例句与对标词形核对
+我会告诉你	450	wo hui gao su ni	ota	ninan-editorial	例句与对标词形核对
+有钱的话	450	you qian de hua	ota	ninan-editorial	例句与对标词形核对
+顺便问一下	450	shun bian wen yi xia	ota	ninan-editorial	例句与对标词形核对
+你太棒了	450	ni tai bang le	ota	ninan-editorial	例句与对标词形核对
+我记不得了	450	wo ji bu de le	ota	ninan-editorial	例句与对标词形核对
+他在学校	450	ta zai xue xiao	ota	ninan-editorial	例句与对标词形核对
+我撑不住了	450	wo cheng bu zhu le	ota	ninan-editorial	例句与对标词形核对
+你这么忙	450	ni zhe me mang	ota	ninan-editorial	例句与对标词形核对
+他来不来	450	ta lai bu lai	ota	ninan-editorial	例句与对标词形核对
+我喜欢那个	450	wo xi huan na ge	ota	ninan-editorial	例句与对标词形核对
+你醒了没	450	ni xing le mei	ota	ninan-editorial	例句与对标词形核对
+你们有吗	450	ni men you ma	ota	ninan-editorial	例句与对标词形核对
+我动不了	450	wo dong bu liao	ota	ninan-editorial	例句与对标词形核对
+你不开心吗	450	ni bu kai xin ma	ota	ninan-editorial	例句与对标词形核对
+他说的话	450	ta shuo de hua	ota	ninan-editorial	例句与对标词形核对
+我想减肥	450	wo xiang jian fei	ota	ninan-editorial	例句与对标词形核对
+天太冷了	450	tian tai leng le	ota	ninan-editorial	例句与对标词形核对
+别听他的	450	bie ting ta de	ota	ninan-editorial	例句与对标词形核对
+和我一起去	450	he wo yi qi qu	ota	ninan-editorial	例句与对标词形核对
+我有点担心	450	wo you dian dan xin	ota	ninan-editorial	例句与对标词形核对
+我一个人去	450	wo yi ge ren qu	ota	ninan-editorial	例句与对标词形核对
+你看不见吗	450	ni kan bu jian ma	ota	ninan-editorial	例句与对标词形核对
+我听不出来	450	wo ting bu chu lai	ota	ninan-editorial	例句与对标词形核对
+你说的没错	450	ni shuo de mei cuo	ota	ninan-editorial	例句与对标词形核对
+我帮不了你	450	wo bang bu liao ni	ota	ninan-editorial	例句与对标词形核对
+我不吃肉	450	wo bu chi rou	ota	ninan-editorial	例句与对标词形核对
+恭喜你了	450	gong xi ni le	ota	ninan-editorial	例句与对标词形核对
+我洗了个澡	450	wo xi le ge zao	ota	ninan-editorial	例句与对标词形核对
+我听不清楚	450	wo ting bu qing chu	ota	ninan-editorial	例句与对标词形核对
+我也不会做	450	wo ye bu hui zuo	ota	ninan-editorial	例句与对标词形核对
+我躺在床上	450	wo tang zai chuang shang	ota	ninan-editorial	例句与对标词形核对
+吃过了没	450	chi guo le mei	ota	ninan-editorial	例句与对标词形核对
+我有一个问题	450	wo you yi ge wen ti	ota	ninan-editorial	例句与对标词形核对
+你学什么	450	ni xue shen me	ota	ninan-editorial	例句与对标词形核对
+别感冒了	450	bie gan mao le	ota	ninan-editorial	例句与对标词形核对
+你觉着呢	450	ni jue zhe ne	ota	ninan-editorial	例句与对标词形核对
+我要买衣服	450	wo yao mai yi fu	ota	ninan-editorial	例句与对标词形核对
+我也不想去了	450	wo ye bu xiang qu le	ota	ninan-editorial	例句与对标词形核对
+会没事的	450	hui mei shi de	ota	ninan-editorial	例句与对标词形核对
+你想知道吗	450	ni xiang zhi dao ma	ota	ninan-editorial	例句与对标词形核对
+你说说吧	450	ni shuo shuo ba	ota	ninan-editorial	例句与对标词形核对
+我哪也不去	450	wo na ye bu qu	ota	ninan-editorial	例句与对标词形核对
+挺有趣的	450	ting you qu de	ota	ninan-editorial	例句与对标词形核对
+你能来吗	450	ni neng lai ma	ota	ninan-editorial	例句与对标词形核对
+他不想去	450	ta bu xiang qu	ota	ninan-editorial	例句与对标词形核对
+这不现实	450	zhe bu xian shi	ota	ninan-editorial	例句与对标词形核对
+考虑好了吗	450	kao lv hao le ma	ota	ninan-editorial	例句与对标词形核对
+我给你做饭	450	wo gei ni zuo fan	ota	ninan-editorial	例句与对标词形核对
+我现在不知道	450	wo xian zai bu zhi dao	ota	ninan-editorial	例句与对标词形核对
+我不会喝酒	450	wo bu hui he jiu	ota	ninan-editorial	例句与对标词形核对
+不下雨的话	450	bu xia yu de hua	ota	ninan-editorial	例句与对标词形核对
+我起得早	450	wo qi de zao	ota	ninan-editorial	例句与对标词形核对
+可以这样说	450	ke yi zhe yang shuo	ota	ninan-editorial	例句与对标词形核对
+他们到了	450	ta men dao le	ota	ninan-editorial	例句与对标词形核对
+是我做的	450	shi wo zuo de	ota	ninan-editorial	例句与对标词形核对
+第二个吧	450	di er ge ba	ota	ninan-editorial	例句与对标词形核对
+你会开车	450	ni hui kai che	ota	ninan-editorial	例句与对标词形核对
+我睡沙发	450	wo shui sha fa	ota	ninan-editorial	例句与对标词形核对
+今天不下雨	450	jin tian bu xia yu	ota	ninan-editorial	例句与对标词形核对
+我要存钱	450	wo yao cun qian	ota	ninan-editorial	例句与对标词形核对
+我很失望	450	wo hen shi wang	ota	ninan-editorial	例句与对标词形核对
+你最近怎样	450	ni zui jin zen yang	ota	ninan-editorial	例句与对标词形核对
+最近还好么	450	zui jin hai hao me	ota	ninan-editorial	例句与对标词形核对
+上飞机了	450	shang fei ji le	ota	ninan-editorial	例句与对标词形核对
+就来不及了	450	jiu lai bu ji le	ota	ninan-editorial	例句与对标词形核对
+我很担心你	450	wo hen dan xin ni	ota	ninan-editorial	例句与对标词形核对
+你先吃着	450	ni xian chi zhe	ota	ninan-editorial	例句与对标词形核对
+下次找你	450	xia ci zhao ni	ota	ninan-editorial	例句与对标词形核对
+不然咋办	450	bu ran za ban	ota	ninan-editorial	例句与对标词形核对
+停了吗	450	ting le ma	ota	ninan-editorial	例句与对标词形核对
+没问题吧	450	mei wen ti ba	ota	ninan-editorial	例句与对标词形核对
+怎么回事啊	450	zen me hui shi a	ota	ninan-editorial	例句与对标词形核对
+看得见吗	450	kan de jian ma	ota	ninan-editorial	例句与对标词形核对
+我还不知道	450	wo hai bu zhi dao	ota	ninan-editorial	例句与对标词形核对
+说得没错	450	shuo de mei cuo	ota	ninan-editorial	例句与对标词形核对
+有道理啊	450	you dao li a	ota	ninan-editorial	例句与对标词形核对
+原来是这样	450	yuan lai shi zhe yang	ota	ninan-editorial	例句与对标词形核对
+没说清楚	450	mei shuo qing chu	ota	ninan-editorial	例句与对标词形核对
+我打错了	450	wo da cuo le	ota	ninan-editorial	例句与对标词形核对
+太感谢了	450	tai gan xie le	ota	ninan-editorial	例句与对标词形核对
+都准备好了	450	dou zhun bei hao le	ota	ninan-editorial	例句与对标词形核对
+你准备好了吗	450	ni zhun bei hao le ma	ota	ninan-editorial	例句与对标词形核对
+有没有时间	450	you mei you shi jian	ota	ninan-editorial	例句与对标词形核对
+我也这么想	450	wo ye zhe me xiang	ota	ninan-editorial	例句与对标词形核对
+那倒不至于	450	na dao bu zhi yu	ota	ninan-editorial	例句与对标词形核对
+你还好吗	450	ni hai hao ma	ota	ninan-editorial	例句与对标词形核对
+过得好吗	450	guo de hao ma	ota	ninan-editorial	例句与对标词形核对
+我还有点事	450	wo hai you dian shi	ota	ninan-editorial	例句与对标词形核对
+天都黑了	450	tian du hei le	ota	ninan-editorial	例句与对标词形核对
+睡得好吗	450	shui de hao ma	ota	ninan-editorial	例句与对标词形核对
+你吃饱了吗	450	ni chi bao le ma	ota	ninan-editorial	例句与对标词形核对
+真没想到	450	zhen mei xiang dao	ota	ninan-editorial	例句与对标词形核对
+那可不一定	450	na ke bu yi ding	ota	ninan-editorial	例句与对标词形核对
+差点忘记了	450	cha dian wang ji le	ota	ninan-editorial	例句与对标词形核对
+让我想想	450	rang wo xiang xiang	ota	ninan-editorial	例句与对标词形核对
+不介意	450	bu jie yi	ota	ninan-editorial	例句与对标词形核对
+看不清楚	450	kan bu qing chu	ota	ninan-editorial	例句与对标词形核对
+看得出来	450	kan de chu lai	ota	ninan-editorial	例句与对标词形核对
+你说得	450	ni shuo de	ota	ninan-editorial	例句与对标词形核对
+我不太	450	wo bu tai	ota	ninan-editorial	例句与对标词形核对
+跟我一起	450	gen wo yi qi	ota	ninan-editorial	例句与对标词形核对
+和我一起	450	he wo yi qi	ota	ninan-editorial	例句与对标词形核对

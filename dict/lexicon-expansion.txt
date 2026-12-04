@@ -12807,3 +12807,381 @@
 麻烦发一下车次	5	ma fan fa yi xia che ci
 麻烦发一下链接	5	ma fan fa yi xia lian jie
 黑椒鸡胸肉	5	hei jiao ji xiong rou
+
+# 2026-12-04：对标输入法中收录的日常短句；部分在 Tatoeba 中文例句中也独立成句。
+一切按计划进行	5	yi qie an ji hua jin xing
+三天之后	5	san tian zhi hou
+上飞机了	5	shang fei ji le
+下次叫我	5	xia ci jiao wo
+下次找你	5	xia ci zhao ni
+下次玩	5	xia ci wan
+下课了吗	5	xia ke le ma
+下雨吗	5	xia yu ma
+不下雨的话	5	bu xia yu de hua
+不只是你	5	bu zhi shi ni
+不咋地	5	bu za di
+不坐了	5	bu zuo le
+不够吗	5	bu gou ma
+不好意思打扰您	5	bu hao yi si da rao nin
+不是他的	5	bu shi ta de
+不来不行	5	bu lai bu xing
+不然咋办	5	bu ran za ban
+不给你了	5	bu gei ni le
+不能出去	5	bu neng chu qu
+不谈了	5	bu tan le
+不走吗	5	bu zou ma
+之后呢	5	zhi hou ne
+也不想去	5	ye bu xiang qu
+也许你说得对	5	ye xu ni shuo de dui
+买到啦	5	mai dao la
+今天不下雨	5	jin tian bu xia yu
+他不想去	5	ta bu xiang qu
+他不来了	5	ta bu lai le
+他们到了	5	ta men dao le
+他们都知道	5	ta men dou zhi dao
+他在学校	5	ta zai xue xiao
+他在说什么	5	ta zai shuo shen me
+他对我说	5	ta dui wo shuo
+他很内向	5	ta hen nei xiang
+他来不来	5	ta lai bu lai
+他比我高	5	ta bi wo gao
+他没来	5	ta mei lai
+他累了	5	ta lei le
+他说的话	5	ta shuo de hua
+他说话了	5	ta shuo hua le
+他跑了	5	ta pao le
+休息一会吧	5	xiu xi yi hui ba
+休息了吗	5	xiu xi le ma
+会告诉你的	5	hui gao su ni de
+会没事的	5	hui mei shi de
+但不论如何	5	dan bu lun ru he
+但与此同时	5	dan yu ci tong shi
+但我不确定	5	dan wo bu que ding
+但据我观察	5	dan ju wo guan cha
+但没有办法	5	dan mei you ban fa
+你不开心吗	5	ni bu kai xin ma
+你也要去	5	ni ye yao qu
+你们有吗	5	ni men you ma
+你会开车	5	ni hui kai che
+你会游泳	5	ni hui you yong
+你先吃着	5	ni xian chi zhe
+你先听	5	ni xian ting
+你几年级	5	ni ji nian ji
+你出过国吗	5	ni chu guo guo ma
+你可以去	5	ni ke yi qu
+你可以来	5	ni ke yi lai
+你吃过饭了吗	5	ni chi guo fan le ma
+你吓死我了	5	ni xia si wo le
+你喜欢哪个	5	ni xi huan na ge
+你喜欢旅行吗	5	ni xi huan lv xing ma
+你回来的时候	5	ni hui lai de shi hou
+你太棒了	5	ni tai bang le
+你好细心	5	ni hao xi xin
+你学什么	5	ni xue shen me
+你应该去	5	ni ying gai qu
+你往前走	5	ni wang qian zou
+你怎么还不睡觉	5	ni zen me hai bu shui jiao
+你想知道吗	5	ni xiang zhi dao ma
+你最近怎样	5	ni zui jin zen yang
+你来得正是时候	5	ni lai de zheng shi shi hou
+你看不见吗	5	ni kan bu jian ma
+你睡觉去吧	5	ni shui jiao qu ba
+你能来吗	5	ni neng lai ma
+你觉着呢	5	ni jue zhe ne
+你说的没错	5	ni shuo de mei cuo
+你说说吧	5	ni shuo shuo ba
+你说错了	5	ni shuo cuo le
+你这么忙	5	ni zhe me mang
+你选哪个	5	ni xuan na ge
+你醒了没	5	ni xing le mei
+修了吗	5	xiu le ma
+停了吗	5	ting le ma
+偶尔吧	5	ou er ba
+先溜了	5	xian liu le
+再这样下去	5	zai zhe yang xia qu
+别听他的	5	bie ting ta de
+别感冒了	5	bie gan mao le
+别碰它	5	bie peng ta
+别见外	5	bie jian wai
+别这么说嘛	5	bie zhe me shuo ma
+原因呢	5	yuan yin ne
+取点钱	5	qu dian qian
+可以给我吗	5	ke yi gei wo ma
+可以这样说	5	ke yi zhe yang shuo
+吃早餐了	5	chi zao can le
+吃过了没	5	chi guo le mei
+周日见	5	zhou ri jian
+和之前一样	5	he zhi qian yi yang
+和好吧	5	he hao ba
+和我一起去	5	he wo yi qi qu
+哪儿的话	5	na er de hua
+喝药了	5	he yao le
+在人群中	5	zai ren qun zhong
+在吃东西	5	zai chi dong xi
+在她家	5	zai ta jia
+在椅子上	5	zai yi zi shang
+大家早安	5	da jia zao an
+天太冷了	5	tian tai leng le
+天气真热	5	tian qi zhen re
+天热了	5	tian re le
+太有型了	5	tai you xing le
+如果方便	5	ru guo fang bian
+如果方便的话	5	ru guo fang bian de hua
+小心扒手	5	xiao xin pa shou
+就告诉我	5	jiu gao su wo
+就来不及了	5	jiu lai bu ji le
+幸运的是	5	xing yun de shi
+很好吃的	5	hen hao chi de
+快点开始	5	kuai dian kai shi
+怎么会有	5	zen me hui you
+怪吓人的	5	guai xia ren de
+恭喜你了	5	gong xi ni le
+您有空吗	5	nin you kong ma
+您说得对	5	nin shuo de dui
+我一个人去	5	wo yi ge ren qu
+我上学	5	wo shang xue
+我不会喝酒	5	wo bu hui he jiu
+我不冷	5	wo bu leng
+我不吃肉	5	wo bu chi rou
+我不在的时候	5	wo bu zai de shi hou
+我不是这个意思	5	wo bu shi zhe ge yi si
+我不这么认为	5	wo bu zhe me ren wei
+我中奖了	5	wo zhong jiang le
+我也不会做	5	wo ye bu hui zuo
+我也不想去了	5	wo ye bu xiang qu le
+我也不要	5	wo ye bu yao
+我也开心	5	wo ye kai xin
+我也紧张	5	wo ye jin zhang
+我们就走	5	wo men jiu zou
+我会告诉你	5	wo hui gao su ni
+我会告诉她	5	wo hui gao su ta
+我会帮你	5	wo hui bang ni
+我会帮你的	5	wo hui bang ni de
+我值班	5	wo zhi ban
+我做东	5	wo zuo dong
+我先用	5	wo xian yong
+我全知道	5	wo quan zhi dao
+我再说一次	5	wo zai shuo yi ci
+我刷牙	5	wo shua ya
+我动不了	5	wo dong bu liao
+我吃多了	5	wo chi duo le
+我吃好饭了	5	wo chi hao fan le
+我吓一跳	5	wo xia yi tiao
+我吓坏了	5	wo xia huai le
+我听不出来	5	wo ting bu chu lai
+我听不清楚	5	wo ting bu qing chu
+我哪也不去	5	wo na ye bu qu
+我啥也没说	5	wo sha ye mei shuo
+我喜欢狗	5	wo xi huan gou
+我喜欢猫	5	wo xi huan mao
+我喜欢那个	5	wo xi huan na ge
+我回家后	5	wo hui jia hou
+我回家啦	5	wo hui jia la
+我在吃面	5	wo zai chi mian
+我在查	5	wo zai cha
+我在用	5	wo zai yong
+我在等他	5	wo zai deng ta
+我在线	5	wo zai xian
+我太忙了	5	wo tai mang le
+我太无聊了	5	wo tai wu liao le
+我太饿了	5	wo tai e le
+我头晕	5	wo tou yun
+我头疼	5	wo tou teng
+我妈来了	5	wo ma lai le
+我家也是	5	wo jia ye shi
+我家附近	5	wo jia fu jin
+我就买了	5	wo jiu mai le
+我就是不知道	5	wo jiu shi bu zhi dao
+我差点忘了	5	wo cha dian wang le
+我帮不了你	5	wo bang bu liao ni
+我很伤心	5	wo hen shang xin
+我很困	5	wo hen kun
+我很失望	5	wo hen shi wang
+我很尴尬	5	wo hen gan ga
+我很幸运	5	wo hen xing yun
+我很开心	5	wo hen kai xin
+我很懒	5	wo hen lan
+我很担心你	5	wo hen dan xin ni
+我很着急	5	wo hen zhao ji
+我很确定	5	wo hen que ding
+我很自豪	5	wo hen zi hao
+我忙死了	5	wo mang si le
+我快好了	5	wo kuai hao le
+我想不起来了	5	wo xiang bu qi lai le
+我想减肥	5	wo xiang jian fei
+我想参加	5	wo xiang can jia
+我戒烟了	5	wo jie yan le
+我才刚开始	5	wo cai gang kai shi
+我才想起来	5	wo cai xiang qi lai
+我打游戏	5	wo da you xi
+我找她	5	wo zhao ta
+我担心你	5	wo dan xin ni
+我拉肚子	5	wo la du zi
+我拉肚子了	5	wo la du zi le
+我挺忙	5	wo ting mang
+我搞定了	5	wo gao ding le
+我撑不住了	5	wo cheng bu zhu le
+我放不下	5	wo fang bu xia
+我敢打赌	5	wo gan da du
+我明天去	5	wo ming tian qu
+我是新来的	5	wo shi xin lai de
+我有一个问题	5	wo you yi ge wen ti
+我有些事	5	wo you xie shi
+我有点忙	5	wo you dian mang
+我有点担心	5	wo you dian dan xin
+我有点累	5	wo you dian lei
+我有空	5	wo you kong
+我朋友说	5	wo peng you shuo
+我正好	5	wo zheng hao
+我比你高	5	wo bi ni gao
+我没买	5	wo mei mai
+我没写	5	wo mei xie
+我没吃饭	5	wo mei chi fan
+我没听见	5	wo mei ting jian
+我没听说过	5	wo mei ting shuo guo
+我没听过	5	wo mei ting guo
+我没带伞	5	wo mei dai san
+我没生气	5	wo mei sheng qi
+我注册了	5	wo zhu ce le
+我洗了个澡	5	wo xi le ge zao
+我洗好了	5	wo xi hao le
+我现在不知道	5	wo xian zai bu zhi dao
+我的名字叫	5	wo de ming zi jiao
+我真高兴	5	wo zhen gao xing
+我眼睛疼	5	wo yan jing teng
+我着急了	5	wo zhao ji le
+我睡沙发	5	wo shui sha fa
+我突然想到	5	wo tu ran xiang dao
+我给你做饭	5	wo gei ni zuo fan
+我给你钱	5	wo gei ni qian
+我给忘了	5	wo gei wang le
+我缺钱	5	wo que qian
+我胃疼	5	wo wei teng
+我腰疼	5	wo yao teng
+我自己做的	5	wo zi ji zuo de
+我要买衣服	5	wo yao mai yi fu
+我要存钱	5	wo yao cun qian
+我见过他	5	wo jian guo ta
+我认识她	5	wo ren shi ta
+我记不得了	5	wo ji bu de le
+我讲完了	5	wo jiang wan le
+我误会了	5	wo wu hui le
+我说错了吗	5	wo shuo cuo le ma
+我起得早	5	wo qi de zao
+我跟你一样高	5	wo gen ni yi yang gao
+我躺在床上	5	wo tang zai chuang shang
+我还在看	5	wo hai zai kan
+我还没吃	5	wo hai mei chi
+我还没试	5	wo hai mei shi
+我还没醒	5	wo hai mei xing
+我问过他	5	wo wen guo ta
+我饱了	5	wo bao le
+批了吗	5	pi le ma
+把灯关掉	5	ba deng guan diao
+拉我进群	5	la wo jin qun
+挺有趣的	5	ting you qu de
+整个人都懵了	5	zheng ge ren dou meng le
+是我做的	5	shi wo zuo de
+是我朋友	5	shi wo peng you
+暂时不需要	5	zan shi bu xu yao
+最近还好么	5	zui jin hai hao me
+有人找你	5	you ren zhao ni
+有人说过	5	you ren shuo guo
+有人走了	5	you ren zou le
+有什么区别吗	5	you shen me qu bie ma
+有可能吗	5	you ke neng ma
+有没有雨	5	you mei you yu
+有钱的话	5	you qian de hua
+来瞧瞧	5	lai qiao qiao
+现在想想	5	xian zai xiang xiang
+现在正好	5	xian zai zheng hao
+由我来做	5	you wo lai zuo
+留下来的	5	liu xia lai de
+看着路	5	kan zhe lu
+真羡慕你	5	zhen xian mu ni
+第二个吧	5	di er ge ba
+算我一个	5	suan wo yi ge
+网上买的	5	wang shang mai de
+考虑好了吗	5	kao lv hao le ma
+能加你微信吗	5	neng jia ni wei xin ma
+要吃吗	5	yao chi ma
+要留神	5	yao liu shen
+认识了吗	5	ren shi le ma
+让一步	5	rang yi bu
+让他进来	5	rang ta jin lai
+话再说回来	5	hua zai shuo hui lai
+说一套	5	shuo yi tao
+说出来嘛	5	shuo chu lai ma
+说重点	5	shuo zhong dian
+请来电	5	qing lai dian
+谢谢你的建议	5	xie xie ni de jian yi
+谢谢您的好意	5	xie xie nin de hao yi
+谢谢您的答复	5	xie xie nin de da fu
+走回来了	5	zou hui lai le
+超赞的	5	chao zan de
+身体好了	5	shen ti hao le
+还下雨吗	5	hai xia yu ma
+还在下雨	5	hai zai xia yu
+还挺好吃	5	hai ting hao chi
+还有别的吗	5	hai you bie de ma
+还没下雨	5	hai mei xia yu
+这不现实	5	zhe bu xian shi
+这个价格	5	zhe ge jia ge
+这么热闹	5	zhe me re nao
+这倒是事实	5	zhe dao shi shi shi
+这张票	5	zhe zhang piao
+这是什么语言	5	zhe shi shen me yu yan
+这是第一步	5	zhe shi di yi bu
+这样呢	5	zhe yang ne
+这确实	5	zhe que shi
+这里有人	5	zhe li you ren
+这首曲子	5	zhe shou qu zi
+那么晚了	5	na me wan le
+那去吧	5	na qu ba
+那很棒	5	na hen bang
+都太贵了	5	dou tai gui le
+钱够吗	5	qian gou ma
+顺便问一下	5	shun bian wen yi xia
+顺利吗	5	shun li ma
+骗了我	5	pian le wo
+麻烦你啦	5	ma fan ni la
+
+# 2026-12-04：按 SUBTLEX-CH 语境覆盖和微信、豆包收录筛选，以本地同音候选名次校准。
+假发	22382	jia fa
+像话	8927	xiang hua
+出事	146506	chu shi
+划伤	38535	hua shang
+前任	52571	qian ren
+十四	8694	shi si
+十点	269706	shi dian
+午觉	7286	wu jiao
+壁画	12905	bi hua
+大衣	63069	da yi
+妹夫	11638	mei fu
+小刀	357434	xiao dao
+就位	45848	jiu wei
+归位	17278	gui wei
+打磨	36559	da mo
+抑郁	143294	yi yu
+担忧	156758	dan you
+撑腰	45570	cheng yao
+支援	275783	zhi yuan
+教导	200046	jiao dao
+曲奇	30597	qu qi
+气色	20134	qi se
+气馁	236398	qi nei
+池子	28780	chi zi
+留宿	25885	liu su
+相符	87999	xiang fu
+省事	226828	sheng shi
+累人	14172	lei ren
+纸杯	122236	zhi bei
+缩减	74716	suo jian
+苏打	21564	su da
+药膏	49614	yao gao
+语气	440244	yu qi
+过世	102762	guo shi
+长椅	49935	chang yi
+预支	179524	yu zhi
+验血	2279	yan xue
+鲈鱼	5860	lu yu

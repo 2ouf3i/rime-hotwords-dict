@@ -133,3 +133,7 @@ Ninan edited the new everyday expressions and calibrated the nine-key preference
 The 2026-12-04 continuation and nine-key release uses the same fixed rime-ice and Chinese main inputs. Sources, reviewed word lists and reproduction scripts are archived in `updates/2026-12-04-continuations-t9/`.
 
 The 2026-12-04 daily essentials release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-04-daily-essentials/` and `updates/2026-12-04-daily-essentials/`.
+
+The 2026-12-04 dialogue vocabulary release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-04-reference-dialogue/` and `updates/2026-12-04-reference-dialogue/`.
+
+Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR) and Cai & Brysbaert (2010), [SUBTLEX-CH](https://doi.org/10.1371/journal.pone.0010729). Subtitle counts and context diversity were consulted for ranking. The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.

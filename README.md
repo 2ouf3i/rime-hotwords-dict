@@ -227,3 +227,7 @@ Ninan edited the new everyday expressions and calibrated the nine-key preference
 ## 2026-12-04 daily essentials
 
 [Chinese main dictionary, continuation and nine-key reproduction instructions](updates/2026-12-04-daily-essentials/README.md).
+
+## 2026-12-04 dialogue vocabulary
+
+[Chinese main dictionary, continuation and nine-key reproduction instructions](updates/2026-12-04-reference-dialogue/README.md).
