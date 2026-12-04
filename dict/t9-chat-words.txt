@@ -5002,3 +5002,434 @@
 门锁着	450	men suo zhe	ota	ninan-editorial	常用词声母排序
 隐性课程	450	yin xing ke cheng	ota	ninan-editorial	常用词声母排序
 面试人选	450	mian shi ren xuan	ota	ninan-editorial	常用词声母排序
+
+# 2026-12-05：居家、收件与出行常用语，纯声母回放筛选。
+一键断电	450	yi jian duan dian	ota	ninan-editorial	日常场景筛选及本地回放
+三明治店	450	san ming zhi dian	ota	ninan-editorial	日常场景筛选及本地回放
+三相插头	450	san xiang cha tou	ota	ninan-editorial	日常场景筛选及本地回放
+不带车位	450	bu dai che wei	ota	ninan-editorial	日常场景筛选及本地回放
+不用打扫	450	bu yong da sao	ota	ninan-editorial	日常场景筛选及本地回放
+乱按电梯	450	luan an dian ti	ota	ninan-editorial	日常场景筛选及本地回放
+人防车库	450	ren fang che ku	ota	ninan-editorial	日常场景筛选及本地回放
+今天下雪	450	jin tian xia xue	ota	ninan-editorial	日常场景筛选及本地回放
+仓库自提	450	cang ku zi ti	ota	ninan-editorial	日常场景筛选及本地回放
+会过敏吗	450	hui guo min ma	ota	ninan-editorial	日常场景筛选及本地回放
+会骑车了	450	hui qi che le	ota	ninan-editorial	日常场景筛选及本地回放
+你的包裹	450	ni de bao guo	ota	ninan-editorial	日常场景筛选及本地回放
+冻得要命	450	dong de yao ming	ota	ninan-editorial	日常场景筛选及本地回放
+出来跑步	450	chu lai pao bu	ota	ninan-editorial	日常场景筛选及本地回放
+分开打包	450	fen kai da bao	ota	ninan-editorial	日常场景筛选及本地回放
+别踢被子	450	bie ti bei zi	ota	ninan-editorial	日常场景筛选及本地回放
+包裹破损	450	bao guo po sun	ota	ninan-editorial	日常场景筛选及本地回放
+包裹里面	450	bao guo li mian	ota	ninan-editorial	日常场景筛选及本地回放
+协商退款	450	xie shang tui kuan	ota	ninan-editorial	日常场景筛选及本地回放
+发货运费	450	fa huo yun fei	ota	ninan-editorial	日常场景筛选及本地回放
+可以自提	450	ke yi zi ti	ota	ninan-editorial	日常场景筛选及本地回放
+吃夜宵吗	450	chi ye xiao ma	ota	ninan-editorial	日常场景筛选及本地回放
+哪里报名	450	na li bao ming	ota	ninan-editorial	日常场景筛选及本地回放
+在抽屉里	450	zai chou ti li	ota	ninan-editorial	日常场景筛选及本地回放
+垫付运费	450	dian fu yun fei	ota	ninan-editorial	日常场景筛选及本地回放
+多孔插座	450	duo kong cha zuo	ota	ninan-editorial	日常场景筛选及本地回放
+女士毛衣	450	nv shi mao yi	ota	ninan-editorial	日常场景筛选及本地回放
+学打羽毛球	450	xue da yu mao qiu	ota	ninan-editorial	日常场景筛选及本地回放
+安全下车	450	an quan xia che	ota	ninan-editorial	日常场景筛选及本地回放
+已经报名	450	yi jing bao ming	ota	ninan-editorial	日常场景筛选及本地回放
+已经退款	450	yi jing tui kuan	ota	ninan-editorial	日常场景筛选及本地回放
+带个外套	450	dai ge wai tao	ota	ninan-editorial	日常场景筛选及本地回放
+开个收据	450	kai ge shou ju	ota	ninan-editorial	日常场景筛选及本地回放
+怎么挂号	450	zen me gua hao	ota	ninan-editorial	日常场景筛选及本地回放
+我去跑步	450	wo qu pao bu	ota	ninan-editorial	日常场景筛选及本地回放
+我抽屉里	450	wo chou ti li	ota	ninan-editorial	日常场景筛选及本地回放
+戴口罩吧	450	dai kou zhao ba	ota	ninan-editorial	日常场景筛选及本地回放
+手机挂号	450	shou ji gua hao	ota	ninan-editorial	日常场景筛选及本地回放
+打快递单	450	da kuai di dan	ota	ninan-editorial	日常场景筛选及本地回放
+扫码截图	450	sao ma jie tu	ota	ninan-editorial	日常场景筛选及本地回放
+抽屉轨道	450	chou ti gui dao	ota	ninan-editorial	日常场景筛选及本地回放
+拍照看看	450	pai zhao kan kan	ota	ninan-editorial	日常场景筛选及本地回放
+拼车费	450	pin che fei	ota	ninan-editorial	日常场景筛选及本地回放
+拿个外卖	450	na ge wai mai	ota	ninan-editorial	日常场景筛选及本地回放
+挺保暖的	450	ting bao nuan de	ota	ninan-editorial	日常场景筛选及本地回放
+推拉门锁	450	tui la men suo	ota	ninan-editorial	日常场景筛选及本地回放
+收到发票	450	shou dao fa piao	ota	ninan-editorial	日常场景筛选及本地回放
+收拾宿舍	450	shou shi su she	ota	ninan-editorial	日常场景筛选及本地回放
+断电重启	450	duan dian chong qi	ota	ninan-editorial	日常场景筛选及本地回放
+方便打扫	450	fang bian da sao	ota	ninan-editorial	日常场景筛选及本地回放
+有红绿灯	450	you hong lv deng	ota	ninan-editorial	日常场景筛选及本地回放
+有车位吗	450	you che wei ma	ota	ninan-editorial	日常场景筛选及本地回放
+没下雨呢	450	mei xia yu ne	ota	ninan-editorial	日常场景筛选及本地回放
+没叠被子	450	mei die bei zi	ota	ninan-editorial	日常场景筛选及本地回放
+没带手套	450	mei dai shou tao	ota	ninan-editorial	日常场景筛选及本地回放
+没拍照片	450	mei pai zhao pian	ota	ninan-editorial	日常场景筛选及本地回放
+没放冰箱	450	mei fang bing xiang	ota	ninan-editorial	日常场景筛选及本地回放
+没有冰箱	450	mei you bing xiang	ota	ninan-editorial	日常场景筛选及本地回放
+没有窗户	450	mei you chuang hu	ota	ninan-editorial	日常场景筛选及本地回放
+没有阳台	450	mei you yang tai	ota	ninan-editorial	日常场景筛选及本地回放
+没点外卖	450	mei dian wai mai	ota	ninan-editorial	日常场景筛选及本地回放
+沥水槽	450	li shui cao	ota	ninan-editorial	日常场景筛选及本地回放
+燕麦牛奶粥	450	yan mai niu nai zhou	ota	ninan-editorial	日常场景筛选及本地回放
+玻璃水瓶	450	bo li shui ping	ota	ninan-editorial	日常场景筛选及本地回放
+电子收据	450	dian zi shou ju	ota	ninan-editorial	日常场景筛选及本地回放
+电影票根	450	dian ying piao gen	ota	ninan-editorial	日常场景筛选及本地回放
+电量下降	450	dian liang xia jiang	ota	ninan-editorial	日常场景筛选及本地回放
+电量太低	450	dian liang tai di	ota	ninan-editorial	日常场景筛选及本地回放
+直接退款	450	zhi jie tui kuan	ota	ninan-editorial	日常场景筛选及本地回放
+秋冬围巾	450	qiu dong wei jin	ota	ninan-editorial	日常场景筛选及本地回放
+穿毛衣了	450	chuan mao yi le	ota	ninan-editorial	日常场景筛选及本地回放
+窗户漏风	450	chuang hu lou feng	ota	ninan-editorial	日常场景筛选及本地回放
+网点自提	450	wang dian zi ti	ota	ninan-editorial	日常场景筛选及本地回放
+翻拍照片	450	fan pai zhao pian	ota	ninan-editorial	日常场景筛选及本地回放
+能洗澡吗	450	neng xi zao ma	ota	ninan-editorial	日常场景筛选及本地回放
+要降温了	450	yao jiang wen le	ota	ninan-editorial	日常场景筛选及本地回放
+该收拾了	450	gai shou shi le	ota	ninan-editorial	日常场景筛选及本地回放
+贝果面包	450	bei guo mian bao	ota	ninan-editorial	日常场景筛选及本地回放
+跑步之后	450	pao bu zhi hou	ota	ninan-editorial	日常场景筛选及本地回放
+运费现付	450	yun fei xian fu	ota	ninan-editorial	日常场景筛选及本地回放
+还咳嗽吗	450	hai ke sou ma	ota	ninan-editorial	日常场景筛选及本地回放
+这款外套	450	zhe kuan wai tao	ota	ninan-editorial	日常场景筛选及本地回放
+这款毛衣	450	zhe kuan mao yi	ota	ninan-editorial	日常场景筛选及本地回放
+进行消毒	450	jin xing xiao du	ota	ninan-editorial	日常场景筛选及本地回放
+退款了吗	450	tui kuan le ma	ota	ninan-editorial	日常场景筛选及本地回放
+退款截图	450	tui kuan jie tu	ota	ninan-editorial	日常场景筛选及本地回放
+退烧了没	450	tui shao le mei	ota	ninan-editorial	日常场景筛选及本地回放
+门诊费用	450	men zhen fei yong	ota	ninan-editorial	日常场景筛选及本地回放
+门锁被撬	450	men suo bei qiao	ota	ninan-editorial	日常场景筛选及本地回放
+降温了吗	450	jiang wen le ma	ota	ninan-editorial	日常场景筛选及本地回放
+饭盒盖	450	fan he gai	ota	ninan-editorial	日常场景筛选及本地回放
+马上降温	450	ma shang jiang wen	ota	ninan-editorial	日常场景筛选及本地回放
+高温断电	450	gao wen duan dian	ota	ninan-editorial	日常场景筛选及本地回放
+关好门窗	450	guan hao men chuang	ota	ninan-editorial	日常场景筛选及本地回放
+打开窗户	450	da kai chuang hu	ota	ninan-editorial	日常场景筛选及本地回放
+马上就到了	450	ma shang jiu dao le	ota	ninan-editorial	日常场景筛选及本地回放
+车开走了	450	che kai zou le	ota	ninan-editorial	日常场景筛选及本地回放
+电量不足	450	dian liang bu zu	ota	ninan-editorial	日常场景筛选及本地回放
+没有信号	450	mei you xin hao	ota	ninan-editorial	日常场景筛选及本地回放
+放冰箱里	450	fang bing xiang li	ota	ninan-editorial	日常场景筛选及本地回放
+
+# 2026-12-05：联络、购物、接送与日常采购，纯声母回放筛选。
+发我定位	450	fa wo ding wei	ota	ninan-editorial	日常场景筛选及本地回放
+发一下位置	450	fa yi xia wei zhi	ota	ninan-editorial	日常场景筛选及本地回放
+发给你定位	450	fa gei ni ding wei	ota	ninan-editorial	日常场景筛选及本地回放
+发给你文件	450	fa gei ni wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+发给你截图	450	fa gei ni jie tu	ota	ninan-editorial	日常场景筛选及本地回放
+发给我链接	450	fa gei wo lian jie	ota	ninan-editorial	日常场景筛选及本地回放
+发给我地址	450	fa gei wo di zhi	ota	ninan-editorial	日常场景筛选及本地回放
+等我五分钟	450	deng wo wu fen zhong	ota	ninan-editorial	日常场景筛选及本地回放
+等我半小时	450	deng wo ban xiao shi	ota	ninan-editorial	日常场景筛选及本地回放
+等我十分钟	450	deng wo shi fen zhong	ota	ninan-editorial	日常场景筛选及本地回放
+我去发通知	450	wo qu fa tong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+我去拉个群	450	wo qu la ge qun	ota	ninan-editorial	日常场景筛选及本地回放
+我去发封邮件	450	wo qu fa feng you jian	ota	ninan-editorial	日常场景筛选及本地回放
+记得发通知	450	ji de fa tong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+帮我复印一份	450	bang wo fu yin yi fen	ota	ninan-editorial	日常场景筛选及本地回放
+帮我回个消息	450	bang wo hui ge xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+先传文件	450	xian chuan wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+先回邮件	450	xian hui you jian	ota	ninan-editorial	日常场景筛选及本地回放
+刚传文件	450	gang chuan wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+刚发邮件	450	gang fa you jian	ota	ninan-editorial	日常场景筛选及本地回放
+已经存草稿	450	yi jing cun cao gao	ota	ninan-editorial	日常场景筛选及本地回放
+忘了发定位	450	wang le fa ding wei	ota	ninan-editorial	日常场景筛选及本地回放
+忘了关摄像头	450	wang le guan she xiang tou	ota	ninan-editorial	日常场景筛选及本地回放
+忘了发地址	450	wang le fa di zhi	ota	ninan-editorial	日常场景筛选及本地回放
+记得关摄像头	450	ji de guan she xiang tou	ota	ninan-editorial	日常场景筛选及本地回放
+记得回邮件	450	ji de hui you jian	ota	ninan-editorial	日常场景筛选及本地回放
+消息收到了	450	xiao xi shou dao le	ota	ninan-editorial	日常场景筛选及本地回放
+刚看见消息	450	gang kan jian xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+刚看到信息	450	gang kan dao xin xi	ota	ninan-editorial	日常场景筛选及本地回放
+没听到电话	450	mei ting dao dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+回头发给你	450	hui tou fa gei ni	ota	ninan-editorial	日常场景筛选及本地回放
+声音太轻了	450	sheng yin tai qing le	ota	ninan-editorial	日常场景筛选及本地回放
+我刚才掉线了	450	wo gang cai diao xian le	ota	ninan-editorial	日常场景筛选及本地回放
+麦没开	450	mai mei kai	ota	ninan-editorial	日常场景筛选及本地回放
+进不去会议	450	jin bu qu hui yi	ota	ninan-editorial	日常场景筛选及本地回放
+开完再聊	450	kai wan zai liao	ota	ninan-editorial	日常场景筛选及本地回放
+保持电话畅通	450	bao chi dian hua chang tong	ota	ninan-editorial	日常场景筛选及本地回放
+我给你留着	450	wo gei ni liu zhe	ota	ninan-editorial	日常场景筛选及本地回放
+一会电话联系	450	yi hui dian hua lian xi	ota	ninan-editorial	日常场景筛选及本地回放
+有事发消息	450	you shi fa xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+有空聊两句	450	you kong liao liang ju	ota	ninan-editorial	日常场景筛选及本地回放
+有空见一面	450	you kong jian yi mian	ota	ninan-editorial	日常场景筛选及本地回放
+能不能见一面	450	neng bu neng jian yi mian	ota	ninan-editorial	日常场景筛选及本地回放
+我刚关电脑	450	wo gang guan dian nao	ota	ninan-editorial	日常场景筛选及本地回放
+我刚到公司	450	wo gang dao gong si	ota	ninan-editorial	日常场景筛选及本地回放
+我正准备下班	450	wo zheng zhun bei xia ban	ota	ninan-editorial	日常场景筛选及本地回放
+我还没关电脑	450	wo hai mei guan dian nao	ota	ninan-editorial	日常场景筛选及本地回放
+我还没上地铁	450	wo hai mei shang di tie	ota	ninan-editorial	日常场景筛选及本地回放
+改到周五晚上	450	gai dao zhou wu wan shang	ota	ninan-editorial	日常场景筛选及本地回放
+约在明早	450	yue zai ming zao	ota	ninan-editorial	日常场景筛选及本地回放
+约在周五晚上	450	yue zai zhou wu wan shang	ota	ninan-editorial	日常场景筛选及本地回放
+约在下周末	450	yue zai xia zhou mo	ota	ninan-editorial	日常场景筛选及本地回放
+换到周五晚上	450	huan dao zhou wu wan shang	ota	ninan-editorial	日常场景筛选及本地回放
+换到周六下午	450	huan dao zhou liu xia wu	ota	ninan-editorial	日常场景筛选及本地回放
+推迟到明晚	450	tui chi dao ming wan	ota	ninan-editorial	日常场景筛选及本地回放
+明天要加班吗	450	ming tian yao jia ban ma	ota	ninan-editorial	日常场景筛选及本地回放
+明天能见面吗	450	ming tian neng jian mian ma	ota	ninan-editorial	日常场景筛选及本地回放
+请你帮忙转发	450	qing ni bang mang zhuan fa	ota	ninan-editorial	日常场景筛选及本地回放
+把照片发过来	450	ba zhao pian fa guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+把地址转给我	450	ba di zhi zhuan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+把地址发给他	450	ba di zhi fa gei ta	ota	ninan-editorial	日常场景筛选及本地回放
+把定位发给他	450	ba ding wei fa gei ta	ota	ninan-editorial	日常场景筛选及本地回放
+把定位转给我	450	ba ding wei zhuan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+把定位发过来	450	ba ding wei fa guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+把文件发过来	450	ba wen jian fa guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+把文件发给他	450	ba wen jian fa gei ta	ota	ninan-editorial	日常场景筛选及本地回放
+把截图转给我	450	ba jie tu zhuan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+把截图发给我	450	ba jie tu fa gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+把附件转给我	450	ba fu jian zhuan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+下载会议纪要	450	xia zai hui yi ji yao	ota	ninan-editorial	日常场景筛选及本地回放
+查看会议纪要	450	cha kan hui yi ji yao	ota	ninan-editorial	日常场景筛选及本地回放
+查看报名表	450	cha kan bao ming biao	ota	ninan-editorial	日常场景筛选及本地回放
+保存压缩包	450	bao cun ya suo bao	ota	ninan-editorial	日常场景筛选及本地回放
+保存照片原图	450	bao cun zhao pian yuan tu	ota	ninan-editorial	日常场景筛选及本地回放
+保存原文件	450	bao cun yuan wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+上传聊天截图	450	shang chuan liao tian jie tu	ota	ninan-editorial	日常场景筛选及本地回放
+转发电子版	450	zhuan fa dian zi ban	ota	ninan-editorial	日常场景筛选及本地回放
+传上去了吗	450	chuan shang qu le ma	ota	ninan-editorial	日常场景筛选及本地回放
+链接过期了	450	lian jie guo qi le	ota	ninan-editorial	日常场景筛选及本地回放
+邮箱地址发我	450	you xiang di zhi fa wo	ota	ninan-editorial	日常场景筛选及本地回放
+麻烦抄送我	450	ma fan chao song wo	ota	ninan-editorial	日常场景筛选及本地回放
+回复全部	450	hui fu quan bu	ota	ninan-editorial	日常场景筛选及本地回放
+我看过附件了	450	wo kan guo fu jian le	ota	ninan-editorial	日常场景筛选及本地回放
+还是打不开	450	hai shi da bu kai	ota	ninan-editorial	日常场景筛选及本地回放
+空表格	450	kong biao ge	ota	ninan-editorial	日常场景筛选及本地回放
+交表格	450	jiao biao ge	ota	ninan-editorial	日常场景筛选及本地回放
+发文档	450	fa wen dang	ota	ninan-editorial	日常场景筛选及本地回放
+测试文档	450	ce shi wen dang	ota	ninan-editorial	日常场景筛选及本地回放
+我去通知	450	wo qu tong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+同事出差	450	tong shi chu chai	ota	ninan-editorial	日常场景筛选及本地回放
+跟同事聊	450	gen tong shi liao	ota	ninan-editorial	日常场景筛选及本地回放
+同事跳槽	450	tong shi tiao cao	ota	ninan-editorial	日常场景筛选及本地回放
+找到截图	450	zhao dao jie tu	ota	ninan-editorial	日常场景筛选及本地回放
+发邮件吧	450	fa you jian ba	ota	ninan-editorial	日常场景筛选及本地回放
+请见附件	450	qing jian fu jian	ota	ninan-editorial	日常场景筛选及本地回放
+没有附件	450	mei you fu jian	ota	ninan-editorial	日常场景筛选及本地回放
+附件图片	450	fu jian tu pian	ota	ninan-editorial	日常场景筛选及本地回放
+汇报进度	450	hui bao jin du	ota	ninan-editorial	日常场景筛选及本地回放
+国庆值班	450	guo qing zhi ban	ota	ninan-editorial	日常场景筛选及本地回放
+值班一天	450	zhi ban yi tian	ota	ninan-editorial	日常场景筛选及本地回放
+值班日志	450	zhi ban ri zhi	ota	ninan-editorial	日常场景筛选及本地回放
+没人值班	450	mei ren zhi ban	ota	ninan-editorial	日常场景筛选及本地回放
+这是地址	450	zhe shi di zhi	ota	ninan-editorial	日常场景筛选及本地回放
+电话中断	450	dian hua zhong duan	ota	ninan-editorial	日常场景筛选及本地回放
+来电话说	450	lai dian hua shuo	ota	ninan-editorial	日常场景筛选及本地回放
+等您消息	450	deng nin xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+群里消息	450	qun li xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+发错消息	450	fa cuo xiao xi	ota	ninan-editorial	日常场景筛选及本地回放
+对方号码	450	dui fang hao ma	ota	ninan-editorial	日常场景筛选及本地回放
+打错号码	450	da cuo hao ma	ota	ninan-editorial	日常场景筛选及本地回放
+号码不对	450	hao ma bu dui	ota	ninan-editorial	日常场景筛选及本地回放
+来电号码	450	lai dian hao ma	ota	ninan-editorial	日常场景筛选及本地回放
+在屏幕上	450	zai ping mu shang	ota	ninan-editorial	日常场景筛选及本地回放
+屏幕朗读	450	ping mu lang du	ota	ninan-editorial	日常场景筛选及本地回放
+没录音	450	mei lu yin	ota	ninan-editorial	日常场景筛选及本地回放
+车内录音	450	che nei lu yin	ota	ninan-editorial	日常场景筛选及本地回放
+拍摄留念	450	pai she liu nian	ota	ninan-editorial	日常场景筛选及本地回放
+打印图纸	450	da yin tu zhi	ota	ninan-editorial	日常场景筛选及本地回放
+链接如下	450	lian jie ru xia	ota	ninan-editorial	日常场景筛选及本地回放
+帮我换个颜色	450	bang wo huan ge yan se	ota	ninan-editorial	日常场景筛选及本地回放
+帮我挑一下	450	bang wo tiao yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+想要挑一下	450	xiang yao tiao yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+想要留一件	450	xiang yao liu yi jian	ota	ninan-editorial	日常场景筛选及本地回放
+想要切一半	450	xiang yao qie yi ban	ota	ninan-editorial	日常场景筛选及本地回放
+想要换个颜色	450	xiang yao huan ge yan se	ota	ninan-editorial	日常场景筛选及本地回放
+可以换个颜色	450	ke yi huan ge yan se	ota	ninan-editorial	日常场景筛选及本地回放
+可以留一份	450	ke yi liu yi fen	ota	ninan-editorial	日常场景筛选及本地回放
+要个环保袋	450	yao ge huan bao dai	ota	ninan-editorial	日常场景筛选及本地回放
+要个空袋子	450	yao ge kong dai zi	ota	ninan-editorial	日常场景筛选及本地回放
+拿个纸袋	450	na ge zhi dai	ota	ninan-editorial	日常场景筛选及本地回放
+换个空袋子	450	huan ge kong dai zi	ota	ninan-editorial	日常场景筛选及本地回放
+换个纸袋	450	huan ge zhi dai	ota	ninan-editorial	日常场景筛选及本地回放
+我想要纸袋	450	wo xiang yao zhi dai	ota	ninan-editorial	日常场景筛选及本地回放
+这件有优惠吗	450	zhe jian you you hui ma	ota	ninan-editorial	日常场景筛选及本地回放
+这件有现货吗	450	zhe jian you xian huo ma	ota	ninan-editorial	日常场景筛选及本地回放
+这款还有货吗	450	zhe kuan hai you huo ma	ota	ninan-editorial	日常场景筛选及本地回放
+这款偏小吗	450	zhe kuan pian xiao ma	ota	ninan-editorial	日常场景筛选及本地回放
+这款有点小	450	zhe kuan you dian xiao	ota	ninan-editorial	日常场景筛选及本地回放
+这双偏大吗	450	zhe shuang pian da ma	ota	ninan-editorial	日常场景筛选及本地回放
+这双偏小吗	450	zhe shuang pian xiao ma	ota	ninan-editorial	日常场景筛选及本地回放
+这双有现货吗	450	zhe shuang you xian huo ma	ota	ninan-editorial	日常场景筛选及本地回放
+这双能换吗	450	zhe shuang neng huan ma	ota	ninan-editorial	日常场景筛选及本地回放
+帮忙核对地址	450	bang mang he dui di zhi	ota	ninan-editorial	日常场景筛选及本地回放
+麻烦留货	450	ma fan liu huo	ota	ninan-editorial	日常场景筛选及本地回放
+有大一码的吗	450	you da yi ma de ma	ota	ninan-editorial	日常场景筛选及本地回放
+尺码偏小	450	chi ma pian xiao	ota	ninan-editorial	日常场景筛选及本地回放
+可以换货吗	450	ke yi huan huo ma	ota	ninan-editorial	日常场景筛选及本地回放
+退换流程	450	tui huan liu cheng	ota	ninan-editorial	日常场景筛选及本地回放
+怎么补差价	450	zen me bu cha jia	ota	ninan-editorial	日常场景筛选及本地回放
+分开寄吧	450	fen kai ji ba	ota	ninan-editorial	日常场景筛选及本地回放
+我自己带袋子	450	wo zi ji dai dai zi	ota	ninan-editorial	日常场景筛选及本地回放
+有会员价吗	450	you hui yuan jia ma	ota	ninan-editorial	日常场景筛选及本地回放
+满减活动价	450	man jian huo dong jia	ota	ninan-editorial	日常场景筛选及本地回放
+扫码领券	450	sao ma ling quan	ota	ninan-editorial	日常场景筛选及本地回放
+怎么付款呢	450	zen me fu kuan ne	ota	ninan-editorial	日常场景筛选及本地回放
+帮我开个收据	450	bang wo kai ge shou ju	ota	ninan-editorial	日常场景筛选及本地回放
+抬头写个人	450	tai tou xie ge ren	ota	ninan-editorial	日常场景筛选及本地回放
+想换个颜色	450	xiang huan ge yan se	ota	ninan-editorial	日常场景筛选及本地回放
+有空房吗	450	you kong fang ma	ota	ninan-editorial	日常场景筛选及本地回放
+来一份水饺	450	lai yi fen shui jiao	ota	ninan-editorial	日常场景筛选及本地回放
+来一份炒饭	450	lai yi fen chao fan	ota	ninan-editorial	日常场景筛选及本地回放
+来一份蒸饺	450	lai yi fen zheng jiao	ota	ninan-editorial	日常场景筛选及本地回放
+再来一份沙拉	450	zai lai yi fen sha la	ota	ninan-editorial	日常场景筛选及本地回放
+想吃炒面	450	xiang chi chao mian	ota	ninan-editorial	日常场景筛选及本地回放
+少放点葱花	450	shao fang dian cong hua	ota	ninan-editorial	日常场景筛选及本地回放
+少放点蒜末	450	shao fang dian suan mo	ota	ninan-editorial	日常场景筛选及本地回放
+少放点酱汁	450	shao fang dian jiang zhi	ota	ninan-editorial	日常场景筛选及本地回放
+少放点辣椒	450	shao fang dian la jiao	ota	ninan-editorial	日常场景筛选及本地回放
+少放点香菜	450	shao fang dian xiang cai	ota	ninan-editorial	日常场景筛选及本地回放
+多放点辣椒	450	duo fang dian la jiao	ota	ninan-editorial	日常场景筛选及本地回放
+多放点香菜	450	duo fang dian xiang cai	ota	ninan-editorial	日常场景筛选及本地回放
+多放点糖	450	duo fang dian tang	ota	ninan-editorial	日常场景筛选及本地回放
+多放点盐	450	duo fang dian yan	ota	ninan-editorial	日常场景筛选及本地回放
+别放蒜末	450	bie fang suan mo	ota	ninan-editorial	日常场景筛选及本地回放
+别放糖	450	bie fang tang	ota	ninan-editorial	日常场景筛选及本地回放
+不加香菜	450	bu jia xiang cai	ota	ninan-editorial	日常场景筛选及本地回放
+不加沙拉酱	450	bu jia sha la jiang	ota	ninan-editorial	日常场景筛选及本地回放
+不加葱花	450	bu jia cong hua	ota	ninan-editorial	日常场景筛选及本地回放
+不加酱汁	450	bu jia jiang zhi	ota	ninan-editorial	日常场景筛选及本地回放
+要一杯热茶	450	yao yi bei re cha	ota	ninan-editorial	日常场景筛选及本地回放
+要一杯豆浆	450	yao yi bei dou jiang	ota	ninan-editorial	日常场景筛选及本地回放
+要一杯柠檬水	450	yao yi bei ning meng shui	ota	ninan-editorial	日常场景筛选及本地回放
+要一杯冰茶	450	yao yi bei bing cha	ota	ninan-editorial	日常场景筛选及本地回放
+来一杯冰茶	450	lai yi bei bing cha	ota	ninan-editorial	日常场景筛选及本地回放
+来一杯热茶	450	lai yi bei re cha	ota	ninan-editorial	日常场景筛选及本地回放
+来一杯温水	450	lai yi bei wen shui	ota	ninan-editorial	日常场景筛选及本地回放
+先把菜单给我	450	xian ba cai dan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+看下菜单吧	450	kan xia cai dan ba	ota	ninan-editorial	日常场景筛选及本地回放
+菜上齐了吗	450	cai shang qi le ma	ota	ninan-editorial	日常场景筛选及本地回放
+可以上菜了	450	ke yi shang cai le	ota	ninan-editorial	日常场景筛选及本地回放
+汤要趁热喝	450	tang yao chen re he	ota	ninan-editorial	日常场景筛选及本地回放
+餐具要几份	450	can ju yao ji fen	ota	ninan-editorial	日常场景筛选及本地回放
+少给一双筷子	450	shao gei yi shuang kuai zi	ota	ninan-editorial	日常场景筛选及本地回放
+纸巾在哪里	450	zhi jin zai na li	ota	ninan-editorial	日常场景筛选及本地回放
+订一间无烟房	450	ding yi jian wu yan fang	ota	ninan-editorial	日常场景筛选及本地回放
+想订双床房	450	xiang ding shuang chuang fang	ota	ninan-editorial	日常场景筛选及本地回放
+房间含早吗	450	fang jian han zao ma	ota	ninan-editorial	日常场景筛选及本地回放
+房卡忘带了	450	fang ka wang dai le	ota	ninan-editorial	日常场景筛选及本地回放
+前台帮忙	450	qian tai bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+行李放前台	450	xing li fang qian tai	ota	ninan-editorial	日常场景筛选及本地回放
+行李先寄存	450	xing li xian ji cun	ota	ninan-editorial	日常场景筛选及本地回放
+换款式	450	huan kuan shi	ota	ninan-editorial	日常场景筛选及本地回放
+这种款式	450	zhe zhong kuan shi	ota	ninan-editorial	日常场景筛选及本地回放
+款式很多	450	kuan shi hen duo	ota	ninan-editorial	日常场景筛选及本地回放
+明天到货	450	ming tian dao huo	ota	ninan-editorial	日常场景筛选及本地回放
+到货联系	450	dao huo lian xi	ota	ninan-editorial	日常场景筛选及本地回放
+宽松版型	450	kuan song ban xing	ota	ninan-editorial	日常场景筛选及本地回放
+版型宽松	450	ban xing kuan song	ota	ninan-editorial	日常场景筛选及本地回放
+宽松一些	450	kuan song yi xie	ota	ninan-editorial	日常场景筛选及本地回放
+稍微宽松	450	shao wei kuan song	ota	ninan-editorial	日常场景筛选及本地回放
+标准尺码	450	biao zhun chi ma	ota	ninan-editorial	日常场景筛选及本地回放
+尺码刚好	450	chi ma gang hao	ota	ninan-editorial	日常场景筛选及本地回放
+试穿一下	450	shi chuan yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+试穿过	450	shi chuan guo	ota	ninan-editorial	日常场景筛选及本地回放
+免费试穿	450	mian fei shi chuan	ota	ninan-editorial	日常场景筛选及本地回放
+每个颜色	450	mei ge yan se	ota	ninan-editorial	日常场景筛选及本地回放
+收到退货	450	shou dao tui huo	ota	ninan-editorial	日常场景筛选及本地回放
+要求退货	450	yao qiu tui huo	ota	ninan-editorial	日常场景筛选及本地回放
+办理退货	450	ban li tui huo	ota	ninan-editorial	日常场景筛选及本地回放
+退货物流	450	tui huo wu liu	ota	ninan-editorial	日常场景筛选及本地回放
+即时库存	450	ji shi ku cun	ota	ninan-editorial	日常场景筛选及本地回放
+实物库存	450	shi wu ku cun	ota	ninan-editorial	日常场景筛选及本地回放
+查库存	450	cha ku cun	ota	ninan-editorial	日常场景筛选及本地回放
+货架区	450	huo jia qu	ota	ninan-editorial	日常场景筛选及本地回放
+商用货架	450	shang yong huo jia	ota	ninan-editorial	日常场景筛选及本地回放
+活动赠品	450	huo dong zeng pin	ota	ninan-editorial	日常场景筛选及本地回放
+赠品随机	450	zeng pin sui ji	ota	ninan-editorial	日常场景筛选及本地回放
+超市优惠	450	chao shi you hui	ota	ninan-editorial	日常场景筛选及本地回放
+用优惠券	450	yong you hui quan	ota	ninan-editorial	日常场景筛选及本地回放
+配送超时	450	pei song chao shi	ota	ninan-editorial	日常场景筛选及本地回放
+二次配送	450	er ci pei song	ota	ninan-editorial	日常场景筛选及本地回放
+包装一下	450	bao zhuang yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+餐具收费	450	can ju shou fei	ota	ninan-editorial	日常场景筛选及本地回放
+没筷子	450	mei kuai zi	ota	ninan-editorial	日常场景筛选及本地回放
+加双筷子	450	jia shuang kuai zi	ota	ninan-editorial	日常场景筛选及本地回放
+退房结账	450	tui fang jie zhang	ota	ninan-editorial	日常场景筛选及本地回放
+已经入住	450	yi jing ru zhu	ota	ninan-editorial	日常场景筛选及本地回放
+当早餐吃	450	dang zao can chi	ota	ninan-editorial	日常场景筛选及本地回放
+早餐不错	450	zao can bu cuo	ota	ninan-editorial	日常场景筛选及本地回放
+我去送东西	450	wo qu song dong xi	ota	ninan-editorial	日常场景筛选及本地回放
+我去买牛奶	450	wo qu mai niu nai	ota	ninan-editorial	日常场景筛选及本地回放
+我先去买菜	450	wo xian qu mai cai	ota	ninan-editorial	日常场景筛选及本地回放
+一会去接人	450	yi hui qu jie ren	ota	ninan-editorial	日常场景筛选及本地回放
+一会去送东西	450	yi hui qu song dong xi	ota	ninan-editorial	日常场景筛选及本地回放
+我在公园门口	450	wo zai gong yuan men kou	ota	ninan-editorial	日常场景筛选及本地回放
+我在医院门口	450	wo zai yi yuan men kou	ota	ninan-editorial	日常场景筛选及本地回放
+带上学生卡	450	dai shang xue sheng ka	ota	ninan-editorial	日常场景筛选及本地回放
+带上午餐盒	450	dai shang wu can he	ota	ninan-editorial	日常场景筛选及本地回放
+带上跳绳	450	dai shang tiao sheng	ota	ninan-editorial	日常场景筛选及本地回放
+带上保温杯	450	dai shang bao wen bei	ota	ninan-editorial	日常场景筛选及本地回放
+带上练习册	450	dai shang lian xi ce	ota	ninan-editorial	日常场景筛选及本地回放
+记得带运动鞋	450	ji de dai yun dong xie	ota	ninan-editorial	日常场景筛选及本地回放
+记得带雨衣	450	ji de dai yu yi	ota	ninan-editorial	日常场景筛选及本地回放
+帮我带运动鞋	450	bang wo dai yun dong xie	ota	ninan-editorial	日常场景筛选及本地回放
+帮我带饭卡	450	bang wo dai fan ka	ota	ninan-editorial	日常场景筛选及本地回放
+我来拿运动鞋	450	wo lai na yun dong xie	ota	ninan-editorial	日常场景筛选及本地回放
+买两盒鸡蛋	450	mai liang he ji dan	ota	ninan-editorial	日常场景筛选及本地回放
+买两盒牛奶	450	mai liang he niu nai	ota	ninan-editorial	日常场景筛选及本地回放
+买一盒蓝莓	450	mai yi he lan mei	ota	ninan-editorial	日常场景筛选及本地回放
+买一盒饼干	450	mai yi he bing gan	ota	ninan-editorial	日常场景筛选及本地回放
+买一盒抽纸	450	mai yi he chou zhi	ota	ninan-editorial	日常场景筛选及本地回放
+买两斤香蕉	450	mai liang jin xiang jiao	ota	ninan-editorial	日常场景筛选及本地回放
+买一斤香蕉	450	mai yi jin xiang jiao	ota	ninan-editorial	日常场景筛选及本地回放
+买一斤菠菜	450	mai yi jin bo cai	ota	ninan-editorial	日常场景筛选及本地回放
+顺便买点橘子	450	shun bian mai dian ju zi	ota	ninan-editorial	日常场景筛选及本地回放
+家里没香蕉	450	jia li mei xiang jiao	ota	ninan-editorial	日常场景筛选及本地回放
+家里没橙子	450	jia li mei cheng zi	ota	ninan-editorial	日常场景筛选及本地回放
+记得晒被子	450	ji de shai bei zi	ota	ninan-editorial	日常场景筛选及本地回放
+帮我装好水壶	450	bang wo zhuang hao shui hu	ota	ninan-editorial	日常场景筛选及本地回放
+先擦桌子	450	xian ca zhuo zi	ota	ninan-editorial	日常场景筛选及本地回放
+记得擦桌子	450	ji de ca zhuo zi	ota	ninan-editorial	日常场景筛选及本地回放
+记得收被子	450	ji de shou bei zi	ota	ninan-editorial	日常场景筛选及本地回放
+去收被子	450	qu shou bei zi	ota	ninan-editorial	日常场景筛选及本地回放
+作业忘带了	450	zuo ye wang dai le	ota	ninan-editorial	日常场景筛选及本地回放
+老师辛苦啦	450	lao shi xin ku la	ota	ninan-editorial	日常场景筛选及本地回放
+家长签个字	450	jia zhang qian ge zi	ota	ninan-editorial	日常场景筛选及本地回放
+该收书包了	450	gai shou shu bao le	ota	ninan-editorial	日常场景筛选及本地回放
+午休睡一会	450	wu xiu shui yi hui	ota	ninan-editorial	日常场景筛选及本地回放
+鸡蛋还有吗	450	ji dan hai you ma	ota	ninan-editorial	日常场景筛选及本地回放
+纸巾用完了	450	zhi jin yong wan le	ota	ninan-editorial	日常场景筛选及本地回放
+冰箱还有鸡蛋	450	bing xiang hai you ji dan	ota	ninan-editorial	日常场景筛选及本地回放
+我来煮面	450	wo lai zhu mian	ota	ninan-editorial	日常场景筛选及本地回放
+把米淘一下	450	ba mi tao yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+煮点白粥	450	zhu dian bai zhou	ota	ninan-editorial	日常场景筛选及本地回放
+热饭再吃	450	re fan zai chi	ota	ninan-editorial	日常场景筛选及本地回放
+记得拿外套	450	ji de na wai tao	ota	ninan-editorial	日常场景筛选及本地回放
+帮我充公交卡	450	bang wo chong gong jiao ka	ota	ninan-editorial	日常场景筛选及本地回放
+我去取牛奶	450	wo qu qu niu nai	ota	ninan-editorial	日常场景筛选及本地回放
+我去收快递	450	wo qu shou kuai di	ota	ninan-editorial	日常场景筛选及本地回放
+该去充公交卡	450	gai qu chong gong jiao ka	ota	ninan-editorial	日常场景筛选及本地回放
+该去交水费	450	gai qu jiao shui fei	ota	ninan-editorial	日常场景筛选及本地回放
+该去收快递	450	gai qu shou kuai di	ota	ninan-editorial	日常场景筛选及本地回放
+把书包带回来	450	ba shu bao dai hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+把外套放车里	450	ba wai tao fang che li	ota	ninan-editorial	日常场景筛选及本地回放
+把外套拿回来	450	ba wai tao na hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+把外套放门口	450	ba wai tao fang men kou	ota	ninan-editorial	日常场景筛选及本地回放
+把雨伞放门口	450	ba yu san fang men kou	ota	ninan-editorial	日常场景筛选及本地回放
+把钥匙放门口	450	ba yao shi fang men kou	ota	ninan-editorial	日常场景筛选及本地回放
+把钥匙带回来	450	ba yao shi dai hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+把水壶放车里	450	ba shui hu fang che li	ota	ninan-editorial	日常场景筛选及本地回放
+放学等我	450	fang xue deng wo	ota	ninan-editorial	日常场景筛选及本地回放
+接娃放学	450	jie wa fang xue	ota	ninan-editorial	日常场景筛选及本地回放
+今日课表	450	jin ri ke biao	ota	ninan-editorial	日常场景筛选及本地回放
+查课表	450	cha ke biao	ota	ninan-editorial	日常场景筛选及本地回放
+没人接送	450	mei ren jie song	ota	ninan-editorial	日常场景筛选及本地回放
+自己接送	450	zi ji jie song	ota	ninan-editorial	日常场景筛选及本地回放
+背个书包	450	bei ge shu bao	ota	ninan-editorial	日常场景筛选及本地回放
+课本例题	450	ke ben li ti	ota	ninan-editorial	日常场景筛选及本地回放
+借课本	450	jie ke ben	ota	ninan-editorial	日常场景筛选及本地回放
+换套衣服	450	huan tao yi fu	ota	ninan-editorial	日常场景筛选及本地回放
+大码衣服	450	da ma yi fu	ota	ninan-editorial	日常场景筛选及本地回放
+儿童衣架	450	er tong yi jia	ota	ninan-editorial	日常场景筛选及本地回放
+次卧衣柜	450	ci wo yi gui	ota	ninan-editorial	日常场景筛选及本地回放
+金属衣柜	450	jin shu yi gui	ota	ninan-editorial	日常场景筛选及本地回放
+摊鸡蛋饼	450	tan ji dan bing	ota	ninan-editorial	日常场景筛选及本地回放
+四季水果	450	si ji shui guo	ota	ninan-editorial	日常场景筛选及本地回放
+自己买单	450	zi ji mai dan	ota	ninan-editorial	日常场景筛选及本地回放
+一桶牛奶	450	yi tong niu nai	ota	ninan-editorial	日常场景筛选及本地回放
+棉拖把	450	mian tuo ba	ota	ninan-editorial	日常场景筛选及本地回放
+吸水拖把	450	xi shui tuo ba	ota	ninan-editorial	日常场景筛选及本地回放
+文件传输	450	wen jian chuan shu	ota	ninan-editorial	日常场景筛选及本地回放
+家长签字	450	jia zhang qian zi	ota	ninan-editorial	日常场景筛选及本地回放
+停车位置	450	ting che wei zhi	ota	ninan-editorial	日常场景筛选及本地回放
+打电话给	450	da dian hua gei	ota	ninan-editorial	日常场景筛选及本地回放
+买了两瓶	450	mai le liang ping	ota	ninan-editorial	日常场景筛选及本地回放
+看起来像	450	kan qi lai xiang	ota	ninan-editorial	日常场景筛选及本地回放
+你们有	450	ni men you	ota	ninan-editorial	日常场景筛选及本地回放

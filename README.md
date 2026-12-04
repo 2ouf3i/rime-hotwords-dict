@@ -235,3 +235,7 @@ Ninan edited the new everyday expressions and calibrated the nine-key preference
 ## 2026-12-04 everyday and office vocabulary
 
 [Chinese main dictionary, continuation and nine-key reproduction instructions](updates/2026-12-04-office-and-three-digit/README.md).
+
+## 2026-12-05 everyday conversation vocabulary
+
+[Chinese main dictionary, continuation and nine-key reproduction instructions](updates/2026-12-05-daily-conversations/README.md).

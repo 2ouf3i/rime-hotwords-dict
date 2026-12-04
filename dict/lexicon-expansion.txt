@@ -13689,3 +13689,1019 @@
 
 # 按三位声母的原生候选校准，共同保留直播间和其他短码常用词。
 微波炉	500310	wei bo lu
+
+# 2026-12-05：日常收件、天气、家务和出行用语，按本地对标词形与读音复核。
+一起打包	5	yi qi da bao
+一键断电	5	yi jian duan dian
+三个包裹	5	san ge bao guo
+三明治店	5	san ming zhi dian
+三相插头	5	san xiang cha tou
+下周降温	5	xia zhou jiang wen
+不带车位	5	bu dai che wei
+不用打扫	5	bu yong da sao
+不走楼梯	5	bu zou lou ti
+两个包裹	5	liang ge bao guo
+乱按电梯	5	luan an dian ti
+人防车库	5	ren fang che ku
+今天下雪	5	jin tian xia xue
+仓库自提	5	cang ku zi ti
+会过敏吗	5	hui guo min ma
+会骑车了	5	hui qi che le
+体检费用	5	ti jian fei yong
+你的包裹	5	ni de bao guo
+信号不稳	5	xin hao bu wen
+信号恢复	5	xin hao hui fu
+修窗户	5	xiu chuang hu
+做好晚饭	5	zuo hao wan fan
+做完晚饭	5	zuo wan wan fan
+催退款	5	cui tui kuan
+先去洗碗	5	xian qu xi wan
+先扫码	5	xian sao ma
+先挂号	5	xian gua hao
+入户门锁	5	ru hu men suo
+冻得要命	5	dong de yao ming
+几个包裹	5	ji ge bao guo
+出来跑步	5	chu lai pao bu
+分开打包	5	fen kai da bao
+别踢被子	5	bie ti bei zi
+到站台了	5	dao zhan tai le
+加绒保暖	5	jia rong bao nuan
+包裹柜	5	bao guo gui
+包裹破损	5	bao guo po sun
+包裹里面	5	bao guo li mian
+午饭吃啥	5	wu fan chi sha
+午饭吃完	5	wu fan chi wan
+协商退款	5	xie shang tui kuan
+去吃午饭	5	qu chi wu fan
+去吃晚饭	5	qu chi wan fan
+去打篮球	5	qu da lan qiu
+发票已开	5	fa piao yi kai
+发菜单	5	fa cai dan
+发货运费	5	fa huo yun fei
+叠床单	5	die chuang dan
+口罩盒	5	kou zhao he
+可以自提	5	ke yi zi ti
+吃午饭啦	5	chi wu fan la
+吃夜宵吗	5	chi ye xiao ma
+咳嗽好了	5	ke sou hao le
+哪个快递	5	na ge kuai di
+哪里下雪	5	na li xia xue
+哪里报名	5	na li bao ming
+喉咙哑了	5	hou long ya le
+喉咙好痛	5	hou long hao tong
+在抽屉里	5	zai chou ti li
+在洗碗	5	zai xi wan
+在线报名	5	zai xian bao ming
+在驿站	5	zai yi zhan
+地上车位	5	di shang che wei
+坚果面包	5	jian guo mian bao
+垫付运费	5	dian fu yun fei
+多孔插座	5	duo kong cha zuo
+女士围巾	5	nv shi wei jin
+女士毛衣	5	nv shi mao yi
+学打羽毛球	5	xue da yu mao qiu
+安全下车	5	an quan xia che
+客户自提	5	ke hu zi ti
+对猫过敏	5	dui mao guo min
+小垃圾桶	5	xiao la ji tong
+已挂号	5	yi gua hao
+已经报名	5	yi jing bao ming
+已经退款	5	yi jing tui kuan
+已经预约	5	yi jing yu yue
+带个外套	5	dai ge wai tao
+带发票	5	dai fa piao
+带收据	5	dai shou ju
+带饭盒	5	dai fan he
+开个收据	5	kai ge shou ju
+待退款	5	dai tui kuan
+微波解冻	5	wei bo jie dong
+忘刷卡	5	wang shua ka
+怎么挂号	5	zen me gua hao
+我会游泳	5	wo hui you yong
+我去跑步	5	wo qu pao bu
+我喉咙痛	5	wo hou long tong
+我在洗澡	5	wo zai xi zao
+我坐班车	5	wo zuo ban che
+我抽屉里	5	wo chou ti li
+戴口罩吧	5	dai kou zhao ba
+户外游泳	5	hu wai you yong
+手机挂号	5	shou ji gua hao
+打包发我	5	da bao fa wo
+打包给我	5	da bao gei wo
+打快递单	5	da kuai di dan
+打扫好了	5	da sao hao le
+扣运费	5	kou yun fei
+扫码截图	5	sao ma jie tu
+报名费用	5	bao ming fei yong
+抽屉垫	5	chou ti dian
+抽屉轨道	5	chou ti gui dao
+拍照了吗	5	pai zhao le ma
+拍照看看	5	pai zhao kan kan
+拼车费	5	pin che fei
+拿个外卖	5	na ge wai mai
+挺保暖的	5	ting bao nuan de
+换窗户	5	huan chuang hu
+推拉门锁	5	tui la men suo
+提子面包	5	ti zi mian bao
+收到发票	5	shou dao fa piao
+收拾宿舍	5	shou shi su she
+收运费	5	shou yun fei
+放驿站	5	fang yi zhan
+断电重启	5	duan dian chong qi
+方便打扫	5	fang bian da sao
+晚饭没吃	5	wan fan mei chi
+晾衣房	5	liang yi fang
+最近降温	5	zui jin jiang wen
+最高体温	5	zui gao ti wen
+有外卖吗	5	you wai mai ma
+有微波炉	5	you wei bo lu
+有插座	5	you cha zuo
+有收据	5	you shou ju
+有早餐吗	5	you zao can ma
+有游泳池	5	you you yong chi
+有点过敏	5	you dian guo min
+有红绿灯	5	you hong lv deng
+有车位吗	5	you che wei ma
+有车库吗	5	you che ku ma
+未刷卡	5	wei shua ka
+未退款	5	wei tui kuan
+来回车票	5	lai hui che piao
+果仁面包	5	guo ren mian bao
+查机票	5	cha ji piao
+正畸复诊	5	zheng ji fu zhen
+没下雨呢	5	mei xia yu ne
+没刷卡	5	mei shua ka
+没叠被子	5	mei die bei zi
+没带手套	5	mei dai shou tao
+没打包	5	mei da bao
+没拍照片	5	mei pai zhao pian
+没放冰箱	5	mei fang bing xiang
+没有冰箱	5	mei you bing xiang
+没有窗户	5	mei you chuang hu
+没有车位	5	mei you che wei
+没有阳台	5	mei you yang tai
+没点外卖	5	mei dian wai mai
+沥水槽	5	li shui cao
+洗碗台	5	xi wan tai
+消毒袋	5	xiao du dai
+温度低了	5	wen du di le
+温度降了	5	wen du jiang le
+温度高了	5	wen du gao le
+湿床单	5	shi chuang dan
+烘干架	5	hong gan jia
+烘干柜	5	hong gan gui
+燕麦牛奶粥	5	yan mai niu nai zhou
+现在报名	5	xian zai bao ming
+玻璃水瓶	5	bo li shui ping
+玻璃瓶盖	5	bo li ping gai
+班车票	5	ban che piao
+用微波炉	5	yong wei bo lu
+电子收据	5	dian zi shou ju
+电影票根	5	dian ying piao gen
+电量下降	5	dian liang xia jiang
+电量太低	5	dian liang tai di
+直接扫码	5	zhi jie sao ma
+直接退款	5	zhi jie tui kuan
+真下雪了	5	zhen xia xue le
+秋冬围巾	5	qiu dong wei jin
+穿外套了	5	chuan wai tao le
+穿毛衣了	5	chuan mao yi le
+窗户漏风	5	chuang hu lou feng
+窗户锁	5	chuang hu suo
+竹牙刷	5	zhu ya shua
+算运费	5	suan yun fei
+纸饭盒	5	zhi fan he
+网点自提	5	wang dian zi ti
+网络插座	5	wang luo cha zuo
+羽毛球课	5	yu mao qiu ke
+翻拍照片	5	fan pai zhao pian
+能打包吗	5	neng da bao ma
+能洗澡吗	5	neng xi zao ma
+腋下体温	5	ye xia ti wen
+自己收拾	5	zi ji shou shi
+自提区	5	zi ti qu
+自提地址	5	zi ti di zhi
+要放冰箱	5	yao fang bing xiang
+要降温了	5	yao jiang wen le
+要预约吗	5	yao yu yue ma
+订餐费	5	ding can fei
+该收拾了	5	gai shou shi le
+该洗澡了	5	gai xi zao le
+请拍照	5	qing pai zhao
+贝果面包	5	bei guo mian bao
+赶班车	5	gan ban che
+跑步之后	5	pao bu zhi hou
+路上结冰	5	lu shang jie bing
+车票号	5	che piao hao
+运费我出	5	yun fei wo chu
+运费现付	5	yun fei xian fu
+运费自理	5	yun fei zi li
+还咳嗽吗	5	hai ke sou ma
+还在咳嗽	5	hai zai ke sou
+还没退烧	5	hai mei tui shao
+这个包裹	5	zhe ge bao guo
+这款外套	5	zhe kuan wai tao
+这款毛衣	5	zhe kuan mao yi
+进行消毒	5	jin xing xiao du
+进车库	5	jin che ku
+退回运费	5	tui hui yun fei
+退款了吗	5	tui kuan le ma
+退款截图	5	tui kuan jie tu
+退烧了没	5	tui shao le mei
+都收拾好	5	dou shou shi hao
+都结冰了	5	dou jie bing le
+门诊费用	5	men zhen fei yong
+门锁芯	5	men suo xin
+门锁被撬	5	men suo bei qiao
+阳台吊柜	5	yang tai diao gui
+降温了吗	5	jiang wen le ma
+需要自提	5	xu yao zi ti
+预约不了	5	yu yue bu liao
+预约保养	5	yu yue bao yang
+饭盒盖	5	fan he gai
+马上降温	5	ma shang jiang wen
+骑车兜风	5	qi che dou feng
+骑车回去	5	qi che hui qu
+骑车过去	5	qi che guo qu
+高温断电	5	gao wen duan dian
+
+# 2026-12-05：联络、约见与协作；按整词读音和实际候选筛选。
+一会电话联系	5	yi hui dian hua lian xi
+一边工作	5	yi bian gong zuo
+上传压缩包	5	shang chuan ya suo bao
+上传原文件	5	shang chuan yuan wen jian
+上传报名表	5	shang chuan bao ming biao
+上传聊天截图	5	shang chuan liao tian jie tu
+下周一有安排吗	5	xia zhou yi you an pai ma
+下周一有时间吗	5	xia zhou yi you shi jian ma
+下周一能见面吗	5	xia zhou yi neng jian mian ma
+下周一要开会吗	5	xia zhou yi yao kai hui ma
+下载会议纪要	5	xia zai hui yi ji yao
+下载压缩包	5	xia zai ya suo bao
+下载原文件	5	xia zai yuan wen jian
+下载聊天截图	5	xia zai liao tian jie tu
+不用值班	5	bu yong zhi ban
+不用打印	5	bu yong da yin
+不通知我	5	bu tong zhi wo
+中午值班	5	zhong wu zhi ban
+交表格	5	jiao biao ge
+今天有安排吗	5	jin tian you an pai ma
+今天能见面吗	5	jin tian neng jian mian ma
+今天要加班吗	5	jin tian yao jia ban ma
+今天要开会吗	5	jin tian yao kai hui ma
+今晚值班	5	jin wan zhi ban
+传上去了吗	5	chuan shang qu le ma
+你收到没	5	ni shou dao mei
+你那边能听见吗	5	ni na bian neng ting jian ma
+保存压缩包	5	bao cun ya suo bao
+保存原文件	5	bao cun yuan wen jian
+保存照片原图	5	bao cun zhao pian yuan tu
+保持电话畅通	5	bao chi dian hua chang tong
+值班一天	5	zhi ban yi tian
+值班日志	5	zhi ban ri zhi
+做个表格	5	zuo ge biao ge
+先传文件	5	xian chuan wen jian
+先发地址	5	xian fa di zhi
+先回邮件	5	xian hui you jian
+先开麦	5	xian kai mai
+刚传文件	5	gang chuan wen jian
+刚发邮件	5	gang fa you jian
+刚看到信息	5	gang kan dao xin xi
+刚看见消息	5	gang kan jian xiao xi
+发一下位置	5	fa yi xia wei zhi
+发一下房间号	5	fa yi xia fang jian hao
+发个文件	5	fa ge wen jian
+发位置吧	5	fa wei zhi ba
+发出去了吗	5	fa chu qu le ma
+发我会议号	5	fa wo hui yi hao
+发我位置	5	fa wo wei zhi
+发我定位	5	fa wo ding wei
+发我门牌号	5	fa wo men pai hao
+发文档	5	fa wen dang
+发给你定位	5	fa gei ni ding wei
+发给你截图	5	fa gei ni jie tu
+发给你文件	5	fa gei ni wen jian
+发给你门牌号	5	fa gei ni men pai hao
+发给我地址	5	fa gei wo di zhi
+发给我座位号	5	fa gei wo zuo wei hao
+发给我电话号码	5	fa gei wo dian hua hao ma
+发给我链接	5	fa gei wo lian jie
+发邮件吧	5	fa you jian ba
+发错消息	5	fa cuo xiao xi
+另约时间	5	ling yue shi jian
+号码不对	5	hao ma bu dui
+号码有误	5	hao ma you wu
+同事出差	5	tong shi chu chai
+同事跳槽	5	tong shi tiao cao
+告知位置	5	gao zhi wei zhi
+回复全部	5	hui fu quan bu
+回头发给你	5	hui tou fa gei ni
+国庆值班	5	guo qing zhi ban
+在屏幕上	5	zai ping mu shang
+在电话中	5	zai dian hua zhong
+地址信息	5	di zhi xin xi
+地址冲突	5	di zhi chong tu
+声音太轻了	5	sheng yin tai qing le
+复制消息	5	fu zhi xiao xi
+大附件	5	da fu jian
+安排进度	5	an pai jin du
+寄文件	5	ji wen jian
+对应位置	5	dui ying wei zhi
+对方号码	5	dui fang hao ma
+屏幕朗读	5	ping mu lang du
+屏幕破裂	5	ping mu po lie
+屏幕碎裂	5	ping mu sui lie
+已发邮件	5	yi fa you jian
+已经发定位	5	yi jing fa ding wei
+已经存草稿	5	yi jing cun cao gao
+已经开麦	5	yi jing kai mai
+帮我占个位	5	bang wo zhan ge wei
+帮我回个消息	5	bang wo hui ge xiao xi
+帮我复印一份	5	bang wo fu yin yi fen
+帮我对一下时间	5	bang wo dui yi xia shi jian
+帮我打印一份	5	bang wo da yin yi fen
+开一下麦	5	kai yi xia mai
+开完再聊	5	kai wan zai liao
+忘了关摄像头	5	wang le guan she xiang tou
+忘了发地址	5	wang le fa di zhi
+忘了发定位	5	wang le fa ding wei
+忘了存草稿	5	wang le cun cao gao
+怎么打印	5	zen me da yin
+想要链接	5	xiang yao lian jie
+我一会发你	5	wo yi hui fa ni
+我刚关电脑	5	wo gang guan dian nao
+我刚到公司	5	wo gang dao gong si
+我刚开会	5	wo gang kai hui
+我刚才掉线了	5	wo gang cai diao xian le
+我去再确认一下	5	wo qu zai que ren yi xia
+我去发封邮件	5	wo qu fa feng you jian
+我去发通知	5	wo qu fa tong zhi
+我去回个消息	5	wo qu hui ge xiao xi
+我去对一下时间	5	wo qu dui yi xia shi jian
+我去拉个群	5	wo qu la ge qun
+我去通知	5	wo qu tong zhi
+我发邮件	5	wo fa you jian
+我在值班	5	wo zai zhi ban
+我来回一下电话	5	wo lai hui yi xia dian hua
+我来复印一份	5	wo lai fu yin yi fen
+我正准备上车	5	wo zheng zhun bei shang che
+我正准备下班	5	wo zheng zhun bei xia ban
+我正准备关电脑	5	wo zheng zhun bei guan dian nao
+我正准备到家	5	wo zheng zhun bei dao jia
+我看过附件了	5	wo kan guo fu jian le
+我给你留着	5	wo gei ni liu zhe
+我还没上地铁	5	wo hai mei shang di tie
+我还没关电脑	5	wo hai mei guan dian nao
+我还没到公司	5	wo hai mei dao gong si
+我还没开会	5	wo hai mei kai hui
+打印一张	5	da yin yi zhang
+打印几份	5	da yin ji fen
+打印图纸	5	da yin tu zhi
+打印完	5	da yin wan
+打印签字	5	da yin qian zi
+打开压缩包	5	da kai ya suo bao
+打开原文件	5	da kai yuan wen jian
+打开报名表	5	da kai bao ming biao
+打开聊天截图	5	da kai liao tian jie tu
+打错号码	5	da cuo hao ma
+找到截图	5	zhao dao jie tu
+把地址发给他	5	ba di zhi fa gei ta
+把地址存下来	5	ba di zhi cun xia lai
+把地址转给我	5	ba di zhi zhuan gei wo
+把定位发到群里	5	ba ding wei fa dao qun li
+把定位发给他	5	ba ding wei fa gei ta
+把定位发过来	5	ba ding wei fa guo lai
+把定位转给我	5	ba ding wei zhuan gei wo
+把截图发到群里	5	ba jie tu fa dao qun li
+把截图发给我	5	ba jie tu fa gei wo
+把截图发过来	5	ba jie tu fa guo lai
+把截图转给我	5	ba jie tu zhuan gei wo
+把文件发到群里	5	ba wen jian fa dao qun li
+把文件发给他	5	ba wen jian fa gei ta
+把文件发过来	5	ba wen jian fa guo lai
+把文件存下来	5	ba wen jian cun xia lai
+把照片发到群里	5	ba zhao pian fa dao qun li
+把照片发给他	5	ba zhao pian fa gei ta
+把照片发过来	5	ba zhao pian fa guo lai
+把照片存下来	5	ba zhao pian cun xia lai
+把链接发到群里	5	ba lian jie fa dao qun li
+把链接发给他	5	ba lian jie fa gei ta
+把链接存下来	5	ba lian jie cun xia lai
+把附件发给我	5	ba fu jian fa gei wo
+把附件发过来	5	ba fu jian fa guo lai
+把附件存下来	5	ba fu jian cun xia lai
+把附件转给我	5	ba fu jian zhuan gei wo
+拍摄留念	5	pai she liu nian
+拍摄费	5	pai she fei
+换个浏览器试试	5	huan ge liu lan qi shi shi
+换到周五晚上	5	huan dao zhou wu wan shang
+换到周六下午	5	huan dao zhou liu xia wu
+换到明晚	5	huan dao ming wan
+换号码了	5	huan hao ma le
+推迟到下周末	5	tui chi dao xia zhou mo
+推迟到周五晚上	5	tui chi dao zhou wu wan shang
+推迟到周六下午	5	tui chi dao zhou liu xia wu
+推迟到明晚	5	tui chi dao ming wan
+改到下周末	5	gai dao xia zhou mo
+改到周五晚上	5	gai dao zhou wu wan shang
+改到晚上八点	5	gai dao wan shang ba dian
+文档里面	5	wen dang li mian
+方便一起吃饭	5	fang bian yi qi chi fan
+方便帮我看看	5	fang bian bang wo kan kan
+方便接个电话	5	fang bian jie ge dian hua
+方便的话回个电话	5	fang bian de hua hui ge dian hua
+方便的话帮忙转发	5	fang bian de hua bang mang zhuan fa
+方便的话看下附件	5	fang bian de hua kan xia fu jian
+方便的话给我留言	5	fang bian de hua gei wo liu yan
+明天有安排吗	5	ming tian you an pai ma
+明天有时间吗	5	ming tian you shi jian ma
+明天能见面吗	5	ming tian neng jian mian ma
+明天要加班吗	5	ming tian yao jia ban ma
+明天要开会吗	5	ming tian yao kai hui ma
+有事发消息	5	you shi fa xiao xi
+有事给我打电话	5	you shi gei wo da dian hua
+有人值班	5	you ren zhi ban
+有啥消息	5	you sha xiao xi
+有回音吗	5	you hui yin ma
+有地址吗	5	you di zhi ma
+有空一起吃饭	5	you kong yi qi chi fan
+有空接个电话	5	you kong jie ge dian hua
+有空聊两句	5	you kong liao liang ju
+有空见一面	5	you kong jian yi mian
+来电号码	5	lai dian hao ma
+来电话说	5	lai dian hua shuo
+查看会议纪要	5	cha kan hui yi ji yao
+查看报名表	5	cha kan bao ming biao
+查进度	5	cha jin du
+汇总表格	5	hui zong biao ge
+汇报进度	5	hui bao jin du
+没人值班	5	mei ren zhi ban
+没听到电话	5	mei ting dao dian hua
+没录音	5	mei lu yin
+没有访问权限	5	mei you fang wen quan xian
+没有附件	5	mei you fu jian
+测试文档	5	ce shi wen dang
+消息收到了	5	xiao xi shou dao le
+物流进度	5	wu liu jin du
+电话中断	5	dian hua zhong duan
+空表格	5	kong biao ge
+等您消息	5	deng nin xiao xi
+等我五分钟	5	deng wo wu fen zhong
+等我十分钟	5	deng wo shi fen zhong
+等我半小时	5	deng wo ban xiao shi
+等邮件	5	deng you jian
+紧急号码	5	jin ji hao ma
+约在下周末	5	yue zai xia zhou mo
+约在周五晚上	5	yue zai zhou wu wan shang
+约在明早	5	yue zai ming zao
+约在晚上八点	5	yue zai wan shang ba dian
+给你留个座	5	gei ni liu ge zuo
+群里消息	5	qun li xiao xi
+能不能一起吃饭	5	neng bu neng yi qi chi fan
+能不能打个电话	5	neng bu neng da ge dian hua
+能不能接个电话	5	neng bu neng jie ge dian hua
+能不能提前过来	5	neng bu neng ti qian guo lai
+能不能晚点过来	5	neng bu neng wan dian guo lai
+能不能见一面	5	neng bu neng jian yi mian
+能看见了吗	5	neng kan jian le ma
+表格标题	5	biao ge biao ti
+要改地址	5	yao gai di zhi
+记得关摄像头	5	ji de guan she xiang tou
+记得发通知	5	ji de fa tong zhi
+记得发邮件	5	ji de fa you jian
+记得回一下电话	5	ji de hui yi xia dian hua
+记得回邮件	5	ji de hui you jian
+记得存草稿	5	ji de cun cao gao
+记得建个群	5	ji de jian ge qun
+记得看下邮件	5	ji de kan xia you jian
+请你帮忙转发	5	qing ni bang mang zhuan fa
+请你把地址发我	5	qing ni ba di zhi fa wo
+请你给我留言	5	qing ni gei wo liu yan
+请见附件	5	qing jian fu jian
+跟同事聊	5	gen tong shi liao
+车内录音	5	che nei lu yin
+转发报名表	5	zhuan fa bao ming biao
+转发照片原图	5	zhuan fa zhao pian yuan tu
+转发电子版	5	zhuan fa dian zi ban
+还是打不开	5	hai shi da bu kai
+这个能打开	5	zhe ge neng da kai
+这周五有安排吗	5	zhe zhou wu you an pai ma
+这周五有时间吗	5	zhe zhou wu you shi jian ma
+这周五要加班吗	5	zhe zhou wu yao jia ban ma
+这周五要开会吗	5	zhe zhou wu yao kai hui ma
+这封邮件	5	zhe feng you jian
+这张表格	5	zhe zhang biao ge
+这是地址	5	zhe shi di zhi
+进不去会议	5	jin bu qu hui yi
+进度检查	5	jin du jian cha
+邮件发了	5	you jian fa le
+邮箱地址发我	5	you xiang di zhi fa wo
+链接如下	5	lian jie ru xia
+链接过期了	5	lian jie guo qi le
+附件图片	5	fu jian tu pian
+麦没开	5	mai mei kai
+麻烦你回一下电话	5	ma fan ni hui yi xia dian hua
+麻烦你回个消息	5	ma fan ni hui ge xiao xi
+麻烦你回个电话	5	ma fan ni hui ge dian hua
+麻烦你帮忙转发	5	ma fan ni bang mang zhuan fa
+麻烦你打印一份	5	ma fan ni da yin yi fen
+麻烦你把地址发我	5	ma fan ni ba di zhi fa wo
+麻烦你提前说一声	5	ma fan ni ti qian shuo yi sheng
+麻烦你看下邮件	5	ma fan ni kan xia you jian
+麻烦抄送我	5	ma fan chao song wo
+
+# 2026-12-05：买东西、就餐和订房；按整词读音和实际候选筛选。
+不加沙拉酱	5	bu jia sha la jiang
+不加葱花	5	bu jia cong hua
+不加酱汁	5	bu jia jiang zhi
+不加香菜	5	bu jia xiang cai
+不要小票	5	bu yao xiao piao
+不要赠品	5	bu yao zeng pin
+两点退房	5	liang dian tui fang
+二次配送	5	er ci pei song
+什么时候补货	5	shen me shi hou bu huo
+优惠券用不了	5	you hui quan yong bu liao
+先把菜单给我	5	xian ba cai dan gei wo
+先点菜	5	xian dian cai
+先试穿	5	xian shi chuan
+免费试穿	5	mian fei shi chuan
+再来一份沙拉	5	zai lai yi fen sha la
+再来一份炒饭	5	zai lai yi fen chao fan
+再来一份牛肉面	5	zai lai yi fen niu rou mian
+再来一份蛋炒饭	5	zai lai yi fen dan chao fan
+再来一份馄饨	5	zai lai yi fen hun tun
+再来一份鸡汤	5	zai lai yi fen ji tang
+再来一杯冰茶	5	zai lai yi bei bing cha
+再来一杯柠檬水	5	zai lai yi bei ning meng shui
+再来一杯热牛奶	5	zai lai yi bei re niu nai
+再来一杯豆浆	5	zai lai yi bei dou jiang
+分开寄吧	5	fen kai ji ba
+刚进酒店	5	gang jin jiu dian
+别放盐	5	bie fang yan
+别放糖	5	bie fang tang
+别放葱花	5	bie fang cong hua
+别放蒜末	5	bie fang suan mo
+到货联系	5	dao huo lian xi
+前台帮忙	5	qian tai bang mang
+办理退货	5	ban li tui huo
+加双筷子	5	jia shuang kuai zi
+加急配送	5	jia ji pei song
+包装一下	5	bao zhuang yi xia
+即时库存	5	ji shi ku cun
+发票发邮箱	5	fa piao fa you xiang
+发错尺码	5	fa cuo chi ma
+可以上菜了	5	ke yi shang cai le
+可以办理入住手续	5	ke yi ban li ru zhu shou xu
+可以办理行李托运	5	ke yi ban li xing li tuo yun
+可以办理退房手续	5	ke yi ban li tui fang shou xu
+可以寄存行李吗	5	ke yi ji cun xing li ma
+可以换个颜色	5	ke yi huan ge yan se
+可以换成大床房	5	ke yi huan cheng da chuang fang
+可以换成家庭房	5	ke yi huan cheng jia ting fang
+可以换成无烟房	5	ke yi huan cheng wu yan fang
+可以换成标准间	5	ke yi huan cheng biao zhun jian
+可以换货吗	5	ke yi huan huo ma
+可以晚点退房吗	5	ke yi wan dian tui fang ma
+可以用现金吗	5	ke yi yong xian jin ma
+可以留一份	5	ke yi liu yi fen
+可退货	5	ke tui huo
+含赠品	5	han zeng pin
+员工自助	5	yuan gong zi zhu
+商用货架	5	shang yong huo jia
+多放点盐	5	duo fang dian yan
+多放点糖	5	duo fang dian tang
+多放点辣椒	5	duo fang dian la jiao
+多放点香菜	5	duo fang dian xiang cai
+实物库存	5	shi wu ku cun
+宽松一些	5	kuan song yi xie
+宽松版型	5	kuan song ban xing
+小票号	5	xiao piao hao
+小票找不到了	5	xiao piao zhao bu dao le
+少放点沙拉酱	5	shao fang dian sha la jiang
+少放点葱花	5	shao fang dian cong hua
+少放点蒜末	5	shao fang dian suan mo
+少放点辣椒	5	shao fang dian la jiao
+少放点酱汁	5	shao fang dian jiang zhi
+少放点香菜	5	shao fang dian xiang cai
+少给一双筷子	5	shao gei yi shuang kuai zi
+尺码偏小	5	chi ma pian xiao
+尺码刚好	5	chi ma gang hao
+尺码图	5	chi ma tu
+已经入住	5	yi jing ru zhu
+已退房	5	yi tui fang
+已配送	5	yi pei song
+带包装	5	dai bao zhuang
+带赠品	5	dai zeng pin
+帮忙取消预订	5	bang mang qu xiao yu ding
+帮忙改个地址	5	bang mang gai ge di zhi
+帮忙核对地址	5	bang mang he dui di zhi
+帮忙补个差价	5	bang mang bu ge cha jia
+帮我倒点水	5	bang wo dao dian shui
+帮我分开装	5	bang wo fen kai zhuang
+帮我加双筷子	5	bang wo jia shuang kuai zi
+帮我开个收据	5	bang wo kai ge shou ju
+帮我开张小票	5	bang wo kai zhang xiao piao
+帮我打个包	5	bang wo da ge bao
+帮我挑一下	5	bang wo tiao yi xia
+帮我换个颜色	5	bang wo huan ge yan se
+帮我改个地址	5	bang wo gai ge di zhi
+帮我点一份沙拉	5	bang wo dian yi fen sha la
+帮我点一份牛肉面	5	bang wo dian yi fen niu rou mian
+帮我点一份蛋炒饭	5	bang wo dian yi fen dan chao fan
+帮我点一份鸡汤	5	bang wo dian yi fen ji tang
+帮我点杯冰茶	5	bang wo dian bei bing cha
+帮我点杯热茶	5	bang wo dian bei re cha
+帮我点杯美式咖啡	5	bang wo dian bei mei shi ka fei
+帮我点杯豆浆	5	bang wo dian bei dou jiang
+帮我续住一晚	5	bang wo xu zhu yi wan
+帮我补个差价	5	bang wo bu ge cha jia
+帮我补开发票	5	bang wo bu kai fa piao
+帮我退掉一件	5	bang wo tui diao yi jian
+延迟办理入住手续	5	yan chi ban li ru zhu shou xu
+延迟办理行李托运	5	yan chi ban li xing li tuo yun
+延迟办理退房手续	5	yan chi ban li tui fang shou xu
+开个包间	5	kai ge bao jian
+当早餐吃	5	dang zao can chi
+怎么付款呢	5	zen me fu kuan ne
+怎么补差价	5	zen me bu cha jia
+想吃沙拉	5	xiang chi sha la
+想吃炒面	5	xiang chi chao mian
+想吃炒饭	5	xiang chi chao fan
+想吃蒸饺	5	xiang chi zheng jiao
+想换个尺码	5	xiang huan ge chi ma
+想换个颜色	5	xiang huan ge yan se
+想看看同款的	5	xiang kan kan tong kuan de
+想看看大码的	5	xiang kan kan da ma de
+想看看深色的	5	xiang kan kan shen se de
+想看看黑色的	5	xiang kan kan hei se de
+想要切一半	5	xiang yao qie yi ban
+想要挑一下	5	xiang yao tiao yi xia
+想要换个颜色	5	xiang yao huan ge yan se
+想要留一件	5	xiang yao liu yi jian
+想订双床房	5	xiang ding shuang chuang fang
+想订靠窗的房间	5	xiang ding kao chuang de fang jian
+我想要小一号的	5	wo xiang yao xiao yi hao de
+我想要礼品袋	5	wo xiang yao li pin dai
+我想要纸袋	5	wo xiang yao zhi dai
+我自己带袋子	5	wo zi ji dai dai zi
+我自己有杯子	5	wo zi ji you bei zi
+房卡忘带了	5	fang ka wang dai le
+房间含早吗	5	fang jian han zao ma
+打折区	5	da zhe qu
+扫码领券	5	sao ma ling quan
+抬头写个人	5	tai tou xie ge ren
+招牌菜是什么	5	zhao pai cai shi shen me
+拿个纸袋	5	na ge zhi dai
+换个环保袋	5	huan ge huan bao dai
+换个礼品袋	5	huan ge li pin dai
+换个空袋子	5	huan ge kong dai zi
+换个纸袋	5	huan ge zhi dai
+换款式	5	huan kuan shi
+换酒店	5	huan jiu dian
+提前办理入住手续	5	ti qian ban li ru zhu shou xu
+提前办理行李托运	5	ti qian ban li xing li tuo yun
+提前办理退房手续	5	ti qian ban li tui fang shou xu
+支付优惠	5	zhi fu you hui
+收到退货	5	shou dao tui huo
+改尺码	5	gai chi ma
+早餐不错	5	zao can bu cuo
+早餐几点开始	5	zao can ji dian kai shi
+早餐在哪吃	5	zao can zai na chi
+明天到货	5	ming tian dao huo
+最晚几点退房	5	zui wan ji dian tui fang
+有会员价吗	5	you hui yuan jia ma
+有包间吗	5	you bao jian ma
+有大一码的吗	5	you da yi ma de ma
+有小票	5	you xiao piao
+有尺码表	5	you chi ma biao
+有没有其他颜色	5	you mei you qi ta yan se
+有没有加厚的	5	you mei you jia hou de
+有没有大码的	5	you mei you da ma de
+有没有浅色的	5	you mei you qian se de
+有没有深色的	5	you mei you shen se de
+有没有白色的	5	you mei you bai se de
+有空房吗	5	you kong fang ma
+未配送	5	wei pei song
+来一份水饺	5	lai yi fen shui jiao
+来一份炒饭	5	lai yi fen chao fan
+来一份蒸饺	5	lai yi fen zheng jiao
+来一杯冰茶	5	lai yi bei bing cha
+来一杯温水	5	lai yi bei wen shui
+来一杯热牛奶	5	lai yi bei re niu nai
+来一杯热茶	5	lai yi bei re cha
+来一杯美式咖啡	5	lai yi bei mei shi ka fei
+来两份牛肉面	5	lai liang fen niu rou mian
+查库存	5	cha ku cun
+查行李	5	cha xing li
+标准尺码	5	biao zhun chi ma
+款式很多	5	kuan shi hen duo
+每个颜色	5	mei ge yan se
+汤要趁热喝	5	tang yao chen re he
+没包装	5	mei bao zhuang
+没筷子	5	mei kuai zi
+没退房	5	mei tui fang
+活动赠品	5	huo dong zeng pin
+满减活动价	5	man jian huo dong jia
+版型宽松	5	ban xing kuan song
+现在可以寄存吗	5	xian zai ke yi ji cun ma
+现在可以点单吗	5	xian zai ke yi dian dan ma
+现在有包间吗	5	xian zai you bao jian ma
+现在有早餐吗	5	xian zai you zao can ma
+用优惠券	5	yong you hui quan
+看下菜单吧	5	kan xia cai dan ba
+看库存	5	kan ku cun
+稍微宽松	5	shao wei kuan song
+纸巾在哪里	5	zhi jin zai na li
+给你打折	5	gei ni da zhe
+能打折吗	5	neng da zhe ma
+自助台	5	zi zhu tai
+自助快餐	5	zi zhu kuai can
+菜上齐了吗	5	cai shang qi le ma
+行李先寄存	5	xing li xian ji cun
+行李放前台	5	xing li fang qian tai
+要一杯冰茶	5	yao yi bei bing cha
+要一杯柠檬水	5	yao yi bei ning meng shui
+要一杯热茶	5	yao yi bei re cha
+要一杯豆浆	5	yao yi bei dou jiang
+要个环保袋	5	yao ge huan bao dai
+要个空袋子	5	yao ge kong dai zi
+要求退货	5	yao qiu tui huo
+订一间双床房	5	ding yi jian shuang chuang fang
+订一间家庭房	5	ding yi jian jia ting fang
+订一间无烟房	5	ding yi jian wu yan fang
+订一间标准间	5	ding yi jian biao zhun jian
+试穿一下	5	shi chuan yi xia
+试穿过	5	shi chuan guo
+请帮我打个包	5	qing bang wo da ge bao
+请帮我换个尺码	5	qing bang wo huan ge chi ma
+请帮我换个款式	5	qing bang wo huan ge kuan shi
+请帮我留一件	5	qing bang wo liu yi jian
+请问可以寄存吗	5	qing wen ke yi ji cun ma
+请问可以点单吗	5	qing wen ke yi dian dan ma
+请问有包间吗	5	qing wen you bao jian ma
+请问能外带吗	5	qing wen neng wai dai ma
+货架区	5	huo jia qu
+货架号	5	huo jia hao
+赠品随机	5	zeng pin sui ji
+超市优惠	5	chao shi you hui
+还有其他颜色	5	hai you qi ta yan se
+还有同款的	5	hai you tong kuan de
+还有宽松一点的	5	hai you kuan song yi dian de
+还有库存吗	5	hai you ku cun ma
+还有没有双床房	5	hai you mei you shuang chuang fang
+还有没有大床房	5	hai you mei you da chuang fang
+还有没有房间	5	hai you mei you fang jian
+还有没有无烟房	5	hai you mei you wu yan fang
+还有没有标准间	5	hai you mei you biao zhun jian
+还没入住	5	hai mo ru zhu
+这件偏大吗	5	zhe jian pian da ma
+这件可以试试吗	5	zhe jian ke yi shi shi ma
+这件有优惠吗	5	zhe jian you you hui ma
+这件有现货吗	5	zhe jian you xian huo ma
+这双偏大吗	5	zhe shuang pian da ma
+这双偏小吗	5	zhe shuang pian xiao ma
+这双有现货吗	5	zhe shuang you xian huo ma
+这双能换吗	5	zhe shuang neng huan ma
+这款偏小吗	5	zhe kuan pian xiao ma
+这款可以试试吗	5	zhe kuan ke yi shi shi ma
+这款有点小	5	zhe kuan you dian xiao
+这款还有货吗	5	zhe kuan hai you huo ma
+这种款式	5	zhe zhong kuan shi
+这里可以寄存吗	5	zhe li ke yi ji cun ma
+这里可以点单吗	5	zhe li ke yi dian dan ma
+这里有早餐吗	5	zhe li you zao can ma
+这里能外带吗	5	zhe li neng wai dai ma
+退房结账	5	tui fang jie zhang
+退换流程	5	tui huan liu cheng
+退货物流	5	tui huo wu liu
+配送失败	5	pei song shi bai
+配送超时	5	pei song chao shi
+需要交押金吗	5	xu yao jiao ya jin ma
+需要补差价吗	5	xu yao bu cha jia ma
+餐具收费	5	can ju shou fei
+餐具要几份	5	can ju yao ji fen
+餐具费	5	can ju fei
+饮料另外点	5	yin liao ling wai dian
+麻烦取消预订	5	ma fan qu xiao yu ding
+麻烦备注一下	5	ma fan bei zhu yi xia
+麻烦留货	5	ma fan liu huo
+麻烦补个差价	5	ma fan bu ge cha jia
+
+# 2026-12-05：家人、接送与日常采购；按整词读音和实际候选筛选。
+一会去买水果	5	yi hui qu mai shui guo
+一会去接人	5	yi hui qu jie ren
+一会去接爸妈	5	yi hui qu jie ba ma
+一会去送东西	5	yi hui qu song dong xi
+一桶牛奶	5	yi tong niu nai
+下周课表	5	xia zhou ke biao
+书包里面	5	shu bao li mian
+买一斤菠菜	5	mai yi jin bo cai
+买一斤香蕉	5	mai yi jin xiang jiao
+买一盒抽纸	5	mai yi he chou zhi
+买一盒牛奶	5	mai yi he niu nai
+买一盒蓝莓	5	mai yi he lan mei
+买一盒饼干	5	mai yi he bing gan
+买两斤西红柿	5	mai liang jin xi hong shi
+买两斤青菜	5	mai liang jin qing cai
+买两斤香蕉	5	mai liang jin xiang jiao
+买两盒牛奶	5	mai liang he niu nai
+买两盒鸡蛋	5	mai liang he ji dan
+买菜了吗	5	mai cai le ma
+今日课表	5	jin ri ke biao
+作业忘带了	5	zuo ye wang dai le
+作业统计	5	zuo ye tong ji
+保温杯垫	5	bao wen bei dian
+借课本	5	jie ke ben
+儿童衣架	5	er tong yi jia
+先拿雨伞	5	xian na yu san
+先擦桌子	5	xian ca zhuo zi
+先晾衣服	5	xian liang yi fu
+公交卡套	5	gong jiao ka tao
+冰箱还有鸡蛋	5	bing xiang hai you ji dan
+刚刚晾衣服	5	gang gang liang yi fu
+刚刚铺床单	5	gang gang pu chuang dan
+午休睡一会	5	wu xiu shui yi hui
+去倒厨余垃圾	5	qu dao chu yu la ji
+去拿衣服	5	qu na yi fu
+去拿雨伞	5	qu na yu san
+去收被子	5	qu shou bei zi
+只吃猫粮	5	zhi chi mao liang
+可以接送	5	ke yi jie song
+吃早饭啦	5	chi zao fan la
+吸水拖把	5	xi shui tuo ba
+咱们在商场门口	5	zan men zai shang chang men kou
+咱们在地铁站出口	5	zan men zai di tie zhan chu kou
+咱们在小区门口	5	zan men zai xiao qu men kou
+咱们在校门口	5	zan men zai xiao men kou
+咱们在楼下碰头	5	zan men zai lou xia peng tou
+咱们在车站碰头	5	zan men zai che zhan peng tou
+咱们在这边等	5	zan men zai zhe bian deng
+咸饼干	5	xian bing gan
+四季水果	5	si ji shui guo
+回家先拿上钥匙	5	hui jia xian na shang yao shi
+回家先收衣服	5	hui jia xian shou yi fu
+回家先洗把脸	5	hui jia xian xi ba lian
+回家先装好水壶	5	hui jia xian zhuang hao shui hu
+回家再做饭	5	hui jia zai zuo fan
+在班级里	5	zai ban ji li
+大垃圾袋	5	da la ji dai
+大码衣服	5	da ma yi fu
+家里没橙子	5	jia li mei cheng zi
+家里没西红柿	5	jia li mei xi hong shi
+家里没青菜	5	jia li mei qing cai
+家里没香蕉	5	jia li mei xiang jiao
+家长签个字	5	jia zhang qian ge zi
+小圆饼干	5	xiao yuan bing gan
+小垃圾袋	5	xiao la ji dai
+少放点油	5	shao fang dian you
+带上保温杯	5	dai shang bao wen bei
+带上午餐盒	5	dai shang wu can he
+带上学生卡	5	dai shang xue sheng ka
+带上练习册	5	dai shang lian xi ce
+带上跳绳	5	dai shang tiao sheng
+帮我买垃圾袋	5	bang wo mai la ji dai
+帮我买点橙子	5	bang wo mai dian cheng zi
+帮我买点牛肉	5	bang wo mai dian niu rou
+帮我买点猪肉	5	bang wo mai dian zhu rou
+帮我买点鸡蛋	5	bang wo mai dian ji dan
+帮我买盒牛奶	5	bang wo mai he niu nai
+帮我买盒草莓	5	bang wo mai he cao mei
+帮我买盒鸡蛋	5	bang wo mai he ji dan
+帮我充公交卡	5	bang wo chong gong jiao ka
+帮我取包裹	5	bang wo qu bao guo
+帮我带保温杯	5	bang wo dai bao wen bei
+帮我带运动鞋	5	bang wo dai yun dong xie
+帮我带饭卡	5	bang wo dai fan ka
+帮我给猫添粮	5	bang wo gei mao tian liang
+帮我给花浇水	5	bang wo gei hua jiao shui
+帮我装好水壶	5	bang wo zhuang hao shui hu
+忘了带换洗衣服	5	wang le dai huan xi yi fu
+忘了带练习册	5	wang le dai lian xi ce
+我做作业	5	wo zuo zuo ye
+我先去买早餐	5	wo xian qu mai zao can
+我先去买菜	5	wo xian qu mai cai
+我先去接哥哥	5	wo xian qu jie ge ge
+我先去送东西	5	wo xian qu song dong xi
+我到医院门口	5	wo dao yi yuan men kou
+我到商场门口	5	wo dao shang chang men kou
+我到地铁站出口	5	wo dao di tie zhan chu kou
+我到小区门口	5	wo dao xiao qu men kou
+我去买垃圾袋	5	wo qu mai la ji dai
+我去买牛奶	5	wo qu mai niu nai
+我去充公交卡	5	wo qu chong gong jiao ka
+我去取干洗衣服	5	wo qu qu gan xi yi fu
+我去取牛奶	5	wo qu qu niu nai
+我去接人	5	wo qu jie ren
+我去收快递	5	wo qu shou kuai di
+我去送东西	5	wo qu song dong xi
+我在公园门口	5	wo zai gong yuan men kou
+我在医院门口	5	wo zai yi yuan men kou
+我在商场门口	5	wo zai shang chang men kou
+我在学校门口等	5	wo zai xue xiao men kou deng
+我在楼下碰头	5	wo zai lou xia peng tou
+我在车站碰头	5	wo zai che zhan peng tou
+我来买菜	5	wo lai mai cai
+我来拿保温杯	5	wo lai na bao wen bei
+我来拿接送卡	5	wo lai na jie song ka
+我来拿运动鞋	5	wo lai na yun dong xie
+我来拿雨衣	5	wo lai na yu yi
+我来接人	5	wo lai jie ren
+我来接小孩	5	wo lai jie xiao hai
+我来煮面	5	wo lai zhu mian
+把书包带回来	5	ba shu bao dai hui lai
+把书包放车里	5	ba shu bao fang che li
+把外套拿回来	5	ba wai tao na hui lai
+把外套收起来	5	ba wai tao shou qi lai
+把外套放车里	5	ba wai tao fang che li
+把外套放门口	5	ba wai tao fang men kou
+把水壶放车里	5	ba shui hu fang che li
+把米淘一下	5	ba mi tao yi xia
+把袋子拿回来	5	ba dai zi na hui lai
+把袋子放车里	5	ba dai zi fang che li
+把袋子放门口	5	ba dai zi fang men kou
+把钥匙带回来	5	ba yao shi dai hui lai
+把钥匙拿回来	5	ba yao shi na hui lai
+把钥匙收起来	5	ba yao shi shou qi lai
+把钥匙放门口	5	ba yao shi fang men kou
+把雨伞收起来	5	ba yu san shou qi lai
+把雨伞放车里	5	ba yu san fang che li
+把雨伞放门口	5	ba yu san fang men kou
+换套衣服	5	huan tao yi fu
+接娃放学	5	jie wa fang xue
+摊鸡蛋饼	5	tan ji dan bing
+放学别乱跑	5	fang xue bie luan pao
+放学去接妹妹	5	fang xue qu jie mei mei
+放学去接小孩	5	fang xue qu jie xiao hai
+放学去接爸妈	5	fang xue qu jie ba ma
+放学去送东西	5	fang xue qu song dong xi
+放学我来接	5	fang xue wo lai jie
+放学等我	5	fang xue deng wo
+文具费	5	wen ju fei
+明天上体育课	5	ming tian shang ti yu ke
+明早去买早餐	5	ming zao qu mai zao can
+明早去接爸妈	5	ming zao qu jie ba ma
+明早去送东西	5	ming zao qu song dong xi
+晚饭在家吃吗	5	wan fan zai jia chi ma
+有衣柜吗	5	you yi gui ma
+杏仁饼干	5	xing ren bing gan
+查课表	5	cha ke biao
+棉拖把	5	mian tuo ba
+次卧衣柜	5	ci wo yi gui
+水果摊子	5	shui guo tan zi
+没人接送	5	mei ren jie song
+洗手液没了	5	xi shou ye mei le
+热饭再吃	5	re fan zai chi
+照着课本	5	zhao zhe ke ben
+煮点白粥	5	zhu dian bai zhou
+牛奶快没了	5	niu nai kuai mei le
+猫粮袋	5	mao liang dai
+等会儿关好窗户	5	deng hui er guan hao chuang hu
+等会儿收拾书包	5	deng hui er shou shi shu bao
+等会儿给猫添粮	5	deng hui er gei mao tian liang
+等你放学	5	deng ni fang xue
+约在体育馆门口	5	yue zai ti yu guan men kou
+约在小区门口	5	yue zai xiao qu men kou
+纸巾用完了	5	zhi jin yong wan le
+老师辛苦啦	5	lao shi xin ku la
+背个书包	5	bei ge shu bao
+腌咸鸡蛋	5	yan xian ji dan
+自制饼干	5	zi zhi bing gan
+自己买单	5	zi ji mai dan
+自己接送	5	zi ji jie song
+衣服大了	5	yi fu da le
+西校门	5	xi xiao men
+记得买垃圾袋	5	ji de mai la ji dai
+记得倒厨余垃圾	5	ji de dao chu yu la ji
+记得带学生卡	5	ji de dai xue sheng ka
+记得带身份证件	5	ji de dai shen fen zheng jian
+记得带运动鞋	5	ji de dai yun dong xie
+记得带雨衣	5	ji de dai yu yi
+记得拖地板	5	ji de tuo di ban
+记得拿上钥匙	5	ji de na shang yao shi
+记得拿外套	5	ji de na wai tao
+记得擦桌子	5	ji de ca zhuo zi
+记得收拾书包	5	ji de shou shi shu bao
+记得收被子	5	ji de shou bei zi
+记得晒被子	5	ji de shai bei zi
+该去交水费	5	gai qu jiao shui fei
+该去充公交卡	5	gai qu chong gong jiao ka
+该去收快递	5	gai qu shou kuai di
+该收书包了	5	gai shou shu bao le
+请在学校门口等	5	qing zai xue xiao men kou deng
+请在门口碰头	5	qing zai men kou peng tou
+请家长们	5	qing jia zhang men
+课本例题	5	ke ben li ti
+路上注意车辆	5	lu shang zhu yi che liang
+遛狗去了	5	liu gou qu le
+遛狗牵绳	5	liu gou qian sheng
+金属衣柜	5	jin shu yi gui
+降温多穿点	5	jiang wen duo chuan dian
+顺便买点土豆	5	shun bian mai dian tu dou
+顺便买点橘子	5	shun bian mai dian ju zi
+顺便买点猪肉	5	shun bian mai dian zhu rou
+顺便买点豆腐	5	shun bian mai dian dou fu
+顺便带盒牛奶	5	shun bian dai he niu nai
+顺便带盒草莓	5	shun bian dai he cao mei
+顺便带盒酸奶	5	shun bian dai he suan nai
+顺便带盒饼干	5	shun bian dai he bing gan
+鸡蛋还有吗	5	ji dan hai you ma
