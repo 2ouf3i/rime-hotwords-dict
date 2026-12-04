@@ -4684,3 +4684,321 @@
 我不太	450	wo bu tai	ota	ninan-editorial	例句与对标词形核对
 跟我一起	450	gen wo yi qi	ota	ninan-editorial	例句与对标词形核对
 和我一起	450	he wo yi qi	ota	ninan-editorial	例句与对标词形核对
+
+# 2026-12-04：生活事务与出行的常用表达，纯声母回放筛选。
+口香糖	450	kou xiang tang	ota	ninan-editorial	公开语料与对标词形核对
+目的地	450	mu di di	ota	ninan-editorial	公开语料与对标词形核对
+通行证	1162	tong xing zheng	ota	ninan-editorial	公开语料与对标词形核对
+时间表	1222	shi jian biao	ota	ninan-editorial	公开语料与对标词形核对
+暴风雨	450	bao feng yu	ota	ninan-editorial	公开语料与对标词形核对
+研讨会	2400	yan tao hui	ota	ninan-editorial	公开语料与对标词形核对
+打喷嚏	450	da pen ti	ota	ninan-editorial	公开语料与对标词形核对
+必需品	450	bi xu pin	ota	ninan-editorial	公开语料与对标词形核对
+食物中毒	450	shi wu zhong du	ota	ninan-editorial	公开语料与对标词形核对
+发件箱	450	fa jian xiang	ota	ninan-editorial	公开语料与对标词形核对
+时不时	1866	shi bu shi	ota	ninan-editorial	公开语料与对标词形核对
+尽力而为	450	jin li er wei	ota	ninan-editorial	公开语料与对标词形核对
+换句话说	450	huan ju hua shuo	ota	ninan-editorial	公开语料与对标词形核对
+一清二楚	450	yi qing er chu	ota	ninan-editorial	公开语料与对标词形核对
+量力而行	450	liang li er xing	ota	ninan-editorial	公开语料与对标词形核对
+通电话	450	tong dian hua	ota	ninan-editorial	公开语料与对标词形核对
+说得好	450	shuo de hao	ota	ninan-editorial	公开语料与对标词形核对
+等公交车	450	deng gong jiao che	ota	ninan-editorial	公开语料与对标词形核对
+买火车票	450	mai huo che piao	ota	ninan-editorial	公开语料与对标词形核对
+还没睡醒	450	hai mei shui xing	ota	ninan-editorial	公开语料与对标词形核对
+出门在外	450	chu men zai wai	ota	ninan-editorial	公开语料与对标词形核对
+去哪儿了	450	qu na er le	ota	ninan-editorial	公开语料与对标词形核对
+吃得太多	450	chi de tai duo	ota	ninan-editorial	公开语料与对标词形核对
+没听明白	450	mei ting ming bai	ota	ninan-editorial	公开语料与对标词形核对
+看得清楚	450	kan de qing chu	ota	ninan-editorial	公开语料与对标词形核对
+听得清楚	450	ting de qing chu	ota	ninan-editorial	公开语料与对标词形核对
+还有什么事	450	hai you shen me shi	ota	ninan-editorial	公开语料与对标词形核对
+有什么问题	450	you shen me wen ti	ota	ninan-editorial	公开语料与对标词形核对
+一点也没有	450	yi dian ye mei you	ota	ninan-editorial	公开语料与对标词形核对
+上火车了	450	shang huo che le	ota	ninan-editorial	公开语料与对标词形核对
+不要说话了	450	bu yao shuo hua le	ota	ninan-editorial	公开语料与对标词形核对
+中药调剂员	450	zhong yao tiao ji yuan	ota	ninan-editorial	公开语料与对标词形核对
+也不告诉你	450	ye bu gao su ni	ota	ninan-editorial	公开语料与对标词形核对
+他不见了	450	ta bu jian le	ota	ninan-editorial	公开语料与对标词形核对
+他们是谁	450	ta men shi shui	ota	ninan-editorial	公开语料与对标词形核对
+他多大了	450	ta duo da le	ota	ninan-editorial	公开语料与对标词形核对
+他结婚了	450	ta jie hun le	ota	ninan-editorial	公开语料与对标词形核对
+但我不能	450	dan wo bu neng	ota	ninan-editorial	公开语料与对标词形核对
+作业做完了	450	zuo ye zuo wan le	ota	ninan-editorial	公开语料与对标词形核对
+你为什么说谎	450	ni wei shen me shuo huang	ota	ninan-editorial	公开语料与对标词形核对
+你去超市	450	ni qu chao shi	ota	ninan-editorial	公开语料与对标词形核对
+你又生气了	450	ni you sheng qi le	ota	ninan-editorial	公开语料与对标词形核对
+你喝酒吗	450	ni he jiu ma	ota	ninan-editorial	公开语料与对标词形核对
+你在哪读书	450	ni zai na du shu	ota	ninan-editorial	公开语料与对标词形核对
+你完全错了	450	ni wan quan cuo le	ota	ninan-editorial	公开语料与对标词形核对
+你认真的	450	ni ren zhen de	ota	ninan-editorial	公开语料与对标词形核对
+你还喜欢我吗	450	ni hai xi huan wo ma	ota	ninan-editorial	公开语料与对标词形核对
+你还在吃	450	ni hai zai chi	ota	ninan-editorial	公开语料与对标词形核对
+你都多大了	450	ni dou duo da le	ota	ninan-editorial	公开语料与对标词形核对
+保留金	450	bao liu jin	ota	ninan-editorial	公开语料与对标词形核对
+别告诉他	450	bie gao su ta	ota	ninan-editorial	公开语料与对标词形核对
+到家门口	450	dao jia men kou	ota	ninan-editorial	公开语料与对标词形核对
+剪完头	450	jian wan tou	ota	ninan-editorial	公开语料与对标词形核对
+加热台	450	jia re tai	ota	ninan-editorial	公开语料与对标词形核对
+包书纸	450	bao shu zhi	ota	ninan-editorial	公开语料与对标词形核对
+去看了医生	450	qu kan le yi sheng	ota	ninan-editorial	公开语料与对标词形核对
+双人照	450	shuang ren zhao	ota	ninan-editorial	公开语料与对标词形核对
+双耳锅	450	shuang er guo	ota	ninan-editorial	公开语料与对标词形核对
+吃了点菜	450	chi le dian cai	ota	ninan-editorial	公开语料与对标词形核对
+吹塑纸	450	chui su zhi	ota	ninan-editorial	公开语料与对标词形核对
+吹完头	450	chui wan tou	ota	ninan-editorial	公开语料与对标词形核对
+喝了点汤	450	he le dian tang	ota	ninan-editorial	公开语料与对标词形核对
+喝完汤	450	he wan tang	ota	ninan-editorial	公开语料与对标词形核对
+喝过水	450	he guo shui	ota	ninan-editorial	公开语料与对标词形核对
+国宴厅	450	guo yan ting	ota	ninan-editorial	公开语料与对标词形核对
+在办公室吗	450	zai ban gong shi ma	ota	ninan-editorial	公开语料与对标词形核对
+地理图册	450	di li tu ce	ota	ninan-editorial	公开语料与对标词形核对
+天气热吗	450	tian qi re ma	ota	ninan-editorial	公开语料与对标词形核对
+好多了吗	450	hao duo le ma	ota	ninan-editorial	公开语料与对标词形核对
+姐妹照	450	jie mei zhao	ota	ninan-editorial	公开语料与对标词形核对
+带手套	450	dai shou tao	ota	ninan-editorial	公开语料与对标词形核对
+很痛吗	450	hen tong ma	ota	ninan-editorial	公开语料与对标词形核对
+想回家了	450	xiang hui jia le	ota	ninan-editorial	公开语料与对标词形核对
+我也不想玩	450	wo ye bu xiang wan	ota	ninan-editorial	公开语料与对标词形核对
+我什么都不说	450	wo shen me dou bu shuo	ota	ninan-editorial	公开语料与对标词形核对
+我干了什么	450	wo gan le shen me	ota	ninan-editorial	公开语料与对标词形核对
+我干什么了	450	wo gan shen me le	ota	ninan-editorial	公开语料与对标词形核对
+我快累死了	450	wo kuai lei si le	ota	ninan-editorial	公开语料与对标词形核对
+我快饿死了	450	wo kuai e si le	ota	ninan-editorial	公开语料与对标词形核对
+我想和你结婚	450	wo xiang he ni jie hun	ota	ninan-editorial	公开语料与对标词形核对
+我无言以对	450	wo wu yan yi dui	ota	ninan-editorial	公开语料与对标词形核对
+我没有妹妹	450	wo mei you mei mei	ota	ninan-editorial	公开语料与对标词形核对
+我没生病	450	wo mei sheng bing	ota	ninan-editorial	公开语料与对标词形核对
+我知道这些	450	wo zhi dao zhe xie	ota	ninan-editorial	公开语料与对标词形核对
+我还没有结婚	450	wo hai mei you jie hun	ota	ninan-editorial	公开语料与对标词形核对
+手机关机了	450	shou ji guan ji le	ota	ninan-editorial	公开语料与对标词形核对
+拿点纸	450	na dian zhi	ota	ninan-editorial	公开语料与对标词形核对
+有地铁	450	you di tie	ota	ninan-editorial	公开语料与对标词形核对
+水东芥菜	450	shui dong jie cai	ota	ninan-editorial	公开语料与对标词形核对
+没有回家	450	mei you hui jia	ota	ninan-editorial	公开语料与对标词形核对
+直接回家了	450	zhi jie hui jia le	ota	ninan-editorial	公开语料与对标词形核对
+绘画室	450	hui hua shi	ota	ninan-editorial	公开语料与对标词形核对
+给您打电话	450	gei nin da dian hua	ota	ninan-editorial	公开语料与对标词形核对
+膨胀钩	450	peng zhang gou	ota	ninan-editorial	公开语料与对标词形核对
+茶水台	450	cha shui tai	ota	ninan-editorial	公开语料与对标词形核对
+荠菜水饺	450	ji cai shui jiao	ota	ninan-editorial	公开语料与对标词形核对
+要打电话	450	yao da dian hua	ota	ninan-editorial	公开语料与对标词形核对
+贝壳扣	450	bei ke kou	ota	ninan-editorial	公开语料与对标词形核对
+辣子鸡块	450	la zi ji kuai	ota	ninan-editorial	公开语料与对标词形核对
+这是一个事实	450	zhe shi yi ge shi shi	ota	ninan-editorial	公开语料与对标词形核对
+这种天气	450	zhe zhong tian qi	ota	ninan-editorial	公开语料与对标词形核对
+都失败了	450	dou shi bai le	ota	ninan-editorial	公开语料与对标词形核对
+陶艺室	450	tao yi shi	ota	ninan-editorial	公开语料与对标词形核对
+雨季开始了	450	yu ji kai shi le	ota	ninan-editorial	公开语料与对标词形核对
+麻辣鸡块	450	ma la ji kuai	ota	ninan-editorial	公开语料与对标词形核对
+玩得很开心	450	wan de hen kai xin	ota	ninan-editorial	公开语料与对标词形核对
+据我所知	450	ju wo suo zhi	ota	ninan-editorial	公开语料与对标词形核对
+不感兴趣	450	bu gan xing qu	ota	ninan-editorial	公开语料与对标词形核对
+说得很好	450	shuo de hen hao	ota	ninan-editorial	公开语料与对标词形核对
+给你打电话	450	gei ni da dian hua	ota	ninan-editorial	公开语料与对标词形核对
+感到骄傲	450	gan dao jiao ao	ota	ninan-editorial	公开语料与对标词形核对
+上床睡觉	450	shang chuang shui jiao	ota	ninan-editorial	公开语料与对标词形核对
+最好的朋友	450	zui hao de peng you	ota	ninan-editorial	公开语料与对标词形核对
+会发生什么	450	hui fa sheng shen me	ota	ninan-editorial	公开语料与对标词形核对
+准备好了吗	450	zhun bei hao le ma	ota	ninan-editorial	公开语料与对标词形核对
+这个消息	450	zhe ge xiao xi	ota	ninan-editorial	公开语料与对标词形核对
+开始工作	450	kai shi gong zuo	ota	ninan-editorial	公开语料与对标词形核对
+很受欢迎	450	hen shou huan ying	ota	ninan-editorial	公开语料与对标词形核对
+保持安静	450	bao chi an jing	ota	ninan-editorial	公开语料与对标词形核对
+参加会议	450	can jia hui yi	ota	ninan-editorial	公开语料与对标词形核对
+去看医生	450	qu kan yi sheng	ota	ninan-editorial	公开语料与对标词形核对
+要多少钱	450	yao duo shao qian	ota	ninan-editorial	公开语料与对标词形核对
+什么时候回来	450	shen me shi hou hui lai	ota	ninan-editorial	公开语料与对标词形核对
+你在做什么	450	ni zai zuo shen me	ota	ninan-editorial	公开语料与对标词形核对
+我生病了	450	wo sheng bing le	ota	ninan-editorial	公开语料与对标词形核对
+过得怎么样	450	guo de zen me yang	ota	ninan-editorial	公开语料与对标词形核对
+什么颜色	450	shen me yan se	ota	ninan-editorial	公开语料与对标词形核对
+放在哪里	450	fang zai na li	ota	ninan-editorial	公开语料与对标词形核对
+冷静下来	450	leng jing xia lai	ota	ninan-editorial	公开语料与对标词形核对
+下雨的话	450	xia yu de hua	ota	ninan-editorial	公开语料与对标词形核对
+非常开心	450	fei chang kai xin	ota	ninan-editorial	公开语料与对标词形核对
+知道为什么	450	zhi dao wei shen me	ota	ninan-editorial	公开语料与对标词形核对
+重要的事情	450	zhong yao de shi qing	ota	ninan-editorial	公开语料与对标词形核对
+家庭作业	450	jia ting zuo ye	ota	ninan-editorial	公开语料与对标词形核对
+时间到了	450	shi jian dao le	ota	ninan-editorial	公开语料与对标词形核对
+回答我的问题	450	hui da wo de wen ti	ota	ninan-editorial	公开语料与对标词形核对
+会回来的	450	hui hui lai de	ota	ninan-editorial	公开语料与对标词形核对
+去了哪里	450	qu le na li	ota	ninan-editorial	公开语料与对标词形核对
+请告诉我	450	qing gao su wo	ota	ninan-editorial	公开语料与对标词形核对
+去哪里了	450	qu na li le	ota	ninan-editorial	公开语料与对标词形核对
+是免费的	450	shi mian fei de	ota	ninan-editorial	公开语料与对标词形核对
+不认识他	450	bu ren shi ta	ota	ninan-editorial	公开语料与对标词形核对
+做什么工作	450	zuo shen me gong zuo	ota	ninan-editorial	公开语料与对标词形核对
+已经知道了	450	yi jing zhi dao le	ota	ninan-editorial	公开语料与对标词形核对
+会好起来的	450	hui hao qi lai de	ota	ninan-editorial	公开语料与对标词形核对
+关系很好	450	guan xi hen hao	ota	ninan-editorial	公开语料与对标词形核对
+大声说话	450	da sheng shuo hua	ota	ninan-editorial	公开语料与对标词形核对
+玩得开心吗	450	wan de kai xin ma	ota	ninan-editorial	公开语料与对标词形核对
+要多长时间	450	yao duo chang shi jian	ota	ninan-editorial	公开语料与对标词形核对
+非常抱歉	450	fei chang bao qian	ota	ninan-editorial	公开语料与对标词形核对
+办公室里	450	ban gong shi li	ota	ninan-editorial	公开语料与对标词形核对
+你想要什么	450	ni xiang yao shen me	ota	ninan-editorial	公开语料与对标词形核对
+休息一会儿	450	xiu xi yi hui er	ota	ninan-editorial	公开语料与对标词形核对
+你想吃什么	450	ni xiang chi shen me	ota	ninan-editorial	公开语料与对标词形核对
+住的地方	450	zhu de di fang	ota	ninan-editorial	公开语料与对标词形核对
+你会怎么做	450	ni hui zen me zuo	ota	ninan-editorial	公开语料与对标词形核对
+保持联系	450	bao chi lian xi	ota	ninan-editorial	公开语料与对标词形核对
+天气很热	450	tian qi hen re	ota	ninan-editorial	公开语料与对标词形核对
+什么时候回家	450	shen me shi hou hui jia	ota	ninan-editorial	公开语料与对标词形核对
+开始下雪了	450	kai shi xia xue le	ota	ninan-editorial	公开语料与对标词形核对
+开始了吗	450	kai shi le ma	ota	ninan-editorial	公开语料与对标词形核对
+早日康复	450	zao ri kang fu	ota	ninan-editorial	公开语料与对标词形核对
+明白了吗	450	ming bai le ma	ota	ninan-editorial	公开语料与对标词形核对
+生日派对	450	sheng ri pai dui	ota	ninan-editorial	公开语料与对标词形核对
+电脑坏了	450	dian nao huai le	ota	ninan-editorial	公开语料与对标词形核对
+觉得怎么样	450	jue de zen me yang	ota	ninan-editorial	公开语料与对标词形核对
+问题解决了	450	wen ti jie jue le	ota	ninan-editorial	公开语料与对标词形核对
+三十分钟	450	san shi fen zhong	ota	ninan-editorial	公开语料与对标词形核对
+你去哪里	450	ni qu na li	ota	ninan-editorial	公开语料与对标词形核对
+有什么安排	450	you shen me an pai	ota	ninan-editorial	公开语料与对标词形核对
+今天开始	450	jin tian kai shi	ota	ninan-editorial	公开语料与对标词形核对
+你想做什么	450	ni xiang zuo shen me	ota	ninan-editorial	公开语料与对标词形核对
+回来的时候	450	hui lai de shi hou	ota	ninan-editorial	公开语料与对标词形核对
+已经开始了	450	yi jing kai shi le	ota	ninan-editorial	公开语料与对标词形核对
+找不到他	450	zhao bu dao ta	ota	ninan-editorial	公开语料与对标词形核对
+试试这个	450	shi shi zhe ge	ota	ninan-editorial	公开语料与对标词形核对
+从今天开始	450	cong jin tian kai shi	ota	ninan-editorial	公开语料与对标词形核对
+完全正确	450	wan quan zheng que	ota	ninan-editorial	公开语料与对标词形核对
+彼此彼此	450	bi ci bi ci	ota	ninan-editorial	公开语料与对标词形核对
+是这个意思	450	shi zhe ge yi si	ota	ninan-editorial	公开语料与对标词形核对
+有一个问题	450	you yi ge wen ti	ota	ninan-editorial	公开语料与对标词形核对
+有点担心	450	you dian dan xin	ota	ninan-editorial	公开语料与对标词形核对
+说不出来	450	shuo bu chu lai	ota	ninan-editorial	公开语料与对标词形核对
+不是这样的	450	bu shi zhe yang de	ota	ninan-editorial	公开语料与对标词形核对
+保持健康	450	bao chi jian kang	ota	ninan-editorial	公开语料与对标词形核对
+保持冷静	450	bao chi leng jing	ota	ninan-editorial	公开语料与对标词形核对
+再看一遍	450	zai kan yi bian	ota	ninan-editorial	公开语料与对标词形核对
+几点睡的	450	ji dian shui de	ota	ninan-editorial	公开语料与对标词形核对
+去上班了	450	qu shang ban le	ota	ninan-editorial	公开语料与对标词形核对
+好久不见了	450	hao jiu bu jian le	ota	ninan-editorial	公开语料与对标词形核对
+完全不一样	450	wan quan bu yi yang	ota	ninan-editorial	公开语料与对标词形核对
+就回家了	450	jiu hui jia le	ota	ninan-editorial	公开语料与对标词形核对
+就回来了	450	jiu hui lai le	ota	ninan-editorial	公开语料与对标词形核对
+帮不了你	450	bang bu liao ni	ota	ninan-editorial	公开语料与对标词形核对
+想不起来了	450	xiang bu qi lai le	ota	ninan-editorial	公开语料与对标词形核对
+感觉如何	450	gan jue ru he	ota	ninan-editorial	公开语料与对标词形核对
+有点不舒服	450	you dian bu shu fu	ota	ninan-editorial	公开语料与对标词形核对
+火车来了	450	huo che lai le	ota	ninan-editorial	公开语料与对标词形核对
+还早着呢	450	hai zao zhe ne	ota	ninan-editorial	公开语料与对标词形核对
+回家的路上	450	hui jia de lu shang	ota	ninan-editorial	公开语料与对标词形核对
+
+# 2026-12-04：办公、学习和生活用品的声母排序，经两端同码回放核对。
+上传不了	450	shang chuan bu liao	ota	ninan-editorial	常用词声母排序
+上传音频	450	shang chuan yin pin	ota	ninan-editorial	常用词声母排序
+上次开会	450	shang ci kai hui	ota	ninan-editorial	常用词声母排序
+两张试卷	450	liang zhang shi juan	ota	ninan-editorial	常用词声母排序
+买家退货	450	mai jia tui huo	ota	ninan-editorial	常用词声母排序
+交房通知书	450	jiao fang tong zhi shu	ota	ninan-editorial	常用词声母排序
+付款通知书	450	fu kuan tong zhi shu	ota	ninan-editorial	常用词声母排序
+使用登记表	450	shi yong deng ji biao	ota	ninan-editorial	常用词声母排序
+保存之后	450	bao cun zhi hou	ota	ninan-editorial	常用词声母排序
+入职登记表	450	ru zhi deng ji biao	ota	ninan-editorial	常用词声母排序
+几点放学	450	ji dian fang xue	ota	ninan-editorial	常用词声母排序
+出庭通知	450	chu ting tong zhi	ota	ninan-editorial	常用词声母排序
+刚到教室	450	gang dao jiao shi	ota	ninan-editorial	常用词声母排序
+到教室了	450	dao jiao shi le	ota	ninan-editorial	常用词声母排序
+制成表格	450	zhi cheng biao ge	ota	ninan-editorial	常用词声母排序
+医疗发票	450	yi liao fa piao	ota	ninan-editorial	常用词声母排序
+即时付款	450	ji shi fu kuan	ota	ninan-editorial	常用词声母排序
+历史笔记	450	li shi bi ji	ota	ninan-editorial	常用词声母排序
+发封邮件	450	fa feng you jian	ota	ninan-editorial	常用词声母排序
+发邮件给你	450	fa you jian gei ni	ota	ninan-editorial	常用词声母排序
+取消安装	450	qu xiao an zhuang	ota	ninan-editorial	常用词声母排序
+吉他练习	450	ji ta lian xi	ota	ninan-editorial	常用词声母排序
+哪个教室	450	na ge jiao shi	ota	ninan-editorial	常用词声母排序
+国道收费站	450	guo dao shou fei zhan	ota	ninan-editorial	常用词声母排序
+在课堂上	450	zai ke tang shang	ota	ninan-editorial	常用词声母排序
+地图下载	450	di tu xia zai	ota	ninan-editorial	常用词声母排序
+地理课本	450	di li ke ben	ota	ninan-editorial	常用词声母排序
+备份钥匙	450	bei fen yao shi	ota	ninan-editorial	常用词声母排序
+备课资料	450	bei ke zi liao	ota	ninan-editorial	常用词声母排序
+大学课程表	450	da xue ke cheng biao	ota	ninan-editorial	常用词声母排序
+对着电脑	450	dui zhe dian nao	ota	ninan-editorial	常用词声母排序
+屏幕检测	450	ping mu jian ce	ota	ninan-editorial	常用词声母排序
+工会会议	450	gong hui hui yi	ota	ninan-editorial	常用词声母排序
+已经通知	450	yi jing tong zhi	ota	ninan-editorial	常用词声母排序
+形体练习	450	xing ti lian xi	ota	ninan-editorial	常用词声母排序
+怎么收费的	450	zen me shou fei de	ota	ninan-editorial	常用词声母排序
+总经理	7000	zong jing li	ota	ninan-editorial	保留955原首选
+我没保存	450	wo mei bao cun	ota	ninan-editorial	常用词声母排序
+手写键盘	450	shou xie jian pan	ota	ninan-editorial	常用词声母排序
+打印不了	450	da yin bu liao	ota	ninan-editorial	常用词声母排序
+打印两份	450	da yin liang fen	ota	ninan-editorial	常用词声母排序
+打印出来了	450	da yin chu lai le	ota	ninan-editorial	常用词声母排序
+把门关上	450	ba men guan shang	ota	ninan-editorial	常用词声母排序
+护脊书包	450	hu ji shu bao	ota	ninan-editorial	常用词声母排序
+报名格式	450	bao ming ge shi	ota	ninan-editorial	常用词声母排序
+换个屏幕	450	huan ge ping mu	ota	ninan-editorial	常用词声母排序
+换台电脑	450	huan tai dian nao	ota	ninan-editorial	常用词声母排序
+放书包里	450	fang shu bao li	ota	ninan-editorial	常用词声母排序
+教师资格证书	450	jiao shi zi ge zheng shu	ota	ninan-editorial	常用词声母排序
+文件夹	10000	wen jian jia	ota	ninan-editorial	常用词声母排序
+文件给我	450	wen jian gei wo	ota	ninan-editorial	常用词声母排序
+日文键盘	450	ri wen jian pan	ota	ninan-editorial	常用词声母排序
+查过资料	450	cha guo zi liao	ota	ninan-editorial	常用词声母排序
+求职登记表	450	qiu zhi deng ji biao	ota	ninan-editorial	常用词声母排序
+汇款通知	450	hui kuan tong zhi	ota	ninan-editorial	常用词声母排序
+没取消	450	mei qu xiao	ota	ninan-editorial	常用词声母排序
+没有电梯	450	mei you dian ti	ota	ninan-editorial	常用词声母排序
+没来上课	450	mei lai shang ke	ota	ninan-editorial	常用词声母排序
+活动事项	450	huo dong shi xiang	ota	ninan-editorial	常用词声母排序
+活动结束了	450	huo dong jie shu le	ota	ninan-editorial	常用词声母排序
+演出器材	450	yan chu qi cai	ota	ninan-editorial	常用词声母排序
+澄清文件	450	cheng qing wen jian	ota	ninan-editorial	常用词声母排序
+照相机	7500	zhao xiang ji	ota	ninan-editorial	常用词声母排序
+牛仔裤	2200	niu zai ku	ota	ninan-editorial	常用词声母排序
+物理笔记	450	wu li bi ji	ota	ninan-editorial	常用词声母排序
+特此申请	450	te ci shen qing	ota	ninan-editorial	常用词声母排序
+生物笔记	450	sheng wu bi ji	ota	ninan-editorial	常用词声母排序
+申请报批	450	shen qing bao pi	ota	ninan-editorial	常用词声母排序
+电梯大堂	450	dian ti da tang	ota	ninan-editorial	常用词声母排序
+病人隐私	450	bing ren yin si	ota	ninan-editorial	常用词声母排序
+立项申请书	450	li xiang shen qing shu	ota	ninan-editorial	常用词声母排序
+等待连接	450	deng dai lian jie	ota	ninan-editorial	常用词声母排序
+签名同意	450	qian ming tong yi	ota	ninan-editorial	常用词声母排序
+算上房租	450	suan shang fang zu	ota	ninan-editorial	常用词声母排序
+索赔申请书	450	suo pei shen qing shu	ota	ninan-editorial	常用词声母排序
+统一打印	450	tong yi da yin	ota	ninan-editorial	常用词声母排序
+网络服务费	450	wang luo fu wu fei	ota	ninan-editorial	常用词声母排序
+网络路由器	450	wang luo lu you qi	ota	ninan-editorial	常用词声母排序
+翻翻资料	450	fan fan zi liao	ota	ninan-editorial	常用词声母排序
+考试查分	450	kao shi cha fen	ota	ninan-editorial	常用词声母排序
+要去上课	450	yao qu shang ke	ota	ninan-editorial	常用词声母排序
+视唱练习	450	shi chang lian xi	ota	ninan-editorial	常用词声母排序
+订购火车票	450	ding gou huo che piao	ota	ninan-editorial	常用词声母排序
+语音记事本	450	yu yin ji shi ben	ota	ninan-editorial	常用词声母排序
+读写笔记	450	du xie bi ji	ota	ninan-editorial	常用词声母排序
+课堂作文	450	ke tang zuo wen	ota	ninan-editorial	常用词声母排序
+课程助理	450	ke cheng zhu li	ota	ninan-editorial	常用词声母排序
+课程练习	450	ke cheng lian xi	ota	ninan-editorial	常用词声母排序
+资料准备好	450	zi liao zhun bei hao	ota	ninan-editorial	常用词声母排序
+资料已收到	450	zi liao yi shou dao	ota	ninan-editorial	常用词声母排序
+赛前练习	450	sai qian lian xi	ota	ninan-editorial	常用词声母排序
+过来面试	450	guo lai mian shi	ota	ninan-editorial	常用词声母排序
+还要收费	450	hai yao shou fei	ota	ninan-editorial	常用词声母排序
+连接出错	450	lian jie chu cuo	ota	ninan-editorial	常用词声母排序
+连接异常	450	lian jie yi chang	ota	ninan-editorial	常用词声母排序
+连接记录	450	lian jie ji lu	ota	ninan-editorial	常用词声母排序
+连接请求	450	lian jie qing qiu	ota	ninan-editorial	常用词声母排序
+退房申请	450	tui fang shen qing	ota	ninan-editorial	常用词声母排序
+退款额	450	tui kuan e	ota	ninan-editorial	常用词声母排序
+退货说明	450	tui huo shuo ming	ota	ninan-editorial	常用词声母排序
+通知了吗	450	tong zhi le ma	ota	ninan-editorial	常用词声母排序
+通知你们	450	tong zhi ni men	ota	ninan-editorial	常用词声母排序
+通知铃声	450	tong zhi ling sheng	ota	ninan-editorial	常用词声母排序
+邮件给我	450	you jian gei wo	ota	ninan-editorial	常用词声母排序
+都取消了	450	dou qu xiao le	ota	ninan-editorial	常用词声母排序
+采购委托书	450	cai gou wei tuo shu	ota	ninan-editorial	常用词声母排序
+采购明细	450	cai gou ming xi	ota	ninan-editorial	常用词声母排序
+采购经费	450	cai gou jing fei	ota	ninan-editorial	常用词声母排序
+重新提交了	450	chong xin ti jiao le	ota	ninan-editorial	常用词声母排序
+铃声音量	450	ling sheng yin liang	ota	ninan-editorial	常用词声母排序
+铅笔笔芯	450	qian bi bi xin	ota	ninan-editorial	常用词声母排序
+门锁着	450	men suo zhe	ota	ninan-editorial	常用词声母排序
+隐性课程	450	yin xing ke cheng	ota	ninan-editorial	常用词声母排序
+面试人选	450	mian shi ren xuan	ota	ninan-editorial	常用词声母排序

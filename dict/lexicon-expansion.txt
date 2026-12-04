@@ -13185,3 +13185,507 @@
 预支	179524	yu zhi
 验血	2279	yan xue
 鲈鱼	5860	lu yu
+
+# 2026-12-04：生活用品、办事与出行用语，按对标词形与公开语料交叉核对。
+一点也没有	5	yi dian ye mei you
+三门柜	5	san men gui
+上火车了	5	shang huo che le
+不下雨了	5	bu xia yu le
+不要说话了	5	bu yao shuo hua le
+中药调剂员	5	zhong yao tiao ji yuan
+为什么问	5	wei shen me wen
+乌鱼片	5	wu yu pian
+也不告诉你	5	ye bu gao su ni
+习字册	5	xi zi ce
+买完单	5	mai wan dan
+买点水	5	mai dian shui
+买点肉	5	mai dian rou
+买过票	5	mai guo piao
+二档	5	er dang
+五香蛋	5	wu xiang dan
+交完费	5	jiao wan fei
+交房费	5	jiao fang fei
+从动盘	5	cong dong pan
+他不见了	5	ta bu jian le
+他什么意思	5	ta shen me yi si
+他们是谁	5	ta men shi shui
+他多大了	5	ta duo da le
+他结婚了	5	ta jie hun le
+伸缩扣	5	shen suo kou
+但我不能	5	dan wo bu neng
+作业做完了	5	zuo ye zuo wan le
+你为什么不去	5	ni wei shen me bu qu
+你为什么说谎	5	ni wei shen me shuo huang
+你去超市	5	ni qu chao shi
+你又生气了	5	ni you sheng qi le
+你喝酒吗	5	ni he jiu ma
+你在哪读书	5	ni zai na du shu
+你在我旁边	5	ni zai wo pang bian
+你在说我吗	5	ni zai shuo wo ma
+你完全错了	5	ni wan quan cuo le
+你带路	5	ni dai lu
+你懂我吗	5	ni dong wo ma
+你是故意的	5	ni shi gu yi de
+你认真的	5	ni ren zhen de
+你还喜欢我吗	5	ni hai xi huan wo ma
+你还在吃	5	ni hai zai chi
+你都多大了	5	ni dou duo da le
+你顺路	5	ni shun lu
+保留金	5	bao liu jin
+保险证	5	bao xian zheng
+倒点水	5	dao dian shui
+值完班	5	zhi wan ban
+做了饭	5	zuo le fan
+做作业吧	5	zuo zuo ye ba
+八开纸	5	ba kai zhi
+关着灯	5	guan zhe deng
+刚洗完碗	5	gang xi wan wan
+别告诉他	5	bie gao su ta
+到家门口	5	dao jia men kou
+刷完碗	5	shua wan wan
+剪剪头	5	jian jian tou
+剪完头	5	jian wan tou
+加热台	5	jia re tai
+务工证	5	wu gong zheng
+包书纸	5	bao shu zhi
+半张纸	5	ban zhang zhi
+博物架	5	bo wu jia
+卡片纸	5	ka pian zhi
+去看了医生	5	qu kan le yi sheng
+双人照	5	shuang ren zhao
+双耳锅	5	shuang er guo
+反光纸	5	fan guang zhi
+吃了口饭	5	chi le kou fan
+吃了点菜	5	chi le dian cai
+听说你要结婚了	5	ting shuo ni yao jie hun le
+吹塑纸	5	chui su zhi
+吹完头	5	chui wan tou
+咸骨粥	5	xian gu zhou
+哨塔	5	shao ta
+喝了点汤	5	he le dian tang
+喝完汤	5	he wan tang
+喝完粥	5	he wan zhou
+喝过水	5	he guo shui
+园长室	5	yuan zhang shi
+国宴厅	5	guo yan ting
+在冰箱里	5	zai bing xiang li
+在办公室吗	5	zai ban gong shi ma
+在医院吗	5	zai yi yuan ma
+在喝水	5	zai he shui
+在电话里	5	zai dian hua li
+地理图册	5	di li tu ce
+填个表	5	tian ge biao
+天气热吗	5	tian qi re ma
+头像照	5	tou xiang zhao
+好多了吗	5	hao duo le ma
+妈妈呢	5	ma ma ne
+姐妹照	5	jie mei zhao
+威化纸	5	wei hua zhi
+安保室	5	an bao shi
+客休区	5	ke xiu qu
+寄存费	5	ji cun fei
+小棠菜	5	xiao tang cai
+小鱼饼	5	xiao yu bing
+就下雨了	5	jiu xia yu le
+展业证	5	zhan ye zheng
+工字扣	5	gong zi kou
+带个饭	5	dai ge fan
+带了饭	5	dai le fan
+带手套	5	dai shou tao
+带点水	5	dai dian shui
+带着伞	5	dai zhe san
+延期了	5	yan qi le
+开个票	5	kai ge piao
+很痛吗	5	hen tong ma
+快下雨了	5	kuai xia yu le
+想回家了	5	xiang hui jia le
+成长册	5	cheng zhang ce
+我不怕鬼	5	wo bu pa gui
+我也不想玩	5	wo ye bu xiang wan
+我什么都不说	5	wo shen me dou bu shuo
+我会生气	5	wo hui sheng qi
+我去医院	5	wo qu yi yuan
+我在公园	5	wo zai gong yuan
+我带路	5	wo dai lu
+我干了什么	5	wo gan le shen me
+我干什么了	5	wo gan shen me le
+我快累死了	5	wo kuai lei si le
+我快饿死了	5	wo kuai e si le
+我想和你结婚	5	wo xiang he ni jie hun
+我无言以对	5	wo wu yan yi dui
+我来接	5	wo lai jie
+我梦到你了	5	wo meng dao ni le
+我没有妹妹	5	wo mei you mei mei
+我没生病	5	wo mei sheng bing
+我洗了澡	5	wo xi le zao
+我的号码	5	wo de hao ma
+我的相机	5	wo de xiang ji
+我的钥匙	5	wo de yao shi
+我知道这些	5	wo zhi dao zhe xie
+我还没有结婚	5	wo hai mei you jie hun
+手机关机了	5	shou ji guan ji le
+手机呢	5	shou ji ne
+打个饭	5	da ge fan
+打好包	5	da hao bao
+打完款	5	da wan kuan
+托儿费	5	tuo er fei
+执著	5	zhi zhuo
+报告册	5	bao gao ce
+拿点纸	5	na dian zhi
+换个班	5	huan ge ban
+换单费	5	huan dan fei
+排骨粥	5	pai gu zhou
+搭错线	5	da cuo xian
+易碎纸	5	yi sui zhi
+星尘	5	xing chen
+有几个问题	5	you ji ge wen ti
+有地铁	5	you di tie
+有折扣	5	you zhe kou
+有行李	5	you xing li
+有预约	5	you yu yue
+机建费	5	ji jian fei
+机打票	5	ji da piao
+梅头肉	5	mei tou rou
+梅花扣	5	mei hua kou
+检验证	5	jian yan zheng
+棍棍面	5	gun gun mian
+氧气表	5	yang qi biao
+水东芥菜	5	shui dong jie cai
+汇完款	5	hui wan kuan
+江团鱼	5	jiang tuan yu
+没做作业	5	mei zuo zuo ye
+没有回家	5	mei you hui jia
+没有网线	5	mei you wang xian
+洗好头	5	xi hao tou
+洗好碗	5	xi hao wan
+洗完锅	5	xi wan guo
+淡色	5	dan se
+温文	5	wen wen
+火锅肉	5	huo guo rou
+灭蚊片	5	mie wen pian
+炒完菜	5	chao wan cai
+点个灯	5	dian ge deng
+点好菜	5	dian hao cai
+烤盘纸	5	kao pan zhi
+烧完水	5	shao wan shui
+煤厂	5	mei chang
+煮个饭	5	zhu ge fan
+煮点粥	5	zhu dian zhou
+熟梨糕	5	shu li gao
+熬点粥	5	ao dian zhou
+猪毛刷	5	zhu mao shua
+电子照	5	dian zi zhao
+电子章	5	dian zi zhang
+电脑箱	5	dian nao xiang
+留言册	5	liu yan ce
+白布鞋	5	bai bu xie
+益智区	5	yi zhi qu
+盖上章	5	gai shang zhang
+盖浇面	5	gai jiao mian
+直接回家了	5	zhi jie hui jia le
+石茶盘	5	shi cha pan
+积木区	5	ji mu qu
+等公交车	5	deng gong jiao che
+糖块	5	tang kuai
+糖豆	5	tang dou
+素水饺	5	su shui jiao
+织手套	5	zhi shou tao
+绒球	5	rong qiu
+绘画室	5	hui hua shi
+给她打电话	5	gei ta da dian hua
+给您打电话	5	gei nin da dian hua
+罐罐面	5	guan guan mian
+美妆刷	5	mei zhuang shua
+美工室	5	mei gong shi
+背胶纸	5	bei jiao zhi
+膨胀钩	5	peng zhang gou
+花纸伞	5	hua zhi san
+茶水台	5	cha shui tai
+荠菜水饺	5	ji cai shui jiao
+蛋花粥	5	dan hua zhou
+要冷静	5	yao leng jing
+要去医院	5	yao qu yi yuan
+要打电话	5	yao da dian hua
+计分员	5	ji fen yuan
+计票员	5	ji piao yuan
+订好票	5	ding hao piao
+认认路	5	ren ren lu
+谢谢您的指教	5	xie xie nin de zhi jiao
+贝壳扣	5	bei ke kou
+车后备箱	5	che hou bei xiang
+辣子鸡块	5	la zi ji kuai
+还在医院	5	hai zai yi yuan
+这个号码	5	zhe ge hao ma
+这个订单	5	zhe ge ding dan
+这些照片	5	zhe xie zhao pian
+这是一个事实	5	zhe shi yi ge shi shi
+这种天气	5	zhe zhong tian qi
+连音线	5	lian yin xian
+迷彩布	5	mi cai bu
+都在下雨	5	dou zai xia yu
+都失败了	5	dou shi bai le
+酸角糕	5	suan jiao gao
+镇住	5	zhen zhu
+问卷表	5	wen juan biao
+陶艺室	5	tao yi shi
+雨季开始了	5	yu ji kai shi le
+青稞纸	5	qing ke zhi
+食品箱	5	shi pin xiang
+驱蚊片	5	qu wen pian
+麻辣鸡块	5	ma la ji kuai
+龙虾扣	5	long xia kou
+
+# 2026-12-04：数码、办事与学习场景的常用表达，对标词形及读音复核。
+上传不了	5	shang chuan bu liao
+上传音频	5	shang chuan yin pin
+上次开会	5	shang ci kai hui
+上课了吗	5	shang ke le ma
+下次上课	5	xia ci shang ke
+下载了吗	5	xia zai le ma
+下载好了	5	xia zai hao le
+两张试卷	5	liang zhang shi juan
+买家退货	5	mai jia tui huo
+买新电脑	5	mai xin dian nao
+买铅笔	5	mai qian bi
+事先登记	5	shi xian deng ji
+云表格	5	yun biao ge
+交房通知书	5	jiao fang tong zhi shu
+付款前	5	fu kuan qian
+付款通知书	5	fu kuan tong zhi shu
+代取件	5	dai qu jian
+会员登记表	5	hui yuan deng ji biao
+会议码	5	hui yi ma
+会议礼仪	5	hui yi li yi
+会议群	5	hui yi qun
+传张照片	5	chuan zhang zhao pian
+作业写了吗	5	zuo ye xie le ma
+作业太多了	5	zuo ye tai duo le
+你先下载	5	ni xian xia zai
+使用登记表	5	shi yong deng ji biao
+保内维修	5	bao nei wei xiu
+保存不了	5	bao cun bu liao
+保存之后	5	bao cun zhi hou
+借铅笔	5	jie qian bi
+做做笔记	5	zuo zuo bi ji
+做练习册	5	zuo lian xi ce
+入职登记表	5	ru zhi deng ji biao
+写字练习	5	xie zi lian xi
+写试卷	5	xie shi juan
+减小音量	5	jian xiao yin liang
+几点放学	5	ji dian fang xue
+出庭通知	5	chu ting tong zhi
+刚下载完	5	gang xia zai wan
+刚到教室	5	gang dao jiao shi
+到教室了	5	dao jiao shi le
+制成表格	5	zhi cheng biao ge
+化学笔记	5	hua xue bi ji
+医疗发票	5	yi liao fa piao
+即时付款	5	ji shi fu kuan
+历史笔记	5	li shi bi ji
+去复印	5	qu fu yin
+去打印	5	qu da yin
+发封邮件	5	fa feng you jian
+发过邮件	5	fa guo you jian
+发邮件给你	5	fa you jian gei ni
+取消了吗	5	qu xiao le ma
+取消安装	5	qu xiao an zhuang
+口译证书	5	kou yi zheng shu
+吉他练习	5	ji ta lian xi
+哪个教室	5	na ge jiao shi
+围棋教室	5	wei qi jiao shi
+国道收费站	5	guo dao shou fei zhan
+在书包里	5	zai shu bao li
+在学校吗	5	zai xue xiao ma
+在电脑前	5	zai dian nao qian
+在线预订	5	zai xian yu ding
+在课堂上	5	zai ke tang shang
+在键盘上	5	zai jian pan shang
+在附件里	5	zai fu jian li
+地图下载	5	di tu xia zai
+地理课本	5	di li ke ben
+备份了	5	bei fen le
+备份钥匙	5	bei fen yao shi
+备课资料	5	bei ke zi liao
+复印一下	5	fu yin yi xia
+外来人员登记表	5	wai lai ren yuan deng ji biao
+大学课程表	5	da xue ke cheng biao
+子表格	5	zi biao ge
+学校见	5	xue xiao jian
+客户登记表	5	ke hu deng ji biao
+家里电脑	5	jia li dian nao
+密码改了	5	mi ma gai le
+对着电脑	5	dui zhe dian nao
+屏幕唤醒	5	ping mu huan xing
+屏幕检测	5	ping mu jian ce
+工会会议	5	gong hui hui yi
+已经通知	5	yi jing tong zhi
+带书包	5	dai shu bao
+带录音笔	5	dai lu yin bi
+帮忙打印	5	bang mang da yin
+座位牌	5	zuo wei pai
+座位被占	5	zuo wei bei zhan
+座位预约	5	zuo wei yu yue
+开始上课	5	kai shi shang ke
+开始录取	5	kai shi lu qu
+录制按钮	5	lu zhi an niu
+录取单	5	lu qu dan
+形体练习	5	xing ti lian xi
+快写作业	5	kuai xie zuo ye
+快放学了	5	kuai fang xue le
+快递中转	5	kuai di zhong zhuan
+快递室	5	kuai di shi
+快递给你	5	kuai di gei ni
+怎么收费的	5	zen me shou fei de
+怎么连接	5	zen me lian jie
+总表格	5	zong biao ge
+成功连接	5	cheng gong lian jie
+我取消了	5	wo qu xiao le
+我在下载	5	wo zai xia zai
+我在教室	5	wo zai jiao shi
+我在考试	5	wo zai kao shi
+我没下载	5	wo mei xia zai
+我没保存	5	wo mei bao cun
+我的书架	5	wo de shu jia
+我的课程表	5	wo de ke cheng biao
+手写键盘	5	shou xie jian pan
+手机屏幕碎了	5	shou ji ping mu sui le
+打印不了	5	da yin bu liao
+打印两份	5	da yin liang fen
+打印出来了	5	da yin chu lai le
+打印出来签字	5	da yin chu lai qian zi
+护脊书包	5	hu ji shu bao
+报名了	5	bao ming le
+报名格式	5	bao ming ge shi
+报名群	5	bao ming qun
+拿发票	5	na fa piao
+拿着护照	5	na zhe hu zhao
+指纹锁屏	5	zhi wen suo ping
+按音量键	5	an yin liang jian
+换个屏幕	5	huan ge ping mu
+换台电脑	5	huan tai dian nao
+接口文件	5	jie kou wen jian
+放书包里	5	fang shu bao li
+教师资格证书	5	jiao shi zi ge zheng shu
+文件给我	5	wen jian gei wo
+新发票	5	xin fa piao
+日文键盘	5	ri wen jian pan
+昨天开会	5	zuo tian kai hui
+有线鼠标	5	you xian shu biao
+有门禁	5	you men jin
+来开会	5	lai kai hui
+查发票	5	cha fa piao
+查过资料	5	cha guo zi liao
+步行去学校	5	bu xing qu xue xiao
+求职登记表	5	qiu zhi deng ji biao
+汇款通知	5	hui kuan tong zhi
+没取消	5	mei qu xiao
+没打车	5	mei da che
+没有上传	5	mei you shang chuan
+没有电梯	5	mei you dian ti
+没来上课	5	mei lai shang ke
+活动事项	5	huo dong shi xiang
+活动结束了	5	huo dong jie shu le
+活动记录表	5	huo dong ji lu biao
+测验试卷	5	ce yan shi juan
+演出器材	5	yan chu qi cai
+演讲费	5	yan jiang fei
+澄清文件	5	cheng qing wen jian
+物理笔记	5	wu li bi ji
+特此申请	5	te ci shen qing
+生物笔记	5	sheng wu bi ji
+申请报批	5	shen qing bao pi
+电梯大堂	5	dian ti da tang
+电脑关了	5	dian nao guan le
+病人隐私	5	bing ren yin si
+票到付款	5	piao dao fu kuan
+立项申请书	5	li xiang shen qing shu
+等待连接	5	deng dai lian jie
+等放学	5	deng fang xue
+签名单	5	qian ming dan
+签名同意	5	qian ming tong yi
+算上房租	5	suan shang fang zu
+管理层会议	5	guan li ceng hui yi
+索赔申请书	5	suo pei shen qing shu
+统一打印	5	tong yi da yin
+维修服务费	5	wei xiu fu wu fei
+网络不行	5	wang luo bu xing
+网络服务费	5	wang luo fu wu fei
+网络路由器	5	wang luo lu you qi
+翻翻课本	5	fan fan ke ben
+翻翻资料	5	fan fan zi liao
+考试查分	5	kao shi cha fen
+自助退货	5	zi zhu tui huo
+自己打印	5	zi ji da yin
+英语讲座	5	ying yu jiang zuo
+行政采购	5	xing zheng cai gou
+要去上课	5	yao qu shang ke
+要退款	5	yao tui kuan
+视唱练习	5	shi chang lian xi
+订票了	5	ding piao le
+订票口	5	ding piao kou
+订购火车票	5	ding gou huo che piao
+词汇练习	5	ci hui lian xi
+语音练习	5	yu yin lian xi
+语音记事本	5	yu yin ji shi ben
+请提交	5	qing ti jiao
+请阅附件	5	qing yue fu jian
+读写笔记	5	du xie bi ji
+课堂作文	5	ke tang zuo wen
+课程助理	5	ke cheng zhu li
+课程练习	5	ke cheng lian xi
+账户授权	5	zhang hu shou quan
+账户维护费	5	zhang hu wei hu fei
+账户透支	5	zhang hu tou zhi
+资料准备好	5	zi liao zhun bei hao
+资料已收到	5	zi liao yi shou dao
+赛前练习	5	sai qian lian xi
+过期文件	5	guo qi wen jian
+过来面试	5	guo lai mian shi
+还要收费	5	hai yao shou fei
+这个密码	5	zhe ge mi ma
+这个网页	5	zhe ge wang ye
+这个表格	5	zhe ge biao ge
+这个账号	5	zhe ge zhang hao
+这张发票	5	zhe zhang fa piao
+进行维修	5	jin xing wei xiu
+连接出错	5	lian jie chu cuo
+连接地址	5	lian jie di zhi
+连接异常	5	lian jie yi chang
+连接记录	5	lian jie ji lu
+连接请求	5	lian jie qing qiu
+退房申请	5	tui fang shen qing
+退款了	5	tui kuan le
+退款额	5	tui kuan e
+退货区	5	tui huo qu
+退货说明	5	tui huo shuo ming
+退货费	5	tui huo fei
+通知了吗	5	tong zhi le ma
+通知你们	5	tong zhi ni men
+通知铃声	5	tong zhi ling sheng
+邮件给你	5	you jian gei ni
+邮件给我	5	you jian gei wo
+都取消了	5	dou qu xiao le
+采购委托书	5	cai gou wei tuo shu
+采购明细	5	cai gou ming xi
+采购款	5	cai gou kuan
+采购经费	5	cai gou jing fei
+采购计划表	5	cai gou ji hua biao
+重新提交了	5	chong xin ti jiao le
+铃声音量	5	ling sheng yin liang
+铅笔笔芯	5	qian bi bi xin
+键盘垫	5	jian pan dian
+键盘托	5	jian pan tuo
+键盘贴	5	jian pan tie
+门锁着	5	men suo zhe
+附件名	5	fu jian ming
+隐性课程	5	yin xing ke cheng
+面试人选	5	mian shi ren xuan
+面试登记表	5	mian shi deng ji biao
+面试评估表	5	mian shi ping gu biao
+面试评分表	5	mian shi ping fen biao
+面试过了	5	mian shi guo le
+预付房租	5	yu fu fang zu
+预约会议	5	yu yue hui yi
+
+# 按三位声母的原生候选校准，共同保留直播间和其他短码常用词。
+微波炉	500310	wei bo lu
