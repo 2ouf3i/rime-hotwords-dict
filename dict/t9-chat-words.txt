@@ -4397,7 +4397,7 @@
 便携订书机	450	bian xie ding shu ji	ota	ninan-editorial	日常对话与接续
 课桌收纳篮	450	ke zhuo shou na lan	ota	ninan-editorial	日常对话与接续
 借阅到期日	450	jie yue dao qi ri	ota	ninan-editorial	日常对话与接续
-自助还书箱	450	zi zhu hai shu xiang	ota	ninan-editorial	日常对话与接续
+自助还书箱	450	zi zhu huan shu xiang	ota	ninan-editorial	日常对话与接续
 借阅登记卡	450	jie yue deng ji ka	ota	ninan-editorial	日常对话与接续
 预约取书码	450	yu yue qu shu ma	ota	ninan-editorial	日常对话与接续
 图书预约单	450	tu shu yu yue dan	ota	ninan-editorial	日常对话与接续
@@ -5433,3 +5433,460 @@
 买了两瓶	450	mai le liang ping	ota	ninan-editorial	日常场景筛选及本地回放
 看起来像	450	kan qi lai xiang	ota	ninan-editorial	日常场景筛选及本地回放
 你们有	450	ni men you	ota	ninan-editorial	日常场景筛选及本地回放
+
+# 2026-12-05：出行换乘、公共设施与家务，纯声母回放筛选。
+同站换乘	450	tong zhan huan cheng	ota	ninan-editorial	日常场景筛选及本地回放
+换乘指示	450	huan cheng zhi shi	ota	ninan-editorial	日常场景筛选及本地回放
+站台对面	450	zhan tai dui mian	ota	ninan-editorial	日常场景筛选及本地回放
+末班车次	450	mo ban che ci	ota	ninan-editorial	日常场景筛选及本地回放
+首班地铁	450	shou ban di tie	ota	ninan-editorial	日常场景筛选及本地回放
+车门开了	450	che men kai le	ota	ninan-editorial	日常场景筛选及本地回放
+车门关了	450	che men guan le	ota	ninan-editorial	日常场景筛选及本地回放
+车还没开	450	che hai mei kai	ota	ninan-editorial	日常场景筛选及本地回放
+车刚开走	450	che gang kai zou	ota	ninan-editorial	日常场景筛选及本地回放
+还没发车	450	hai mei fa che	ota	ninan-editorial	日常场景筛选及本地回放
+地铁停运	450	di tie ting yun	ota	ninan-editorial	日常场景筛选及本地回放
+快速换乘	450	kuai su huan cheng	ota	ninan-editorial	日常场景筛选及本地回放
+出站补票	450	chu zhan bu piao	ota	ninan-editorial	日常场景筛选及本地回放
+刷错卡了	450	shua cuo ka le	ota	ninan-editorial	日常场景筛选及本地回放
+坐到终点	450	zuo dao zhong dian	ota	ninan-editorial	日常场景筛选及本地回放
+哪站换乘	450	na zhan huan cheng	ota	ninan-editorial	日常场景筛选及本地回放
+坐过两站	450	zuo guo liang zhan	ota	ninan-editorial	日常场景筛选及本地回放
+坐反方向	450	zuo fan fang xiang	ota	ninan-editorial	日常场景筛选及本地回放
+走错站台	450	zou cuo zhan tai	ota	ninan-editorial	日常场景筛选及本地回放
+错过末班车	450	cuo guo mo ban che	ota	ninan-editorial	日常场景筛选及本地回放
+下一班地铁	450	xia yi ban di tie	ota	ninan-editorial	日常场景筛选及本地回放
+上一班地铁	450	shang yi ban di tie	ota	ninan-editorial	日常场景筛选及本地回放
+最后一班地铁	450	zui hou yi ban di tie	ota	ninan-editorial	日常场景筛选及本地回放
+我刚上地铁	450	wo gang shang di tie	ota	ninan-editorial	日常场景筛选及本地回放
+我刚出地铁	450	wo gang chu di tie	ota	ninan-editorial	日常场景筛选及本地回放
+我在站台上	450	wo zai zhan tai shang	ota	ninan-editorial	日常场景筛选及本地回放
+在站台等我	450	zai zhan tai deng wo	ota	ninan-editorial	日常场景筛选及本地回放
+在车站等我	450	zai che zhan deng wo	ota	ninan-editorial	日常场景筛选及本地回放
+地铁站见	450	di tie zhan jian	ota	ninan-editorial	日常场景筛选及本地回放
+公交站见	450	gong jiao zhan jian	ota	ninan-editorial	日常场景筛选及本地回放
+站台上见	450	zhan tai shang jian	ota	ninan-editorial	日常场景筛选及本地回放
+我才上车	450	wo cai shang che	ota	ninan-editorial	日常场景筛选及本地回放
+下车后联系	450	xia che hou lian xi	ota	ninan-editorial	日常场景筛选及本地回放
+还有几站路	450	hai you ji zhan lu	ota	ninan-editorial	日常场景筛选及本地回放
+还有一站地	450	hai you yi zhan di	ota	ninan-editorial	日常场景筛选及本地回放
+换了趟车	450	huan le tang che	ota	ninan-editorial	日常场景筛选及本地回放
+哪个口出去	450	na ge kou chu qu	ota	ninan-editorial	日常场景筛选及本地回放
+走哪个出口	450	zou na ge chu kou	ota	ninan-editorial	日常场景筛选及本地回放
+走哪个通道	450	zou na ge tong dao	ota	ninan-editorial	日常场景筛选及本地回放
+下个路口左转	450	xia ge lu kou zuo zhuan	ota	ninan-editorial	日常场景筛选及本地回放
+过了红绿灯	450	guo le hong lv deng	ota	ninan-editorial	日常场景筛选及本地回放
+走人行天桥	450	zou ren xing tian qiao	ota	ninan-editorial	日常场景筛选及本地回放
+走路要多久	450	zou lu yao duo jiu	ota	ninan-editorial	日常场景筛选及本地回放
+离车站多远	450	li che zhan duo yuan	ota	ninan-editorial	日常场景筛选及本地回放
+骑车几分钟	450	qi che ji fen zhong	ota	ninan-editorial	日常场景筛选及本地回放
+还要坐几站	450	hai yao zuo ji zhan	ota	ninan-editorial	日常场景筛选及本地回放
+过街天桥	450	guo jie tian qiao	ota	ninan-editorial	日常场景筛选及本地回放
+人行过街天桥	450	ren xing guo jie tian qiao	ota	ninan-editorial	日常场景筛选及本地回放
+地下通道入口	450	di xia tong dao ru kou	ota	ninan-editorial	日常场景筛选及本地回放
+无障碍入口	450	wu zhang ai ru kou	ota	ninan-editorial	日常场景筛选及本地回放
+人工售票处	450	ren gong shou piao chu	ota	ninan-editorial	日常场景筛选及本地回放
+自助借还机	450	zi zhu jie huan ji	ota	ninan-editorial	日常场景筛选及本地回放
+自助还书机	450	zi zhu huan shu ji	ota	ninan-editorial	日常场景筛选及本地回放
+到期归还	450	dao qi gui huan	ota	ninan-editorial	日常场景筛选及本地回放
+还书日期	450	huan shu ri qi	ota	ninan-editorial	日常场景筛选及本地回放
+还书时间	450	huan shu shi jian	ota	ninan-editorial	日常场景筛选及本地回放
+还书点	450	huan shu dian	ota	ninan-editorial	日常场景筛选及本地回放
+还书处	450	huan shu chu	ota	ninan-editorial	日常场景筛选及本地回放
+借书证丢了	450	jie shu zheng diu le	ota	ninan-editorial	日常场景筛选及本地回放
+这本书到期了	450	zhe ben shu dao qi le	ota	ninan-editorial	日常场景筛选及本地回放
+我还想续借	450	wo hai xiang xu jie	ota	ninan-editorial	日常场景筛选及本地回放
+借我看两天	450	jie wo kan liang tian	ota	ninan-editorial	日常场景筛选及本地回放
+我看完就还	450	wo kan wan jiu huan	ota	ninan-editorial	日常场景筛选及本地回放
+我带过去还你	450	wo dai guo qu huan ni	ota	ninan-editorial	日常场景筛选及本地回放
+还你充电宝	450	huan ni chong dian bao	ota	ninan-editorial	日常场景筛选及本地回放
+找地方充电	450	zhao di fang chong dian	ota	ninan-editorial	日常场景筛选及本地回放
+充电宝没还	450	chong dian bao mei huan	ota	ninan-editorial	日常场景筛选及本地回放
+充电宝没电	450	chong dian bao mei dian	ota	ninan-editorial	日常场景筛选及本地回放
+充电线坏了	450	chong dian xian huai le	ota	ninan-editorial	日常场景筛选及本地回放
+借根充电线	450	jie gen chong dian xian	ota	ninan-editorial	日常场景筛选及本地回放
+借个充电头	450	jie ge chong dian tou	ota	ninan-editorial	日常场景筛选及本地回放
+耳机忘拿了	450	er ji wang na le	ota	ninan-editorial	日常场景筛选及本地回放
+放进储物柜	450	fang jin chu wu gui	ota	ninan-editorial	日常场景筛选及本地回放
+寄存柜在哪	450	ji cun gui zai na	ota	ninan-editorial	日常场景筛选及本地回放
+柜号是多少	450	gui hao shi duo shao	ota	ninan-editorial	日常场景筛选及本地回放
+你记下柜号	450	ni ji xia gui hao	ota	ninan-editorial	日常场景筛选及本地回放
+记一下柜号	450	ji yi xia gui hao	ota	ninan-editorial	日常场景筛选及本地回放
+寄存柜满了	450	ji cun gui man le	ota	ninan-editorial	日常场景筛选及本地回放
+柜门打不开	450	gui men da bu kai	ota	ninan-editorial	日常场景筛选及本地回放
+关一下柜门	450	guan yi xia gui men	ota	ninan-editorial	日常场景筛选及本地回放
+先把柜门关上	450	xian ba gui men guan shang	ota	ninan-editorial	日常场景筛选及本地回放
+扫码开柜	450	sao ma kai gui	ota	ninan-editorial	日常场景筛选及本地回放
+扫码取物	450	sao ma qu wu	ota	ninan-editorial	日常场景筛选及本地回放
+开柜密码	450	kai gui mi ma	ota	ninan-editorial	日常场景筛选及本地回放
+存包柜	450	cun bao gui	ota	ninan-editorial	日常场景筛选及本地回放
+失物招领台	450	shi wu zhao ling tai	ota	ninan-editorial	日常场景筛选及本地回放
+我去服务台	450	wo qu fu wu tai	ota	ninan-editorial	日常场景筛选及本地回放
+帮我留一下	450	bang wo liu yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+寄存在前台	450	ji cun zai qian tai	ota	ninan-editorial	日常场景筛选及本地回放
+放服务台了	450	fang fu wu tai le	ota	ninan-editorial	日常场景筛选及本地回放
+留在服务台	450	liu zai fu wu tai	ota	ninan-editorial	日常场景筛选及本地回放
+在服务台等我	450	zai fu wu tai deng wo	ota	ninan-editorial	日常场景筛选及本地回放
+找不到水杯	450	zhao bu dao shui bei	ota	ninan-editorial	日常场景筛选及本地回放
+去前台问问	450	qu qian tai wen wen	ota	ninan-editorial	日常场景筛选及本地回放
+门锁没电了	450	men suo mei dian le	ota	ninan-editorial	日常场景筛选及本地回放
+门把手松了	450	men ba shou song le	ota	ninan-editorial	日常场景筛选及本地回放
+门把手坏了	450	men ba shou huai le	ota	ninan-editorial	日常场景筛选及本地回放
+水龙头漏水了	450	shui long tou lou shui le	ota	ninan-editorial	日常场景筛选及本地回放
+水槽堵住了	450	shui cao du zhu le	ota	ninan-editorial	日常场景筛选及本地回放
+下水口堵了	450	xia shui kou du le	ota	ninan-editorial	日常场景筛选及本地回放
+水管在滴水	450	shui guan zai di shui	ota	ninan-editorial	日常场景筛选及本地回放
+浴室漏水了	450	yu shi lou shui le	ota	ninan-editorial	日常场景筛选及本地回放
+洗衣机漏水	450	xi yi ji lou shui	ota	ninan-editorial	日常场景筛选及本地回放
+洗衣液没了	450	xi yi ye mei le	ota	ninan-editorial	日常场景筛选及本地回放
+洗洁精用完了	450	xi jie jing yong wan le	ota	ninan-editorial	日常场景筛选及本地回放
+空调遥控器	450	kong tiao yao kong qi	ota	ninan-editorial	日常场景筛选及本地回放
+空调不制热	450	kong tiao bu zhi re	ota	ninan-editorial	日常场景筛选及本地回放
+空调不制冷	450	kong tiao bu zhi leng	ota	ninan-editorial	日常场景筛选及本地回放
+空调出水管	450	kong tiao chu shui guan	ota	ninan-editorial	日常场景筛选及本地回放
+插座没电了	450	cha zuo mei dian le	ota	ninan-editorial	日常场景筛选及本地回放
+灯一直闪	450	deng yi zhi shan	ota	ninan-editorial	日常场景筛选及本地回放
+灯泡烧坏了	450	deng pao shao huai le	ota	ninan-editorial	日常场景筛选及本地回放
+灯一直亮着	450	deng yi zhi liang zhe	ota	ninan-editorial	日常场景筛选及本地回放
+我去关一下	450	wo qu guan yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+水阀在哪里	450	shui fa zai na li	ota	ninan-editorial	日常场景筛选及本地回放
+先把总阀关了	450	xian ba zong fa guan le	ota	ninan-editorial	日常场景筛选及本地回放
+家里跳闸了	450	jia li tiao zha le	ota	ninan-editorial	日常场景筛选及本地回放
+电梯维修中	450	dian ti wei xiu zhong	ota	ninan-editorial	日常场景筛选及本地回放
+电梯停运了	450	dian ti ting yun le	ota	ninan-editorial	日常场景筛选及本地回放
+电梯又坏了	450	dian ti you huai le	ota	ninan-editorial	日常场景筛选及本地回放
+师傅上门了吗	450	shi fu shang men le ma	ota	ninan-editorial	日常场景筛选及本地回放
+帮忙看下水管	450	bang mang kan xia shui guan	ota	ninan-editorial	日常场景筛选及本地回放
+关一下水阀	450	guan yi xia shui fa	ota	ninan-editorial	日常场景筛选及本地回放
+先把水烧上	450	xian ba shui shao shang	ota	ninan-editorial	日常场景筛选及本地回放
+先把米洗了	450	xian ba mi xi le	ota	ninan-editorial	日常场景筛选及本地回放
+米饭煮多了	450	mi fan zhu duo le	ota	ninan-editorial	日常场景筛选及本地回放
+电饭煲保温	450	dian fan bao bao wen	ota	ninan-editorial	日常场景筛选及本地回放
+煮好饭叫我	450	zhu hao fan jiao wo	ota	ninan-editorial	日常场景筛选及本地回放
+饭在锅里热着	450	fan zai guo li re zhe	ota	ninan-editorial	日常场景筛选及本地回放
+菜放冰箱了	450	cai fang bing xiang le	ota	ninan-editorial	日常场景筛选及本地回放
+切点葱花	450	qie dian cong hua	ota	ninan-editorial	日常场景筛选及本地回放
+拿个盘子来	450	na ge pan zi lai	ota	ninan-editorial	日常场景筛选及本地回放
+递个碗给我	450	di ge wan gei wo	ota	ninan-editorial	日常场景筛选及本地回放
+添一副碗筷	450	tian yi fu wan kuai	ota	ninan-editorial	日常场景筛选及本地回放
+衣服洗好了	450	yi fu xi hao le	ota	ninan-editorial	日常场景筛选及本地回放
+我去收衣服	450	wo qu shou yi fu	ota	ninan-editorial	日常场景筛选及本地回放
+衣服没晾干	450	yi fu mei liang gan	ota	ninan-editorial	日常场景筛选及本地回放
+床单没干	450	chuang dan mei gan	ota	ninan-editorial	日常场景筛选及本地回放
+雨停了再晒	450	yu ting le zai shai	ota	ninan-editorial	日常场景筛选及本地回放
+窗户留条缝	450	chuang hu liu tiao feng	ota	ninan-editorial	日常场景筛选及本地回放
+窗户关严了	450	chuang hu guan yan le	ota	ninan-editorial	日常场景筛选及本地回放
+卫生纸用完了	450	wei sheng zhi yong wan le	ota	ninan-editorial	日常场景筛选及本地回放
+垃圾袋用完了	450	la ji dai yong wan le	ota	ninan-editorial	日常场景筛选及本地回放
+抹布挂起来	450	ma bu gua qi lai	ota	ninan-editorial	日常场景筛选及本地回放
+扫把放哪了	450	sao ba fang na le	ota	ninan-editorial	日常场景筛选及本地回放
+清一下滤网	450	qing yi xia lv wang	ota	ninan-editorial	日常场景筛选及本地回放
+清理排水口	450	qing li pai shui kou	ota	ninan-editorial	日常场景筛选及本地回放
+到件提醒	450	dao jian ti xing	ota	ninan-editorial	日常场景筛选及本地回放
+取件期限	450	qu jian qi xian	ota	ninan-editorial	日常场景筛选及本地回放
+取件超时	450	qu jian chao shi	ota	ninan-editorial	日常场景筛选及本地回放
+取件地址	450	qu jian di zhi	ota	ninan-editorial	日常场景筛选及本地回放
+取件手机号	450	qu jian shou ji hao	ota	ninan-editorial	日常场景筛选及本地回放
+自提点在哪	450	zi ti dian zai na	ota	ninan-editorial	日常场景筛选及本地回放
+明天再去取	450	ming tian zai qu qu	ota	ninan-editorial	日常场景筛选及本地回放
+我顺路去取	450	wo shun lu qu qu	ota	ninan-editorial	日常场景筛选及本地回放
+我顺路去拿	450	wo shun lu qu na	ota	ninan-editorial	日常场景筛选及本地回放
+请放到前台	450	qing fang dao qian tai	ota	ninan-editorial	日常场景筛选及本地回放
+原件带了吗	450	yuan jian dai le ma	ota	ninan-editorial	日常场景筛选及本地回放
+忘带复印件	450	wang dai fu yin jian	ota	ninan-editorial	日常场景筛选及本地回放
+带上身份证	450	dai shang shen fen zheng	ota	ninan-editorial	日常场景筛选及本地回放
+人工窗口在哪	450	ren gong chuang kou zai na	ota	ninan-editorial	日常场景筛选及本地回放
+缺哪份材料	450	que na fen cai liao	ota	ninan-editorial	日常场景筛选及本地回放
+多复印一份	450	duo fu yin yi fen	ota	ninan-editorial	日常场景筛选及本地回放
+我去打印一下	450	wo qu da yin yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+打一份给你	450	da yi fen gei ni	ota	ninan-editorial	日常场景筛选及本地回放
+发一份电子版	450	fa yi fen dian zi ban	ota	ninan-editorial	日常场景筛选及本地回放
+双面打印吗	450	shuang mian da yin ma	ota	ninan-editorial	日常场景筛选及本地回放
+只打第一页	450	zhi da di yi ye	ota	ninan-editorial	日常场景筛选及本地回放
+填一下日期	450	tian yi xia ri qi	ota	ninan-editorial	日常场景筛选及本地回放
+填完给你看	450	tian wan gei ni kan	ota	ninan-editorial	日常场景筛选及本地回放
+我把原件还你	450	wo ba yuan jian huan ni	ota	ninan-editorial	日常场景筛选及本地回放
+照片回执单	450	zhao pian hui zhi dan	ota	ninan-editorial	日常场景筛选及本地回放
+电子凭证码	450	dian zi ping zheng ma	ota	ninan-editorial	日常场景筛选及本地回放
+预约确认单	450	yu yue que ren dan	ota	ninan-editorial	日常场景筛选及本地回放
+取号凭证	450	qu hao ping zheng	ota	ninan-editorial	日常场景筛选及本地回放
+打印店在哪	450	da yin dian zai na	ota	ninan-editorial	日常场景筛选及本地回放
+你想过没	450	ni xiang guo mei	ota	ninan-editorial	日常场景筛选及本地回放
+够吃就行	450	gou chi jiu xing	ota	ninan-editorial	日常场景筛选及本地回放
+我能用吗	450	wo neng yong ma	ota	ninan-editorial	日常场景筛选及本地回放
+我去瞧瞧	450	wo qu qiao qiao	ota	ninan-editorial	日常场景筛选及本地回放
+下次记住	450	xia ci ji zhu	ota	ninan-editorial	日常场景筛选及本地回放
+我比他好	450	wo bi ta hao	ota	ninan-editorial	日常场景筛选及本地回放
+换了是我	450	huan le shi wo	ota	ninan-editorial	日常场景筛选及本地回放
+电饭煲	450	dian fan bao	ota	ninan-editorial	日常场景筛选及本地回放
+充电头	450	chong dian tou	ota	ninan-editorial	日常场景筛选及本地回放
+售票处	450	shou piao chu	ota	ninan-editorial	日常场景筛选及本地回放
+通风口	450	tong feng kou	ota	ninan-editorial	日常场景筛选及本地回放
+过了马路	450	guo le ma lu	ota	ninan-editorial	日常场景筛选及本地回放
+地下通道	450	di xia tong dao	ota	ninan-editorial	日常场景筛选及本地回放
+打印一份	450	da yin yi fen	ota	ninan-editorial	日常场景筛选及本地回放
+打开冰箱	450	da kai bing xiang	ota	ninan-editorial	日常场景筛选及本地回放
+
+# 2026-12-05：日常对话与办事表达，纯声母回放筛选。
+我的报告	450	wo de bao gao	ota	ninan-editorial	日常场景筛选及本地回放
+每天工作	450	mei tian gong zuo	ota	ninan-editorial	日常场景筛选及本地回放
+这份报告	450	zhe fen bao gao	ota	ninan-editorial	日常场景筛选及本地回放
+可以借用	450	ke yi jie yong	ota	ninan-editorial	日常场景筛选及本地回放
+她说话	450	ta shuo hua	ota	ninan-editorial	日常场景筛选及本地回放
+他们开始	450	ta men kai shi	ota	ninan-editorial	日常场景筛选及本地回放
+有点极端	450	you dian ji duan	ota	ninan-editorial	日常场景筛选及本地回放
+需要重新	450	xu yao chong xin	ota	ninan-editorial	日常场景筛选及本地回放
+每天至少	450	mei tian zhi shao	ota	ninan-editorial	日常场景筛选及本地回放
+我同意你	450	wo tong yi ni	ota	ninan-editorial	日常场景筛选及本地回放
+他的衣服	450	ta de yi fu	ota	ninan-editorial	日常场景筛选及本地回放
+他们害怕	450	ta men hai pa	ota	ninan-editorial	日常场景筛选及本地回放
+立即开始	450	li ji kai shi	ota	ninan-editorial	日常场景筛选及本地回放
+他考试	450	ta kao shi	ota	ninan-editorial	日常场景筛选及本地回放
+送到医院	450	song dao yi yuan	ota	ninan-editorial	日常场景筛选及本地回放
+你见面	450	ni jian mian	ota	ninan-editorial	日常场景筛选及本地回放
+不能帮你	450	bu neng bang ni	ota	ninan-editorial	日常场景筛选及本地回放
+他恢复了	450	ta hui fu le	ota	ninan-editorial	日常场景筛选及本地回放
+现在明白	450	xian zai ming bai	ota	ninan-editorial	日常场景筛选及本地回放
+我们出去	450	wo men chu qu	ota	ninan-editorial	日常场景筛选及本地回放
+出去了吗	450	chu qu le ma	ota	ninan-editorial	日常场景筛选及本地回放
+你的咖啡	450	ni de ka fei	ota	ninan-editorial	日常场景筛选及本地回放
+喝茶了吗	450	he cha le ma	ota	ninan-editorial	日常场景筛选及本地回放
+就要迟到了	450	jiu yao chi dao le	ota	ninan-editorial	日常场景筛选及本地回放
+我们参加	450	wo men can jia	ota	ninan-editorial	日常场景筛选及本地回放
+你的袜子	450	ni de wa zi	ota	ninan-editorial	日常场景筛选及本地回放
+你开始	450	ni kai shi	ota	ninan-editorial	日常场景筛选及本地回放
+他恢复	450	ta hui fu	ota	ninan-editorial	日常场景筛选及本地回放
+想去看电影	450	xiang qu kan dian ying	ota	ninan-editorial	日常场景筛选及本地回放
+他出去了	450	ta chu qu le	ota	ninan-editorial	日常场景筛选及本地回放
+你的报告	450	ni de bao gao	ota	ninan-editorial	日常场景筛选及本地回放
+不想吃午饭	450	bu xiang chi wu fan	ota	ninan-editorial	日常场景筛选及本地回放
+我们帮忙	450	wo men bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+已经离婚	450	yi jing li hun	ota	ninan-editorial	日常场景筛选及本地回放
+你要喝咖啡	450	ni yao he ka fei	ota	ninan-editorial	日常场景筛选及本地回放
+你可以帮我	450	ni ke yi bang wo	ota	ninan-editorial	日常场景筛选及本地回放
+她的帽子	450	ta de mao zi	ota	ninan-editorial	日常场景筛选及本地回放
+每天游泳	450	mei tian you yong	ota	ninan-editorial	日常场景筛选及本地回放
+这份表格	450	zhe fen biao ge	ota	ninan-editorial	日常场景筛选及本地回放
+可以保护	450	ke yi bao hu	ota	ninan-editorial	日常场景筛选及本地回放
+可以容纳	450	ke yi rong na	ota	ninan-editorial	日常场景筛选及本地回放
+下次考试	450	xia ci kao shi	ota	ninan-editorial	日常场景筛选及本地回放
+她打电话	450	ta da dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+他们出发	450	ta men chu fa	ota	ninan-editorial	日常场景筛选及本地回放
+你赞成	450	ni zan cheng	ota	ninan-editorial	日常场景筛选及本地回放
+你明白了	450	ni ming bai le	ota	ninan-editorial	日常场景筛选及本地回放
+去公园了	450	qu gong yuan le	ota	ninan-editorial	日常场景筛选及本地回放
+可以帮我	450	ke yi bang wo	ota	ninan-editorial	日常场景筛选及本地回放
+我们讨论了	450	wo men tao lun le	ota	ninan-editorial	日常场景筛选及本地回放
+看电视吗	450	kan dian shi ma	ota	ninan-editorial	日常场景筛选及本地回放
+他去世了	450	ta qu shi le	ota	ninan-editorial	日常场景筛选及本地回放
+他们相信	450	ta men xiang xin	ota	ninan-editorial	日常场景筛选及本地回放
+不想吃饭吗	450	bu xiang chi fan ma	ota	ninan-editorial	日常场景筛选及本地回放
+昨天收到	450	zuo tian shou dao	ota	ninan-editorial	日常场景筛选及本地回放
+他们知道	450	ta men zhi dao	ota	ninan-editorial	日常场景筛选及本地回放
+他们准备	450	ta men zhun bei	ota	ninan-editorial	日常场景筛选及本地回放
+你喝茶	450	ni he cha	ota	ninan-editorial	日常场景筛选及本地回放
+旅行的时候	450	lv xing de shi hou	ota	ninan-editorial	日常场景筛选及本地回放
+太感兴趣	450	tai gan xing qu	ota	ninan-editorial	日常场景筛选及本地回放
+他的答案	450	ta de da an	ota	ninan-editorial	日常场景筛选及本地回放
+开门的时候	450	kai men de shi hou	ota	ninan-editorial	日常场景筛选及本地回放
+看电视了吗	450	kan dian shi le ma	ota	ninan-editorial	日常场景筛选及本地回放
+她的衣服	450	ta de yi fu	ota	ninan-editorial	日常场景筛选及本地回放
+你会介意	450	ni hui jie yi	ota	ninan-editorial	日常场景筛选及本地回放
+他的手机	450	ta de shou ji	ota	ninan-editorial	日常场景筛选及本地回放
+明天讨论	450	ming tian tao lun	ota	ninan-editorial	日常场景筛选及本地回放
+就要迟到	450	jiu yao chi dao	ota	ninan-editorial	日常场景筛选及本地回放
+去游泳吗	450	qu you yong ma	ota	ninan-editorial	日常场景筛选及本地回放
+电话过来	450	dian hua guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+忘了带伞	450	wang le dai san	ota	ninan-editorial	日常场景筛选及本地回放
+参加一个	450	can jia yi ge	ota	ninan-editorial	日常场景筛选及本地回放
+可以赶上	450	ke yi gan shang	ota	ninan-editorial	日常场景筛选及本地回放
+她在睡觉	450	ta zai shui jiao	ota	ninan-editorial	日常场景筛选及本地回放
+你的书吗	450	ni de shu ma	ota	ninan-editorial	日常场景筛选及本地回放
+我们处理	450	wo men chu li	ota	ninan-editorial	日常场景筛选及本地回放
+他旅行	450	ta lv xing	ota	ninan-editorial	日常场景筛选及本地回放
+我会打电话	450	wo hui da dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+你可以帮忙	450	ni ke yi bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+你不想知道	450	ni bu xiang zhi dao	ota	ninan-editorial	日常场景筛选及本地回放
+她见面	450	ta jian mian	ota	ninan-editorial	日常场景筛选及本地回放
+他打电话	450	ta da dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+我可以帮忙	450	wo ke yi bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+能理解我	450	neng li jie wo	ota	ninan-editorial	日常场景筛选及本地回放
+帮我吗	450	bang wo ma	ota	ninan-editorial	日常场景筛选及本地回放
+他开会	450	ta kai hui	ota	ninan-editorial	日常场景筛选及本地回放
+你回来之前	450	ni hui lai zhi qian	ota	ninan-editorial	日常场景筛选及本地回放
+我能帮你	450	wo neng bang ni	ota	ninan-editorial	日常场景筛选及本地回放
+她准备	450	ta zhun bei	ota	ninan-editorial	日常场景筛选及本地回放
+他的帽子	450	ta de mao zi	ota	ninan-editorial	日常场景筛选及本地回放
+我明天回来	450	wo ming tian hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+我们会迟到	450	wo men hui chi dao	ota	ninan-editorial	日常场景筛选及本地回放
+我能帮忙	450	wo neng bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+去学校吗	450	qu xue xiao ma	ota	ninan-editorial	日常场景筛选及本地回放
+已经成立	450	yi jing cheng li	ota	ninan-editorial	日常场景筛选及本地回放
+她开始	450	ta kai shi	ota	ninan-editorial	日常场景筛选及本地回放
+我什么都知道	450	wo shen me dou zhi dao	ota	ninan-editorial	日常场景筛选及本地回放
+昨天是星期五	450	zuo tian shi xing qi wu	ota	ninan-editorial	日常场景筛选及本地回放
+我们休息一会	450	wo men xiu xi yi hui	ota	ninan-editorial	日常场景筛选及本地回放
+我正准备出门	450	wo zheng zhun bei chu men	ota	ninan-editorial	日常场景筛选及本地回放
+我们知道就好	450	wo men zhi dao jiu hao	ota	ninan-editorial	日常场景筛选及本地回放
+她的电话号码	450	ta de dian hua hao ma	ota	ninan-editorial	日常场景筛选及本地回放
+我正在看电视	450	wo zheng zai kan dian shi	ota	ninan-editorial	日常场景筛选及本地回放
+我们已经准备	450	wo men yi jing zhun bei	ota	ninan-editorial	日常场景筛选及本地回放
+我们休息一下	450	wo men xiu xi yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+努力吗	450	nu li ma	ota	ninan-editorial	日常场景筛选及本地回放
+她的身份证	450	ta de shen fen zheng	ota	ninan-editorial	日常场景筛选及本地回放
+有点疲惫	450	you dian pi bei	ota	ninan-editorial	日常场景筛选及本地回放
+你去看医生	450	ni qu kan yi sheng	ota	ninan-editorial	日常场景筛选及本地回放
+他想回家	450	ta xiang hui jia	ota	ninan-editorial	日常场景筛选及本地回放
+你的文件	450	ni de wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+现在出去了	450	xian zai chu qu le	ota	ninan-editorial	日常场景筛选及本地回放
+太同意了	450	tai tong yi le	ota	ninan-editorial	日常场景筛选及本地回放
+需要换乘	450	xu yao huan cheng	ota	ninan-editorial	日常场景筛选及本地回放
+你想回家	450	ni xiang hui jia	ota	ninan-editorial	日常场景筛选及本地回放
+他做得到	450	ta zuo de dao	ota	ninan-editorial	日常场景筛选及本地回放
+还没告诉	450	hai mei gao su	ota	ninan-editorial	日常场景筛选及本地回放
+确认之前	450	que ren zhi qian	ota	ninan-editorial	日常场景筛选及本地回放
+我处理了	450	wo chu li le	ota	ninan-editorial	日常场景筛选及本地回放
+他们打电话	450	ta men da dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+有点讽刺	450	you dian feng ci	ota	ninan-editorial	日常场景筛选及本地回放
+他会回来	450	ta hui hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+升级之后	450	sheng ji zhi hou	ota	ninan-editorial	日常场景筛选及本地回放
+你会参加	450	ni hui can jia	ota	ninan-editorial	日常场景筛选及本地回放
+沟通呢	450	gou tong ne	ota	ninan-editorial	日常场景筛选及本地回放
+他收到了	450	ta shou dao le	ota	ninan-editorial	日常场景筛选及本地回放
+不用控制	450	bu yong kong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+那份报告	450	na fen bao gao	ota	ninan-editorial	日常场景筛选及本地回放
+感谢指点	450	gan xie zhi dian	ota	ninan-editorial	日常场景筛选及本地回放
+我们检查	450	wo men jian cha	ota	ninan-editorial	日常场景筛选及本地回放
+不用修改	450	bu yong xiu gai	ota	ninan-editorial	日常场景筛选及本地回放
+校对一下	450	jiao dui yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+发放人员	450	fa fang ren yuan	ota	ninan-editorial	日常场景筛选及本地回放
+换个任务	450	huan ge ren wu	ota	ninan-editorial	日常场景筛选及本地回放
+说说就好	450	shuo shuo jiu hao	ota	ninan-editorial	日常场景筛选及本地回放
+我们找到了	450	wo men zhao dao le	ota	ninan-editorial	日常场景筛选及本地回放
+清单如下	450	qing dan ru xia	ota	ninan-editorial	日常场景筛选及本地回放
+他的报告	450	ta de bao gao	ota	ninan-editorial	日常场景筛选及本地回放
+他去公园	450	ta qu gong yuan	ota	ninan-editorial	日常场景筛选及本地回放
+她吃早餐	450	ta chi zao can	ota	ninan-editorial	日常场景筛选及本地回放
+我要喝茶	450	wo yao he cha	ota	ninan-editorial	日常场景筛选及本地回放
+他们担心	450	ta men dan xin	ota	ninan-editorial	日常场景筛选及本地回放
+她想知道	450	ta xiang zhi dao	ota	ninan-editorial	日常场景筛选及本地回放
+他拿走	450	ta na zou	ota	ninan-editorial	日常场景筛选及本地回放
+他参加了	450	ta can jia le	ota	ninan-editorial	日常场景筛选及本地回放
+到晚上了	450	dao wan shang le	ota	ninan-editorial	日常场景筛选及本地回放
+正在成为	450	zheng zai cheng wei	ota	ninan-editorial	日常场景筛选及本地回放
+我们知道了	450	wo men zhi dao le	ota	ninan-editorial	日常场景筛选及本地回放
+经常收到	450	jing chang shou dao	ota	ninan-editorial	日常场景筛选及本地回放
+他很开心	450	ta hen kai xin	ota	ninan-editorial	日常场景筛选及本地回放
+干活慢点	450	gan huo man dian	ota	ninan-editorial	日常场景筛选及本地回放
+道歉了吗	450	dao qian le ma	ota	ninan-editorial	日常场景筛选及本地回放
+出差呢	450	chu chai ne	ota	ninan-editorial	日常场景筛选及本地回放
+你想出去	450	ni xiang chu qu	ota	ninan-editorial	日常场景筛选及本地回放
+换个字体	450	huan ge zi ti	ota	ninan-editorial	日常场景筛选及本地回放
+可以开始了	450	ke yi kai shi le	ota	ninan-editorial	日常场景筛选及本地回放
+如何显示	450	ru he xian shi	ota	ninan-editorial	日常场景筛选及本地回放
+马上通知	450	ma shang tong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+你会迟到	450	ni hui chi dao	ota	ninan-editorial	日常场景筛选及本地回放
+有点反常	450	you dian fan chang	ota	ninan-editorial	日常场景筛选及本地回放
+他们考试	450	ta men kao shi	ota	ninan-editorial	日常场景筛选及本地回放
+偶尔试试	450	ou er shi shi	ota	ninan-editorial	日常场景筛选及本地回放
+昨天打电话	450	zuo tian da dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+他跑步	450	ta pao bu	ota	ninan-editorial	日常场景筛选及本地回放
+地区代码	450	di qu dai ma	ota	ninan-editorial	日常场景筛选及本地回放
+这是猫吗	450	zhe shi mao ma	ota	ninan-editorial	日常场景筛选及本地回放
+不能帮你了	450	bu neng bang ni le	ota	ninan-editorial	日常场景筛选及本地回放
+明天开门	450	ming tian kai men	ota	ninan-editorial	日常场景筛选及本地回放
+不会游泳吗	450	bu hui you yong ma	ota	ninan-editorial	日常场景筛选及本地回放
+眼镜不见了	450	yan jing bu jian le	ota	ninan-editorial	日常场景筛选及本地回放
+他吃晚饭	450	ta chi wan fan	ota	ninan-editorial	日常场景筛选及本地回放
+带上手套	450	dai shang shou tao	ota	ninan-editorial	日常场景筛选及本地回放
+生日同乐	450	sheng ri tong le	ota	ninan-editorial	日常场景筛选及本地回放
+还没付钱	450	hai mei fu qian	ota	ninan-editorial	日常场景筛选及本地回放
+他拿走了	450	ta na zou le	ota	ninan-editorial	日常场景筛选及本地回放
+你准备了	450	ni zhun bei le	ota	ninan-editorial	日常场景筛选及本地回放
+应该到家了	450	ying gai dao jia le	ota	ninan-editorial	日常场景筛选及本地回放
+真是难受	450	zhen shi nan shou	ota	ninan-editorial	日常场景筛选及本地回放
+感谢相识	450	gan xie xiang shi	ota	ninan-editorial	日常场景筛选及本地回放
+我去散步了	450	wo qu san bu le	ota	ninan-editorial	日常场景筛选及本地回放
+今天关门	450	jin tian guan men	ota	ninan-editorial	日常场景筛选及本地回放
+不用每天	450	bu yong mei tian	ota	ninan-editorial	日常场景筛选及本地回放
+你需要帮忙	450	ni xu yao bang mang	ota	ninan-editorial	日常场景筛选及本地回放
+他们说话	450	ta men shuo hua	ota	ninan-editorial	日常场景筛选及本地回放
+开始吃午饭	450	kai shi chi wu fan	ota	ninan-editorial	日常场景筛选及本地回放
+你喝茶了	450	ni he cha le	ota	ninan-editorial	日常场景筛选及本地回放
+他的行李	450	ta de xing li	ota	ninan-editorial	日常场景筛选及本地回放
+出差吗	450	chu chai ma	ota	ninan-editorial	日常场景筛选及本地回放
+去检查了	450	qu jian cha le	ota	ninan-editorial	日常场景筛选及本地回放
+忘了写作业	450	wang le xie zuo ye	ota	ninan-editorial	日常场景筛选及本地回放
+她生病了	450	ta sheng bing le	ota	ninan-editorial	日常场景筛选及本地回放
+我现在明白	450	wo xian zai ming bai	ota	ninan-editorial	日常场景筛选及本地回放
+他要回家	450	ta yao hui jia	ota	ninan-editorial	日常场景筛选及本地回放
+我在香港	450	wo zai xiang gang	ota	ninan-editorial	日常场景筛选及本地回放
+看医生吧	450	kan yi sheng ba	ota	ninan-editorial	日常场景筛选及本地回放
+我昨天收到	450	wo zuo tian shou dao	ota	ninan-editorial	日常场景筛选及本地回放
+他进去	450	ta jin qu	ota	ninan-editorial	日常场景筛选及本地回放
+就要吃饭	450	jiu yao chi fan	ota	ninan-editorial	日常场景筛选及本地回放
+赶紧上线	450	gan jin shang xian	ota	ninan-editorial	日常场景筛选及本地回放
+还没准备	450	hai mei zhun bei	ota	ninan-editorial	日常场景筛选及本地回放
+如何删除	450	ru he shan chu	ota	ninan-editorial	日常场景筛选及本地回放
+书在哪里	450	shu zai na li	ota	ninan-editorial	日常场景筛选及本地回放
+已经放弃	450	yi jing fang qi	ota	ninan-editorial	日常场景筛选及本地回放
+公共费用	450	gong gong fei yong	ota	ninan-editorial	日常场景筛选及本地回放
+我已经开始	450	wo yi jing kai shi	ota	ninan-editorial	日常场景筛选及本地回放
+你最近检查	450	ni zui jin jian cha	ota	ninan-editorial	日常场景筛选及本地回放
+你的帽子吗	450	ni de mao zi ma	ota	ninan-editorial	日常场景筛选及本地回放
+我还要收到	450	wo hai yao shou dao	ota	ninan-editorial	日常场景筛选及本地回放
+没法确认	450	mei fa que ren	ota	ninan-editorial	日常场景筛选及本地回放
+忘记歌词	450	wang ji ge ci	ota	ninan-editorial	日常场景筛选及本地回放
+他打扫了	450	ta da sao le	ota	ninan-editorial	日常场景筛选及本地回放
+准备参加	450	zhun bei can jia	ota	ninan-editorial	日常场景筛选及本地回放
+重复一下	450	chong fu yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+你昨天放学	450	ni zuo tian fang xue	ota	ninan-editorial	日常场景筛选及本地回放
+停车吗	450	ting che ma	ota	ninan-editorial	日常场景筛选及本地回放
+已经吃晚饭	450	yi jing chi wan fan	ota	ninan-editorial	日常场景筛选及本地回放
+我们去散步	450	wo men qu san bu	ota	ninan-editorial	日常场景筛选及本地回放
+人事报表	450	ren shi bao biao	ota	ninan-editorial	日常场景筛选及本地回放
+过去一下	450	guo qu yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+我们需要火	450	wo men xu yao huo	ota	ninan-editorial	日常场景筛选及本地回放
+你们懂吗	450	ni men dong ma	ota	ninan-editorial	日常场景筛选及本地回放
+你们是人	450	ni men shi ren	ota	ninan-editorial	日常场景筛选及本地回放
+我喜欢咖啡	450	wo xi huan ka fei	ota	ninan-editorial	日常场景筛选及本地回放
+迟到了吧	450	chi dao le ba	ota	ninan-editorial	日常场景筛选及本地回放
+保持多久	450	bao chi duo jiu	ota	ninan-editorial	日常场景筛选及本地回放
+开始搬家	450	kai shi ban jia	ota	ninan-editorial	日常场景筛选及本地回放
+看到照片	450	kan dao zhao pian	ota	ninan-editorial	日常场景筛选及本地回放
+他们回来	450	ta men hui lai	ota	ninan-editorial	日常场景筛选及本地回放
+经常出去	450	jing chang chu qu	ota	ninan-editorial	日常场景筛选及本地回放
+尽快过来	450	jin kuai guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+明天见面	450	ming tian jian mian	ota	ninan-editorial	日常场景筛选及本地回放
+他的笔记	450	ta de bi ji	ota	ninan-editorial	日常场景筛选及本地回放
+不能存在	450	bu neng cun zai	ota	ninan-editorial	日常场景筛选及本地回放
+他去散步	450	ta qu san bu	ota	ninan-editorial	日常场景筛选及本地回放
+他搬走了	450	ta ban zou le	ota	ninan-editorial	日常场景筛选及本地回放
+太清醒	450	tai qing xing	ota	ninan-editorial	日常场景筛选及本地回放
+出门去了	450	chu men qu le	ota	ninan-editorial	日常场景筛选及本地回放
+你想聊天	450	ni xiang liao tian	ota	ninan-editorial	日常场景筛选及本地回放
+帮忙洗碗	450	bang mang xi wan	ota	ninan-editorial	日常场景筛选及本地回放
+她的眼镜	450	ta de yan jing	ota	ninan-editorial	日常场景筛选及本地回放
+需要说明	450	xu yao shuo ming	ota	ninan-editorial	日常场景筛选及本地回放
+部分费用	450	bu fen fei yong	ota	ninan-editorial	日常场景筛选及本地回放
+方便一下	450	fang bian yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+你不会游泳	450	ni bu hui you yong	ota	ninan-editorial	日常场景筛选及本地回放
+可以拿来	450	ke yi na lai	ota	ninan-editorial	日常场景筛选及本地回放
+别忘了带伞	450	bie wang le dai san	ota	ninan-editorial	日常场景筛选及本地回放
+你弟弟呢	450	ni di di ne	ota	ninan-editorial	日常场景筛选及本地回放
+不会受到	450	bu hui shou dao	ota	ninan-editorial	日常场景筛选及本地回放
+这是多少	450	zhe shi duo shao	ota	ninan-editorial	日常场景筛选及本地回放
+忘记他吧	450	wang ji ta ba	ota	ninan-editorial	日常场景筛选及本地回放
+大家过来	450	da jia guo lai	ota	ninan-editorial	日常场景筛选及本地回放
+才吃晚饭	450	cai chi wan fan	ota	ninan-editorial	日常场景筛选及本地回放
+可以顺便	450	ke yi shun bian	ota	ninan-editorial	日常场景筛选及本地回放
+她结束	450	ta jie shu	ota	ninan-editorial	日常场景筛选及本地回放
+可以开车了	450	ke yi kai che le	ota	ninan-editorial	日常场景筛选及本地回放
+考虑没有	450	kao lv mei you	ota	ninan-editorial	日常场景筛选及本地回放
+这是假发	450	zhe shi jia fa	ota	ninan-editorial	日常场景筛选及本地回放
+听到这个	450	ting dao zhe ge	ota	ninan-editorial	日常场景筛选及本地回放
+他叫什么	450	ta jiao shen me	ota	ninan-editorial	日常场景筛选及本地回放
+能通过	450	neng tong guo	ota	ninan-editorial	日常场景筛选及本地回放
+需要你的	450	xu yao ni de	ota	ninan-editorial	日常场景筛选及本地回放
+怎么保护	450	zen me bao hu	ota	ninan-editorial	日常场景筛选及本地回放
+花了很多	450	hua le hen duo	ota	ninan-editorial	日常场景筛选及本地回放

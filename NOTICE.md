@@ -145,3 +145,8 @@ Additional sources for this batch include [Tatoeba contributors](https://tatoeba
 The 2026-12-05 everyday conversation vocabulary release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-05-daily-conversations/` and `updates/2026-12-05-daily-conversations/`.
 
 Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR). The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.
+
+The 2026-12-05 everyday vocabulary and homophone rankings release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-05-bulk-coverage/` and `updates/2026-12-05-bulk-coverage/`.
+
+Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR). The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.
+Homophone ranking was also checked against Cai and Brysbaert (2010), SUBTLEX-CH (https://doi.org/10.1371/journal.pone.0010729). Sentence identifiers refer to https://tatoeba.org/en/sentences/show/ followed by the ID.
