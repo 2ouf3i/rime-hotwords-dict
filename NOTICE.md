@@ -150,3 +150,8 @@ The 2026-12-05 everyday vocabulary and homophone rankings release uses the exist
 
 Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR). The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.
 Homophone ranking was also checked against Cai and Brysbaert (2010), SUBTLEX-CH (https://doi.org/10.1371/journal.pone.0010729). Sentence identifiers refer to https://tatoeba.org/en/sentences/show/ followed by the ID.
+
+The 2026-12-05 everyday vocabulary, initials and public continuations release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-05-scaled-lexicon/` and `updates/2026-12-05-scaled-lexicon/`.
+
+Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR). The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.
+Cai and Brysbaert (2010), SUBTLEX-CH, was used to check usage. Readings were cross-checked with CC-CEDICT (MDBG, 2026-12-04, CC BY-SA 4.0, https://www.mdbg.net/chinese/dictionary?page=cedict). Sentence IDs refer to https://tatoeba.org/en/sentences/show/ followed by the ID.

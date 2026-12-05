@@ -5890,3 +5890,73 @@
 需要你的	450	xu yao ni de	ota	ninan-editorial	日常场景筛选及本地回放
 怎么保护	450	zen me bao hu	ota	ninan-editorial	日常场景筛选及本地回放
 花了很多	450	hua le hen duo	ota	ninan-editorial	日常场景筛选及本地回放
+
+# 2026-12-05：字幕常用表达、出游和日常办事，纯声母回放筛选。
+不知去向	450	bu zhi qu xiang	ota	ninan-editorial	日常场景筛选及本地回放
+不知所云	450	bu zhi suo yun	ota	ninan-editorial	日常场景筛选及本地回放
+不能自拔	450	bu neng zi ba	ota	ninan-editorial	日常场景筛选及本地回放
+乡村微度假	450	xiang cun wei du jia	ota	ninan-editorial	日常场景筛选及本地回放
+乡野慢生活	450	xiang ye man sheng huo	ota	ninan-editorial	日常场景筛选及本地回放
+价保申请	450	jia bao shen qing	ota	ninan-editorial	日常场景筛选及本地回放
+保存一下	450	bao cun yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+候补车票	450	hou bu che piao	ota	ninan-editorial	日常场景筛选及本地回放
+创可贴	450	chuang ke tie	ota	ninan-editorial	日常场景筛选及本地回放
+到货了吗	450	dao huo le ma	ota	ninan-editorial	日常场景筛选及本地回放
+办公厅	450	ban gong ting	ota	ninan-editorial	日常场景筛选及本地回放
+卧床不起	450	wo chuang bu qi	ota	ninan-editorial	日常场景筛选及本地回放
+取件凭证	450	qu jian ping zheng	ota	ninan-editorial	日常场景筛选及本地回放
+司法部门	450	si fa bu men	ota	ninan-editorial	日常场景筛选及本地回放
+各奔东西	450	ge ben dong xi	ota	ninan-editorial	日常场景筛选及本地回放
+处方镜片	450	chu fang jing pian	ota	ninan-editorial	日常场景筛选及本地回放
+备忘清单	450	bei wang qing dan	ota	ninan-editorial	日常场景筛选及本地回放
+定稿文件	450	ding gao wen jian	ota	ninan-editorial	日常场景筛选及本地回放
+快过期了	450	kuai guo qi le	ota	ninan-editorial	日常场景筛选及本地回放
+情绪消费	450	qing xu xiao fei	ota	ninan-editorial	日常场景筛选及本地回放
+打卡观光	450	da ka guan guang	ota	ninan-editorial	日常场景筛选及本地回放
+打印份数	450	da yin fen shu	ota	ninan-editorial	日常场景筛选及本地回放
+抢到了吗	450	qiang dao le ma	ota	ninan-editorial	日常场景筛选及本地回放
+拼豆图纸	450	pin dou tu zhi	ota	ninan-editorial	日常场景筛选及本地回放
+挪车电话	450	nuo che dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+排班表	450	pai ban biao	ota	ninan-editorial	日常场景筛选及本地回放
+携宠出行	450	xie chong chu xing	ota	ninan-editorial	日常场景筛选及本地回放
+新大众文艺	450	xin da zhong wen yi	ota	ninan-editorial	日常场景筛选及本地回放
+无线电话	450	wu xian dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+是哪天	450	shi na tian	ota	ninan-editorial	日常场景筛选及本地回放
+景区参观	450	jing qu can guan	ota	ninan-editorial	日常场景筛选及本地回放
+智能手表	450	zhi neng shou biao	ota	ninan-editorial	日常场景筛选及本地回放
+暧昧关系	450	ai mei guan xi	ota	ninan-editorial	日常场景筛选及本地回放
+有线电话	450	you xian dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+本来面目	450	ben lai mian mu	ota	ninan-editorial	日常场景筛选及本地回放
+毫无办法	450	hao wu ban fa	ota	ninan-editorial	日常场景筛选及本地回放
+气泡膜	450	qi pao mo	ota	ninan-editorial	日常场景筛选及本地回放
+水表读数	450	shui biao du shu	ota	ninan-editorial	日常场景筛选及本地回放
+海德公园	450	hai de gong yuan	ota	ninan-editorial	日常场景筛选及本地回放
+深度体验	450	shen du ti yan	ota	ninan-editorial	日常场景筛选及本地回放
+潮玩手办	450	chao wan shou ban	ota	ninan-editorial	日常场景筛选及本地回放
+物流异常	450	wu liu yi chang	ota	ninan-editorial	日常场景筛选及本地回放
+班级通知	450	ban ji tong zhi	ota	ninan-editorial	日常场景筛选及本地回放
+百货公司	450	bai huo gong si	ota	ninan-editorial	日常场景筛选及本地回放
+百货商店	450	bai huo shang dian	ota	ninan-editorial	日常场景筛选及本地回放
+盖好了	450	gai hao le	ota	ninan-editorial	日常场景筛选及本地回放
+签收照片	450	qian shou zhao pian	ota	ninan-editorial	日常场景筛选及本地回放
+给我发一下	450	gei wo fa yi xia	ota	ninan-editorial	日常场景筛选及本地回放
+补贴名额	450	bu tie ming e	ota	ninan-editorial	日常场景筛选及本地回放
+该换了	450	gai huan le	ota	ninan-editorial	日常场景筛选及本地回放
+购新补贴	450	gou xin bu tie	ota	ninan-editorial	日常场景筛选及本地回放
+转账备注	450	zhuan zhang bei zhu	ota	ninan-editorial	日常场景筛选及本地回放
+运动神经	450	yun dong shen jing	ota	ninan-editorial	日常场景筛选及本地回放
+还差多少	450	hai cha duo shao	ota	ninan-editorial	日常场景筛选及本地回放
+这么点儿	450	zhe me dian er	ota	ninan-editorial	日常场景筛选及本地回放
+退票费	450	tui piao fei	ota	ninan-editorial	日常场景筛选及本地回放
+那么点儿	450	na me dian er	ota	ninan-editorial	日常场景筛选及本地回放
+长途电话	450	chang tu dian hua	ota	ninan-editorial	日常场景筛选及本地回放
+门锁电池	450	men suo dian chi	ota	ninan-editorial	日常场景筛选及本地回放
+雪具便利行	450	xue ju bian li xing	ota	ninan-editorial	日常场景筛选及本地回放
+面单号	450	mian dan hao	ota	ninan-editorial	日常场景筛选及本地回放
+黄金时间	450	huang jin shi jian	ota	ninan-editorial	日常场景筛选及本地回放
+尽管如此	450	jin guan ru ci	ota	ninan-editorial	日常场景筛选及本地回放
+从头到尾	450	cong tou dao wei	ota	ninan-editorial	日常场景筛选及本地回放
+感激不尽	450	gan ji bu jin	ota	ninan-editorial	日常场景筛选及本地回放
+计程车	450	ji cheng che	ota	ninan-editorial	日常场景筛选及本地回放
+想方设法	450	xiang fang she fa	ota	ninan-editorial	日常场景筛选及本地回放
+头等舱	450	tou deng cang	ota	ninan-editorial	日常场景筛选及本地回放
