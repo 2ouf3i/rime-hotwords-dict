@@ -46982,3 +46982,17 @@
 鼻梁骨折	650	bi liang gu zhe
 鼻涕倒流	650	bi ti dao liu
 鼻涕眼泪	650	bi ti yan lei
+
+# 2026-12-05：网络口语与手工创作，按公开用法核读音。
+很拉	450	hen la
+很夯	450	hen hang
+从夯到拉	120	cong hang dao la
+给你一个夯	50	gei ni yi ge hang
+手搓海报	50	shou cuo hai bao
+手搓文案	50	shou cuo wen an
+活人感	120	huo ren gan
+谷子经济	120	gu zi jing ji
+丝瓜汤文学	50	si gua tang wen xue
+词元经济	50	ci yuan jing ji
+误闯天家	50	wu chuang tian jia
+高雅人士	50	gao ya ren shi

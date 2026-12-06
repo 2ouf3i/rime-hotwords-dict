@@ -155,3 +155,6 @@ The 2026-12-05 everyday vocabulary, initials and public continuations release us
 
 Additional sources for this batch include [Tatoeba contributors](https://tatoeba.org/) (CC BY 2.0 FR). The weights are editorial. Sources of examples can be identified in the accompanying sentence ID table.
 Cai and Brysbaert (2010), SUBTLEX-CH, was used to check usage. Readings were cross-checked with CC-CEDICT (MDBG, 2026-12-04, CC BY-SA 4.0, https://www.mdbg.net/chinese/dictionary?page=cedict). Sentence IDs refer to https://tatoeba.org/en/sentences/show/ followed by the ID.
+
+The 2026-12-06 everyday vocabulary, initials and public continuations release uses the existing pinned rime-ice and base dictionary inputs with Ninan editorial additions. Sources and build instructions are in `inputs/2026-12-06-initials/` and `updates/2026-12-06-initials/`.
+SUBTLEX-CH was used to check frequency. News usage references are listed in the accompanying attribution table. Weights and continuations are editorial.

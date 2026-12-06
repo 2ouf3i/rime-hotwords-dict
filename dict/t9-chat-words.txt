@@ -5960,3 +5960,706 @@
 计程车	450	ji cheng che	ota	ninan-editorial	日常场景筛选及本地回放
 想方设法	450	xiang fang she fa	ota	ninan-editorial	日常场景筛选及本地回放
 头等舱	450	tou deng cang	ota	ninan-editorial	日常场景筛选及本地回放
+
+# 2026-12-05：声母靠后的日常用语与常用成语；空学习记录下逐码对照。
+一丝不苟	450	yi si bu gou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一举一动	450	yi ju yi dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一举两得	450	yi ju liang de	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一五一十	450	yi wu yi shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一人公司	450	yi ren gong si	ota	ninan-editorial	网络用语
+一刀两断	450	yi dao liang duan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一帆风顺	450	yi fan feng shun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一成不变	450	yi cheng bu bian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一无所获	450	yi wu suo huo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一气呵成	450	yi qi he cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一窍不通	450	yi qiao bu tong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一落千丈	450	yi luo qian zhang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一触即发	450	yi chu ji fa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一言难尽	450	yi yan nan jin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一蹶不振	450	yi jue bu zhen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一钱不值	450	yi qian bu zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+一鸣惊人	450	yi ming jing ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+万无一失	450	wan wu yi shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+三位一体	450	san wei yi ti	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+三长两短	450	san chang liang duan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+上课地点	450	shang ke di dian	ota	ninan-editorial	日常用语
+下课时间	450	xia ke shi jian	ota	ninan-editorial	日常用语
+不义之财	450	bu yi zhi cai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不亦乐乎	450	bu yi le hu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不偏不倚	450	bu pian bu yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不出所料	450	bu chu suo liao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不劳而获	450	bu lao er huo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不可告人	450	bu ke gao ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不可多得	450	bu ke duo de	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不可开交	450	bu ke kai jiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不同凡响	450	bu tong fan xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不在话下	450	bu zai hua xia	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不堪回首	450	bu kan hui shou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不堪设想	450	bu kan she xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不容置疑	450	bu rong zhi yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不屈不挠	450	bu qu bu nao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不毛之地	450	bu mao zhi di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不管不顾	450	bu guan bu gu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不翼而飞	450	bu yi er fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不辞而别	450	bu ci er bie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+不闻不问	450	bu wen bu wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+与日俱增	450	yu ri ju zeng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+世外桃源	450	shi wai tao yuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+东奔西跑	450	dong ben xi pao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+东躲西藏	450	dong duo xi cang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+丝瓜汤文学	450	si gua tang wen xue	ota	ninan-editorial	网络用语
+丢人现眼	450	diu ren xian yan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+两肋插刀	450	liang lei cha dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+两败俱伤	450	liang bai ju shang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+为国捐躯	450	wei guo juan qu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+举世无双	450	ju shi wu shuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+举世闻名	450	ju shi wen ming	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+乌七八糟	450	wu qi ba zao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+乐善好施	450	le shan hao shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+乘虚而入	450	cheng xu er ru	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+习以为常	450	xi yi wei chang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+乳臭未干	450	ru xiu wei gan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+争分夺秒	450	zheng fen duo miao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+事无巨细	450	shi wu ju xi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+于事无补	450	yu shi wu bu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+五体投地	450	wu ti tou di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+井井有条	450	jing jing you tiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+亡命之徒	450	wang ming zhi tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+交通指南	450	jiao tong zhi nan	ota	ninan-editorial	日常用语
+亲密无间	450	qin mi wu jian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+人之常情	450	ren zhi chang qing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+人命关天	450	ren ming guan tian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+人山人海	450	ren shan ren hai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+人心惶惶	450	ren xin huang huang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+人满为患	450	ren man wei huan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+什么时候去购物	450	shen me shi hou qu gou wu	ota	ninan-editorial	已审核的公开例句
+什么时候发生的	450	shen me shi hou fa sheng de	ota	ninan-editorial	已审核的公开例句
+什么时候吃晚饭	450	shen me shi hou chi wan fan	ota	ninan-editorial	已审核的公开例句
+什么时候才完啊	450	shen me shi hou cai wan a	ota	ninan-editorial	已审核的公开例句
+什么时候放学	450	shen me shi hou fang xue	ota	ninan-editorial	已审核的公开例句
+什么时候用餐	450	shen me shi hou yong can	ota	ninan-editorial	已审核的公开例句
+什么时候选举	450	shen me shi hou xuan ju	ota	ninan-editorial	已审核的公开例句
+仁至义尽	450	ren zhi yi jin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+今非昔比	450	jin fei xi bi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+从头至尾	450	cong tou zhi wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+从长计议	450	cong chang ji yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+仓库地址	450	cang ku di zhi	ota	ninan-editorial	日常用语
+他都准备好了	450	ta dou zhun bei hao le	ota	ninan-editorial	已审核的公开例句
+代代相传	450	dai dai xiang chuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+令人发指	450	ling ren fa zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+以假乱真	450	yi jia luan zhen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+价值连城	450	jia zhi lian cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+众目睽睽	450	zhong mu kui kui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+众矢之的	450	zhong shi zhi di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+优柔寡断	450	you rou gua duan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+会员服务	450	hui yuan fu wu	ota	ninan-editorial	微信及豆包均收录的日常词
+伤天害理	450	shang tian hai li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+何去何从	450	he qu he cong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+作茧自缚	450	zuo jian zi fu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+你一般几点下班	450	ni yi ban ji dian xia ban	ota	ninan-editorial	已审核的公开例句
+你什么时候上班	450	ni shen me shi hou shang ban	ota	ninan-editorial	已审核的公开例句
+你什么时候出生的	450	ni shen me shi hou chu sheng de	ota	ninan-editorial	已审核的公开例句
+你什么时候吃早餐	450	ni shen me shi hou chi zao can	ota	ninan-editorial	已审核的公开例句
+你什么时候喝咖啡	450	ni shen me shi hou he ka fei	ota	ninan-editorial	已审核的公开例句
+你什么时候回国	450	ni shen me shi hou hui guo	ota	ninan-editorial	已审核的公开例句
+你什么时候找到的	450	ni shen me shi hou zhao dao de	ota	ninan-editorial	已审核的公开例句
+你什么时候方便	450	ni shen me shi hou fang bian	ota	ninan-editorial	已审核的公开例句
+你什么时候试过的	450	ni shen me shi hou shi guo de	ota	ninan-editorial	已审核的公开例句
+你什么时候读书	450	ni shen me shi hou du shu	ota	ninan-editorial	已审核的公开例句
+你今天几点起的床	450	ni jin tian ji dian qi de chuang	ota	ninan-editorial	已审核的公开例句
+你们一般几点下班	450	ni men yi ban ji dian xia ban	ota	ninan-editorial	已审核的公开例句
+你们几点关门	450	ni men ji dian guan men	ota	ninan-editorial	已审核的公开例句
+你们能帮我们吗	450	ni men neng bang wo men ma	ota	ninan-editorial	已审核的公开例句
+你会帮我们吗	450	ni hui bang wo men ma	ota	ninan-editorial	已审核的公开例句
+你会帮我功课吗	450	ni hui bang wo gong ke ma	ota	ninan-editorial	已审核的公开例句
+你几点值班	450	ni ji dian zhi ban	ota	ninan-editorial	已审核的公开例句
+你几点吃早餐	450	ni ji dian chi zao can	ota	ninan-editorial	已审核的公开例句
+你几点吃的晚饭	450	ni ji dian chi de wan fan	ota	ninan-editorial	已审核的公开例句
+你几点放学呀	450	ni ji dian fang xue ya	ota	ninan-editorial	已审核的公开例句
+你几点要出门	450	ni ji dian yao chu men	ota	ninan-editorial	已审核的公开例句
+你在哪儿做饭	450	ni zai na er zuo fan	ota	ninan-editorial	已审核的公开例句
+你在哪儿看到了她	450	ni zai na er kan dao le ta	ota	ninan-editorial	已审核的公开例句
+你明天几点上班	450	ni ming tian ji dian shang ban	ota	ninan-editorial	已审核的公开例句
+你昨天几点睡的	450	ni zuo tian ji dian shui de	ota	ninan-editorial	已审核的公开例句
+你最好带上这个	450	ni zui hao dai shang zhe ge	ota	ninan-editorial	已审核的公开例句
+你每天几点起床	450	ni mei tian ji dian qi chuang	ota	ninan-editorial	已审核的公开例句
+你要我帮你吗	450	ni yao wo bang ni ma	ota	ninan-editorial	已审核的公开例句
+你让我帮你	450	ni rang wo bang ni	ota	ninan-editorial	已审核的公开例句
+你说过你会帮我的	450	ni shuo guo ni hui bang wo de	ota	ninan-editorial	已审核的公开例句
+你通常几点起床	450	ni tong chang ji dian qi chuang	ota	ninan-editorial	已审核的公开例句
+例行公事	450	li xing gong shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+信誓旦旦	450	xin shi dan dan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+倾家荡产	450	qing jia dang chan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+停课通知	450	ting ke tong zhi	ota	ninan-editorial	日常用语
+偷偷摸摸	450	tou tou mo mo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+儿童座椅	450	er tong zuo yi	ota	ninan-editorial	日常用语
+充耳不闻	450	chong er bu wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+先发制人	450	xian fa zhi ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+光彩夺目	450	guang cai duo mu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+光明正大	450	guang ming zheng da	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+兢兢业业	450	jing jing ye ye	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+入不敷出	450	ru bu fu chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+入乡随俗	450	ru xiang sui su	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+全军覆没	450	quan jun fu mo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+全神贯注	450	quan shen guan zhu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+公事公办	450	gong shi gong ban	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+公平交易	450	gong ping jiao yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+公文包	450	gong wen bao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+六点钟你方便吗	450	liu dian zhong ni fang bian ma	ota	ninan-editorial	已审核的公开例句
+共享相册	450	gong xiang xiang ce	ota	ninan-editorial	日常用语
+兴师动众	450	xing shi dong zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冒名顶替	450	mao ming ding ti	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冠冕堂皇	450	guan mian tang huang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冰天雪地	450	bing tian xue di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冲锋陷阵	450	chong feng xian zhen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冷眼旁观	450	leng yan pang guan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+冷若冰霜	450	leng ruo bing shuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出人头地	450	chu ren tou di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出头之日	450	chu tou zhi ri	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出尔反尔	450	chu er fan er	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出神入化	450	chu shen ru hua	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出类拔萃	450	chu lei ba cui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出言不逊	450	chu yan bu xun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+出谋划策	450	chu mou hua ce	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+分秒必争	450	fen miao bi zheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+分道扬镳	450	fen dao yang biao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+刨根问底	450	pao gen wen di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+别再给我打电话	450	bie zai gei wo da dian hua	ota	ninan-editorial	已审核的公开例句
+到目的地	450	dao mu di di	ota	ninan-editorial	日常用语
+前功尽弃	450	qian gong jin qi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+前无古人	450	qian wu gu ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+前车之鉴	450	qian che zhi jian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+力挽狂澜	450	li wan kuang lan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+势不可挡	450	shi bu ke dang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+势均力敌	450	shi jun li di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+勃然大怒	450	bo ran da nu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+化验结果	450	hua yan jie guo	ota	ninan-editorial	日常用语
+匪夷所思	450	fei yi suo si	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+千疮百孔	450	qian chuang bai kong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+千真万确	450	qian zhen wan que	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+千辛万苦	450	qian xin wan ku	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+千里迢迢	450	qian li tiao tiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+千钧一发	450	qian jun yi fa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+半夜三更	450	ban ye san geng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+半斤八两	450	ban jin ba liang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+半途而废	450	ban tu er fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+华而不实	450	hua er bu shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+单枪匹马	450	dan qiang pi ma	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+危机四伏	450	wei ji si fu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+危言耸听	450	wei yan song ting	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+卷土重来	450	juan tu chong lai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+卿卿我我	450	qing qing wo wo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+历历在目	450	li li zai mu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+原封不动	450	yuan feng bu dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+参观指南	450	can guan zhi nan	ota	ninan-editorial	日常用语
+双管齐下	450	shuang guan qi xia	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+反复无常	450	fan fu wu chang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+反败为胜	450	fan bai wei sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+发人深省	450	fa ren shen xing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+发号施令	450	fa hao shi ling	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+发扬光大	450	fa yang guang da	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+发车时间	450	fa che shi jian	ota	ninan-editorial	日常用语
+取而代之	450	qu er dai zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+只字不提	450	zhi zi bu ti	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+可乐鸡翅	450	ke le ji chi	ota	ninan-editorial	日常用语
+可以再说一遍吗	450	ke yi zai shuo yi bian ma	ota	ninan-editorial	已审核的公开例句
+史无前例	450	shi wu qian li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+司空见惯	450	si kong jian guan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+叹为观止	450	tan wei guan zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+各就各位	450	ge jiu ge wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+合情合理	450	he qing he li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+合而为一	450	he er wei yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+同归于尽	450	tong gui yu jin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+同流合污	450	tong liu he wu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+同病相怜	450	tong bing xiang lian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+同舟共济	450	tong zhou gong ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+名不虚传	450	ming bu xu chuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+名垂青史	450	ming chui qing shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+后会有期	450	hou hui you qi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+后备箱	450	hou bei xiang	ota	ninan-editorial	日常用语
+吞吞吐吐	450	tun tun tu tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+听之任之	450	ting zhi ren zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+听天由命	450	ting tian you ming	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+吹毛求疵	450	chui mao qiu ci	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+和盘托出	450	he pan tuo chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+和蔼可亲	450	he ai ke qin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+咎由自取	450	jiu you zi qu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+咬紧牙关	450	yao jin ya guan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+品头论足	450	pin tou lun zu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+哗众取宠	450	hua zhong qu chong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+唯利是图	450	wei li shi tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+善始善终	450	shan shi shan zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+喋喋不休	450	die die bu xiu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+四面八方	450	si mian ba fang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+固执己见	450	gu zhi ji jian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+固若金汤	450	gu ruo jin tang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+土崩瓦解	450	tu beng wa jie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+圣诞快到了	450	sheng dan kuai dao le	ota	ninan-editorial	已审核的公开例句
+在所不惜	450	zai suo bu xi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+坐以待毙	450	zuo yi dai bi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+坐冷板凳	450	zuo leng ban deng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+坚不可摧	450	jian bu ke cui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+垃圾袋	450	la ji dai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+墨守成规	450	mo shou cheng gui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+声名狼藉	450	sheng ming lang ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+声嘶力竭	450	sheng si li jie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+复习提纲	450	fu xi ti gang	ota	ninan-editorial	日常用语
+多才多艺	450	duo cai duo yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+多管闲事	450	duo guan xian shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大功告成	450	da gong gao cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大发雷霆	450	da fa lei ting	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大同小异	450	da tong xiao yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大名鼎鼎	450	da ming ding ding	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大喊大叫	450	da han da jiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大失所望	450	da shi suo wang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大惊小怪	450	da jing xiao guai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大显身手	450	da xian shen shou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大海捞针	450	da hai lao zhen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大相径庭	450	da xiang jing ting	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大街小巷	450	da jie xiao xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+大难临头	450	da nan lin tou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+天方夜谭	450	tian fang ye tan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+天涯海角	450	tian ya hai jiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+天翻地覆	450	tian fan di fu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+天造地设	450	tian zao di she	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+天高地厚	450	tian gao di hou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+太阳眼镜	450	tai yang yan jing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+失之交臂	450	shi zhi jiao bi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+夸夸其谈	450	kua kua qi tan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+她会帮我们吧	450	ta hui bang wo men ba	ota	ninan-editorial	已审核的公开例句
+好好先生	450	hao hao xian sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如影随形	450	ru ying sui xing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如意算盘	450	ru yi suan pan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如痴如醉	450	ru chi ru zui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如释重负	450	ru shi zhong fu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如饥似渴	450	ru ji si ke	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+如鱼得水	450	ru yu de shui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+妙不可言	450	miao bu ke yan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+始终如一	450	shi zhong ru yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+娇生惯养	450	jiao sheng guan yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+孤军奋战	450	gu jun fen zhan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+孤立无援	450	gu li wu yuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+学校门口	450	xue xiao men kou	ota	ninan-editorial	日常用语
+守口如瓶	450	shou kou ru ping	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+守株待兔	450	shou zhu dai tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+安全座椅	450	an quan zuo yi	ota	ninan-editorial	日常用语
+安然无恙	450	an ran wu yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+实至名归	450	shi zhi ming gui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+家喻户晓	450	jia yu hu xiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+家常便饭	450	jia chang bian fan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+宾至如归	450	bin zhi ru gui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+富丽堂皇	450	fu li tang huang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+小区门口	450	xiao qu men kou	ota	ninan-editorial	日常用语
+尽如人意	450	jin ru ren yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+尽心尽力	450	jin xin jin li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+居高临下	450	ju gao lin xia	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+屡试不爽	450	lv shi bu shuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+岌岌可危	450	ji ji ke wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+峰回路转	450	feng hui lu zhuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+差强人意	450	cha qiang ren yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+帮我洗碗好吗	450	bang wo xi wan hao ma	ota	ninan-editorial	已审核的公开例句
+平步青云	450	ping bu qing yun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+平淡无奇	450	ping dan wu qi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+平起平坐	450	ping qi ping zuo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+年轻力壮	450	nian qing li zhuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+幸灾乐祸	450	xing zai le huo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+应有尽有	450	ying you jin you	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+店铺地址	450	dian pu di zhi	ota	ninan-editorial	日常用语
+度日如年	450	du ri ru nian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+开天辟地	450	kai tian pi di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+开诚布公	450	kai cheng bu gong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+异口同声	450	yi kou tong sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+异想天开	450	yi xiang tian kai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+弱肉强食	450	ruo rou qiang shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+强人所难	450	qiang ren suo nan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+归根到底	450	gui gen dao di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+归根结底	450	gui gen jie di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+当头一棒	450	dang tou yi bang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+形形色色	450	xing xing se se	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+彬彬有礼	450	bin bin you li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+彻头彻尾	450	che tou che wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+徒劳无功	450	tu lao wu gong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+得寸进尺	450	de cun jin chi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+德高望重	450	de gao wang zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心事重重	450	xin shi chong chong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心力交瘁	450	xin li jiao cui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心安理得	450	xin an li de	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心平气和	450	xin ping qi he	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心慈手软	450	xin ci shou ruan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心潮澎湃	450	xin chao peng pai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心狠手辣	450	xin hen shou la	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+心神不宁	450	xin shen bu ning	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+忐忑不安	450	tan te bu an	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+忠心耿耿	450	zhong xin geng geng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+怒不可遏	450	nu bu ke e	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+怒气冲冲	450	nu qi chong chong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+急不可待	450	ji bu ke dai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+急救包	450	ji jiu bao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+怨天尤人	450	yuan tian you ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+恃强凌弱	450	shi qiang ling ruo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+恨之入骨	450	hen zhi ru gu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+恰到好处	450	qia dao hao chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+恶性循环	450	e xing xun huan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+恼羞成怒	450	nao xiu cheng nu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+您准备好了吗	450	nin zhun bei hao le ma	ota	ninan-editorial	已审核的公开例句
+您能帮我吗	450	nin neng bang wo ma	ota	ninan-editorial	已审核的公开例句
+悲痛欲绝	450	bei tong yu jue	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+情同手足	450	qing tong shou zu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+情有可原	450	qing you ke yuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+惊世骇俗	450	jing shi hai su	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+惊慌失措	450	jing huang shi cuo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+惨不忍睹	450	can bu ren du	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+惨绝人寰	450	can jue ren huan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+想入非非	450	xiang ru fei fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+意气风发	450	yi qi feng fa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+感情用事	450	gan qing yong shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+愤世嫉俗	450	fen shi ji su	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+成群结队	450	cheng qun jie dui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+我一会儿就来	450	wo yi hui er jiu lai	ota	ninan-editorial	已审核的公开例句
+我七点回到家	450	wo qi dian hui dao jia	ota	ninan-editorial	已审核的公开例句
+我们什么时候会到	450	wo men shen me shi hou hui dao	ota	ninan-editorial	已审核的公开例句
+我们什么时候出发	450	wo men shen me shi hou chu fa	ota	ninan-editorial	已审核的公开例句
+我们什么时候到达	450	wo men shen me shi hou dao da	ota	ninan-editorial	已审核的公开例句
+我们明天几点出发	450	wo men ming tian ji dian chu fa	ota	ninan-editorial	已审核的公开例句
+我会乐意帮你做	450	wo hui le yi bang ni zuo	ota	ninan-editorial	已审核的公开例句
+我会帮你逃跑的	450	wo hui bang ni tao pao de	ota	ninan-editorial	已审核的公开例句
+我会打电话给你	450	wo hui da dian hua gei ni	ota	ninan-editorial	已审核的公开例句
+我到家给你打电话	450	wo dao jia gei ni da dian hua	ota	ninan-editorial	已审核的公开例句
+我呆了一会儿	450	wo dai le yi hui er	ota	ninan-editorial	已审核的公开例句
+我小睡了一会儿	450	wo xiao shui le yi hui er	ota	ninan-editorial	已审核的公开例句
+我帮你四处问问	450	wo bang ni si chu wen wen	ota	ninan-editorial	已审核的公开例句
+我想多睡一会儿	450	wo xiang duo shui yi hui er	ota	ninan-editorial	已审核的公开例句
+我愿意帮你	450	wo yuan yi bang ni	ota	ninan-editorial	已审核的公开例句
+我真是不好意思	450	wo zhen shi bu hao yi si	ota	ninan-editorial	已审核的公开例句
+我能帮你什么忙吗	450	wo neng bang ni shen me mang ma	ota	ninan-editorial	已审核的公开例句
+我能帮你们什么么	450	wo neng bang ni men shen me me	ota	ninan-editorial	已审核的公开例句
+我能给她打电话	450	wo neng gei ta da dian hua	ota	ninan-editorial	已审核的公开例句
+我该几点去接你	450	wo gai ji dian qu jie ni	ota	ninan-editorial	已审核的公开例句
+我请他帮我	450	wo qing ta bang wo	ota	ninan-editorial	已审核的公开例句
+我还来得及吗	450	wo hai lai de ji ma	ota	ninan-editorial	已审核的公开例句
+战无不胜	450	zhan wu bu sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+所作所为	450	suo zuo suo wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+所剩无几	450	suo sheng wu ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+手搓文案	450	shou cuo wen an	ota	ninan-editorial	网络用语
+才华横溢	450	cai hua heng yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+打得火热	450	da de huo re	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+打成一片	450	da cheng yi pian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+打草惊蛇	450	da cao jing she	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+打退堂鼓	450	da tui tang gu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+执迷不悟	450	zhi mi bu wu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+扪心自问	450	men xin zi wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+扫地机器人	450	sao di ji qi ren	ota	ninan-editorial	日常用语
+扬长而去	450	yang chang er qu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+扭扭捏捏	450	niu niu nie nie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+扭转乾坤	450	niu zhuan qian kun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+抛头露面	450	pao tou lu mian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+担惊受怕	450	dan jing shou pa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+拐弯抹角	450	guai wan mo jiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+招架不住	450	zhao jia bu zhu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+拿手好戏	450	na shou hao xi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+按兵不动	450	an bing bu dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+按部就班	450	an bu jiu ban	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+挑拨离间	450	tiao bo li jian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+振奋人心	450	zhen fen ren xin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+捉摸不定	450	zhuo mo bu ding	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+捕风捉影	450	bu feng zhuo ying	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+捧腹大笑	450	peng fu da xiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+掏腰包	450	tao yao bao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+推波助澜	450	tui bo zhu lan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+掩人耳目	450	yan ren er mu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+操之过急	450	cao zhi guo ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+改名换姓	450	gai ming huan xing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+改邪归正	450	gai xie gui zheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+放任自流	450	fang ren zi liu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+放荡不羁	450	fang dang bu ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+敬而远之	450	jing er yuan zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+整装待发	450	zheng zhuang dai fa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+文件链接	450	wen jian lian jie	ota	ninan-editorial	日常用语
+斗志昂扬	450	dou zhi ang yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无与伦比	450	wu yu lun bi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无可厚非	450	wu ke hou fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无地自容	450	wu di zi rong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无奇不有	450	wu qi bu you	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无所不在	450	wu suo bu zai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无所不能	450	wu suo bu neng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无理取闹	450	wu li qu nao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+无精打采	450	wu jing da cai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+既往不咎	450	ji wang bu jiu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+日以继夜	450	ri yi ji ye	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+日日夜夜	450	ri ri ye ye	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+早餐准备好了吗	450	zao can zhun bei hao le ma	ota	ninan-editorial	已审核的公开例句
+早饭准备好了	450	zao fan zhun bei hao le	ota	ninan-editorial	已审核的公开例句
+时来运转	450	shi lai yun zhuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+时过境迁	450	shi guo jing qian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+昂首阔步	450	ang shou kuo bu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+明天什么时候到	450	ming tian shen me shi hou dao	ota	ninan-editorial	已审核的公开例句
+明明白白	450	ming ming bai bai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+明目张胆	450	ming mu zhang dan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+昏昏欲睡	450	hun hun yu shui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+易如反掌	450	yi ru fan zhang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+晕头转向	450	yun tou zhuan xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+晚餐准备好了	450	wan can zhun bei hao le	ota	ninan-editorial	已审核的公开例句
+暴跳如雷	450	bao tiao ru lei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+暴露无遗	450	bao lu wu yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+曾几何时	450	ceng ji he shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+有人请我帮你	450	you ren qing wo bang ni	ota	ninan-editorial	已审核的公开例句
+有利可图	450	you li ke tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+有备无患	450	you bei wu huan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+有机可乘	450	you ji ke cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+有条不紊	450	you tiao bu wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+有目共睹	450	you mu gong du	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+朝夕相处	450	zhao xi xiang chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+朝思暮想	450	zhao si mu xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+木地板	450	mu di ban	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+机不可失	450	ji bu ke shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+杂七杂八	450	za qi za ba	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+权宜之计	450	quan yi zhi ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+杞人忧天	450	qi ren you tian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+束手就擒	450	shu shou jiu qin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+来者不拒	450	lai zhe bu ju	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+板上钉钉	450	ban shang ding ding	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+柠檬茶	450	ning meng cha	ota	ninan-editorial	日常用语
+栩栩如生	450	xu xu ru sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+横冲直撞	450	heng chong zhi zhuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+欢呼雀跃	450	huan hu que yue	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+欢欣鼓舞	450	huan xin gu wu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+欢聚一堂	450	huan ju yi tang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+欲擒故纵	450	yu qin gu zong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+每况愈下	450	mei kuang yu xia	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+气急败坏	450	qi ji bai huai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+水到渠成	450	shui dao qu cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+水深火热	450	shui shen huo re	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+水落石出	450	shui luo shi chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+永无宁日	450	yong wu ning ri	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+求之不得	450	qiu zhi bu de	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+汉堡包	450	han bao bao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+江郎才尽	450	jiang lang cai jin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+沉默寡言	450	chen mo gua yan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+没精打采	450	mei jing da cai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+沸沸扬扬	450	fei fei yang yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+洗耳恭听	450	xi er gong ting	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+津津乐道	450	jin jin le dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+活灵活现	450	huo ling huo xian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+活蹦乱跳	450	huo beng luan tiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+流芳百世	450	liu fang bai shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+浑浑噩噩	450	hun hun e e	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+浓妆艳抹	450	nong zhuang yan mo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+混为一谈	450	hun wei yi tan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+添油加醋	450	tian you jia cu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+清蒸鲈鱼	450	qing zheng lu yu	ota	ninan-editorial	日常用语
+游手好闲	450	you shou hao xian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+满城风雨	450	man cheng feng yu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+漏洞百出	450	lou dong bai chu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+漠不关心	450	mo bu guan xin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+漫不经心	450	man bu jing xin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+火上浇油	450	huo shang jiao you	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+灭顶之灾	450	mie ding zhi zai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+灰心丧气	450	hui xin sang qi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+灰飞烟灭	450	hui fei yan mie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+炙手可热	450	zhi shou ke re	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+点石成金	450	dian shi cheng jin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+热泪盈眶	450	re lei ying kuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+焕然一新	450	huan ran yi xin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+焦头烂额	450	jiao tou lan e	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+牢不可破	450	lao bu ke po	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+物尽其用	450	wu jin qi yong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+独来独往	450	du lai du wang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+独树一帜	450	du shu yi zhi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+玩世不恭	450	wan shi bu gong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+玩忽职守	450	wan hu zhi shou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+现在等一下	450	xian zai deng yi xia	ota	ninan-editorial	已审核的公开例句
+理工学院	450	li gong xue yuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+生龙活虎	450	sheng long huo hu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+电动牙刷	450	dian dong ya shua	ota	ninan-editorial	日常用语
+电子行程单	450	dian zi xing cheng dan	ota	ninan-editorial	日常用语
+畅通无阻	450	chang tong wu zu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+番茄炒蛋	450	fan qie chao dan	ota	ninan-editorial	日常用语
+病入膏肓	450	bing ru gao huang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+痛不欲生	450	tong bu yu sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+登记表	450	deng ji biao	ota	ninan-editorial	日常用语
+白手起家	450	bai shou qi jia	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+白纸黑字	450	bai zhi hei zi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+百发百中	450	bai fa bai zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+百感交集	450	bai gan jiao ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+皆大欢喜	450	jie da huan xi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+监守自盗	450	jian shou zi dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+目不转睛	450	mu bu zhuan jing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+目中无人	450	mu zhong wu ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+目瞪口呆	450	mu deng kou dai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+直截了当	450	zhi jie liao dang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+直言不讳	450	zhi yan bu hui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+真情实感	450	zhen qing shi gan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+真相大白	450	zhen xiang da bai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+瞬息万变	450	shun xi wan bian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+矢口否认	450	shi kou fou ren	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+破铜烂铁	450	po tong lan tie	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+破镜重圆	450	po jing chong yuan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+破门而入	450	po men er ru	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+碌碌无为	450	lu lu wu wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+神出鬼没	450	shen chu gui mo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+神清气爽	450	shen qing qi shuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+神经错乱	450	shen jing cuo luan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+祸不单行	450	huo bu dan xing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+离经叛道	450	li jing pan dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+称兄道弟	450	cheng xiong dao di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+稀奇古怪	450	xi qi gu guai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+稳操胜券	450	wen cao sheng quan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+穷凶极恶	450	qiong xiong ji e	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+空前绝后	450	kong qian jue hou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+空头支票	450	kong tou zhi piao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+篮球队	450	lan qiu dui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+精神焕发	450	jing shen huan fa	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+糊里糊涂	450	hu li hu tu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+絮絮叨叨	450	xu xu dao dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+红烧排骨	450	hong shao pai gu	ota	ninan-editorial	日常用语
+纨绔子弟	450	wan ku zi di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+纸上谈兵	450	zhi shang tan bing	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+给你一个夯	450	gei ni yi ge hang	ota	ninan-editorial	网络用语
+绰绰有余	450	chuo chuo you yu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+网开一面	450	wang kai yi mian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+罪大恶极	450	zui da e ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+罪孽深重	450	zui nie shen zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+罪魁祸首	450	zui kui huo shou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+美式咖啡	450	mei shi ka fei	ota	ninan-editorial	日常用语
+翩翩起舞	450	pian pian qi wu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+翻天覆地	450	fan tian fu di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+翻来覆去	450	fan lai fu qu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+翻箱倒柜	450	fan xiang dao gui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+耍嘴皮子	450	shua zui pi zi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+耸人听闻	450	song ren ting wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+耿耿于怀	450	geng geng yu huai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+聪明伶俐	450	cong ming ling li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+肆无忌惮	450	si wu ji dan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+胆大包天	450	dan da bao tian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+背道而驰	450	bei dao er chi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+胡作非为	450	hu zuo fei wei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+胡搅蛮缠	450	hu jiao man chan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+能说会道	450	neng shuo hui dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+脚踏实地	450	jiao ta shi di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+脱胎换骨	450	tuo tai huan gu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+腰缠万贯	450	yao chan wan guan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自力更生	450	zi li geng sheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自命不凡	450	zi ming bu fan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自寻烦恼	450	zi xun fan nao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自我陶醉	450	zi wo tao zui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自相矛盾	450	zi xiang mao dun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自给自足	450	zi ji zi zu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自讨苦吃	450	zi tao ku chi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+自食其果	450	zi shi qi guo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+臭名昭著	450	chou ming zhao zhu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+臭名远扬	450	chou ming yuan yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+至高无上	450	zhi gao wu shang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+英语听力	450	ying yu ting li	ota	ninan-editorial	日常用语
+荒无人烟	450	huang wu ren yan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+荡然无存	450	dang ran wu cun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+落井下石	450	luo jing xia shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+蓬荜生辉	450	peng bi sheng hui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+虎视眈眈	450	hu shi dan dan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+虚情假意	450	xu qing jia yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+融为一体	450	rong wei yi ti	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+蠢蠢欲动	450	chun chun yu dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+表里如一	450	biao li ru yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+袖手旁观	450	xiu shou pang guan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+西红柿炒蛋	450	xi hong shi chao dan	ota	ninan-editorial	日常用语
+见多识广	450	jian duo shi guang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+观景台	450	guan jing tai	ota	ninan-editorial	日常用语
+视若无睹	450	shi ruo wu du	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+视频设备	450	shi pin she bei	ota	ninan-editorial	日常用语
+评分标准	450	ping fen biao zhun	ota	ninan-editorial	日常用语
+评头论足	450	ping tou lun zu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+诚心诚意	450	cheng xin cheng yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+话费余额	450	hua fei yu e	ota	ninan-editorial	日常用语
+诡计多端	450	gui ji duo duan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+误闯天家	450	wu chuang tian jia	ota	ninan-editorial	网络用语
+说三道四	450	shuo san dao si	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+说来话长	450	shuo lai hua chang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+请你帮我个忙好吗	450	qing ni bang wo ge mang hao ma	ota	ninan-editorial	已审核的公开例句
+请在这稍等	450	qing zai zhe shao deng	ota	ninan-editorial	已审核的公开例句
+请稍等一会儿	450	qing shao deng yi hui er	ota	ninan-editorial	已审核的公开例句
+请稍等五分钟	450	qing shao deng wu fen zhong	ota	ninan-editorial	已审核的公开例句
+请问现在几点	450	qing wen xian zai ji dian	ota	ninan-editorial	已审核的公开例句
+课程大纲	450	ke cheng da gang	ota	ninan-editorial	日常用语
+谢天谢地	450	xie tian xie di	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+谷子经济	450	gu zi jing ji	ota	ninan-editorial	网络用语
+负债累累	450	fu zhai lei lei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+货真价实	450	huo zhen jia shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+贪得无厌	450	tan de wu yan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+赞不绝口	450	zan bu jue kou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+赤手空拳	450	chi shou kong quan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+走投无路	450	zou tou wu lu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+赴汤蹈火	450	fu tang dao huo	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+足智多谋	450	zu zhi duo mou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+足球队	450	zu qiu dui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+跑龙套	450	pao long tao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+身不由己	450	shen bu you ji	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+身强力壮	450	shen qiang li zhuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+身无分文	450	shen wu fen wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+软件更新	450	ruan jian geng xin	ota	ninan-editorial	微信及豆包均收录的日常词
+软弱无力	450	ruan ruo wu li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+轻举妄动	450	qing ju wang dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+迎头赶上	450	ying tou gan shang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+进退两难	450	jin tui liang nan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+远走高飞	450	yuan zou gao fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+连锁反应	450	lian suo fan ying	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+迫不得已	450	po bu de yi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+退货单号	450	tui huo dan hao	ota	ninan-editorial	微信及豆包均收录的日常词
+适得其反	450	shi de qi fan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+逃之夭夭	450	tao zhi yao yao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+逆来顺受	450	ni lai shun shou	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+通心粉	450	tong xin fen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+通风报信	450	tong feng bao xin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+遍体鳞伤	450	bian ti lin shang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+遗臭万年	450	yi chou wan nian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+避而不谈	450	bi er bu tan	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+醍醐灌顶	450	ti hu guan ding	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+重操旧业	450	chong cao jiu ye	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+重整旗鼓	450	chong zheng qi gu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+重见天日	450	chong jian tian ri	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+钻牛角尖	450	zuan niu jiao jian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+铁石心肠	450	tie shi xin chang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+锒铛入狱	450	lang dang ru yu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+锦上添花	450	jin shang tian hua	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+长命百岁	450	chang ming bai sui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+长生不老	450	chang sheng bu lao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+长途跋涉	450	chang tu ba she	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+门外汉	450	men wai han	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+门店地址	450	men dian di zhi	ota	ninan-editorial	日常用语
+阿谀奉承	450	e yu feng cheng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+附件上传	450	fu jian shang chuan	ota	ninan-editorial	微信及豆包均收录的日常词
+陈词滥调	450	chen ci lan diao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+随机应变	450	sui ji ying bian	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+随波逐流	450	sui bo zhu liu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+随遇而安	450	sui yu er an	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+隐姓埋名	450	yin xing mai ming	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+难言之隐	450	nan yan zhi yin	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+雨下得好大	450	yu xia de hao da	ota	ninan-editorial	日常用语
+雪上加霜	450	xue shang jia shuang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+雪下得好大	450	xue xia de hao da	ota	ninan-editorial	日常用语
+青梅竹马	450	qing mei zhu ma	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+非分之想	450	fei fen zhi xiang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+非同小可	450	fei tong xiao ke	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+面目全非	450	mian mu quan fei	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+面试地点	450	mian shi di dian	ota	ninan-editorial	日常用语
+面面俱到	450	mian mian ju dao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+鞠躬尽瘁	450	ju gong jin cui	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+顺手牵羊	450	shun shou qian yang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+颐指气使	450	yi zhi qi shi	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+风吹草动	450	feng chui cao dong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+风风雨雨	450	feng feng yu yu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+饥肠辘辘	450	ji chang lu lu	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+首当其冲	450	shou dang qi chong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+马不停蹄	450	ma bu ting ti	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+骇人听闻	450	hai ren ting wen	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+骨瘦如柴	450	gu shou ru chai	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+高人一等	450	gao ren yi deng	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+高尔夫球场	450	gao er fu qiu chang	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+高楼大厦	450	gao lou da sha	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+高谈阔论	450	gao tan kuo lun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+高雅人士	450	gao ya ren shi	ota	ninan-editorial	网络用语
+鬼迷心窍	450	gui mi xin qiao	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+鹤立鸡群	450	he li ji qun	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+黑白分明	450	hei bai fen ming	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+黔驴技穷	450	qian lv ji qiong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+黯然失色	450	an ran shi se	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+鼻青脸肿	450	bi qing lian zhong	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
+齐心协力	450	qi xin xie li	ota	ninan-editorial	SUBTLEX-CH多场景及对标词形
