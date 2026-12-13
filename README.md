@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+Chinese dictionary `8ea2b6c8`, nine-key rankings and public next words are documented in [the December 13 follow-up](updates/2026-12-13-sogou-12/README.md).
+
 Chinese dictionary `7db394ef`, nine-key rankings and public next words are documented in [the December 13 update](updates/2026-12-13-common-word-ranking/README.md).
 
 ## Main dictionary 268d6127 (2026-10-22)
