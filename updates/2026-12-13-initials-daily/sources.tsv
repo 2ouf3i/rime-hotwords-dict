@@ -1,0 +1,9 @@
+来源	名称	下载地址	SHA256	原始行数
+70018	生活中的常用词	https://pinyin.sogou.com/d/dict/download_cell.php?id=70018&name=%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%B8%B8%E7%94%A8%E8%AF%8D&f=detail	5aa0e18c721f4e1ca94828cd24d03abfc19f8e9ca94a0987571dab419fdc8ac0	112
+49739	日常用词 奇	https://pinyin.sogou.com/d/dict/download_cell.php?id=49739&name=%E6%97%A5%E5%B8%B8%E7%94%A8%E8%AF%8D%20%E5%A5%87&f=detail	02790a6f2870d1e59bcc4fecf08f0e30403ede169f1b8ac628e57369608dedd6	5
+58343	聊天句	https://pinyin.sogou.com/d/dict/download_cell.php?id=58343&name=%E8%81%8A%E5%A4%A9%E5%8F%A5&f=detail	d99b15147dffc06d90162808f4fb2aa367d20c6f141d0f6b9c62303a4a5091bd	7
+39993	学习工作生活	https://pinyin.sogou.com/d/dict/download_cell.php?id=39993&name=%E5%AD%A6%E4%B9%A0%E5%B7%A5%E4%BD%9C%E7%94%9F%E6%B4%BB&f=detail	1c36eedd2dc10a8acc90b1c627af4461ba3a7d881c57f7cb37778bac2a94a790	5
+modern	现代汉语常用词表	https://raw.githubusercontent.com/liangqi/chinese-frequency-word-list/master/xiandaihaiyuchangyongcibiao.txt	4bdced49eaf6e774e646ae8c5ae10db8f0cb949f6873bb5235d51ba230695ea0	56064
+jieba	Jieba 基础词典	https://raw.githubusercontent.com/fxsjy/jieba/master/jieba/dict.txt	7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8	349046
+food	THUOCL 饮食	https://raw.githubusercontent.com/thunlp/THUOCL/master/data/THUOCL_food.txt	084caa96ad4f976720003e9420097ba7cb5ddbb17f9f8c8f76bc4b8e0cc777fd	8974
+it	THUOCL IT	https://raw.githubusercontent.com/thunlp/THUOCL/master/data/THUOCL_IT.txt	e8cd42c9f5559735fa3bfb91515cbe051f991efd4a803038a1d5c0da85af3526	16000

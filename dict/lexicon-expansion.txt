@@ -72971,3 +72971,4088 @@
 高速路口见	7	gao su lu kou jian
 麦克风没声音	7	mai ke feng mei sheng yin
 麦克风被占用	7	mai ke feng bei zhan yong
+
+# 署名:部分候选权重参考了 THUNLP 清华大学开放中文词库的饮食和 IT 词频 (https://github.com/thunlp/THUOCL) 与结巴基础词典 (https://github.com/fxsjy/jieba)。
+# 交叉核对用《现代汉语常用词表》及搜狗公开细胞词库。只保留核对后的词音和 Ninan 编辑权重。
+
+# 2026-12-13 第四轮 主表已收录词。编辑权重及候选回放见同日声母与生活用语交接。
+一丘之貉	2564	yi qiu zhi he
+一出来	17703	yi chu lai
+一直发	581	yi zhi fa
+一直玩	5674	yi zhi wan
+一臂之力	30124	yi bi zhi li
+七嘴八舌	27164	qi zui ba she
+七大姑八大姨	257	qi da gu ba da yi
+七窍生烟	4514	qi qiao sheng yan
+七言诗	2844	qi yan shi
+万儿八千	968	wan er ba qian
+万元户	5645	wan yuan hu
+三下五除二	7093	san xia wu chu er
+三角地	4732	san jiao di
+上升沿	3439	shang sheng yan
+下周末	750	xia zhou mo
+下定义	9193	xia ding yi
+下巴颏	602	xia ba ke
+下班了啊	350	xia ban le a
+下班啦	750	xia ban la
+下脚料	12252	xia jiao liao
+下颌骨	7536	xia he gu
+不为所动	22567	bu wei suo dong
+不买了	2851	bu mai le
+不冻港	751	bu dong gang
+不卑不亢	17190	bu bei bu kang
+不变式	1105	bu bian shi
+不好意思啊	11938	bu hao yi si a
+不定式	13303	bu ding shi
+不打不相识	5120	bu da bu xiang shi
+不用写	506	bu yong xie
+不用还	326	bu yong huan
+不省人事	14662	bu xing ren shi
+不粘锅	9391	bu zhan guo
+不联系	10475	bu lian xi
+不言自明	14323	bu yan zi ming
+专科生	31518	zhuan ke sheng
+世俗化	9540	shi su hua
+世界语	11076	shi jie yu
+东半球	2223	dong ban qiu
+东山再起	21449	dong shan zai qi
+东拉西扯	7866	dong la xi che
+东西便宜	176	dong xi pian yi
+丢饭碗	14819	diu fan wan
+两全其美	18959	liang quan qi mei
+严丝合缝	4798	yan si he feng
+严惩不贷	4886	yan cheng bu dai
+中位数	10408	zhong wei shu
+中庸之道	9671	zhong yong zhi dao
+临危受命	6737	lin wei shou ming
+临阵脱逃	5717	lin zhen tuo tao
+主办者	17853	zhu ban zhe
+主菜	23211	zhu cai
+举例来说	30525	ju li lai shuo
+举棋不定	11117	ju qi bu ding
+乌溜溜	1930	wu liu liu
+乐于助人	34386	le yu zhu ren
+九章算术	2341	jiu zhang suan shu
+书名号	2750	shu ming hao
+书展	18048	shu zhan
+书香门第	9461	shu xiang men di
+买了书	186	mai le shu
+事务处理	22298	shi wu chu li
+事实标准	2132	shi shi biao zhun
+二义性	4549	er yi xing
+二话没说	18057	er hua mei shuo
+五言诗	3749	wu yan shi
+井字棋	181	jing zi qi
+交叉路口	22130	jiao cha lu kou
+产成品	1163	chan cheng pin
+亮亮的	13570	liang liang de
+亲近感	6534	qin jin gan
+人味儿	256	ren wei er
+人困马乏	2224	ren kun ma fa
+人尽其才	22520	ren jin qi cai
+人杰地灵	25879	ren jie di ling
+人物画	192	ren wu hua
+人身保险	23923	ren shen bao xian
+人造丝	5285	ren zao si
+人间天堂	11460	ren jian tian tang
+什么都可以	25054	shen me dou ke yi
+今天天气	17127	jin tian tian qi
+他山之石	12172	ta shan zhi shi
+仙客来	6472	xian ke lai
+任劳任怨	32777	ren lao ren yuan
+任重而道远	23007	ren zhong er dao yuan
+企业网	587	qi ye wang
+企业邮箱	602	qi ye you xiang
+休闲游	204	xiu xian you
+众生相	8276	zhong sheng xiang
+传经送宝	2160	chuan jing song bao
+伤心事	7259	shang xin shi
+伤心地	14214	shang xin de
+似水流年	15577	si shui liu nian
+低洼地	2846	di wa di
+低纬度	3870	di wei du
+体体面面	1050	ti ti mian mian
+体能测试	10420	ti neng ce shi
+体贴入微	10896	ti tie ru wei
+何乐而不为	36000	he le er bu wei
+余钱	7949	yu qian
+作业队	1552	zuo ye dui
+作图	36000	zuo tu
+你一个人	36000	ni yi ge ren
+你告诉我	24320	ni gao su wo
+你的生日	22873	ni de sheng ri
+使用场景	19992	shi yong chang jing
+侄女婿	989	zhi nv xu
+供应站	9764	gong ying zhan
+供过于求	21702	gong guo yu qiu
+保卫部	6444	bao wei bu
+保存文件	18775	bao cun wen jian
+保护地	196	bao hu di
+保温材料	27012	bao wen cai liao
+保留字	7888	bao liu zi
+信以为真	18108	xin yi wei zhen
+信息架构	668	xin xi jia gou
+信息论	7601	xin xi lun
+信手拈来	15697	xin shou nian lai
+倒栽葱	1128	dao zai cong
+候机	12123	hou ji
+候机室	2867	hou ji shi
+借住	7221	jie zhu
+停留时间	24819	ting liu shi jian
+停车难	3552	ting che nan
+健壮性	12357	jian zhuang xing
+健身器材	33069	jian shen qi cai
+健身者	3180	jian shen zhe
+健身跑	485	jian shen pao
+傈僳族	12662	li su zu
+储油罐	3659	chu you guan
+催命鬼	688	cui ming gui
+催眠曲	5043	cui mian qu
+充放电	12358	chong fang dian
+先联系	1937	xian lian xi
+光彩照人	19802	guang cai zhao ren
+光明磊落	21085	guang ming lei luo
+免税店	10762	mian shui dian
+兔儿爷	1351	tu er ye
+八音盒	4320	ba yin he
+公交站	14594	gong jiao zhan
+公道话	5798	gong dao hua
+共享内存	20857	gong xiang nei cun
+共享目录	10270	gong xiang mu lu
+共患难	7367	gong huan nan
+其他时间	17659	qi ta shi jian
+内存不足	19618	nei cun bu zu
+内置函数	6669	nei zhi han shu
+内聚性	1654	nei ju xing
+冒泡排序	18599	mao pao pai xu
+写保护	8224	xie bao hu
+农副业	3364	nong fu ye
+农机站	3696	nong ji zhan
+冥冥之中	16510	ming ming zhi zhong
+冬衣	6441	dong yi
+冰灯	10019	bing deng
+冲浪板	2933	chong lang ban
+决策权	25602	jue ce quan
+冶炼厂	16998	ye lian chang
+冷冷淡淡	563	leng leng dan dan
+冻豆腐	3846	dong dou fu
+净菜	4853	jing cai
+准爸爸	6787	zhun ba ba
+减号	6402	jian hao
+凝固剂	3179	ning gu ji
+几丁质	3217	ji ding zhi
+凹凸不平	19353	ao tu bu ping
+出勤率	9689	chu qin lv
+出勤表	202	chu qin biao
+出差费	969	chu chai fei
+出没出来	186	chu mei chu lai
+出租司机	175	chu zu si ji
+出账	4167	chu zhang
+出门子	258	chu men zi
+出险	25324	chu xian
+出风头	10517	chu feng tou
+分工合作	19847	fen gong he zuo
+分布式服务	1876	fen bu shi fu wu
+分庭抗礼	9066	fen ting kang li
+分表	8109	fen biao
+切图	3995	qie tu
+切糕	1996	qie gao
+切线	16062	qie xian
+切面	19891	qie mian
+刚工作	5948	gang gong zuo
+创建表	22451	chuang jian biao
+初见成效	24632	chu jian cheng xiao
+删除线	3536	shan chu xian
+刨花板	23121	bao hua ban
+到点	17892	dao dian
+制表	25547	zhi biao
+剁椒鱼头	21471	duo jiao yu tou
+前一段时间	28152	qian yi duan shi jian
+前后台	2781	qian hou tai
+前端工程师	3205	qian duan gong cheng shi
+剧中人	3117	ju zhong ren
+剧烈运动	18909	ju lie yun dong
+功能点	4326	gong neng dian
+加密方式	8472	jia mi fang shi
+加开	11141	jia kai
+加载器	10276	jia zai qi
+加载数据	14853	jia zai shu ju
+加锁	342	jia suo
+动态创建	12668	dong tai chuang jian
+动效	2985	dong xiao
+助动词	5784	zhu dong ci
+助理员	8976	zhu li yuan
+勉为其难	14576	mian wei qi nan
+勤俭节约	31288	qin jian jie yue
+勾股数	178	gou gu shu
+包场	8976	bao chang
+化学式	16063	hua xue shi
+北方话	1504	bei fang hua
+医学图像	800	yi xue tu xiang
+医疗站	2854	yi liao zhan
+千分位	381	qian fen wei
+午间	25832	wu jian
+半信半疑	24607	ban xin ban yi
+半真半假	4229	ban zhen ban jia
+半票	6206	ban piao
+协调者	4260	xie tiao zhe
+单人舞	454	dan ren wu
+单引号	30538	dan yin hao
+单机模式	1740	dan ji mo shi
+南来北往	7401	nan lai bei wang
+占用量	2602	zhan yong liang
+卤蛋	6621	lu dan
+卤面	4648	lu mian
+卸货	36000	xie huo
+压测	2504	ya ce
+压缩版	2687	ya suo ban
+压迫感	17714	ya po gan
+参考系	198	can kao xi
+参赛队	14449	can sai dui
+双椒鸡	132	shuang jiao ji
+反向代理	10607	fan xiang dai li
+反引号	2940	fan yin hao
+反间计	2563	fan jian ji
+发家致富	14964	fa jia zhi fu
+发带	10718	fa dai
+发货部	273	fa huo bu
+取之不尽	17571	qu zhi bu jin
+受话器	3032	shou hua qi
+变着法	270	bian zhe fa
+叙事文	517	xu shi wen
+叛乱者	1371	pan luan zhe
+口蜜腹剑	2452	kou mi fu jian
+古生物学家	199	gu sheng wu xue jia
+可乘之机	28722	ke cheng zhi ji
+可以确定	28847	ke yi que ding
+可望而不可及	212	ke wang er bu ke ji
+可移植	4504	ke yi zhi
+可穿戴	981	ke chuan dai
+可达性	2466	ke da xing
+司机室	1455	si ji shi
+吃不透	555	chi bu tou
+吃外卖	750	chi wai mai
+吃大户	529	chi da hu
+吃得来	265	chi de lai
+吃食	2193	chi shi
+吃鸭蛋	340	chi ya dan
+各个击破	10032	ge ge ji po
+各取所需	18608	ge qu suo xu
+各抒己见	23081	ge shu ji jian
+各有所长	14742	ge you suo chang
+合不拢嘴	12559	he bu long zui
+合成革	8716	he cheng ge
+同日而语	6866	tong ri er yu
+名存实亡	14007	ming cun shi wang
+名落孙山	5978	ming luo sun shan
+后验概率	3230	hou yan gai lv
+含糊其词	5233	han hu qi ci
+咖啡树	1194	ka fei shu
+咖喱牛肉	1767	ga li niu rou
+咨询台	13358	zi xun tai
+咨询点	4911	zi xun dian
+品学兼优	31318	pin xue jian you
+响应头	11712	xiang ying tou
+响应式	5357	xiang ying shi
+哭哭啼啼	15195	ku ku ti ti
+哲学系	22766	zhe xue xi
+唉声叹气	13463	ai sheng tan qi
+唯一标识	262	wei yi biao shi
+喇嘛教	5504	la ma jiao
+喘吁吁	321	chuan xu xu
+喜盈盈	981	xi ying ying
+囊中羞涩	14947	nang zhong xiu se
+四级考试	28448	si ji kao shi
+回填	18771	hui tian
+回锅	5361	hui guo
+团结一心	15071	tuan jie yi xin
+团队协作	3824	tuan dui xie zuo
+图形图像	21422	tu xing tu xiang
+图片下载	19038	tu pian xia zai
+图片处理	13996	tu pian chu li
+图片展示	12468	tu pian zhan shi
+图谋不轨	5430	tu mou bu gui
+图钉	7007	tu ding
+圆柱形	14744	yuan zhu xing
+土地改革	14463	tu di gai ge
+土地税	2472	tu di shui
+土里土气	2514	tu li tu qi
+在线编程	665	zai xian bian cheng
+地动仪	1490	di dong yi
+地址码	4809	di zhi ma
+地线	15335	di xian
+地藏王	2734	di zang wang
+坐标变换	2391	zuo biao bian huan
+坐标转换	3846	zuo biao zhuan huan
+坑蒙拐骗	9011	keng meng guai pian
+垂直居中	6057	chui zhi ju zhong
+基函数	1613	ji han shu
+基金委	13589	ji jin wei
+增强现实	1435	zeng qiang xian shi
+壁挂式	12270	bi gua shi
+声卡驱动	19729	sheng ka qu dong
+声名鹊起	7857	sheng ming que qi
+处心积虑	33052	chu xin ji lv
+复写	10729	fu xie
+夏枯草	6425	xia ku cao
+多任务处理	1319	duo ren wu chu li
+多协议	6527	duo xie yi
+多态性	11332	duo tai xing
+多面体	4559	duo mian ti
+夜餐	2048	ye can
+大义灭亲	5092	da yi mie qin
+大写字母	12184	da xie zi mu
+大农业	6463	da nong ye
+大咧咧	203	da lie lie
+大头菜	5716	da tou cai
+大好河山	11103	da hao he shan
+大家伙儿	2079	da jia huo er
+大年三十	12079	da nian san shi
+大惊失色	23106	da jing shi se
+大撒把	14909	da sa ba
+大数据平台	1393	da shu ju ping tai
+大数据量	11869	da shu ju liang
+大概其	271	da gai qi
+大模大样	4632	da mu da yang
+大烟鬼	666	da yan gui
+大而全	11671	da er quan
+大路口	1015	da lu kou
+大路货	5217	da lu huo
+天下无双	17673	tian xia wu shuang
+天呀	14996	tian ya
+天地良心	4056	tian di liang xin
+天气情况	17609	tian qi qing kuang
+天气炎热	14159	tian qi yan re
+天真无邪	18872	tian zhen wu xie
+天真烂漫	12380	tian zhen lan man
+天道酬勤	13056	tian dao chou qin
+天长日久	10965	tian chang ri jiu
+太空步	1516	tai kong bu
+太阳灯	1076	tai yang deng
+奖励金	6582	jiang li jin
+女中音	2053	nv zhong yin
+女儿墙	3165	nv er qiang
+奶皮	7007	nai pi
+奶皮子	1114	nai pi zi
+好好努力	6921	hao hao nu li
+好好地	501	hao hao de
+好好看看	12708	hao hao kan kan
+好好过日子	388	hao hao guo ri zi
+好妈妈	594	hao ma ma
+好景不长	24248	hao jing bu chang
+姗姗来迟	15523	shan shan lai chi
+姜黄素	2464	jiang huang su
+媳妇儿	8542	xi fu er
+嬉笑怒骂	6175	xi xiao nu ma
+子域名	1898	zi yu ming
+存车	3844	cun che
+孜然	22411	zi ran
+孝感麻糖	725	xiao gan ma tang
+孤身一人	17778	gu shen yi ren
+学龄	9430	xue ling
+宁缺毋滥	6771	ning que wu lan
+守活寡	1260	shou huo gua
+安全机制	16962	an quan ji zhi
+官本位	12327	guan ben wei
+定滑轮	849	ding hua lun
+定胜糕	511	ding sheng gao
+实时搜索	906	shi shi sou suo
+实木家具	13132	shi mu jia ju
+宠辱不惊	23349	chong ru bu jing
+审时度势	36000	shen shi duo shi
+害群之马	9320	hai qun zhi ma
+家里啊	723	jia li a
+家长信	175	jia zhang xin
+家长开放日	200	jia zhang kai fang ri
+宿营地	8858	su ying di
+富文本	4004	fu wen ben
+寝食难安	8320	qin shi nan an
+对味儿	266	dui wei er
+对象图	3827	dui xiang tu
+对象模型	13770	dui xiang mo xing
+寻址方式	4542	xun zhi fang shi
+寿面	276	shou mian
+封包	21506	feng bao
+封装库	1389	feng zhuang ku
+小人书	8329	xiao ren shu
+小件	33602	xiao jian
+小住	9693	xiao zhu
+小口袋	211	xiao kou dai
+小循环	2531	xiao xun huan
+小熊饼干	756	xiao xiong bing gan
+小码头	315	xiao ma tou
+小队长	11479	xiao dui zhang
+小饭店	10165	xiao fan dian
+小馄饨	4040	xiao hun tun
+少不得	10110	shao bu de
+就业办	11011	jiu ye ban
+居安思危	25902	ju an si wei
+山盟海誓	11900	shan meng hai shi
+工作条例	29521	gong zuo tiao li
+工作灯	2800	gong zuo deng
+工作装	186	gong zuo zhuang
+工程实践	1340	gong cheng shi jian
+工笔画	9128	gong bi hua
+工艺师	10410	gong yi shi
+工资标准	26391	gong zi biao zhun
+巧立名目	3752	qiao li ming mu
+差等生	678	cha deng sheng
+已打卡	391	yi da ka
+已验证	1098	yi yan zheng
+带班	15694	dai ban
+帧率	8160	zhen lv
+帮不了	14460	bang bu liao
+常回家看看	9122	chang hui jia kan kan
+常言道	17480	chang yan dao
+干丝	699	gan si
+干净利落	23988	gan jing li luo
+干巴巴	3145	gan ba ba
+干手机	13752	gan shou ji
+干洗店	16762	gan xi dian
+干煸四季豆	817	gan bian si ji dou
+干白	10952	gan bai
+干脆利落	8181	gan cui li luo
+干锅兔	218	gan guo tu
+年轻气盛	8635	nian qing qi sheng
+年长者	6227	nian zhang zhe
+年饭	9096	nian fan
+并行性	2434	bing xing xing
+并驾齐驱	16960	bing jia qi qu
+幻想曲	10033	huan xiang qu
+广为流传	28456	guang wei liu chuan
+应用市场	2408	ying yong shi chang
+应用逻辑	3295	ying yong luo ji
+店门	33014	dian men
+废票	3874	fei piao
+建造者	3714	jian zao zhe
+开发者模式	1328	kai fa zhe mo shi
+开机启动	12376	kai ji qi dong
+开锅	12955	kai guo
+异乡人	4883	yi xiang ren
+异体字	5062	yi ti zi
+异步请求	10293	yi bu qing qiu
+引导页	1581	yin dao ye
+弹出框	6823	tan chu kuang
+弹子房	1091	dan zi fang
+强击机	2697	qiang ji ji
+强制力	12565	qiang zhi li
+强词夺理	9278	qiang ci duo li
+强身健体	24264	qiang shen jian ti
+归程	5472	gui cheng
+当代人	7600	dang dai ren
+当家的	16931	dang jia de
+待人接物	18310	dai ren jie wu
+待解决	1368	dai jie jue
+徒子徒孙	2448	tu zi tu sun
+微服务	1905	wei fu wu
+心眼儿	4620	xin yan er
+忌廉汤	1056	ji lian tang
+快排	9061	kuai pai
+快递号	349	kuai di hao
+快递员	8663	kuai di yuan
+快速启动	14383	kuai su qi dong
+忽闪忽闪	2950	hu shan hu shan
+怒火中烧	9725	nu huo zhong shao
+思想准备	33629	si xiang zhun bei
+思想性	25320	si xiang xing
+思考者	5032	si kao zhe
+急于求成	29122	ji yu qiu cheng
+怯生生	1970	qie sheng sheng
+恪尽职守	33653	ke jin zhi shou
+悬停	11646	xuan ting
+惹是非	1573	re shi fei
+愁眉苦脸	21529	chou mei ku lian
+慢条斯理	17686	man tiao si li
+慢查询	2945	man cha xun
+慢镜头	5637	man jing tou
+慷慨解囊	15823	kang kai jie nang
+我的女朋友	13637	wo de nv peng you
+房前	12528	fang qian
+手机应用	4291	shou ji ying yong
+手机测试	866	shou ji ce shi
+手机网	182	shou ji wang
+手洗	17165	shou xi
+手生	1673	shou sheng
+手紧	10940	shou jin
+打个盹	2963	da ge dun
+打了吗	1084	da le ma
+打击面	195	da ji mian
+打呵欠	4741	da he qian
+打底	20758	da di
+打快点	5415	da kuai dian
+打板子	7059	da ban zi
+打烊	15309	da yang
+打照面	687	da zhao mian
+打结	28917	da jie
+打表	10155	da biao
+打钩	24697	da gou
+扩展包	2748	kuo zhan bao
+扫描线	3934	sao miao xian
+扫黄打非	15868	sao huang da fei
+扬子鳄	8803	yang zi e
+扯面	3738	che mian
+找出来	31986	zhao chu lai
+找过来	1028	zhao guo lai
+找钱	14479	zhao qian
+承包制	8473	cheng bao zhi
+技术要点	1046	ji shu yao dian
+投影变换	1617	tou ying bian huan
+投桃报李	3120	tou tao bao li
+投鼠忌器	3695	tou shu ji qi
+抗锯齿	5417	kang ju chi
+抛头颅	4181	pao tou lu
+抢拍	4148	qiang pai
+护理液	12600	hu li ye
+抱出来	1946	bao chu lai
+抽油烟机	32341	chou you yan ji
+拉过来	7453	la guo lai
+拌黄瓜	3372	ban huang gua
+拓扑排序	6533	tuo pu pai xu
+拔罐子	286	ba guan zi
+拖家带口	3681	tuo jia dai kou
+拘留证	1448	ju liu zheng
+招招手	154	zhao zhao shou
+招生电话	275	zhao sheng dian hua
+拿着手机	457	na zhe shou ji
+挂羊头卖狗肉	2682	gua yang tou mai gou rou
+指挥所	21468	zhi hui suo
+指桑骂槐	4360	zhi sang ma huai
+挑挑拣拣	2302	tiao tiao jian jian
+捅马蜂窝	442	tong ma feng wo
+排除法	9801	pai chu fa
+探囊取物	3300	tan nang qu wu
+接待处	13544	jie dai chu
+接连不断	14313	jie lian bu duan
+控制机	3740	kong zhi ji
+推己及人	4155	tui ji ji ren
+推荐算法	2372	tui jian suan fa
+描述性	244	miao shu xing
+揪出来	6033	jiu chu lai
+搬出来	8879	ban chu lai
+收没收到	209	shou mei shou dao
+收购站	5102	shou gou zhan
+故弄玄虚	14571	gu nong xuan xu
+教育性	10067	jiao yu xing
+敢怒不敢言	6247	gan nu bu gan yan
+散摊子	263	san tan zi
+数字游戏	713	shu zi you xi
+数学函数	5589	shu xue han shu
+数据值	2464	shu ju zhi
+数据加密	11781	shu ju jia mi
+数据加载	9502	shu ju jia zai
+数据接口	23867	shu ju jie kou
+数据编码	4137	shu ju bian ma
+数据链	4673	shu ju lian
+数独	2370	shu du
+文件加密	9720	wen jian jia mi
+文印室	319	wen yin shi
+文学性	7425	wen xue xing
+文学系	9152	wen xue xi
+新长征	10754	xin chang zheng
+无向图	11847	wu xiang tu
+无差错	3659	wu cha cuo
+无线路由器	1969	wu xian lu you qi
+无连接	11602	wu lian jie
+无风不起浪	3447	wu feng bu qi lang
+日久见人心	3988	ri jiu jian ren xin
+早班车	4047	zao ban che
+时间回溯	175	shi jian hui su
+时间延迟	3181	shi jian yan chi
+时间服务器	1375	shi jian fu wu qi
+时间观	1503	shi jian guan
+昏迷不醒	19275	hun mi bu xing
+易错点	866	yi cuo dian
+星冰乐	930	xing bing le
+春饼	7317	chun bing
+晴天霹雳	18916	qing tian pi li
+暴饮暴食	23596	bao yin bao shi
+最优性	681	zui you xing
+最小二乘	2850	zui xiao er cheng
+最有可能	23139	zui you ke neng
+最近点	1429	zui jin dian
+月桂叶	1222	yue gui ye
+有头有尾	1966	you tou you wei
+有序性	4133	you xu xing
+有机玻璃	22115	you ji bo li
+有电话	16326	you dian hua
+有视频	4610	you shi pin
+服务治理	832	fu wu zhi li
+服装师	1869	fu zhuang shi
+朝令夕改	8062	zhao ling xi gai
+木板床	199	mu ban chuang
+未亡人	1299	wei wang ren
+未老先衰	5548	wei lao xian shuai
+本末倒置	18332	ben mo dao zhi
+杂粮面	2034	za liang mian
+杏皮水	284	xing pi shui
+条件语句	10990	tiao jian yu ju
+松鹤延年	1553	song he yan nian
+果不其然	15189	guo bu qi ran
+果子狸	8746	guo zi li
+果粒茶	1218	guo li cha
+架得住	265	jia de zhu
+枸杞茶	2231	gou qi cha
+柔柔的	186	rou rou de
+查表法	1209	cha biao fa
+柴油车	13470	chai you che
+栅格	14298	shan ge
+标准分	13384	biao zhun fen
+标签页	7635	biao qian ye
+树倒猢狲散	1794	shu dao hu sun san
+栗子肉	780	li zi rou
+校园卡	6343	xiao yuan ka
+核函数	4060	he han shu
+格力空调	13176	ge li kong tiao
+格式转换	13745	ge shi zhuan huan
+桂林米粉	9403	gui lin mi fen
+桃金娘	1844	tao jin niang
+桥接	21124	qiao jie
+棒打鸳鸯	2233	bang da yuan yang
+棕榈树	6089	zong lv shu
+椒盐虾	583	jiao yan xia
+椰奶	8208	ye nai
+椰枣	3875	ye zao
+概念图	3758	gai nian tu
+模态	7999	mo tai
+横七竖八	10267	heng qi shu ba
+横行霸道	10228	heng xing ba dao
+樱花节	243	ying hua jie
+欧氏距离	2822	ou shi ju li
+欲速则不达	11088	yu su ze bu da
+歌功颂德	7791	ge gong song de
+此情此景	17725	ci qing ci jing
+残疾车	713	can ji che
+殚精竭虑	11082	dan jing jie lv
+每周一次	18793	mei zhou yi ci
+毛桃	5895	mao tao
+毛织品	2352	mao zhi pin
+毛边纸	1334	mao bian zhi
+毫不动摇	18261	hao bu dong yao
+毫不费力	13624	hao bu fei li
+民意测验	9521	min yi ce yan
+民脂民膏	3287	min zhi min gao
+气贯长虹	2988	qi guan chang hong
+水发海参	1929	shui fa hai shen
+水墨画	22138	shui mo hua
+水泄不通	24013	shui xie bu tong
+水流量	4689	shui liu liang
+水淋淋	1910	shui lin lin
+水管工	1476	shui guan gong
+水舀子	262	shui yao zi
+汗珠子	1253	han zhu zi
+汗马功劳	15777	han ma gong lao
+污言秽语	7270	wu yan hui yu
+沙棘汁	319	sha ji zhi
+没回来	9848	mei hui lai
+没影儿	865	mei ying er
+没有空	1940	mei you kong
+没看出来	8495	mei kan chu lai
+没词儿	260	mei ci er
+没边儿	353	mei bian er
+油塔子	349	you ta zi
+油橄榄	3218	you gan lan
+油焖虾	190	you men xia
+油茶	5743	you cha
+泉水鸡	1376	quan shui ji
+泛化	11613	fan hua
+泛滥成灾	13711	fan lan cheng zai
+泡泡纱	1335	pao pao sha
+泡菜鱼	227	pao cai yu
+泥腿子	2395	ni tui zi
+注册会计	176	zhu ce kuai ji
+注册制	1660	zhu ce zhi
+洗完了吗	750	xi wan le ma
+洗完脸	728	xi wan lian
+洗洗手	299	xi xi shou
+洗洗澡	750	xi xi zao
+洗脸盆	9122	xi lian pen
+洗衣皂	1263	xi yi zao
+活字典	1263	huo zi dian
+派活儿	258	pai huo er
+流控制	3025	liu kong zhi
+浆水面	814	jiang shui mian
+海市蜃楼	21995	hai shi shen lou
+海带结	725	hai dai jie
+海枯石烂	14116	hai ku shi lan
+海棠果	903	hai tang guo
+海蜇	25470	hai zhe
+消化酶	5421	xiao hua mei
+消费力	9727	xiao fei li
+消防站	7817	xiao fang zhan
+深居简出	5751	shen ju jian chu
+添加物	5664	tian jia wu
+清晰性	663	qing xi xing
+清水衙门	1693	qing shui ya men
+清酒	34203	qing jiu
+渐入佳境	19412	jian ru jia jing
+游戏制作	1043	you xi zhi zuo
+游戏类	7475	you xi lei
+源码包	10004	yuan ma bao
+溜须拍马	4643	liu xu pai ma
+滑动门	4575	hua dong men
+滑稽剧	1046	hua ji ju
+滚筒洗衣机	8235	gun tong xi yi ji
+满堂彩	3355	man tang cai
+满盘皆输	1494	man pan jie shu
+演绎法	3437	yan yi fa
+演职员	6353	yan zhi yuan
+漫无边际	12042	man wu bian ji
+激素类	219	ji su lei
+火冒三丈	14935	huo mao san zhang
+火凤凰	15220	huo feng huang
+火把节	10817	huo ba jie
+灭火剂	14072	mie huo ji
+灰不溜秋	885	hui bu liu qiu
+灰扑扑	1383	hui pu pu
+灵机一动	30525	ling ji yi dong
+炒时蔬	339	chao shi shu
+烂醉如泥	3541	lan zui ru ni
+热气腾腾	22002	re qi teng teng
+热门货	1232	re men huo
+焗饭	1144	ju fan
+煞费苦心	19141	sha fei ku xin
+照过来	894	zhao guo lai
+煮干丝	1405	zhu gan si
+熨衣服	1459	yun yi fu
+燃眉之急	24228	ran mei zhi ji
+燃面	2149	ran mian
+爆三样	178	bao san yang
+爆肚	1429	bao du
+爱理不理	11519	ai li bu li
+爱莫能助	8996	ai mo neng zhu
+牙周炎	10086	ya zhou yan
+牛外脊	174	niu wai ji
+牛客网	1001	niu ke wang
+牛尾	18468	niu wei
+牛油果	5299	niu you guo
+牛磺酸	14740	niu huang suan
+牛脖子	261	niu bo zi
+牛舌	5998	niu she
+牛郎织女	15855	niu lang zhi nv
+牛鬼蛇神	7362	niu gui she shen
+特此通知	29746	te ci tong zhi
+特殊字符	30816	te shu zi fu
+特遣队	3248	te qian dui
+状态机	9502	zhuang tai ji
+狠狠心	269	hen hen xin
+献殷勤	13399	xian yin qin
+猴头菌	14827	hou tou jun
+玩儿命	1201	wan er ming
+玩儿完	573	wan er wan
+玫瑰糖	1205	mei gui tang
+玫瑰红	9398	mei gui hong
+玫瑰露	192	mei gui lu
+环环相扣	25696	huan huan xiang kou
+现世报	750	xian shi bao
+现代感	24346	xian dai gan
+现大洋	824	xian da yang
+现身说法	22629	xian shen shuo fa
+班戟	206	ban ji
+班组长	18432	ban zu zhang
+理科生	6263	li ke sheng
+琥珀酸	4218	hu po suan
+甜汤	6705	tian tang
+甜酒	24953	tian jiu
+生物碱	24420	sheng wu jian
+生物识别	741	sheng wu shi bie
+生菜包	1052	sheng cai bao
+用户标识	222	yong hu biao shi
+电子束	11615	dian zi shu
+电度表	8543	dian du biao
+电池板	2079	dian chi ban
+电池组	16643	dian chi zu
+电脑主机	12172	dian nao zhu ji
+电脑房	4023	dian nao fang
+电脑硬件	25299	dian nao ying jian
+电脑键盘	6313	dian nao jian pan
+电褥子	1352	dian ru zi
+画龙点睛	27878	hua long dian jing
+界面设计	17493	jie mian she ji
+留余地	1978	liu yu di
+留后手	259	liu hou shou
+留尾巴	288	liu wei ba
+痴人说梦	10308	chi ren shuo meng
+登山服	923	deng shan fu
+登录页面	9144	deng lu ye mian
+白果	5875	bai guo
+白灼	6781	bai zhuo
+白肉	34190	bai rou
+白苹果	189	bai ping guo
+百花奖	12438	bai hua jiang
+目不暇接	28343	mu bu xia jie
+目标识别	1544	mu biao shi bie
+盲打	4062	mang da
+盲肠炎	1487	mang chang yan
+相亲相爱	26691	xiang qin xiang ai
+相对性	14983	xiang dui xing
+相对路径	26272	xiang dui lu jing
+眉清目秀	10257	mei qing mu xiu
+眉飞色舞	20375	mei fei se wu
+看不得	4365	kan bu de
+眨眼间	13939	zha yan jian
+眼不见为净	2685	yan bu jian wei jing
+眼底下	318	yan di xia
+眼眶子	271	yan kuang zi
+眼肉	361	yan rou
+着眼点	26275	zhuo yan dian
+睡觉了啊	270	shui jiao le a
+瞎说八道	16803	xia shuo ba dao
+瞒天过海	10348	man tian guo hai
+石器时代	18241	shi qi shi dai
+石榴树	3030	shi liu shu
+石榴花	3790	shi liu hua
+石油气	4740	shi you qi
+砂锅鱼	2365	sha guo yu
+破伤风	15383	po shang feng
+硬纸板	3587	ying zhi ban
+硬链接	4430	ying lian jie
+磁条	7923	ci tiao
+磷脂酶	1176	lin zhi mei
+社会新闻	12401	she hui xin wen
+神不知鬼不觉	2792	shen bu zhi gui bu jue
+禁闭室	1498	jin bi shi
+种子队	2240	zhong zi dui
+秘而不宣	5441	mi er bu xuan
+积水潭	5060	ji shui tan
+移出	18987	yi chu
+稀溜溜	259	xi liu liu
+稀疏矩阵	3239	xi shu ju zhen
+程序性	19482	cheng xu xing
+程序接口	1830	cheng xu jie kou
+程序段	6649	cheng xu duan
+程序猿	12299	cheng xu yuan
+程序集	10325	cheng xu ji
+空白符	4400	kong bai fu
+空空如也	21174	kong kong ru ye
+空调格	240	kong tiao ge
+突然袭击	19195	tu ran xi ji
+窃窃私语	22028	qie qie si yu
+竖向	18163	shu xiang
+竖排	8407	shu pai
+竭尽所能	13541	jie jin suo neng
+笑吟吟	15935	xiao yin yin
+笑哈哈	6236	xiao ha ha
+笑容满面	11390	xiao rong man mian
+笔试题	5458	bi shi ti
+答辩会	3448	da bian hui
+签到簿	1465	qian dao bu
+简明教程	815	jian ming jiao cheng
+简洁明了	16190	jian jie ming liao
+米皮	10657	mi pi
+类加载	13079	lei jia zai
+粗花呢	1079	cu hua ni
+精彩视频	16446	jing cai shi pin
+精神抖擞	21452	jing shen dou sou
+糊塌子	230	hu ta zi
+糖饼	2689	tang bing
+系统变量	16483	xi tong bian liang
+系统架构	12203	xi tong jia gou
+系统运维	1395	xi tong yun wei
+系统错误	3852	xi tong cuo wu
+素昧平生	5753	su mei ping sheng
+紧绷绷	2545	jin beng beng
+紧追不舍	7364	jin zhui bu she
+紫米	5681	zi mi
+繁殖期	2846	fan zhi qi
+繁荣昌盛	18899	fan rong chang sheng
+红烧狮子头	2689	hong shao shi zi tou
+红焖肉	431	hong men rou
+红薯粉丝	803	hong shu fen si
+纤维瘤	7759	xian wei liu
+纪念邮票	8575	ji nian you piao
+线性规划	5244	xian xing gui hua
+线段树	24173	xian duan shu
+组成原理	622	zu cheng yuan li
+织女星	3877	zhi nv xing
+经济部	195	jing ji bu
+绝口不提	7307	jue kou bu ti
+继承权	25254	ji cheng quan
+绿茵场	4636	lv yin chang
+绿豆蝇	15373	lv dou ying
+编年体	3283	bian nian ti
+编程技术	11410	bian cheng ji shu
+编程环境	3151	bian cheng huan jing
+编程软件	23001	bian cheng ruan jian
+编解码器	9366	bian jie ma qi
+网易云	753	wang yi yun
+网络优化	9002	wang luo you hua
+网络服务器	20275	wang luo fu wu qi
+置换群	1065	zhi huan qun
+羊排	17473	yang pai
+羊肉泡馍	9244	yang rou pao mo
+美不胜收	34870	mei bu sheng shou
+美食地图	175	mei shi di tu
+群策群力	27783	qun ce qun li
+群起而攻之	3286	qun qi er gong zhi
+老谋深算	9625	lao mou shen suan
+考不考试	195	kao bu kao shi
+而立之年	11337	er li zhi nian
+耍手段	1554	shua shou duan
+耐火砖	3923	nai huo zhuan
+职业性	17227	zhi ye xing
+联系表	175	lian xi biao
+肃然起敬	22421	su ran qi jing
+肉粥	16854	rou zhou
+背景图片	20449	bei jing tu pian
+能屈能伸	3761	neng qu neng shen
+能工巧匠	13190	neng gong qiao jiang
+脑力劳动	20003	nao li lao dong
+腥味儿	505	xing wei er
+腾讯微博	2514	teng xun wei bo
+膀大腰圆	2003	bang da yao yuan
+膨松剂	1827	peng song ji
+臊子面	4174	sao zi mian
+自下而上	31316	zi xia er shang
+自习时间	138	zi xi shi jian
+自动测试	2284	zi dong ce shi
+自动跳转	2466	zi dong tiao zhuan
+自然风	20461	zi ran feng
+至理名言	14085	zhi li ming yan
+艰难险阻	15031	jian nan xian zu
+节省时间	35695	jie sheng shi jian
+芋儿烧鸡	178	yu er shao ji
+芨芨草	1327	ji ji cao
+芭芭拉	12488	ba ba la
+花容月貌	4765	hua rong yue mao
+花花世界	13933	hua hua shi jie
+芽菜	21101	ya cai
+苯甲醛	3524	ben jia quan
+苹果核	176	ping guo he
+苹果酒	1599	ping guo jiu
+苹果酸	14354	ping guo suan
+茴香豆	2579	hui xiang dou
+茶树菇	6100	cha shu gu
+荞面	5673	qiao mian
+荣誉室	1940	rong yu shi
+莜面	616	you mian
+莼菜	7304	chun cai
+菠萝包	2145	bo luo bao
+葡萄球菌	35209	pu tao qiu jun
+蒸箱	1736	zheng xiang
+蒸糕	2993	zheng gao
+蒸蛋糕	224	zheng dan gao
+蒸面	4030	zheng mian
+蒸饺	14164	zheng jiao
+蔚然成风	14966	wei ran cheng feng
+薏仁	24566	yi ren
+藏书票	2345	cang shu piao
+虚拟盘	1705	xu ni pan
+虾饺	7632	xia jiao
+蛮不讲理	11456	man bu jiang li
+蜜柑	12626	mi gan
+蝴蝶面	1055	hu die mian
+螺蛳	914	luo si
+蟹足棒	179	xie zu bang
+行地址	1360	hang di zhi
+行李费	1891	xing li fei
+补给你	1816	bu gei ni
+表演家	344	biao yan jia
+表现性	189	biao xian xing
+装配图	4058	zhuang pei tu
+西安地铁	206	xi an di tie
+西芹百合	696	xi qin bai he
+要回来	11786	yao hui lai
+要面子	6734	yao mian zi
+规规矩矩	16959	gui gui ju ju
+视频会	391	shi pin hui
+视频播放器	6798	shi pin bo fang qi
+视频监控	27964	shi pin jian kong
+视频编码	8569	shi pin bian ma
+视频编辑	11339	shi pin bian ji
+解出来	515	jie chu lai
+解包	9092	jie bao
+触手可及	13234	chu shou ke ji
+计算机语言	7592	ji suan ji yu yan
+讳莫如深	9183	hui mo ru shen
+设备号	7853	she bei hao
+设置密码	18554	she zhi mi ma
+设计原则	14361	she ji yuan ze
+设计部	23071	she ji bu
+证明信	9435	zheng ming xin
+词性	18155	ci xing
+词法	8132	ci fa
+词类	8807	ci lei
+词频	5826	ci pin
+译制片	2931	yi zhi pian
+试出来	548	shi chu lai
+试验田	10489	shi yan tian
+诚惶诚恐	13057	cheng huang cheng kong
+话匣子	8410	hua xia zi
+说实在的	36000	shuo shi zai de
+说梦话	6563	shuo meng hua
+说胡话	2502	shuo hu hua
+请求参数	18958	qing qiu can shu
+读文本	748	du wen ben
+调出来	5317	diao chu lai
+调节剂	20014	tiao jie ji
+调过来	2216	diao guo lai
+谈何容易	24298	tan he rong yi
+豆汁	12039	dou zhi
+豆花儿	15131	dou hua er
+豆蔻年华	4784	dou kou nian hua
+贡菜	3609	gong cai
+账号密码	23737	zhang hao mi ma
+货比三家	23135	huo bi san jia
+质保期	9972	zhi bao qi
+质因数	2547	zhi yin shu
+质谱仪	3463	zhi pu yi
+质量上乘	15955	zhi liang shang cheng
+贵妃鸡	2268	gui fei ji
+贺岁片	10346	he sui pian
+赤豆	1538	chi dou
+走油肉	177	zou you rou
+赶不过来	1924	gan bu guo lai
+赶任务	393	gan ren wu
+赶庙会	1443	gan miao hui
+赶趟儿	5567	gan tang er
+起司	21557	qi si
+起搏器	7331	qi bo qi
+起点站	9363	qi dian zhan
+起飞时间	24564	qi fei shi jian
+趁热打铁	15454	chen re da tie
+超凡脱俗	19135	chao fan tuo su
+超算	237	chao suan
+超级链接	19664	chao ji lian jie
+超高温	6626	chao gao wen
+跑腿儿	261	pao tui er
+跨语言	5062	kua yu yan
+身份认证	30629	shen fen ren zheng
+转关系	257	zhuan guan xi
+转口贸易	14623	zhuan kou mao yi
+转弯处	7257	zhuan wan chu
+转角处	7425	zhuan jiao chu
+软件使用	29860	ruan jian shi yong
+软件类	509	ruan jian lei
+软技能	549	ruan ji neng
+辅导站	7633	fu dao zhan
+辞职信	7246	ci zhi xin
+辣汤	13166	la tang
+边距	14474	bian ju
+过拟合	6975	guo ni he
+过目不忘	17537	guo mu bu wang
+运动补偿	703	yun dong bu chang
+运输线	5104	yun shu xian
+进程调度	5532	jin cheng diao du
+违法乱纪	35779	wei fa luan ji
+迥然不同	11849	jiong ran bu tong
+送一程	15225	song yi cheng
+逆反心理	24468	ni fan xin li
+逆序数	3074	ni xu shu
+透明背景	1712	tou ming bei jing
+逐行扫描	7960	zhu hang sao miao
+逗趣儿	256	dou qu er
+通力合作	33170	tong li he zuo
+通知人	1909	tong zhi ren
+通货紧缩	14297	tong huo jin suo
+逞英雄	2177	cheng ying xiong
+逻辑运算	7687	luo ji yun suan
+道高一尺	5939	dao gao yi chi
+避风头	1357	bi feng tou
+那我睡觉了	539	na wo shui jiao le
+邮箱注册	138	you xiang zhu ce
+邮箱验证	932	you xiang yan zheng
+酥油饼	416	su you bing
+酥肉	5214	su rou
+酱肉丝	1493	jiang rou si
+酱黄瓜	729	jiang huang gua
+酶制剂	280	mei zhi ji
+酸辣土豆丝	1435	suan la tu dou si
+酸辣鱼	877	suan la yu
+醉鸡	2277	zui ji
+里里外外	13349	li li wai wai
+重绘	17086	chong hui
+金酒	6151	jin jiu
+钓鱼网站	680	diao yu wang zhan
+钟水饺	2464	zhong shui jiao
+铁人三项	6073	tie ren san xiang
+铁栅栏	8244	tie zha lan
+铁算盘	1268	tie suan pan
+铁面无私	7068	tie mian wu si
+铅笔画	1566	qian bi hua
+铜墙铁壁	8142	tong qiang tie bi
+铺盖卷	1509	pu gai juan
+链接服务器	1576	lian jie fu wu qi
+锅包肉	1787	guo bao rou
+锅炉房	20998	guo lu fang
+锅边	7167	guo bian
+锚定	2872	mao ding
+锡伯族	4663	xi bo zu
+锦囊妙计	3514	jin nang miao ji
+键盘输入	15924	jian pan shu ru
+长好了	284	zhang hao le
+长治久安	31770	chang zhi jiu an
+长途汽车站	25233	chang tu qi che zhan
+闪屏	2303	shan ping
+闪退	5991	shan tui
+闷声不响	2592	men sheng bu xiang
+闷闷不乐	26117	men men bu le
+闹乱子	255	nao luan zi
+闽菜	4818	min cai
+阅读程序	1942	yue du cheng xu
+防化服	2046	fang hua fu
+防微杜渐	12072	fang wei du jian
+阳光地带	3130	yang guang di dai
+阴谋诡计	9341	yin mou gui ji
+随机函数	2815	sui ji han shu
+随机存取	3678	sui ji cun qu
+随风倒	1040	sui feng dao
+隐蔽性	27006	yin bi xing
+隔行扫描	4552	ge hang sao miao
+难以启齿	14183	nan yi qi chi
+集中制	1564	ji zhong zhi
+集体性	7290	ji ti xing
+雪停了	4400	xue ting le
+静态化	3613	jing tai hua
+静脉曲张	31138	jing mai qu zhang
+面包圈	1556	mian bao quan
+面包师	3103	mian bao shi
+面包树	1133	mian bao shu
+面窝	4172	mian wo
+面筋	24993	mian jin
+面茶	4290	mian cha
+音频流	6157	yin pin liu
+预报员	4161	yu bao yuan
+颜色表	14052	yan se biao
+风流倜傥	16911	feng liu ti tang
+风靡一时	8458	feng mi yi shi
+饮食业	17084	yin shi ye
+饮食男女	185	yin shi nan nv
+饵块	4193	er kuai
+馍馍	7692	mo mo
+馓子	4922	san zi
+馕坑肉	224	nang keng rou
+香蜂草	971	xiang feng cao
+马蹄酥	318	ma ti su
+驴板肠	179	lv ban chang
+骂骂咧咧	12411	ma ma lie lie
+骨密度	12435	gu mi du
+高不可攀	17473	gao bu ke pan
+高粱面	468	gao liang mian
+高级编程	8544	gao ji bian cheng
+鬼使神差	14212	gui shi shen chai
+鸡杂	9225	ji za
+鸡毛信	2467	ji mao xin
+鸡鸣狗盗	2731	ji ming gou dao
+鸣金收兵	3090	ming jin shou bing
+鸭嘴兽	2834	ya zui shou
+鹅毛大雪	4215	e mao da xue
+鹅肉	33500	e rou
+鹅肝酱	4200	e gan jiang
+麦乳精	3305	mai ru jing
+麻木不仁	13635	ma mu bu ren
+麻球	1212	ma qiu
+麻糍	1261	ma ci
+麻食	345	ma shi
+黄泥螺	603	huang ni luo
+黑森林蛋糕	1702	hei sen lin dan gao
+黑米	28412	hei mi
+黑糊糊	177	hei hu hu
+黑茶	14052	hei cha
+鼓鼓囊囊	3286	gu gu nang nang
+齐头并进	20127	qi tou bing jin
+龙涎香	2901	long xian xiang
+龙须糖	746	long xu tang
+
+# 2026-12-13 第四轮 无注音副表已收录词。编辑权重及候选回放见同日声母与生活用语交接。
+合同协议	139	he tong xie yi
+周日下午	331	zhou ri xia wu
+天气真好	363	tian qi zhen hao
+薄利多销	472	bo li duo xiao
+补充材料	157	bu chong cai liao
+高血脂	412	gao xue zhi
+鸡血石	262	ji xue shi
+
+# 2026-12-13 第四轮 新增生活场景用语。编辑权重及候选回放见同日声母与生活用语交接。
+一会儿去买菜吗	6	yi hui er qu mai cai ma
+一会儿去兜风吗	6	yi hui er qu dou feng ma
+一会儿去吃个饭吗	6	yi hui er qu chi ge fan ma
+一会儿去吃火锅吗	6	yi hui er qu chi huo guo ma
+一会儿去吃饭吗	6	yi hui er qu chi fan ma
+一会儿去唱歌吗	6	yi hui er qu chang ge ma
+一会儿去喝咖啡吗	6	yi hui er qu he ka fei ma
+一会儿去喝奶茶吗	6	yi hui er qu he nai cha ma
+一会儿去打球吗	6	yi hui er qu da qiu ma
+一会儿去拍照吗	6	yi hui er qu pai zhao ma
+一会儿去散散步吗	6	yi hui er qu san san bu ma
+一会儿去散步吗	6	yi hui er qu san bu ma
+一会儿去游泳吗	6	yi hui er qu you yong ma
+一会儿去爬山吗	6	yi hui er qu pa shan ma
+一会儿去看展吗	6	yi hui er qu kan zhan ma
+一会儿去看电影吗	6	yi hui er qu kan dian ying ma
+一会儿去跑步吗	6	yi hui er qu pao bu ma
+一会儿去逛街吗	6	yi hui er qu guang jie ma
+一会儿去逛超市吗	6	yi hui er qu guang chao shi ma
+一会儿去遛狗吗	6	yi hui er qu liu gou ma
+一会儿可以吗	6	yi hui er ke yi ma
+一会儿在家吗	6	yi hui er zai jia ma
+一会儿方便不	6	yi hui er fang bian bu
+一会儿方便吗	6	yi hui er fang bian ma
+一会儿有事吗	6	yi hui er you shi ma
+一会儿有安排吗	6	yi hui er you an pai ma
+一会儿有时间吗	6	yi hui er you shi jian ma
+一会儿有时间没	6	yi hui er you shi jian mei
+一会儿有空吗	6	yi hui er you kong ma
+一会儿有空没	6	yi hui er you kong mei
+一会儿能到吗	6	yi hui er neng dao ma
+一会儿能来吗	6	yi hui er neng lai ma
+一会儿能过来吗	6	yi hui er neng guo lai ma
+一会儿还去吗	6	yi hui er hai qu ma
+一会儿还来吗	6	yi hui er hai lai ma
+一杯冰美式	6	yi bei bing mei shi
+一直占线怎么办	6	yi zhi zhan xian zen me ban
+一起去买菜吗	6	yi qi qu mai cai ma
+一起去兜风吗	6	yi qi qu dou feng ma
+一起去吃个饭吗	6	yi qi qu chi ge fan ma
+一起去吃饭吗	6	yi qi qu chi fan ma
+一起去唱歌吗	6	yi qi qu chang ge ma
+一起去喝咖啡吗	6	yi qi qu he ka fei ma
+一起去喝奶茶吗	6	yi qi qu he nai cha ma
+一起去打球吗	6	yi qi qu da qiu ma
+一起去拍照吗	6	yi qi qu pai zhao ma
+一起去散散步吗	6	yi qi qu san san bu ma
+一起去散步吗	6	yi qi qu san bu ma
+一起去游泳吗	6	yi qi qu you yong ma
+一起去爬山吗	6	yi qi qu pa shan ma
+一起去看展吗	6	yi qi qu kan zhan ma
+一起去跑步吗	6	yi qi qu pao bu ma
+一起去逛街吗	6	yi qi qu guang jie ma
+一起去遛狗吗	6	yi qi qu liu gou ma
+一起吃个午饭	6	yi qi chi ge wu fan
+一起吃个晚饭	6	yi qi chi ge wan fan
+上传失败怎么办	6	shang chuan shi bai zen me ban
+上车点发我一下	6	shang che dian fa wo yi xia
+上门取件吗	6	shang men qu jian ma
+下午上班吗	6	xia wu shang ban ma
+下午可以吗	6	xia wu ke yi ma
+下午可以过来吗	6	xia wu ke yi guo lai ma
+下午在家吗	6	xia wu zai jia ma
+下午方便不	6	xia wu fang bian bu
+下午方便吗	6	xia wu fang bian ma
+下午有事吗	6	xia wu you shi ma
+下午有安排吗	6	xia wu you an pai ma
+下午有时间吗	6	xia wu you shi jian ma
+下午有时间没	6	xia wu you shi jian mei
+下午有空吗	6	xia wu you kong ma
+下午有空没	6	xia wu you kong mei
+下午能到吗	6	xia wu neng dao ma
+下午能来吗	6	xia wu neng lai ma
+下午还去吗	6	xia wu hai qu ma
+下楼给我打电话	6	xia lou gei wo da dian hua
+下次去买菜吧	6	xia ci qu mai cai ba
+下次去兜风吧	6	xia ci qu dou feng ba
+下次去吃个饭吧	6	xia ci qu chi ge fan ba
+下次去吃火锅吧	6	xia ci qu chi huo guo ba
+下次去吃点东西吧	6	xia ci qu chi dian dong xi ba
+下次去吃烤肉吧	6	xia ci qu chi kao rou ba
+下次去吃饭吧	6	xia ci qu chi fan ba
+下次去唱歌吧	6	xia ci qu chang ge ba
+下次去喝咖啡吧	6	xia ci qu he ka fei ba
+下次去喝奶茶吧	6	xia ci qu he nai cha ba
+下次去打球吧	6	xia ci qu da qiu ba
+下次去拍照吧	6	xia ci qu pai zhao ba
+下次去散步吧	6	xia ci qu san bu ba
+下次去游泳吧	6	xia ci qu you yong ba
+下次去看展吧	6	xia ci qu kan zhan ba
+下次去逛街吧	6	xia ci qu guang jie ba
+下次去逛超市吧	6	xia ci qu guang chao shi ba
+下次去遛狗吧	6	xia ci qu liu gou ba
+下次早点约	6	xia ci zao dian yue
+下班去买菜吗	6	xia ban qu mai cai ma
+下班去兜风吗	6	xia ban qu dou feng ma
+下班去吃个饭吗	6	xia ban qu chi ge fan ma
+下班去吃火锅吗	6	xia ban qu chi huo guo ma
+下班去吃点东西吗	6	xia ban qu chi dian dong xi ma
+下班去吃饭吗	6	xia ban qu chi fan ma
+下班去唱歌吗	6	xia ban qu chang ge ma
+下班去喝咖啡吗	6	xia ban qu he ka fei ma
+下班去喝奶茶吗	6	xia ban qu he nai cha ma
+下班去打球吗	6	xia ban qu da qiu ma
+下班去散散步吗	6	xia ban qu san san bu ma
+下班去散步吗	6	xia ban qu san bu ma
+下班去游泳吗	6	xia ban qu you yong ma
+下班去跑步吗	6	xia ban qu pao bu ma
+下班去逛街吗	6	xia ban qu guang jie ma
+下班去逛超市吗	6	xia ban qu guang chao shi ma
+下班去遛狗吗	6	xia ban qu liu gou ma
+不吃葱姜蒜	6	bu chi cong jiang suan
+不好意思在开会	6	bu hao yi si zai kai hui
+不好意思在开车	6	bu hao yi si zai kai che
+不好意思没听到	6	bu hao yi si mei ting dao
+不好意思没听清	6	bu hao yi si mei ting qing
+不好意思没接到	6	bu hao yi si mei jie dao
+不好意思没注意	6	bu hao yi si mei zhu yi
+不好意思没看到	6	bu hao yi si mei kan dao
+不用特地过来	6	bu yong te di guo lai
+不需要餐具	6	bu xu yao can ju
+东西拿到了吗	6	dong xi na dao le ma
+东西拿到没有	6	dong xi na dao mei you
+东西收到了吗	6	dong xi shou dao le ma
+东西收到了吧	6	dong xi shou dao le ba
+东西收到了没	6	dong xi shou dao le mei
+东西收到啦	6	dong xi shou dao la
+东西收到没有	6	dong xi shou dao mei you
+东西送到了吗	6	dong xi song dao le ma
+中午上班吗	6	zhong wu shang ban ma
+中午可以吗	6	zhong wu ke yi ma
+中午可以过来吗	6	zhong wu ke yi guo lai ma
+中午在家吗	6	zhong wu zai jia ma
+中午方便不	6	zhong wu fang bian bu
+中午方便吗	6	zhong wu fang bian ma
+中午有事吗	6	zhong wu you shi ma
+中午有安排吗	6	zhong wu you an pai ma
+中午有时间吗	6	zhong wu you shi jian ma
+中午有时间没	6	zhong wu you shi jian mei
+中午能来吗	6	zhong wu neng lai ma
+中午还去吗	6	zhong wu hai qu ma
+书包带了吗	6	shu bao dai le ma
+书包带了没	6	shu bao dai le mei
+书包忘带了	6	shu bao wang dai le
+书包找不到了	6	shu bao zhao bu dao le
+书包找到了吗	6	shu bao zhao dao le ma
+书包放哪儿了	6	shu bao fang na er le
+买到票了吗	6	mai dao piao le ma
+买错了怎么办	6	mai cuo le zen me ban
+人齐了吗	6	ren qi le ma
+今天下午上班吗	6	jin tian xia wu shang ban ma
+今天下午几点出门	6	jin tian xia wu ji dian chu men
+今天下午几点到	6	jin tian xia wu ji dian dao
+今天下午几点回来	6	jin tian xia wu ji dian hui lai
+今天下午几点结束	6	jin tian xia wu ji dian jie shu
+今天下午几点过来	6	jin tian xia wu ji dian guo lai
+今天下午几点集合	6	jin tian xia wu ji dian ji he
+今天下午在家吗	6	jin tian xia wu zai jia ma
+今天下午方便吗	6	jin tian xia wu fang bian ma
+今天下午有事吗	6	jin tian xia wu you shi ma
+今天下午有空吗	6	jin tian xia wu you kong ma
+今天下午有空没	6	jin tian xia wu you kong mei
+今天下午能到吗	6	jin tian xia wu neng dao ma
+今天下午能来吗	6	jin tian xia wu neng lai ma
+今天下午还来吗	6	jin tian xia wu hai lai ma
+今天去买菜吗	6	jin tian qu mai cai ma
+今天去兜风吗	6	jin tian qu dou feng ma
+今天去吃个饭吗	6	jin tian qu chi ge fan ma
+今天去吃夜宵吗	6	jin tian qu chi ye xiao ma
+今天去吃火锅吗	6	jin tian qu chi huo guo ma
+今天去吃点东西吗	6	jin tian qu chi dian dong xi ma
+今天去吃饭吗	6	jin tian qu chi fan ma
+今天去唱歌吗	6	jin tian qu chang ge ma
+今天去喝咖啡吗	6	jin tian qu he ka fei ma
+今天去喝奶茶吗	6	jin tian qu he nai cha ma
+今天去散散步吗	6	jin tian qu san san bu ma
+今天去散步吗	6	jin tian qu san bu ma
+今天去游泳吗	6	jin tian qu you yong ma
+今天去爬山吗	6	jin tian qu pa shan ma
+今天去跑步吗	6	jin tian qu pao bu ma
+今天去逛街吗	6	jin tian qu guang jie ma
+今天去逛超市吗	6	jin tian qu guang chao shi ma
+今天去遛狗吗	6	jin tian qu liu gou ma
+今天可以吗	6	jin tian ke yi ma
+今天吃鱼吗	6	jin tian chi yu ma
+今天方便吗	6	jin tian fang bian ma
+今天晚上几点集合	6	jin tian wan shang ji dian ji he
+今天晚上方便吗	6	jin tian wan shang fang bian ma
+今天有事吗	6	jin tian you shi ma
+今天能来吗	6	jin tian neng lai ma
+今天能过来吗	6	jin tian neng guo lai ma
+今天请假吗	6	jin tian qing jia ma
+今天还去吗	6	jin tian hai qu ma
+今天还来吗	6	jin tian hai lai ma
+今晚加班吗	6	jin wan jia ban ma
+今晚可以吗	6	jin wan ke yi ma
+今晚方便不	6	jin wan fang bian bu
+今晚方便吗	6	jin wan fang bian ma
+今晚早点休息	6	jin wan zao dian xiu xi
+今晚有事吗	6	jin wan you shi ma
+今晚能到吗	6	jin wan neng dao ma
+今晚还去吗	6	jin wan hai qu ma
+今晚还来吗	6	jin wan hai lai ma
+他到停车场了吗	6	ta dao ting che chang le ma
+他到机场了吗	6	ta dao ji chang le ma
+他到车站了吗	6	ta dao che zhan le ma
+他还没上车	6	ta hai mei shang che
+他还没下班	6	ta hai mei xia ban
+他还没买好票	6	ta hai mei mai hao piao
+他还没出门	6	ta hai mei chu men
+他还没到家	6	ta hai mei dao jia
+他还没吃东西	6	ta hai mei chi dong xi
+他还没吃午饭	6	ta hai mei chi wu fan
+他还没吃早饭	6	ta hai mei chi zao fan
+他还没开完会	6	ta hai mei kai wan hui
+他还没拿到快递	6	ta hai mei na dao kuai di
+他还没收到快递	6	ta hai mei shou dao kuai di
+他还没睡醒	6	ta hai mei shui xing
+他还没订好酒店	6	ta hai mei ding hao jiu dian
+付款方式怎么改	6	fu kuan fang shi zen me gai
+会议纪要发你了	6	hui yi ji yao fa ni le
+会议纪要发给我	6	hui yi ji yao fa gei wo
+位置发一下吧	6	wei zhi fa yi xia ba
+位置发你了	6	wei zhi fa ni le
+位置发我一下	6	wei zhi fa wo yi xia
+位置发我了吗	6	wei zhi fa wo le ma
+位置发给你了	6	wei zhi fa gei ni le
+位置发给我	6	wei zhi fa gei wo
+位置发过去了	6	wei zhi fa guo qu le
+位置发过来吧	6	wei zhi fa guo lai ba
+位置发错了	6	wei zhi fa cuo le
+位置发错吗	6	wei zhi fa cuo ma
+位置我发你了	6	wei zhi wo fa ni le
+位置给我发一下	6	wei zhi gei wo fa yi xia
+你一般几点上班	6	ni yi ban ji dian shang ban
+你一般几点出发	6	ni yi ban ji dian chu fa
+你一般几点出门	6	ni yi ban ji dian chu men
+你一般几点到站	6	ni yi ban ji dian dao zhan
+你一般几点吃饭	6	ni yi ban ji dian chi fan
+你一般几点开会	6	ni yi ban ji dian kai hui
+你一般几点放学	6	ni yi ban ji dian fang xue
+你一般几点方便	6	ni yi ban ji dian fang bian
+你一般几点睡觉	6	ni yi ban ji dian shui jiao
+你一般几点起床	6	ni yi ban ji dian qi chuang
+你一般几点集合	6	ni yi ban ji dian ji he
+你上车告诉我	6	ni shang che gao su wo
+你上车跟我说下	6	ni shang che gen wo shuo xia
+你下午上班吗	6	ni xia wu shang ban ma
+你下午可以吗	6	ni xia wu ke yi ma
+你下午方便不	6	ni xia wu fang bian bu
+你下午方便吗	6	ni xia wu fang bian ma
+你下午有事吗	6	ni xia wu you shi ma
+你下午能到吗	6	ni xia wu neng dao ma
+你下午能来吗	6	ni xia wu neng lai ma
+你下午还去吗	6	ni xia wu hai qu ma
+你下午还来吗	6	ni xia wu hai lai ma
+你下楼告诉我	6	ni xia lou gao su wo
+你下楼说一声	6	ni xia lou shuo yi sheng
+你下楼跟我说下	6	ni xia lou gen wo shuo xia
+你下班告诉我	6	ni xia ban gao su wo
+你下班说一声	6	ni xia ban shuo yi sheng
+你下班跟我说下	6	ni xia ban gen wo shuo xia
+你下车告诉我	6	ni xia che gao su wo
+你下车说一声	6	ni xia che shuo yi sheng
+你下车跟我说下	6	ni xia che gen wo shuo xia
+你下飞机再联系	6	ni xia fei ji zai lian xi
+你下飞机告诉我	6	ni xia fei ji gao su wo
+你下高铁再联系	6	ni xia gao tie zai lian xi
+你买什么呀	6	ni mai shen me ya
+你买什么呢	6	ni mai shen me ne
+你买啥都行	6	ni mai sha dou xing
+你买点什么	6	ni mai dian shen me
+你今天上班吗	6	ni jin tian shang ban ma
+你今天几点上班	6	ni jin tian ji dian shang ban
+你今天几点下班	6	ni jin tian ji dian xia ban
+你今天几点出发	6	ni jin tian ji dian chu fa
+你今天几点出门	6	ni jin tian ji dian chu men
+你今天几点吃饭	6	ni jin tian ji dian chi fan
+你今天几点开会	6	ni jin tian ji dian kai hui
+你今天几点方便	6	ni jin tian ji dian fang bian
+你今天几点走	6	ni jin tian ji dian zou
+你今天几点过去	6	ni jin tian ji dian guo qu
+你今天几点集合	6	ni jin tian ji dian ji he
+你今天可以吗	6	ni jin tian ke yi ma
+你今天在家吗	6	ni jin tian zai jia ma
+你今天方便不	6	ni jin tian fang bian bu
+你今天方便吗	6	ni jin tian fang bian ma
+你今天有安排吗	6	ni jin tian you an pai ma
+你今天能到吗	6	ni jin tian neng dao ma
+你今天能来吗	6	ni jin tian neng lai ma
+你今天能过来吗	6	ni jin tian neng guo lai ma
+你今天还去吗	6	ni jin tian hai qu ma
+你今天还来吗	6	ni jin tian hai lai ma
+你们今天几点上班	6	ni men jin tian ji dian shang ban
+你们今天几点下班	6	ni men jin tian ji dian xia ban
+你们今天几点出发	6	ni men jin tian ji dian chu fa
+你们今天几点出门	6	ni men jin tian ji dian chu men
+你们今天几点吃饭	6	ni men jin tian ji dian chi fan
+你们今天几点开会	6	ni men jin tian ji dian kai hui
+你们今天几点方便	6	ni men jin tian ji dian fang bian
+你们今天几点集合	6	ni men jin tian ji dian ji he
+你们先点菜	6	ni men xian dian cai
+你们几点上班	6	ni men ji dian shang ban
+你们几点下课	6	ni men ji dian xia ke
+你们几点出发	6	ni men ji dian chu fa
+你们几点出门	6	ni men ji dian chu men
+你们几点吃饭	6	ni men ji dian chi fan
+你们几点回来	6	ni men ji dian hui lai
+你们几点开会	6	ni men ji dian kai hui
+你们几点放学	6	ni men ji dian fang xue
+你们几点方便	6	ni men ji dian fang bian
+你们几点有空	6	ni men ji dian you kong
+你们几点睡觉	6	ni men ji dian shui jiao
+你们几点起床	6	ni men ji dian qi chuang
+你们几点过去	6	ni men ji dian guo qu
+你们几点过来	6	ni men ji dian guo lai
+你们几点集合	6	ni men ji dian ji he
+你们到停车场了吗	6	ni men dao ting che chang le ma
+你们到机场了吗	6	ni men dao ji chang le ma
+你们到车站了吗	6	ni men dao che zhan le ma
+你们去买菜吗	6	ni men qu mai cai ma
+你们去兜风吗	6	ni men qu dou feng ma
+你们去吃个饭吗	6	ni men qu chi ge fan ma
+你们去吃火锅吗	6	ni men qu chi huo guo ma
+你们去吃点东西吗	6	ni men qu chi dian dong xi ma
+你们去吃饭吗	6	ni men qu chi fan ma
+你们去唱歌吗	6	ni men qu chang ge ma
+你们去喝咖啡吗	6	ni men qu he ka fei ma
+你们去喝奶茶吗	6	ni men qu he nai cha ma
+你们去打球吗	6	ni men qu da qiu ma
+你们去散散步吗	6	ni men qu san san bu ma
+你们去散步吗	6	ni men qu san bu ma
+你们去爬山吗	6	ni men qu pa shan ma
+你们去跑步吗	6	ni men qu pao bu ma
+你们去逛街吗	6	ni men qu guang jie ma
+你们去逛超市吗	6	ni men qu guang chao shi ma
+你们去遛狗吗	6	ni men qu liu gou ma
+你们吃什么呀	6	ni men chi shen me ya
+你们吃什么呢	6	ni men chi shen me ne
+你们吃啥都行	6	ni men chi sha dou xing
+你们喝什么了	6	ni men he shen me le
+你们喝什么呀	6	ni men he shen me ya
+你们喝什么呢	6	ni men he shen me ne
+你们喝什么好	6	ni men he shen me hao
+你们喝啥都行	6	ni men he sha dou xing
+你们喝点什么	6	ni men he dian shen me
+你们在便利店吗	6	ni men zai bian li dian ma
+你们在停车场吗	6	ni men zai ting che chang ma
+你们在公交车上吗	6	ni men zai gong jiao che shang ma
+你们在公司吗	6	ni men zai gong si ma
+你们在办公室吗	6	ni men zai ban gong shi ma
+你们在北门吗	6	ni men zai bei men ma
+你们在医院吗	6	ni men zai yi yuan ma
+你们在南门吗	6	ni men zai nan men ma
+你们在咖啡店吗	6	ni men zai ka fei dian ma
+你们在商场吗	6	ni men zai shang chang ma
+你们在图书馆吗	6	ni men zai tu shu guan ma
+你们在外面吗	6	ni men zai wai mian ma
+你们在干嘛呀	6	ni men zai gan ma ya
+你们在店门口吗	6	ni men zai dian men kou ma
+你们在教室吗	6	ni men zai jiao shi ma
+你们在机场吗	6	ni men zai ji chang ma
+你们在楼上吗	6	ni men zai lou shang ma
+你们在火车站吗	6	ni men zai huo che zhan ma
+你们在菜市场吗	6	ni men zai cai shi chang ma
+你们在超市吗	6	ni men zai chao shi ma
+你们在车上吗	6	ni men zai che shang ma
+你们在车库吗	6	ni men zai che ku ma
+你们在车站吗	6	ni men zai che zhan ma
+你们在车里吗	6	ni men zai che li ma
+你们在酒店吗	6	ni men zai jiu dian ma
+你们在银行吗	6	ni men zai yin hang ma
+你们在门口吗	6	ni men zai men kou ma
+你们在高铁站吗	6	ni men zai gao tie zhan ma
+你们明天几点上班	6	ni men ming tian ji dian shang ban
+你们明天几点下班	6	ni men ming tian ji dian xia ban
+你们明天几点出发	6	ni men ming tian ji dian chu fa
+你们明天几点出门	6	ni men ming tian ji dian chu men
+你们明天几点到	6	ni men ming tian ji dian dao
+你们明天几点吃饭	6	ni men ming tian ji dian chi fan
+你们明天几点开会	6	ni men ming tian ji dian kai hui
+你们明天几点方便	6	ni men ming tian ji dian fang bian
+你们明天几点集合	6	ni men ming tian ji dian ji he
+你们点什么了	6	ni men dian shen me le
+你们点什么呀	6	ni men dian shen me ya
+你们点什么呢	6	ni men dian shen me ne
+你们点什么好	6	ni men dian shen me hao
+你们还没上车	6	ni men hai mei shang che
+你们还没下班	6	ni men hai mei xia ban
+你们还没买好票	6	ni men hai mei mai hao piao
+你们还没出发	6	ni men hai mei chu fa
+你们还没出门	6	ni men hai mei chu men
+你们还没到家	6	ni men hai mei dao jia
+你们还没吃午饭	6	ni men hai mei chi wu fan
+你们还没吃早饭	6	ni men hai mei chi zao fan
+你们还没吃晚饭	6	ni men hai mei chi wan fan
+你们还没回到家	6	ni men hai mei hui dao jia
+你们还没回消息	6	ni men hai mei hui xiao xi
+你们还没开完会	6	ni men hai mei kai wan hui
+你们还没拿到快递	6	ni men hai mei na dao kuai di
+你们还没收到快递	6	ni men hai mei shou dao kuai di
+你们还没洗澡	6	ni men hai mei xi zao
+你们还没睡醒	6	ni men hai mei shui xing
+你们还没订好酒店	6	ni men hai mei ding hao jiu dian
+你们还没进门	6	ni men hai mei jin men
+你们都到了吗	6	ni men dou dao le ma
+你俩先吃吧	6	ni lia xian chi ba
+你先关下麦	6	ni xian guan xia mai
+你先找个地方	6	ni xian zhao ge di fang
+你先睡不用等我	6	ni xian shui bu yong deng wo
+你先缓一缓	6	ni xian huan yi huan
+你先重启一下	6	ni xian chong qi yi xia
+你准备几点上班	6	ni zhun bei ji dian shang ban
+你准备几点下班	6	ni zhun bei ji dian xia ban
+你准备几点出发	6	ni zhun bei ji dian chu fa
+你准备几点出门	6	ni zhun bei ji dian chu men
+你准备几点到站	6	ni zhun bei ji dian dao zhan
+你准备几点吃饭	6	ni zhun bei ji dian chi fan
+你准备几点开会	6	ni zhun bei ji dian kai hui
+你准备几点放学	6	ni zhun bei ji dian fang xue
+你准备几点方便	6	ni zhun bei ji dian fang bian
+你准备几点走	6	ni zhun bei ji dian zou
+你准备几点起床	6	ni zhun bei ji dian qi chuang
+你准备几点集合	6	ni zhun bei ji dian ji he
+你出差了吗	6	ni chu chai le ma
+你出站再联系	6	ni chu zhan zai lian xi
+你出站告诉我	6	ni chu zhan gao su wo
+你出门再联系	6	ni chu men zai lian xi
+你出门告诉我	6	ni chu men gao su wo
+你出门说一声	6	ni chu men shuo yi sheng
+你出门跟我说下	6	ni chu men gen wo shuo xia
+你刚刚上车	6	ni gang gang shang che
+你刚刚下班	6	ni gang gang xia ban
+你刚刚买好票	6	ni gang gang mai hao piao
+你刚刚出发	6	ni gang gang chu fa
+你刚刚出门	6	ni gang gang chu men
+你刚刚吃午饭	6	ni gang gang chi wu fan
+你刚刚吃早饭	6	ni gang gang chi zao fan
+你刚刚吃晚饭	6	ni gang gang chi wan fan
+你刚刚吃饭	6	ni gang gang chi fan
+你刚刚开完会	6	ni gang gang kai wan hui
+你刚刚拿到快递	6	ni gang gang na dao kuai di
+你刚刚洗澡	6	ni gang gang xi zao
+你刚刚看到消息	6	ni gang gang kan dao xiao xi
+你刚刚睡醒	6	ni gang gang shui xing
+你刚刚订好酒店	6	ni gang gang ding hao jiu dian
+你刚刚进门	6	ni gang gang jin men
+你别忘了充电	6	ni bie wang le chong dian
+你别忘了关灯	6	ni bie wang le guan deng
+你别忘了关窗户	6	ni bie wang le guan chuang hu
+你别忘了关门	6	ni bie wang le guan men
+你别忘了带上钥匙	6	ni bie wang le dai shang yao shi
+你别忘了带口罩	6	ni bie wang le dai kou zhao
+你别忘了带外套	6	ni bie wang le dai wai tao
+你别忘了带手机	6	ni bie wang le dai shou ji
+你别忘了带杯子	6	ni bie wang le dai bei zi
+你别忘了带钥匙	6	ni bie wang le dai yao shi
+你别忘了拿手机	6	ni bie wang le na shou ji
+你别忘了穿外套	6	ni bie wang le chuan wai tao
+你到停车场了吗	6	ni dao ting che chang le ma
+你到公交站了吗	6	ni dao gong jiao zhan le ma
+你到公司再联系	6	ni dao gong si zai lian xi
+你到公司告诉我	6	ni dao gong si gao su wo
+你到公司说一声	6	ni dao gong si shuo yi sheng
+你到公司跟我说下	6	ni dao gong si gen wo shuo xia
+你到学校告诉我	6	ni dao xue xiao gao su wo
+你到家再联系	6	ni dao jia zai lian xi
+你到店再联系	6	ni dao dian zai lian xi
+你到店告诉我	6	ni dao dian gao su wo
+你到机场了吗	6	ni dao ji chang le ma
+你到车站了吗	6	ni dao che zhan le ma
+你发到群里吧	6	ni fa dao qun li ba
+你取完告诉我	6	ni qu wan gao su wo
+你取完跟我说下	6	ni qu wan gen wo shuo xia
+你吃什么呢	6	ni chi shen me ne
+你吃什么好	6	ni chi shen me hao
+你吃完饭告诉我	6	ni chi wan fan gao su wo
+你吃点什么	6	ni chi dian shen me
+你喝什么了	6	ni he shen me le
+你喝什么呀	6	ni he shen me ya
+你喝什么呢	6	ni he shen me ne
+你喝什么好	6	ni he shen me hao
+你喝点什么	6	ni he dian shen me
+你回家告诉我	6	ni hui jia gao su wo
+你回家说一声	6	ni hui jia shuo yi sheng
+你回来告诉我	6	ni hui lai gao su wo
+你回来说一声	6	ni hui lai shuo yi sheng
+你在便利店吗	6	ni zai bian li dian ma
+你在停车场吗	6	ni zai ting che chang ma
+你在公交站吗	6	ni zai gong jiao zhan ma
+你在公交车上吗	6	ni zai gong jiao che shang ma
+你在公司吗	6	ni zai gong si ma
+你在办公室吗	6	ni zai ban gong shi ma
+你在北门吗	6	ni zai bei men ma
+你在医院吗	6	ni zai yi yuan ma
+你在商场吗	6	ni zai shang chang ma
+你在图书馆吗	6	ni zai tu shu guan ma
+你在地铁上吗	6	ni zai di tie shang ma
+你在店门口吗	6	ni zai dian men kou ma
+你在教室吗	6	ni zai jiao shi ma
+你在机场吗	6	ni zai ji chang ma
+你在楼下吗	6	ni zai lou xia ma
+你在火车站吗	6	ni zai huo che zhan ma
+你在菜市场吗	6	ni zai cai shi chang ma
+你在超市吗	6	ni zai chao shi ma
+你在车上吗	6	ni zai che shang ma
+你在车库吗	6	ni zai che ku ma
+你在车站吗	6	ni zai che zhan ma
+你在车里吗	6	ni zai che li ma
+你在高铁站吗	6	ni zai gao tie zhan ma
+你大概几点上班	6	ni da gai ji dian shang ban
+你大概几点下班	6	ni da gai ji dian xia ban
+你大概几点下课	6	ni da gai ji dian xia ke
+你大概几点出发	6	ni da gai ji dian chu fa
+你大概几点出门	6	ni da gai ji dian chu men
+你大概几点到	6	ni da gai ji dian dao
+你大概几点到公司	6	ni da gai ji dian dao gong si
+你大概几点到家	6	ni da gai ji dian dao jia
+你大概几点到站	6	ni da gai ji dian dao zhan
+你大概几点吃饭	6	ni da gai ji dian chi fan
+你大概几点回来	6	ni da gai ji dian hui lai
+你大概几点开会	6	ni da gai ji dian kai hui
+你大概几点放学	6	ni da gai ji dian fang xue
+你大概几点方便	6	ni da gai ji dian fang bian
+你大概几点有空	6	ni da gai ji dian you kong
+你大概几点睡觉	6	ni da gai ji dian shui jiao
+你大概几点结束	6	ni da gai ji dian jie shu
+你大概几点走	6	ni da gai ji dian zou
+你大概几点起床	6	ni da gai ji dian qi chuang
+你大概几点过去	6	ni da gai ji dian guo qu
+你大概几点过来	6	ni da gai ji dian guo lai
+你大概几点集合	6	ni da gai ji dian ji he
+你帮我买点菜	6	ni bang wo mai dian cai
+你帮我充下电	6	ni bang wo chong xia dian
+你帮我关下灯	6	ni bang wo guan xia deng
+你帮我关下空调	6	ni bang wo guan xia kong tiao
+你帮我关下窗	6	ni bang wo guan xia chuang
+你帮我发个位置	6	ni bang wo fa ge wei zhi
+你帮我发个定位	6	ni bang wo fa ge ding wei
+你帮我发个截图	6	ni bang wo fa ge jie tu
+你帮我取个快递	6	ni bang wo qu ge kuai di
+你帮我带杯咖啡	6	ni bang wo dai bei ka fei
+你帮我带瓶水	6	ni bang wo dai ping shui
+你帮我开下灯	6	ni bang wo kai xia deng
+你帮我开个门	6	ni bang wo kai ge men
+你帮我截个图	6	ni bang wo jie ge tu
+你帮我打个电话	6	ni bang wo da ge dian hua
+你帮我找一下	6	ni bang wo zhao yi xia
+你帮我查一下	6	ni bang wo cha yi xia
+你帮我确认一下	6	ni bang wo que ren yi xia
+你帮我签个字	6	ni bang wo qian ge zi
+你帮我订个位置	6	ni bang wo ding ge wei zhi
+你帮我订个房间	6	ni bang wo ding ge fang jian
+你帮我订个酒店	6	ni bang wo ding ge jiu dian
+你帮我试一下	6	ni bang wo shi yi xia
+你帮我预约一下	6	ni bang wo yu yue yi xia
+你开完会再联系	6	ni kai wan hui zai lian xi
+你开完会告诉我	6	ni kai wan hui gao su wo
+你开完会说一声	6	ni kai wan hui shuo yi sheng
+你弄好再联系	6	ni nong hao zai lian xi
+你弄好告诉我	6	ni nong hao gao su wo
+你弄好说一声	6	ni nong hao shuo yi sheng
+你忙完再联系	6	ni mang wan zai lian xi
+你忙完告诉我	6	ni mang wan gao su wo
+你忙完跟我说下	6	ni mang wan gen wo shuo xia
+你快到了喊我	6	ni kuai dao le han wo
+你想买菜吗	6	ni xiang mai cai ma
+你想兜风吗	6	ni xiang dou feng ma
+你想吃个饭吗	6	ni xiang chi ge fan ma
+你想吃夜宵吗	6	ni xiang chi ye xiao ma
+你想吃火锅吗	6	ni xiang chi huo guo ma
+你想吃点东西吗	6	ni xiang chi dian dong xi ma
+你想吃点啥	6	ni xiang chi dian sha
+你想吃烤肉吗	6	ni xiang chi kao rou ma
+你想吃烧烤吗	6	ni xiang chi shao kao ma
+你想吃饭吗	6	ni xiang chi fan ma
+你想唱歌吗	6	ni xiang chang ge ma
+你想喝奶茶吗	6	ni xiang he nai cha ma
+你想拍照吗	6	ni xiang pai zhao ma
+你想散散步吗	6	ni xiang san san bu ma
+你想爬山吗	6	ni xiang pa shan ma
+你想看电影吗	6	ni xiang kan dian ying ma
+你想跑步吗	6	ni xiang pao bu ma
+你想逛街吗	6	ni xiang guang jie ma
+你想逛超市吗	6	ni xiang guang chao shi ma
+你想遛狗吗	6	ni xiang liu gou ma
+你打算几点上班	6	ni da suan ji dian shang ban
+你打算几点下班	6	ni da suan ji dian xia ban
+你打算几点出发	6	ni da suan ji dian chu fa
+你打算几点出门	6	ni da suan ji dian chu men
+你打算几点到	6	ni da suan ji dian dao
+你打算几点到家	6	ni da suan ji dian dao jia
+你打算几点吃饭	6	ni da suan ji dian chi fan
+你打算几点开会	6	ni da suan ji dian kai hui
+你打算几点方便	6	ni da suan ji dian fang bian
+你打算几点走	6	ni da suan ji dian zou
+你打算几点起床	6	ni da suan ji dian qi chuang
+你打算几点集合	6	ni da suan ji dian ji he
+你把原图发我	6	ni ba yuan tu fa wo
+你拿到告诉我	6	ni na dao gao su wo
+你拿到跟我说下	6	ni na dao gen wo shuo xia
+你收货再联系	6	ni shou huo zai lian xi
+你收货告诉我	6	ni shou huo gao su wo
+你收货说一声	6	ni shou huo shuo yi sheng
+你收货跟我说下	6	ni shou huo gen wo shuo xia
+你明天几点下班	6	ni ming tian ji dian xia ban
+你明天几点出发	6	ni ming tian ji dian chu fa
+你明天几点出门	6	ni ming tian ji dian chu men
+你明天几点到	6	ni ming tian ji dian dao
+你明天几点吃饭	6	ni ming tian ji dian chi fan
+你明天几点开会	6	ni ming tian ji dian kai hui
+你明天几点方便	6	ni ming tian ji dian fang bian
+你明天几点走	6	ni ming tian ji dian zou
+你明天几点过去	6	ni ming tian ji dian guo qu
+你明天几点集合	6	ni ming tian ji dian ji he
+你明天在家吗	6	ni ming tian zai jia ma
+你明天方便不	6	ni ming tian fang bian bu
+你明天方便吗	6	ni ming tian fang bian ma
+你明天有安排吗	6	ni ming tian you an pai ma
+你明天有空没	6	ni ming tian you kong mei
+你明天能到吗	6	ni ming tian neng dao ma
+你明天能过来吗	6	ni ming tian neng guo lai ma
+你明天还去吗	6	ni ming tian hai qu ma
+你是不是在北门	6	ni shi bu shi zai bei men
+你是不是在医院	6	ni shi bu shi zai yi yuan
+你是不是在图书馆	6	ni shi bu shi zai tu shu guan
+你是不是在银行	6	ni shi bu shi zai yin hang
+你晚上可以吗	6	ni wan shang ke yi ma
+你晚上方便吗	6	ni wan shang fang bian ma
+你晚上有安排吗	6	ni wan shang you an pai ma
+你晚上还去吗	6	ni wan shang hai qu ma
+你晚上还来吗	6	ni wan shang hai lai ma
+你有事先忙	6	ni you shi xian mang
+你核对下金额	6	ni he dui xia jin e
+你点什么了	6	ni dian shen me le
+你点什么呀	6	ni dian shen me ya
+你点什么好	6	ni dian shen me hao
+你现在上班吗	6	ni xian zai shang ban ma
+你现在可以吗	6	ni xian zai ke yi ma
+你现在方便不	6	ni xian zai fang bian bu
+你现在方便吗	6	ni xian zai fang bian ma
+你现在有事吗	6	ni xian zai you shi ma
+你现在能到吗	6	ni xian zai neng dao ma
+你现在能来吗	6	ni xian zai neng lai ma
+你现在还去吗	6	ni xian zai hai qu ma
+你现在还来吗	6	ni xian zai hai lai ma
+你看完再联系	6	ni kan wan zai lian xi
+你看完告诉我	6	ni kan wan gao su wo
+你看完说一声	6	ni kan wan shuo yi sheng
+你看完跟我说下	6	ni kan wan gen wo shuo xia
+你确认好了吗	6	ni que ren hao le ma
+你确认好告诉我	6	ni que ren hao gao su wo
+你要不要买菜	6	ni yao bu yao mai cai
+你要不要兜风	6	ni yao bu yao dou feng
+你要不要吃个饭	6	ni yao bu yao chi ge fan
+你要不要吃火锅	6	ni yao bu yao chi huo guo
+你要不要吃烤肉	6	ni yao bu yao chi kao rou
+你要不要吃饭	6	ni yao bu yao chi fan
+你要不要唱歌	6	ni yao bu yao chang ge
+你要不要喝咖啡	6	ni yao bu yao he ka fei
+你要不要喝奶茶	6	ni yao bu yao he nai cha
+你要不要打球	6	ni yao bu yao da qiu
+你要不要拍照	6	ni yao bu yao pai zhao
+你要不要爬山	6	ni yao bu yao pa shan
+你要不要逛街	6	ni yao bu yao guang jie
+你要不要遛狗	6	ni yao bu yao liu gou
+你要记得充电	6	ni yao ji de chong dian
+你要记得关灯	6	ni yao ji de guan deng
+你要记得关窗户	6	ni yao ji de guan chuang hu
+你要记得关门	6	ni yao ji de guan men
+你要记得取快递	6	ni yao ji de qu kuai di
+你要记得带伞	6	ni yao ji de dai san
+你要记得带充电宝	6	ni yao ji de dai chong dian bao
+你要记得带口罩	6	ni yao ji de dai kou zhao
+你要记得带外套	6	ni yao ji de dai wai tao
+你要记得带手机	6	ni yao ji de dai shou ji
+你要记得带杯子	6	ni yao ji de dai bei zi
+你要记得带水	6	ni yao ji de dai shui
+你要记得带钥匙	6	ni yao ji de dai yao shi
+你要记得穿外套	6	ni yao ji de chuan wai tao
+你订什么了	6	ni ding shen me le
+你订什么呀	6	ni ding shen me ya
+你订什么好	6	ni ding shen me hao
+你订点什么	6	ni ding dian shen me
+你记得关空调	6	ni ji de guan kong tiao
+你记得关窗户	6	ni ji de guan chuang hu
+你记得回我消息	6	ni ji de hui wo xiao xi
+你记得带伞	6	ni ji de dai san
+你记得带充电宝	6	ni ji de dai chong dian bao
+你记得带水	6	ni ji de dai shui
+你记得拿外卖	6	ni ji de na wai mai
+你记得拿钥匙	6	ni ji de na yao shi
+你记得穿外套	6	ni ji de chuan wai tao
+你记得给我打电话	6	ni ji de gei wo da dian hua
+你还在便利店吗	6	ni hai zai bian li dian ma
+你还在停车场吗	6	ni hai zai ting che chang ma
+你还在公交站吗	6	ni hai zai gong jiao zhan ma
+你还在公交车上吗	6	ni hai zai gong jiao che shang ma
+你还在公司吗	6	ni hai zai gong si ma
+你还在办公室吗	6	ni hai zai ban gong shi ma
+你还在北门吗	6	ni hai zai bei men ma
+你还在医院吗	6	ni hai zai yi yuan ma
+你还在南门吗	6	ni hai zai nan men ma
+你还在商场吗	6	ni hai zai shang chang ma
+你还在图书馆吗	6	ni hai zai tu shu guan ma
+你还在地铁上吗	6	ni hai zai di tie shang ma
+你还在外面吗	6	ni hai zai wai mian ma
+你还在学校门口吗	6	ni hai zai xue xiao men kou ma
+你还在店门口吗	6	ni hai zai dian men kou ma
+你还在教室吗	6	ni hai zai jiao shi ma
+你还在服务区吗	6	ni hai zai fu wu qu ma
+你还在机场吗	6	ni hai zai ji chang ma
+你还在楼上吗	6	ni hai zai lou shang ma
+你还在楼下吗	6	ni hai zai lou xia ma
+你还在火车站吗	6	ni hai zai huo che zhan ma
+你还在菜市场吗	6	ni hai zai cai shi chang ma
+你还在路口吗	6	ni hai zai lu kou ma
+你还在车库吗	6	ni hai zai che ku ma
+你还在车站吗	6	ni hai zai che zhan ma
+你还在车里吗	6	ni hai zai che li ma
+你还在酒店吗	6	ni hai zai jiu dian ma
+你还在银行吗	6	ni hai zai yin hang ma
+你还在门口吗	6	ni hai zai men kou ma
+你还在高铁站吗	6	ni hai zai gao tie zhan ma
+你还没上车	6	ni hai mei shang che
+你还没下车	6	ni hai mei xia che
+你还没买好票	6	ni hai mei mai hao piao
+你还没出发	6	ni hai mei chu fa
+你还没出地铁	6	ni hai mei chu di tie
+你还没到公司	6	ni hai mei dao gong si
+你还没到学校	6	ni hai mei dao xue xiao
+你还没到站	6	ni hai mei dao zhan
+你还没到酒店	6	ni hai mei dao jiu dian
+你还没吃东西	6	ni hai mei chi dong xi
+你还没吃午饭	6	ni hai mei chi wu fan
+你还没吃完饭	6	ni hai mei chi wan fan
+你还没吃早饭	6	ni hai mei chi zao fan
+你还没回到家	6	ni hai mei hui dao jia
+你还没坐下	6	ni hai mei zuo xia
+你还没开完会	6	ni hai mei kai wan hui
+你还没忙完	6	ni hai mei mang wan
+你还没拿到快递	6	ni hai mei na dao kuai di
+你还没收到快递	6	ni hai mei shou dao kuai di
+你还没收到消息	6	ni hai mei shou dao xiao xi
+你还没洗完澡	6	ni hai mei xi wan zao
+你还没洗澡	6	ni hai mei xi zao
+你还没看到消息	6	ni hai mei kan dao xiao xi
+你还没订好酒店	6	ni hai mei ding hao jiu dian
+你还没过安检	6	ni hai mei guo an jian
+你还没进小区	6	ni hai mei jin xiao qu
+你还没进门	6	ni hai mei jin men
+你还要多久	6	ni hai yao duo jiu
+你进站再联系	6	ni jin zhan zai lian xi
+你进站告诉我	6	ni jin zhan gao su wo
+你进站跟我说下	6	ni jin zhan gen wo shuo xia
+你那边下雨吗	6	ni na bian xia yu ma
+你那边几点上班	6	ni na bian ji dian shang ban
+你那边几点下班	6	ni na bian ji dian xia ban
+你那边几点关门	6	ni na bian ji dian guan men
+你那边几点出发	6	ni na bian ji dian chu fa
+你那边几点出门	6	ni na bian ji dian chu men
+你那边几点吃饭	6	ni na bian ji dian chi fan
+你那边几点开会	6	ni na bian ji dian kai hui
+你那边几点开门	6	ni na bian ji dian kai men
+你那边几点方便	6	ni na bian ji dian fang bian
+你那边几点走	6	ni na bian ji dian zou
+你那边几点起床	6	ni na bian ji dian qi chuang
+你那边几点集合	6	ni na bian ji dian ji he
+你醒了告诉我	6	ni xing le gao su wo
+你醒了说一声	6	ni xing le shuo yi sheng
+你醒了跟我说下	6	ni xing le gen wo shuo xia
+停车券怎么用	6	ting che quan zen me yong
+傅立叶变换	6	fu li ye bian huan
+充电器在你那吗	6	chong dian qi zai ni na ma
+充电器在哪儿	6	chong dian qi zai na er
+充电器带了吗	6	chong dian qi dai le ma
+充电器带了没	6	chong dian qi dai le mei
+充电器忘带了	6	chong dian qi wang dai le
+充电器找不到了	6	chong dian qi zhao bu dao le
+充电器找到了吗	6	chong dian qi zhao dao le ma
+充电器放哪了	6	chong dian qi fang na le
+充电宝在你那吗	6	chong dian bao zai ni na ma
+充电宝带了吗	6	chong dian bao dai le ma
+充电宝带了没	6	chong dian bao dai le mei
+充电宝忘带了	6	chong dian bao wang dai le
+充电宝找到了吗	6	chong dian bao zhao dao le ma
+充电宝拿了没	6	chong dian bao na le mei
+充电宝放哪了	6	chong dian bao fang na le
+充电线带了吗	6	chong dian xian dai le ma
+充电线带了没	6	chong dian xian dai le mei
+充电线忘带了	6	chong dian xian wang dai le
+充电线找不到了	6	chong dian xian zhao bu dao le
+充电线拿了没	6	chong dian xian na le mei
+充电线放哪了	6	chong dian xian fang na le
+充电线放哪儿了	6	chong dian xian fang na er le
+先按这个来	6	xian an zhe ge lai
+公交卡忘带了	6	gong jiao ka wang dai le
+公交车几点的	6	gong jiao che ji dian de
+公交车到哪了	6	gong jiao che dao na le
+具体位置发给我	6	ju ti wei zhi fa gei wo
+具体位置在哪里	6	ju ti wei zhi zai na li
+具体地址发给你了	6	ju ti di zhi fa gei ni le
+具体地址发给我	6	ju ti di zhi fa gei wo
+具体地址发过去了	6	ju ti di zhi fa guo qu le
+具体地址发过来吧	6	ju ti di zhi fa guo lai ba
+具体地址在哪	6	ju ti di zhi zai na
+再帮我买点菜	6	zai bang wo mai dian cai
+再帮我充下电	6	zai bang wo chong xia dian
+再帮我关一下门	6	zai bang wo guan yi xia men
+再帮我关下灯	6	zai bang wo guan xia deng
+再帮我关下空调	6	zai bang wo guan xia kong tiao
+再帮我发个位置	6	zai bang wo fa ge wei zhi
+再帮我发个定位	6	zai bang wo fa ge ding wei
+再帮我发个截图	6	zai bang wo fa ge jie tu
+再帮我发个链接	6	zai bang wo fa ge lian jie
+再帮我取个快递	6	zai bang wo qu ge kuai di
+再帮我复印一下	6	zai bang wo fu yin yi xia
+再帮我带杯咖啡	6	zai bang wo dai bei ka fei
+再帮我带瓶水	6	zai bang wo dai ping shui
+再帮我开下灯	6	zai bang wo kai xia deng
+再帮我开个门	6	zai bang wo kai ge men
+再帮我截个图	6	zai bang wo jie ge tu
+再帮我打个电话	6	zai bang wo da ge dian hua
+再帮我打印一下	6	zai bang wo da yin yi xia
+再帮我找一下	6	zai bang wo zhao yi xia
+再帮我拍个照	6	zai bang wo pai ge zhao
+再帮我拍张照片	6	zai bang wo pai zhang zhao pian
+再帮我查一下	6	zai bang wo cha yi xia
+再帮我留个位置	6	zai bang wo liu ge wei zhi
+再帮我看下价格	6	zai bang wo kan xia jia ge
+再帮我签个字	6	zai bang wo qian ge zi
+再帮我约个时间	6	zai bang wo yue ge shi jian
+再帮我订个位置	6	zai bang wo ding ge wei zhi
+再帮我订个房间	6	zai bang wo ding ge fang jian
+再帮我订个酒店	6	zai bang wo ding ge jiu dian
+再帮我试一下	6	zai bang wo shi yi xia
+再帮我问下价格	6	zai bang wo wen xia jia ge
+再帮我预约一下	6	zai bang wo yu yue yi xia
+再来一份吧	6	zai lai yi fen ba
+准备去买菜	6	zhun bei qu mai cai
+准备去兜风	6	zhun bei qu dou feng
+准备去吃个饭	6	zhun bei qu chi ge fan
+准备去吃夜宵	6	zhun bei qu chi ye xiao
+准备去吃火锅	6	zhun bei qu chi huo guo
+准备去吃点东西	6	zhun bei qu chi dian dong xi
+准备去吃烤肉	6	zhun bei qu chi kao rou
+准备去吃烧烤	6	zhun bei qu chi shao kao
+准备去吃饭	6	zhun bei qu chi fan
+准备去喝咖啡	6	zhun bei qu he ka fei
+准备去喝奶茶	6	zhun bei qu he nai cha
+准备去打球	6	zhun bei qu da qiu
+准备去拍照	6	zhun bei qu pai zhao
+准备去游泳	6	zhun bei qu you yong
+准备去爬山	6	zhun bei qu pa shan
+准备去看电影	6	zhun bei qu kan dian ying
+准备去跑步	6	zhun bei qu pao bu
+准备去逛超市	6	zhun bei qu guang chao shi
+出差回来了吗	6	chu chai hui lai le ma
+出门小心点	6	chu men xiao xin dian
+出门左手边	6	chu men zuo shou bian
+出门记得充电	6	chu men ji de chong dian
+出门记得关灯	6	chu men ji de guan deng
+出门记得关空调	6	chu men ji de guan kong tiao
+出门记得关窗户	6	chu men ji de guan chuang hu
+出门记得关门	6	chu men ji de guan men
+出门记得带充电器	6	chu men ji de dai chong dian qi
+出门记得带充电宝	6	chu men ji de dai chong dian bao
+出门记得带口罩	6	chu men ji de dai kou zhao
+出门记得带外套	6	chu men ji de dai wai tao
+出门记得带手机	6	chu men ji de dai shou ji
+出门记得带水	6	chu men ji de dai shui
+出门记得带钥匙	6	chu men ji de dai yao shi
+出门记得拿外卖	6	chu men ji de na wai mai
+出门记得拿快递	6	chu men ji de na kuai di
+出门记得穿外套	6	chu men ji de chuan wai tao
+刚出太阳了	6	gang chu tai yang le
+刚刚在开会	6	gang gang zai kai hui
+刚刚在开车	6	gang gang zai kai che
+刚刚没听到	6	gang gang mei ting dao
+刚刚没听清	6	gang gang mei ting qing
+刚刚没回你	6	gang gang mei hui ni
+刚刚没注意	6	gang gang mei zhu yi
+刚才在开会	6	gang cai zai kai hui
+刚才在开车	6	gang cai zai kai che
+刚才在忙没听到	6	gang cai zai mang mei ting dao
+刚才在忙没回你	6	gang cai zai mang mei hui ni
+刚才在忙没接到	6	gang cai zai mang mei jie dao
+刚才在忙没注意	6	gang cai zai mang mei zhu yi
+刚才在忙没看到	6	gang cai zai mang mei kan dao
+刚才没听到	6	gang cai mei ting dao
+刚才没回你	6	gang cai mei hui ni
+刚才没接到	6	gang cai mei jie dao
+刚才没看到消息	6	gang cai mei kan dao xiao xi
+别忘了关空调	6	bie wang le guan kong tiao
+别忘了关窗户	6	bie wang le guan chuang hu
+别忘了关门	6	bie wang le guan men
+别忘了回我消息	6	bie wang le hui wo xiao xi
+别忘了带充电器	6	bie wang le dai chong dian qi
+别忘了带口罩	6	bie wang le dai kou zhao
+别忘了带外套	6	bie wang le dai wai tao
+别忘了穿外套	6	bie wang le chuan wai tao
+别忘喂猫	6	bie wang wei mao
+别忘带伞	6	bie wang dai san
+到了地铁站再说	6	dao le di tie zhan zai shuo
+到了我给你打	6	dao le wo gei ni da
+到了服务区再说	6	dao le fu wu qu zai shuo
+到了机场再说	6	dao le ji chang zai shuo
+到了路口再说	6	dao le lu kou zai shuo
+到了车站再说	6	dao le che zhan zai shuo
+到楼下了吗	6	dao lou xia le ma
+到货了通知我	6	dao huo le tong zhi wo
+到门口了吗	6	dao men kou le ma
+前面堵车吗	6	qian mian du che ma
+动车几点出发	6	dong che ji dian chu fa
+动车到哪了	6	dong che dao na le
+动车晚点了吗	6	dong che wan dian le ma
+包裹到了没有	6	bao guo dao le mei you
+包裹拿到了吗	6	bao guo na dao le ma
+包裹拿到没有	6	bao guo na dao mei you
+包裹收到了吗	6	bao guo shou dao le ma
+包裹收到了吧	6	bao guo shou dao le ba
+包裹收到了没	6	bao guo shou dao le mei
+包裹收到啦	6	bao guo shou dao la
+包裹收到没有	6	bao guo shou dao mei you
+包裹送到了吗	6	bao guo song dao le ma
+包裹送到哪了	6	bao guo song dao na le
+医保卡忘带了	6	yi bao ka wang dai le
+医保卡拿了没	6	yi bao ka na le mei
+医保卡放哪儿了	6	yi bao ka fang na er le
+午饭吃了吗	6	wu fan chi le ma
+单号发一下吧	6	dan hao fa yi xia ba
+单号发你了	6	dan hao fa ni le
+单号发我了吗	6	dan hao fa wo le ma
+单号发给你了	6	dan hao fa gei ni le
+单号发给我	6	dan hao fa gei wo
+单号发过去了	6	dan hao fa guo qu le
+单号发过来吧	6	dan hao fa guo lai ba
+单号我发你了	6	dan hao wo fa ni le
+原图发一下吧	6	yuan tu fa yi xia ba
+原图发你了	6	yuan tu fa ni le
+原图发我一下	6	yuan tu fa wo yi xia
+原图发我一份	6	yuan tu fa wo yi fen
+原图发我了吗	6	yuan tu fa wo le ma
+原图发我看看	6	yuan tu fa wo kan kan
+原图发给你了	6	yuan tu fa gei ni le
+原图发给我	6	yuan tu fa gei wo
+原图发过去了	6	yuan tu fa guo qu le
+原图发过来吧	6	yuan tu fa guo lai ba
+原图我发你了	6	yuan tu wo fa ni le
+原图收到了吗	6	yuan tu shou dao le ma
+原图有吗	6	yuan tu you ma
+原图给我发一下	6	yuan tu gei wo fa yi xia
+发到群里了吗	6	fa dao qun li le ma
+发张清楚的	6	fa zhang qing chu de
+发票发一下吧	6	fa piao fa yi xia ba
+发票发你了	6	fa piao fa ni le
+发票发我了吗	6	fa piao fa wo le ma
+发票发给你了	6	fa piao fa gei ni le
+发票发过去了	6	fa piao fa guo qu le
+发票发过来吧	6	fa piao fa guo lai ba
+发票我发你了	6	fa piao wo fa ni le
+发票我收到了	6	fa piao wo shou dao le
+发票拿到了吗	6	fa piao na dao le ma
+发票拿到没有	6	fa piao na dao mei you
+发票收到了吗	6	fa piao shou dao le ma
+发票收到了吧	6	fa piao shou dao le ba
+发票收到了没	6	fa piao shou dao le mei
+发票收到啦	6	fa piao shou dao la
+发票收到没有	6	fa piao shou dao mei you
+发票给我发一下	6	fa piao gei wo fa yi xia
+取件码发你了	6	qu jian ma fa ni le
+取件码发过去了	6	qu jian ma fa guo qu le
+取件码发过来吧	6	qu jian ma fa guo lai ba
+取件码找不到	6	qu jian ma zhao bu dao
+取餐号发给我	6	qu can hao fa gei wo
+取餐码发一下吧	6	qu can ma fa yi xia ba
+取餐码发你了	6	qu can ma fa ni le
+取餐码发我一下	6	qu can ma fa wo yi xia
+取餐码发我了吗	6	qu can ma fa wo le ma
+取餐码发给我	6	qu can ma fa gei wo
+取餐码发过去了	6	qu can ma fa guo qu le
+取餐码发过来吧	6	qu can ma fa guo lai ba
+取餐码我发你了	6	qu can ma wo fa ni le
+取餐码给我发一下	6	qu can ma gei wo fa yi xia
+口罩在你那吗	6	kou zhao zai ni na ma
+口罩在哪儿	6	kou zhao zai na er
+口罩带了吗	6	kou zhao dai le ma
+口罩带了没	6	kou zhao dai le mei
+口罩忘带了	6	kou zhao wang dai le
+口罩找到了吗	6	kou zhao zhao dao le ma
+口罩放哪了	6	kou zhao fang na le
+口罩放哪儿了	6	kou zhao fang na er le
+叫到号了	6	jiao dao hao le
+叫到号了吗	6	jiao dao hao le ma
+可以加急吗	6	ke yi jia ji ma
+可以合并发货吗	6	ke yi he bing fa huo ma
+可以帮我关下窗吗	6	ke yi bang wo guan xia chuang ma
+可以编辑吗	6	ke yi bian ji ma
+可以退货吗	6	ke yi tui huo ma
+司机电话发给我	6	si ji dian hua fa gei wo
+吃完饭再说吧	6	chi wan fan zai shuo ba
+吃过早饭了吗	6	chi guo zao fan le ma
+合同拿到了吗	6	he tong na dao le ma
+合同拿到没有	6	he tong na dao mei you
+合同收到了吗	6	he tong shou dao le ma
+合同收到了吧	6	he tong shou dao le ba
+合同收到了没	6	he tong shou dao le mei
+合同收到没有	6	he tong shou dao mei you
+合同送到了吗	6	he tong song dao le ma
+合同送到哪了	6	he tong song dao na le
+名字发一下吧	6	ming zi fa yi xia ba
+名字发你了	6	ming zi fa ni le
+名字发给你了	6	ming zi fa gei ni le
+名字发给我	6	ming zi fa gei wo
+名字发过去了	6	ming zi fa guo qu le
+名字发过来吧	6	ming zi fa guo lai ba
+名字我发你了	6	ming zi wo fa ni le
+名字给我发一下	6	ming zi gei wo fa yi xia
+听得见我吗	6	ting de jian wo ma
+周五几点上班	6	zhou wu ji dian shang ban
+周五几点下班	6	zhou wu ji dian xia ban
+周五几点出发	6	zhou wu ji dian chu fa
+周五几点出门	6	zhou wu ji dian chu men
+周五几点到站	6	zhou wu ji dian dao zhan
+周五几点吃饭	6	zhou wu ji dian chi fan
+周五几点回来	6	zhou wu ji dian hui lai
+周五几点开会	6	zhou wu ji dian kai hui
+周五几点放学	6	zhou wu ji dian fang xue
+周五几点方便	6	zhou wu ji dian fang bian
+周五几点结束	6	zhou wu ji dian jie shu
+周五几点起床	6	zhou wu ji dian qi chuang
+周五几点过去	6	zhou wu ji dian guo qu
+周五几点过来	6	zhou wu ji dian guo lai
+周五几点集合	6	zhou wu ji dian ji he
+周末上班吗	6	zhou mo shang ban ma
+周末几点上班	6	zhou mo ji dian shang ban
+周末几点下班	6	zhou mo ji dian xia ban
+周末几点关门	6	zhou mo ji dian guan men
+周末几点出发	6	zhou mo ji dian chu fa
+周末几点出门	6	zhou mo ji dian chu men
+周末几点到公司	6	zhou mo ji dian dao gong si
+周末几点到家	6	zhou mo ji dian dao jia
+周末几点到站	6	zhou mo ji dian dao zhan
+周末几点回来	6	zhou mo ji dian hui lai
+周末几点开会	6	zhou mo ji dian kai hui
+周末几点开门	6	zhou mo ji dian kai men
+周末几点方便	6	zhou mo ji dian fang bian
+周末几点有空	6	zhou mo ji dian you kong
+周末几点睡觉	6	zhou mo ji dian shui jiao
+周末几点结束	6	zhou mo ji dian jie shu
+周末几点走	6	zhou mo ji dian zou
+周末几点起床	6	zhou mo ji dian qi chuang
+周末几点过去	6	zhou mo ji dian guo qu
+周末几点过来	6	zhou mo ji dian guo lai
+周末去买菜吗	6	zhou mo qu mai cai ma
+周末去兜风吗	6	zhou mo qu dou feng ma
+周末去吃个饭吗	6	zhou mo qu chi ge fan ma
+周末去吃火锅吗	6	zhou mo qu chi huo guo ma
+周末去吃点东西吗	6	zhou mo qu chi dian dong xi ma
+周末去吃饭吗	6	zhou mo qu chi fan ma
+周末去唱歌吗	6	zhou mo qu chang ge ma
+周末去喝咖啡吗	6	zhou mo qu he ka fei ma
+周末去喝奶茶吗	6	zhou mo qu he nai cha ma
+周末去打球吗	6	zhou mo qu da qiu ma
+周末去拍照吗	6	zhou mo qu pai zhao ma
+周末去散散步吗	6	zhou mo qu san san bu ma
+周末去散步吗	6	zhou mo qu san bu ma
+周末去看展吗	6	zhou mo qu kan zhan ma
+周末去看电影吗	6	zhou mo qu kan dian ying ma
+周末去跑步吗	6	zhou mo qu pao bu ma
+周末去逛街吗	6	zhou mo qu guang jie ma
+周末去逛超市吗	6	zhou mo qu guang chao shi ma
+周末去遛狗吗	6	zhou mo qu liu gou ma
+周末可以吗	6	zhou mo ke yi ma
+周末可以过来吗	6	zhou mo ke yi guo lai ma
+周末方便不	6	zhou mo fang bian bu
+周末方便吗	6	zhou mo fang bian ma
+周末有事吗	6	zhou mo you shi ma
+周末有安排吗	6	zhou mo you an pai ma
+周末有时间吗	6	zhou mo you shi jian ma
+周末能到吗	6	zhou mo neng dao ma
+周末能来吗	6	zhou mo neng lai ma
+周末能过来吗	6	zhou mo neng guo lai ma
+周末还去吗	6	zhou mo hai qu ma
+咖啡到了没有	6	ka fei dao le mei you
+咖啡拿到了吗	6	ka fei na dao le ma
+咖啡拿到没有	6	ka fei na dao mei you
+咖啡收到了吗	6	ka fei shou dao le ma
+咖啡收到了吧	6	ka fei shou dao le ba
+咖啡收到了没	6	ka fei shou dao le mei
+咖啡收到没有	6	ka fei shou dao mei you
+咖啡送到了吗	6	ka fei song dao le ma
+咱们几点上班	6	zan men ji dian shang ban
+咱们几点下班	6	zan men ji dian xia ban
+咱们几点出发	6	zan men ji dian chu fa
+咱们几点出门	6	zan men ji dian chu men
+咱们几点到	6	zan men ji dian dao
+咱们几点到公司	6	zan men ji dian dao gong si
+咱们几点到家	6	zan men ji dian dao jia
+咱们几点到站	6	zan men ji dian dao zhan
+咱们几点回来	6	zan men ji dian hui lai
+咱们几点开会	6	zan men ji dian kai hui
+咱们几点方便	6	zan men ji dian fang bian
+咱们几点有空	6	zan men ji dian you kong
+咱们几点睡觉	6	zan men ji dian shui jiao
+咱们几点结束	6	zan men ji dian jie shu
+咱们几点走	6	zan men ji dian zou
+咱们几点起床	6	zan men ji dian qi chuang
+咱们几点过去	6	zan men ji dian guo qu
+咱们几点过来	6	zan men ji dian guo lai
+咱们去买菜吧	6	zan men qu mai cai ba
+咱们去兜风吧	6	zan men qu dou feng ba
+咱们去吃个饭吧	6	zan men qu chi ge fan ba
+咱们去吃火锅吧	6	zan men qu chi huo guo ba
+咱们去吃点东西吧	6	zan men qu chi dian dong xi ba
+咱们去唱歌吧	6	zan men qu chang ge ba
+咱们去喝咖啡吧	6	zan men qu he ka fei ba
+咱们去喝奶茶吧	6	zan men qu he nai cha ba
+咱们去打球吧	6	zan men qu da qiu ba
+咱们去拍照吧	6	zan men qu pai zhao ba
+咱们去散步吧	6	zan men qu san bu ba
+咱们去游泳吧	6	zan men qu you yong ba
+咱们去看展吧	6	zan men qu kan zhan ba
+咱们去看电影吧	6	zan men qu kan dian ying ba
+咱们去逛街吧	6	zan men qu guang jie ba
+咱们去逛超市吧	6	zan men qu guang chao shi ba
+咱们去遛狗吧	6	zan men qu liu gou ba
+图片发一下吧	6	tu pian fa yi xia ba
+图片发你了	6	tu pian fa ni le
+图片发我一下	6	tu pian fa wo yi xia
+图片发我一份	6	tu pian fa wo yi fen
+图片发过来吧	6	tu pian fa guo lai ba
+图片我发你了	6	tu pian wo fa ni le
+图片没发出去	6	tu pian mei fa chu qu
+图片给我发一下	6	tu pian gei wo fa yi xia
+地址发你了	6	di zhi fa ni le
+地址发给你了	6	di zhi fa gei ni le
+地址发过去了	6	di zhi fa guo qu le
+地址发过来吧	6	di zhi fa guo lai ba
+地址我发你了	6	di zhi wo fa ni le
+地址改了吗	6	di zhi gai le ma
+地址给我发一下	6	di zhi gei wo fa yi xia
+地铁几点出发	6	di tie ji dian chu fa
+地铁几点到	6	di tie ji dian dao
+地铁几点的	6	di tie ji dian de
+地铁晚点了吗	6	di tie wan dian le ma
+地铁站怎么走	6	di tie zhan zen me zou
+填好以后发给我	6	tian hao yi hou fa gei wo
+外卖到了没有	6	wai mai dao le mei you
+外卖拿到了吗	6	wai mai na dao le ma
+外卖拿到没有	6	wai mai na dao mei you
+外卖收到了吗	6	wai mai shou dao le ma
+外卖收到了吧	6	wai mai shou dao le ba
+外卖收到了没	6	wai mai shou dao le mei
+外卖收到啦	6	wai mai shou dao la
+外卖收到没有	6	wai mai shou dao mei you
+外卖点好了吗	6	wai mai dian hao le ma
+外卖送到了吗	6	wai mai song dao le ma
+外套丢了怎么办	6	wai tao diu le zen me ban
+外套在你那吗	6	wai tao zai ni na ma
+外套在哪儿	6	wai tao zai na er
+外套带了吗	6	wai tao dai le ma
+外套带了没	6	wai tao dai le mei
+外套忘带了	6	wai tao wang dai le
+外套找不到了	6	wai tao zhao bu dao le
+外套找到了吗	6	wai tao zhao dao le ma
+外套拿了没	6	wai tao na le mei
+外套放哪了	6	wai tao fang na le
+外面下雨吗	6	wai mian xia yu ma
+外面风很大	6	wai mian feng hen da
+多来一份米饭	6	duo lai yi fen mi fan
+大家出发了吗	6	da jia chu fa le ma
+大巴几点出发	6	da ba ji dian chu fa
+大巴几点的	6	da ba ji dian de
+大巴晚点了吗	6	da ba wan dian le ma
+奶茶到了没有	6	nai cha dao le mei you
+奶茶拿到了吗	6	nai cha na dao le ma
+奶茶拿到没有	6	nai cha na dao mei you
+奶茶收到了吗	6	nai cha shou dao le ma
+奶茶收到了吧	6	nai cha shou dao le ba
+奶茶收到了没	6	nai cha shou dao le mei
+奶茶收到没有	6	nai cha shou dao mei you
+奶茶送到了吗	6	nai cha song dao le ma
+奶茶送到哪了	6	nai cha song dao na le
+字幕不同步	6	zi mu bu tong bu
+字有点小	6	zi you dian xiao
+学生证在哪儿	6	xue sheng zheng zai na er
+学生证带了吗	6	xue sheng zheng dai le ma
+学生证带了没	6	xue sheng zheng dai le mei
+学生证忘带了	6	xue sheng zheng wang dai le
+学生证找不到了	6	xue sheng zheng zhao bu dao le
+学生证找到了吗	6	xue sheng zheng zhao dao le ma
+学生证拿了没	6	xue sheng zheng na le mei
+学生证放哪了	6	xue sheng zheng fang na le
+孩子放学了吗	6	hai zi fang xue le ma
+定位发给你了	6	ding wei fa gei ni le
+定位发给我	6	ding wei fa gei wo
+定位发过去了	6	ding wei fa guo qu le
+定位发过来吧	6	ding wei fa guo lai ba
+定位我发你了	6	ding wei wo fa ni le
+定位给我发一下	6	ding wei gei wo fa yi xia
+家里没菜了	6	jia li mei cai le
+家长会什么时候	6	jia zhang hui shen me shi hou
+家长会几点开	6	jia zhang hui ji dian kai
+寄回去多少钱	6	ji hui qu duo shao qian
+小龙虾多少钱	6	xiao long xia duo shao qian
+就剩两站了	6	jiu sheng liang zhan le
+就在一楼大厅	6	jiu zai yi lou da ting
+就在停车场	6	jiu zai ting che chang
+就在公交车上	6	jiu zai gong jiao che shang
+就在公司楼下	6	jiu zai gong si lou xia
+就在办公室	6	jiu zai ban gong shi
+就在北门	6	jiu zai bei men
+就在医院	6	jiu zai yi yuan
+就在南门	6	jiu zai nan men
+就在商场	6	jiu zai shang chang
+就在图书馆	6	jiu zai tu shu guan
+就在地铁上	6	jiu zai di tie shang
+就在地铁口	6	jiu zai di tie kou
+就在外面	6	jiu zai wai mian
+就在学校门口	6	jiu zai xue xiao men kou
+就在家里	6	jiu zai jia li
+就在家门口	6	jiu zai jia men kou
+就在小区门口	6	jiu zai xiao qu men kou
+就在店门口	6	jiu zai dian men kou
+就在教室	6	jiu zai jiao shi
+就在机场	6	jiu zai ji chang
+就在楼上	6	jiu zai lou shang
+就在火车站	6	jiu zai huo che zhan
+就在电影院	6	jiu zai dian ying yuan
+就在电梯口	6	jiu zai dian ti kou
+就在菜市场	6	jiu zai cai shi chang
+就在超市	6	jiu zai chao shi
+就在车上	6	jiu zai che shang
+就在车库	6	jiu zai che ku
+就在车站	6	jiu zai che zhan
+就在车里	6	jiu zai che li
+就在酒店	6	jiu zai jiu dian
+就在银行	6	jiu zai yin hang
+就在高铁站	6	jiu zai gao tie zhan
+已经上车了	6	yi jing shang che le
+帮我买点菜	6	bang wo mai dian cai
+帮我充下电	6	bang wo chong xia dian
+帮我关一下门	6	bang wo guan yi xia men
+帮我关下灯	6	bang wo guan xia deng
+帮我关下空调	6	bang wo guan xia kong tiao
+帮我发个位置	6	bang wo fa ge wei zhi
+帮我发个定位	6	bang wo fa ge ding wei
+帮我发个截图	6	bang wo fa ge jie tu
+帮我发个链接	6	bang wo fa ge lian jie
+帮我取个快递	6	bang wo qu ge kuai di
+帮我复印一下	6	bang wo fu yin yi xia
+帮我带杯咖啡	6	bang wo dai bei ka fei
+帮我开个热点	6	bang wo kai ge re dian
+帮我打印一下	6	bang wo da yin yi xia
+帮我拍张照片	6	bang wo pai zhang zhao pian
+帮我换一个码	6	bang wo huan yi ge ma
+帮我检查一下	6	bang wo jian cha yi xia
+帮我看下价格	6	bang wo kan xia jia ge
+帮我看下时间	6	bang wo kan xia shi jian
+帮我确认一下	6	bang wo que ren yi xia
+帮我联系一下	6	bang wo lian xi yi xia
+帮我订个位置	6	bang wo ding ge wei zhi
+帮我订个房间	6	bang wo ding ge fang jian
+帮我试一下	6	bang wo shi yi xia
+帮我问下价格	6	bang wo wen xia jia ge
+帮我预约一下	6	bang wo yu yue yi xia
+平板带了吗	6	ping ban dai le ma
+平板带了没	6	ping ban dai le mei
+平板忘带了	6	ping ban wang dai le
+平板找不到了	6	ping ban zhao bu dao le
+平板找到了吗	6	ping ban zhao dao le ma
+平板拿了没	6	ping ban na le mei
+平板放哪了	6	ping ban fang na le
+平板放哪儿了	6	ping ban fang na er le
+开学时间是几号	6	kai xue shi jian shi ji hao
+开票信息发你了	6	kai piao xin xi fa ni le
+开票信息发给我	6	kai piao xin xi fa gei wo
+开票资料发我	6	kai piao zi liao fa wo
+开车慢一点	6	kai che man yi dian
+当天发货吗	6	dang tian fa huo ma
+忘了看手机	6	wang le kan shou ji
+快到公交站了	6	kuai dao gong jiao zhan le
+快到地铁口了	6	kuai dao di tie kou le
+快到地铁站了	6	kuai dao di tie zhan le
+快到学校门口了	6	kuai dao xue xiao men kou le
+快到家门口了	6	kuai dao jia men kou le
+快到服务区了	6	kuai dao fu wu qu le
+快到机场了	6	kuai dao ji chang le
+快到楼下了	6	kuai dao lou xia le
+快到电梯口了	6	kuai dao dian ti kou le
+快到站了吗	6	kuai dao zhan le ma
+快到酒店门口了	6	kuai dao jiu dian men kou le
+快到高铁站了	6	kuai dao gao tie zhan le
+快递到了没有	6	kuai di dao le mei you
+快递单号发一下吧	6	kuai di dan hao fa yi xia ba
+快递单号发你了	6	kuai di dan hao fa ni le
+快递单号发我了吗	6	kuai di dan hao fa wo le ma
+快递单号发过来吧	6	kuai di dan hao fa guo lai ba
+快递地址发给我	6	kuai di di zhi fa gei wo
+快递地址发过来吧	6	kuai di di zhi fa guo lai ba
+快递收到了吗	6	kuai di shou dao le ma
+快递收到了吧	6	kuai di shou dao le ba
+快递收到了没	6	kuai di shou dao le mei
+快递收到没有	6	kuai di shou dao mei you
+快递放哪里了	6	kuai di fang na li le
+快递柜没开	6	kuai di gui mei kai
+快递被拿走了	6	kuai di bei na zou le
+快递送到了吗	6	kuai di song dao le ma
+快递送到哪了	6	kuai di song dao na le
+想喝点什么	6	xiang he dian shen me
+我一会儿再告诉你	6	wo yi hui er zai gao su ni
+我一会儿再看看	6	wo yi hui er zai kan kan
+我一会儿再给你打	6	wo yi hui er zai gei ni da
+我一会儿再聊吧	6	wo yi hui er zai liao ba
+我一会儿再联系	6	wo yi hui er zai lian xi
+我一会儿去找你	6	wo yi hui er qu zhao ni
+我一会儿去接你	6	wo yi hui er qu jie ni
+我一会儿发给你	6	wo yi hui er fa gei ni
+我一会儿打给你	6	wo yi hui er da gei ni
+我一会儿来接你	6	wo yi hui er lai jie ni
+我一会儿联系你	6	wo yi hui er lian xi ni
+我一会儿跟你说	6	wo yi hui er gen ni shuo
+我上高铁了	6	wo shang gao tie le
+我下午再告诉你	6	wo xia wu zai gao su ni
+我下午再看看	6	wo xia wu zai kan kan
+我下午再给你打	6	wo xia wu zai gei ni da
+我下午再聊吧	6	wo xia wu zai liao ba
+我下午再联系	6	wo xia wu zai lian xi
+我下午去找你	6	wo xia wu qu zhao ni
+我下午去接你	6	wo xia wu qu jie ni
+我下午发给你	6	wo xia wu fa gei ni
+我下午回你消息	6	wo xia wu hui ni xiao xi
+我下午帮你看看	6	wo xia wu bang ni kan kan
+我下午打给你	6	wo xia wu da gei ni
+我下午来接你	6	wo xia wu lai jie ni
+我下午给你回电话	6	wo xia wu gei ni hui dian hua
+我下午联系你	6	wo xia wu lian xi ni
+我下午跟你说	6	wo xia wu gen ni shuo
+我下午都行	6	wo xia wu dou xing
+我下班再看看	6	wo xia ban zai kan kan
+我下班再给你打	6	wo xia ban zai gei ni da
+我下班再聊吧	6	wo xia ban zai liao ba
+我下班再联系	6	wo xia ban zai lian xi
+我下班去找你	6	wo xia ban qu zhao ni
+我下班去接你	6	wo xia ban qu jie ni
+我下班发给你	6	wo xia ban fa gei ni
+我下班回你消息	6	wo xia ban hui ni xiao xi
+我下班打给你	6	wo xia ban da gei ni
+我下班给你回电话	6	wo xia ban gei ni hui dian hua
+我下班给你打电话	6	wo xia ban gei ni da dian hua
+我下班跟你说	6	wo xia ban gen ni shuo
+我买单了	6	wo mai dan le
+我付给你吧	6	wo fu gei ni ba
+我们到公交站了	6	wo men dao gong jiao zhan le
+我们到公司楼下了	6	wo men dao gong si lou xia le
+我们到出站口了	6	wo men dao chu zhan kou le
+我们到学校门口了	6	wo men dao xue xiao men kou le
+我们到家门口了	6	wo men dao jia men kou le
+我们到小区门口了	6	wo men dao xiao qu men kou le
+我们到服务区了	6	wo men dao fu wu qu le
+我们到机场了	6	wo men dao ji chang le
+我们到楼下了	6	wo men dao lou xia le
+我们到路口了	6	wo men dao lu kou le
+我们到酒店门口了	6	wo men dao jiu dian men kou le
+我们到高铁站了	6	wo men dao gao tie zhan le
+我们去买菜吧	6	wo men qu mai cai ba
+我们去兜风吧	6	wo men qu dou feng ba
+我们去吃个饭吧	6	wo men qu chi ge fan ba
+我们去吃火锅吧	6	wo men qu chi huo guo ba
+我们去吃点东西吧	6	wo men qu chi dian dong xi ba
+我们去吃饭吧	6	wo men qu chi fan ba
+我们去唱歌吧	6	wo men qu chang ge ba
+我们去喝咖啡吧	6	wo men qu he ka fei ba
+我们去喝奶茶吧	6	wo men qu he nai cha ba
+我们去打球吧	6	wo men qu da qiu ba
+我们去拍照吧	6	wo men qu pai zhao ba
+我们去游泳吧	6	wo men qu you yong ba
+我们去看展吧	6	wo men qu kan zhan ba
+我们去逛街吧	6	wo men qu guang jie ba
+我们去逛超市吧	6	wo men qu guang chao shi ba
+我们去遛狗吧	6	wo men qu liu gou ba
+我们吃什么了	6	wo men chi shen me le
+我们吃什么呢	6	wo men chi shen me ne
+我们吃什么好	6	wo men chi shen me hao
+我们吃啥都行	6	wo men chi sha dou xing
+我们吃点什么	6	wo men chi dian shen me
+我们喝什么了	6	wo men he shen me le
+我们喝什么好	6	wo men he shen me hao
+我们喝点什么	6	wo men he dian shen me
+我们在你家楼下	6	wo men zai ni jia lou xia
+我们在停车场	6	wo men zai ting che chang
+我们在公交站	6	wo men zai gong jiao zhan
+我们在公交车上	6	wo men zai gong jiao che shang
+我们在公司	6	wo men zai gong si
+我们在公司楼下	6	wo men zai gong si lou xia
+我们在办公室	6	wo men zai ban gong shi
+我们在北门	6	wo men zai bei men
+我们在医院	6	wo men zai yi yuan
+我们在咖啡店	6	wo men zai ka fei dian
+我们在商场	6	wo men zai shang chang
+我们在图书馆	6	wo men zai tu shu guan
+我们在地铁上	6	wo men zai di tie shang
+我们在地铁口	6	wo men zai di tie kou
+我们在学校门口	6	wo men zai xue xiao men kou
+我们在家里	6	wo men zai jia li
+我们在店门口	6	wo men zai dian men kou
+我们在教室	6	wo men zai jiao shi
+我们在服务区	6	wo men zai fu wu qu
+我们在机场	6	wo men zai ji chang
+我们在楼上	6	wo men zai lou shang
+我们在楼下	6	wo men zai lou xia
+我们在火车站	6	wo men zai huo che zhan
+我们在电影院	6	wo men zai dian ying yuan
+我们在电梯口	6	wo men zai dian ti kou
+我们在菜市场	6	wo men zai cai shi chang
+我们在路口	6	wo men zai lu kou
+我们在车库	6	wo men zai che ku
+我们在车站	6	wo men zai che zhan
+我们在车里	6	wo men zai che li
+我们在酒店	6	wo men zai jiu dian
+我们在银行	6	wo men zai yin hang
+我们在门口	6	wo men zai men kou
+我们在高铁站	6	wo men zai gao tie zhan
+我们明天几点上班	6	wo men ming tian ji dian shang ban
+我们明天几点下班	6	wo men ming tian ji dian xia ban
+我们明天几点出门	6	wo men ming tian ji dian chu men
+我们明天几点到	6	wo men ming tian ji dian dao
+我们明天几点开会	6	wo men ming tian ji dian kai hui
+我们明天几点方便	6	wo men ming tian ji dian fang bian
+我们明天几点起床	6	wo men ming tian ji dian qi chuang
+我们明天几点集合	6	wo men ming tian ji dian ji he
+我们线上开会	6	wo men xian shang kai hui
+我们还没上车	6	wo men hai mei shang che
+我们还没下班	6	wo men hai mei xia ban
+我们还没买好票	6	wo men hai mei mai hao piao
+我们还没出发	6	wo men hai mei chu fa
+我们还没出门	6	wo men hai mei chu men
+我们还没到家	6	wo men hai mei dao jia
+我们还没吃午饭	6	wo men hai mei chi wu fan
+我们还没吃早饭	6	wo men hai mei chi zao fan
+我们还没吃晚饭	6	wo men hai mei chi wan fan
+我们还没回到家	6	wo men hai mei hui dao jia
+我们还没回消息	6	wo men hai mei hui xiao xi
+我们还没开完会	6	wo men hai mei kai wan hui
+我们还没拿到快递	6	wo men hai mei na dao kuai di
+我们还没收到快递	6	wo men hai mei shou dao kuai di
+我们还没洗澡	6	wo men hai mei xi zao
+我们还没睡醒	6	wo men hai mei shui xing
+我们还没订好酒店	6	wo men hai mei ding hao jiu dian
+我们还没进门	6	wo men hai mei jin men
+我先买点菜吧	6	wo xian mai dian cai ba
+我先充下电吧	6	wo xian chong xia dian ba
+我先关下灯吧	6	wo xian guan xia deng ba
+我先关下空调吧	6	wo xian guan xia kong tiao ba
+我先关下窗吧	6	wo xian guan xia chuang ba
+我先去忙一会	6	wo xian qu mang yi hui
+我先发个位置吧	6	wo xian fa ge wei zhi ba
+我先发个定位吧	6	wo xian fa ge ding wei ba
+我先发个截图吧	6	wo xian fa ge jie tu ba
+我先发个链接吧	6	wo xian fa ge lian jie ba
+我先取个快递吧	6	wo xian qu ge kuai di ba
+我先复印一下吧	6	wo xian fu yin yi xia ba
+我先带瓶水吧	6	wo xian dai ping shui ba
+我先开下灯吧	6	wo xian kai xia deng ba
+我先开下门吧	6	wo xian kai xia men ba
+我先开个门吧	6	wo xian kai ge men ba
+我先截个图吧	6	wo xian jie ge tu ba
+我先打个电话吧	6	wo xian da ge dian hua ba
+我先打印一下吧	6	wo xian da yin yi xia ba
+我先找一下吧	6	wo xian zhao yi xia ba
+我先拍个照吧	6	wo xian pai ge zhao ba
+我先查一下吧	6	wo xian cha yi xia ba
+我先检查一下吧	6	wo xian jian cha yi xia ba
+我先看下价格吧	6	wo xian kan xia jia ge ba
+我先签个字吧	6	wo xian qian ge zi ba
+我先约个时间吧	6	wo xian yue ge shi jian ba
+我先订个位置吧	6	wo xian ding ge wei zhi ba
+我先订个房间吧	6	wo xian ding ge fang jian ba
+我先订个酒店吧	6	wo xian ding ge jiu dian ba
+我先试一下吧	6	wo xian shi yi xia ba
+我先问下价格吧	6	wo xian wen xia jia ge ba
+我先预约一下吧	6	wo xian yu yue yi xia ba
+我再核对一下	6	wo zai he dui yi xia
+我刚刚上车	6	wo gang gang shang che
+我刚刚下班	6	wo gang gang xia ban
+我刚刚买好票	6	wo gang gang mai hao piao
+我刚刚出发	6	wo gang gang chu fa
+我刚刚出门	6	wo gang gang chu men
+我刚刚吃东西	6	wo gang gang chi dong xi
+我刚刚吃午饭	6	wo gang gang chi wu fan
+我刚刚吃早饭	6	wo gang gang chi zao fan
+我刚刚吃晚饭	6	wo gang gang chi wan fan
+我刚刚吃饭	6	wo gang gang chi fan
+我刚刚回到家	6	wo gang gang hui dao jia
+我刚刚回消息	6	wo gang gang hui xiao xi
+我刚刚开完会	6	wo gang gang kai wan hui
+我刚刚拿到快递	6	wo gang gang na dao kuai di
+我刚刚收到快递	6	wo gang gang shou dao kuai di
+我刚刚收到消息	6	wo gang gang shou dao xiao xi
+我刚刚看到消息	6	wo gang gang kan dao xiao xi
+我刚刚看手机	6	wo gang gang kan shou ji
+我刚刚订好酒店	6	wo gang gang ding hao jiu dian
+我刚刚进门	6	wo gang gang jin men
+我刚到一楼大厅了	6	wo gang dao yi lou da ting le
+我刚到你家楼下了	6	wo gang dao ni jia lou xia le
+我刚到便利店了	6	wo gang dao bian li dian le
+我刚到停车场了	6	wo gang dao ting che chang le
+我刚到公交站了	6	wo gang dao gong jiao zhan le
+我刚到公司了	6	wo gang dao gong si le
+我刚到办公室了	6	wo gang dao ban gong shi le
+我刚到北门了	6	wo gang dao bei men le
+我刚到医院了	6	wo gang dao yi yuan le
+我刚到南门了	6	wo gang dao nan men le
+我刚到咖啡店了	6	wo gang dao ka fei dian le
+我刚到商场了	6	wo gang dao shang chang le
+我刚到图书馆了	6	wo gang dao tu shu guan le
+我刚到地铁口了	6	wo gang dao di tie kou le
+我刚到外面了	6	wo gang dao wai mian le
+我刚到家里了	6	wo gang dao jia li le
+我刚到店门口了	6	wo gang dao dian men kou le
+我刚到教室了	6	wo gang dao jiao shi le
+我刚到服务区了	6	wo gang dao fu wu qu le
+我刚到机场了	6	wo gang dao ji chang le
+我刚到楼下了	6	wo gang dao lou xia le
+我刚到火车站了	6	wo gang dao huo che zhan le
+我刚到电影院了	6	wo gang dao dian ying yuan le
+我刚到电梯口了	6	wo gang dao dian ti kou le
+我刚到超市了	6	wo gang dao chao shi le
+我刚到车库了	6	wo gang dao che ku le
+我刚到车站了	6	wo gang dao che zhan le
+我刚到车里了	6	wo gang dao che li le
+我刚到酒店了	6	wo gang dao jiu dian le
+我刚到银行了	6	wo gang dao yin hang le
+我刚到门口了	6	wo gang dao men kou le
+我刚才上车	6	wo gang cai shang che
+我刚才下班	6	wo gang cai xia ban
+我刚才买好票	6	wo gang cai mai hao piao
+我刚才出发	6	wo gang cai chu fa
+我刚才出门	6	wo gang cai chu men
+我刚才到家	6	wo gang cai dao jia
+我刚才吃东西	6	wo gang cai chi dong xi
+我刚才吃午饭	6	wo gang cai chi wu fan
+我刚才吃早饭	6	wo gang cai chi zao fan
+我刚才吃晚饭	6	wo gang cai chi wan fan
+我刚才吃饭	6	wo gang cai chi fan
+我刚才回到家	6	wo gang cai hui dao jia
+我刚才回消息	6	wo gang cai hui xiao xi
+我刚才在开会	6	wo gang cai zai kai hui
+我刚才在开车	6	wo gang cai zai kai che
+我刚才开完会	6	wo gang cai kai wan hui
+我刚才拿到快递	6	wo gang cai na dao kuai di
+我刚才收到快递	6	wo gang cai shou dao kuai di
+我刚才收到消息	6	wo gang cai shou dao xiao xi
+我刚才没听到	6	wo gang cai mei ting dao
+我刚才没听清	6	wo gang cai mei ting qing
+我刚才没回你	6	wo gang cai mei hui ni
+我刚才没接到	6	wo gang cai mei jie dao
+我刚才没注意	6	wo gang cai mei zhu yi
+我刚才没看到	6	wo gang cai mei kan dao
+我刚才没看到消息	6	wo gang cai mei kan dao xiao xi
+我刚才没看手机	6	wo gang cai mei kan shou ji
+我刚才没看见	6	wo gang cai mei kan jian
+我刚才洗澡	6	wo gang cai xi zao
+我刚才看到消息	6	wo gang cai kan dao xiao xi
+我刚才看手机	6	wo gang cai kan shou ji
+我刚才睡醒	6	wo gang cai shui xing
+我刚才订好酒店	6	wo gang cai ding hao jiu dian
+我刚才进门	6	wo gang cai jin men
+我刚进站	6	wo gang jin zhan
+我到公交站了	6	wo dao gong jiao zhan le
+我到公司楼下了	6	wo dao gong si lou xia le
+我到家再给你打	6	wo dao jia zai gei ni da
+我到家再聊吧	6	wo dao jia zai liao ba
+我到家再联系	6	wo dao jia zai lian xi
+我到家去找你	6	wo dao jia qu zhao ni
+我到家去接你	6	wo dao jia qu jie ni
+我到家发给你	6	wo dao jia fa gei ni
+我到家回你消息	6	wo dao jia hui ni xiao xi
+我到家打给你	6	wo dao jia da gei ni
+我到家来接你	6	wo dao jia lai jie ni
+我到家给你回电话	6	wo dao jia gei ni hui dian hua
+我到家联系你	6	wo dao jia lian xi ni
+我到服务区了	6	wo dao fu wu qu le
+我到高铁站了	6	wo dao gao tie zhan le
+我去买点菜了	6	wo qu mai dian cai le
+我去取个快递了	6	wo qu qu ge kuai di le
+我去煮个面	6	wo qu zhu ge mian
+我去遛狗了	6	wo qu liu gou le
+我叫车了	6	wo jiao che le
+我吃什么了	6	wo chi shen me le
+我吃什么呢	6	wo chi shen me ne
+我吃什么好	6	wo chi shen me hao
+我吃啥都行	6	wo chi sha dou xing
+我吃点什么	6	wo chi dian shen me
+我吃过早饭了	6	wo chi guo zao fan le
+我喝什么了	6	wo he shen me le
+我喝什么好	6	wo he shen me hao
+我喝点什么	6	wo he dian shen me
+我喝白开水	6	wo he bai kai shui
+我回去再告诉你	6	wo hui qu zai gao su ni
+我回去再看看	6	wo hui qu zai kan kan
+我回去再给你打	6	wo hui qu zai gei ni da
+我回去再聊吧	6	wo hui qu zai liao ba
+我回去再联系	6	wo hui qu zai lian xi
+我回去发给你	6	wo hui qu fa gei ni
+我回去回你消息	6	wo hui qu hui ni xiao xi
+我回去打给你	6	wo hui qu da gei ni
+我回去来接你	6	wo hui qu lai jie ni
+我回去给你回电话	6	wo hui qu gei ni hui dian hua
+我回去给你打电话	6	wo hui qu gei ni da dian hua
+我回去联系你	6	wo hui qu lian xi ni
+我回去跟你说	6	wo hui qu gen ni shuo
+我在停车场	6	wo zai ting che chang
+我在公交站	6	wo zai gong jiao zhan
+我在公交车上	6	wo zai gong jiao che shang
+我在公司楼下	6	wo zai gong si lou xia
+我在北门	6	wo zai bei men
+我在南门	6	wo zai nan men
+我在商场	6	wo zai shang chang
+我在地铁上	6	wo zai di tie shang
+我在地铁口	6	wo zai di tie kou
+我在店门口	6	wo zai dian men kou
+我在服务区	6	wo zai fu wu qu
+我在机场	6	wo zai ji chang
+我在检票口	6	wo zai jian piao kou
+我在楼上	6	wo zai lou shang
+我在电梯口	6	wo zai dian ti kou
+我在菜市场	6	wo zai cai shi chang
+我在超市呢	6	wo zai chao shi ne
+我在路口	6	wo zai lu kou
+我在车站	6	wo zai che zhan
+我在酒店	6	wo zai jiu dian
+我在银行	6	wo zai yin hang
+我在高铁站	6	wo zai gao tie zhan
+我就在一楼大厅	6	wo jiu zai yi lou da ting
+我就在便利店	6	wo jiu zai bian li dian
+我就在停车场	6	wo jiu zai ting che chang
+我就在公交站	6	wo jiu zai gong jiao zhan
+我就在公交车上	6	wo jiu zai gong jiao che shang
+我就在公司楼下	6	wo jiu zai gong si lou xia
+我就在办公室	6	wo jiu zai ban gong shi
+我就在北门	6	wo jiu zai bei men
+我就在医院	6	wo jiu zai yi yuan
+我就在南门	6	wo jiu zai nan men
+我就在图书馆	6	wo jiu zai tu shu guan
+我就在地铁口	6	wo jiu zai di tie kou
+我就在家里	6	wo jiu zai jia li
+我就在家门口	6	wo jiu zai jia men kou
+我就在店门口	6	wo jiu zai dian men kou
+我就在教室	6	wo jiu zai jiao shi
+我就在服务区	6	wo jiu zai fu wu qu
+我就在机场	6	wo jiu zai ji chang
+我就在楼上	6	wo jiu zai lou shang
+我就在电影院	6	wo jiu zai dian ying yuan
+我就在电梯口	6	wo jiu zai dian ti kou
+我就在菜市场	6	wo jiu zai cai shi chang
+我就在超市	6	wo jiu zai chao shi
+我就在车上	6	wo jiu zai che shang
+我就在车库	6	wo jiu zai che ku
+我就在车里	6	wo jiu zai che li
+我就在银行	6	wo jiu zai yin hang
+我就在高铁站	6	wo jiu zai gao tie zhan
+我已经到公司了	6	wo yi jing dao gong si le
+我已经到北门了	6	wo yi jing dao bei men le
+我已经到医院了	6	wo yi jing dao yi yuan le
+我已经到南门了	6	wo yi jing dao nan men le
+我已经到家里了	6	wo yi jing dao jia li le
+我已经到超市了	6	wo yi jing dao chao shi le
+我已经到车库了	6	wo yi jing dao che ku le
+我已经到车里了	6	wo yi jing dao che li le
+我已经到酒店了	6	wo yi jing dao jiu dian le
+我已经到银行了	6	wo yi jing dao yin hang le
+我帮你买点菜吧	6	wo bang ni mai dian cai ba
+我帮你充下电吧	6	wo bang ni chong xia dian ba
+我帮你关一下门吧	6	wo bang ni guan yi xia men ba
+我帮你关下灯吧	6	wo bang ni guan xia deng ba
+我帮你关下空调吧	6	wo bang ni guan xia kong tiao ba
+我帮你关下窗吧	6	wo bang ni guan xia chuang ba
+我帮你发个定位吧	6	wo bang ni fa ge ding wei ba
+我帮你发个截图吧	6	wo bang ni fa ge jie tu ba
+我帮你取个快递吧	6	wo bang ni qu ge kuai di ba
+我帮你带杯咖啡吧	6	wo bang ni dai bei ka fei ba
+我帮你带瓶水吧	6	wo bang ni dai ping shui ba
+我帮你开下灯吧	6	wo bang ni kai xia deng ba
+我帮你开下门吧	6	wo bang ni kai xia men ba
+我帮你开个门吧	6	wo bang ni kai ge men ba
+我帮你截个图吧	6	wo bang ni jie ge tu ba
+我帮你打个电话吧	6	wo bang ni da ge dian hua ba
+我帮你找一下吧	6	wo bang ni zhao yi xia ba
+我帮你拍个照吧	6	wo bang ni pai ge zhao ba
+我帮你拿个快递吧	6	wo bang ni na ge kuai di ba
+我帮你查一下吧	6	wo bang ni cha yi xia ba
+我帮你留个位置吧	6	wo bang ni liu ge wei zhi ba
+我帮你看下价格吧	6	wo bang ni kan xia jia ge ba
+我帮你签个字吧	6	wo bang ni qian ge zi ba
+我帮你约个时间吧	6	wo bang ni yue ge shi jian ba
+我帮你联系一下吧	6	wo bang ni lian xi yi xia ba
+我帮你订个房间吧	6	wo bang ni ding ge fang jian ba
+我帮你订个酒店吧	6	wo bang ni ding ge jiu dian ba
+我帮你试一下吧	6	wo bang ni shi yi xia ba
+我帮你问下价格吧	6	wo bang ni wen xia jia ge ba
+我帮你预约一下吧	6	wo bang ni yu yue yi xia ba
+我待会再告诉你	6	wo dai hui zai gao su ni
+我待会再看看	6	wo dai hui zai kan kan
+我待会再给你打	6	wo dai hui zai gei ni da
+我待会再聊吧	6	wo dai hui zai liao ba
+我待会再联系	6	wo dai hui zai lian xi
+我待会去找你	6	wo dai hui qu zhao ni
+我待会去接你	6	wo dai hui qu jie ni
+我待会发给你	6	wo dai hui fa gei ni
+我待会帮你看看	6	wo dai hui bang ni kan kan
+我待会来接你	6	wo dai hui lai jie ni
+我待会给你回电话	6	wo dai hui gei ni hui dian hua
+我待会给你打电话	6	wo dai hui gei ni da dian hua
+我待会跟你说	6	wo dai hui gen ni shuo
+我忙完再告诉你	6	wo mang wan zai gao su ni
+我忙完再看看	6	wo mang wan zai kan kan
+我忙完再给你打	6	wo mang wan zai gei ni da
+我忙完再聊吧	6	wo mang wan zai liao ba
+我忙完再联系	6	wo mang wan zai lian xi
+我忙完去找你	6	wo mang wan qu zhao ni
+我忙完去接你	6	wo mang wan qu jie ni
+我忙完发给你	6	wo mang wan fa gei ni
+我忙完回你消息	6	wo mang wan hui ni xiao xi
+我忙完打给你	6	wo mang wan da gei ni
+我忙完来接你	6	wo mang wan lai jie ni
+我忙完给你回电话	6	wo mang wan gei ni hui dian hua
+我忙完给你打电话	6	wo mang wan gei ni da dian hua
+我快到公交站了	6	wo kuai dao gong jiao zhan le
+我快到办公室了	6	wo kuai dao ban gong shi le
+我快到北门了	6	wo kuai dao bei men le
+我快到南门了	6	wo kuai dao nan men le
+我快到图书馆了	6	wo kuai dao tu shu guan le
+我快到家里了	6	wo kuai dao jia li le
+我快到服务区了	6	wo kuai dao fu wu qu le
+我快到超市了	6	wo kuai dao chao shi le
+我快到车站了	6	wo kuai dao che zhan le
+我想去兜风	6	wo xiang qu dou feng
+我想去吃个饭	6	wo xiang qu chi ge fan
+我想去吃夜宵	6	wo xiang qu chi ye xiao
+我想去吃火锅	6	wo xiang qu chi huo guo
+我想去吃点东西	6	wo xiang qu chi dian dong xi
+我想去吃烤肉	6	wo xiang qu chi kao rou
+我想去吃烧烤	6	wo xiang qu chi shao kao
+我想去吃饭	6	wo xiang qu chi fan
+我想去唱歌	6	wo xiang qu chang ge
+我想去喝咖啡	6	wo xiang qu he ka fei
+我想去喝奶茶	6	wo xiang qu he nai cha
+我想去打球	6	wo xiang qu da qiu
+我想去拍照	6	wo xiang qu pai zhao
+我想去爬山	6	wo xiang qu pa shan
+我想去逛街	6	wo xiang qu guang jie
+我想去逛超市	6	wo xiang qu guang chao shi
+我想去遛狗	6	wo xiang qu liu gou
+我才下车	6	wo cai xia che
+我才出地铁	6	wo cai chu di tie
+我才出门	6	wo cai chu men
+我才到公司	6	wo cai dao gong si
+我才到学校	6	wo cai dao xue xiao
+我才到站	6	wo cai dao zhan
+我才到酒店	6	wo cai dao jiu dian
+我才吃完饭	6	wo cai chi wan fan
+我才开完会	6	wo cai kai wan hui
+我才起床	6	wo cai qi chuang
+我才进小区	6	wo cai jin xiao qu
+我才进站	6	wo cai jin zhan
+我明天再告诉你	6	wo ming tian zai gao su ni
+我明天再给你打	6	wo ming tian zai gei ni da
+我明天再聊吧	6	wo ming tian zai liao ba
+我明天再联系	6	wo ming tian zai lian xi
+我明天去接你	6	wo ming tian qu jie ni
+我明天去问问	6	wo ming tian qu wen wen
+我明天发给你	6	wo ming tian fa gei ni
+我明天帮你看看	6	wo ming tian bang ni kan kan
+我明天给你回电话	6	wo ming tian gei ni hui dian hua
+我明天给你打电话	6	wo ming tian gei ni da dian hua
+我明天联系你	6	wo ming tian lian xi ni
+我明天跟你说	6	wo ming tian gen ni shuo
+我晚上再告诉你	6	wo wan shang zai gao su ni
+我晚上再看看	6	wo wan shang zai kan kan
+我晚上再给你打	6	wo wan shang zai gei ni da
+我晚上再聊吧	6	wo wan shang zai liao ba
+我晚上再联系	6	wo wan shang zai lian xi
+我晚上去找你	6	wo wan shang qu zhao ni
+我晚上发给你	6	wo wan shang fa gei ni
+我晚上回你消息	6	wo wan shang hui ni xiao xi
+我晚上帮你看看	6	wo wan shang bang ni kan kan
+我晚上打给你	6	wo wan shang da gei ni
+我晚上给你回电话	6	wo wan shang gei ni hui dian hua
+我晚上联系你	6	wo wan shang lian xi ni
+我晚上跟你说	6	wo wan shang gen ni shuo
+我晚点再告诉你	6	wo wan dian zai gao su ni
+我晚点再给你打	6	wo wan dian zai gei ni da
+我晚点再联系	6	wo wan dian zai lian xi
+我晚点去找你	6	wo wan dian qu zhao ni
+我晚点去接你	6	wo wan dian qu jie ni
+我晚点发给你	6	wo wan dian fa gei ni
+我晚点回你消息	6	wo wan dian hui ni xiao xi
+我晚点帮你看看	6	wo wan dian bang ni kan kan
+我晚点打给你	6	wo wan dian da gei ni
+我晚点给你回	6	wo wan dian gei ni hui
+我晚点跟你说	6	wo wan dian gen ni shuo
+我来关下窗吧	6	wo lai guan xia chuang ba
+我来发个定位吧	6	wo lai fa ge ding wei ba
+我来发个链接吧	6	wo lai fa ge lian jie ba
+我来取个快递吧	6	wo lai qu ge kuai di ba
+我来复印一下吧	6	wo lai fu yin yi xia ba
+我来带瓶水吧	6	wo lai dai ping shui ba
+我来开下灯吧	6	wo lai kai xia deng ba
+我来开个门吧	6	wo lai kai ge men ba
+我来截个图吧	6	wo lai jie ge tu ba
+我来打个电话吧	6	wo lai da ge dian hua ba
+我来打印一下吧	6	wo lai da yin yi xia ba
+我来拿个外卖吧	6	wo lai na ge wai mai ba
+我来拿个快递吧	6	wo lai na ge kuai di ba
+我来查一下吧	6	wo lai cha yi xia ba
+我来留个位置吧	6	wo lai liu ge wei zhi ba
+我来看下价格吧	6	wo lai kan xia jia ge ba
+我来订个酒店吧	6	wo lai ding ge jiu dian ba
+我来预约一下吧	6	wo lai yu yue yi xia ba
+我没带充电器	6	wo mei dai chong dian qi
+我现在在停车场	6	wo xian zai zai ting che chang
+我现在在公交站	6	wo xian zai zai gong jiao zhan
+我现在在公司	6	wo xian zai zai gong si
+我现在在办公室	6	wo xian zai zai ban gong shi
+我现在在北门	6	wo xian zai zai bei men
+我现在在医院	6	wo xian zai zai yi yuan
+我现在在南门	6	wo xian zai zai nan men
+我现在在咖啡店	6	wo xian zai zai ka fei dian
+我现在在图书馆	6	wo xian zai zai tu shu guan
+我现在在地铁上	6	wo xian zai zai di tie shang
+我现在在家里	6	wo xian zai zai jia li
+我现在在小区门口	6	wo xian zai zai xiao qu men kou
+我现在在店门口	6	wo xian zai zai dian men kou
+我现在在教室	6	wo xian zai zai jiao shi
+我现在在服务区	6	wo xian zai zai fu wu qu
+我现在在楼上	6	wo xian zai zai lou shang
+我现在在楼下	6	wo xian zai zai lou xia
+我现在在火车站	6	wo xian zai zai huo che zhan
+我现在在电影院	6	wo xian zai zai dian ying yuan
+我现在在超市	6	wo xian zai zai chao shi
+我现在在路口	6	wo xian zai zai lu kou
+我现在在车上	6	wo xian zai zai che shang
+我现在在车库	6	wo xian zai zai che ku
+我现在在车站	6	wo xian zai zai che zhan
+我现在在车里	6	wo xian zai zai che li
+我现在在酒店	6	wo xian zai zai jiu dian
+我现在在银行	6	wo xian zai zai yin hang
+我现在在高铁站	6	wo xian zai zai gao tie zhan
+我等下再看看	6	wo deng xia zai kan kan
+我等下再给你打	6	wo deng xia zai gei ni da
+我等下再聊吧	6	wo deng xia zai liao ba
+我等下去找你	6	wo deng xia qu zhao ni
+我等下去接你	6	wo deng xia qu jie ni
+我等下发给你	6	wo deng xia fa gei ni
+我等下回你消息	6	wo deng xia hui ni xiao xi
+我等下帮你看看	6	wo deng xia bang ni kan kan
+我等下打给你	6	wo deng xia da gei ni
+我等下给你回电话	6	wo deng xia gei ni hui dian hua
+我等下给你打电话	6	wo deng xia gei ni da dian hua
+我等下联系你	6	wo deng xia lian xi ni
+我等下跟你说	6	wo deng xia gen ni shuo
+我等会再告诉你	6	wo deng hui zai gao su ni
+我等会再看看	6	wo deng hui zai kan kan
+我等会再给你打	6	wo deng hui zai gei ni da
+我等会再聊吧	6	wo deng hui zai liao ba
+我等会再联系	6	wo deng hui zai lian xi
+我等会去找你	6	wo deng hui qu zhao ni
+我等会去接你	6	wo deng hui qu jie ni
+我等会帮你看看	6	wo deng hui bang ni kan kan
+我等会来接你	6	wo deng hui lai jie ni
+我等会给你回电话	6	wo deng hui gei ni hui dian hua
+我等会给你打电话	6	wo deng hui gei ni da dian hua
+我等会跟你说	6	wo deng hui gen ni shuo
+我要少冰的	6	wo yao shao bing de
+我走错了	6	wo zou cuo le
+我转完了	6	wo zhuan wan le
+我过会儿再告诉你	6	wo guo hui er zai gao su ni
+我过会儿再看看	6	wo guo hui er zai kan kan
+我过会儿再给你打	6	wo guo hui er zai gei ni da
+我过会儿再聊吧	6	wo guo hui er zai liao ba
+我过会儿再联系	6	wo guo hui er zai lian xi
+我过会儿去找你	6	wo guo hui er qu zhao ni
+我过会儿发给你	6	wo guo hui er fa gei ni
+我过会儿帮你看看	6	wo guo hui er bang ni kan kan
+我过会儿打给你	6	wo guo hui er da gei ni
+我过会儿联系你	6	wo guo hui er lian xi ni
+我过会儿跟你说	6	wo guo hui er gen ni shuo
+我还在一楼大厅	6	wo hai zai yi lou da ting
+我还在你家楼下	6	wo hai zai ni jia lou xia
+我还在便利店	6	wo hai zai bian li dian
+我还在停车场	6	wo hai zai ting che chang
+我还在公交站	6	wo hai zai gong jiao zhan
+我还在公交车上	6	wo hai zai gong jiao che shang
+我还在公司	6	wo hai zai gong si
+我还在公司楼下	6	wo hai zai gong si lou xia
+我还在办公室	6	wo hai zai ban gong shi
+我还在医院	6	wo hai zai yi yuan
+我还在南门	6	wo hai zai nan men
+我还在图书馆	6	wo hai zai tu shu guan
+我还在地铁口	6	wo hai zai di tie kou
+我还在学校门口	6	wo hai zai xue xiao men kou
+我还在家门口	6	wo hai zai jia men kou
+我还在小区门口	6	wo hai zai xiao qu men kou
+我还在店门口	6	wo hai zai dian men kou
+我还在服务区	6	wo hai zai fu wu qu
+我还在机场	6	wo hai zai ji chang
+我还在楼上	6	wo hai zai lou shang
+我还在菜市场	6	wo hai zai cai shi chang
+我还在超市	6	wo hai zai chao shi
+我还在高铁站	6	wo hai zai gao tie zhan
+我还没买好票	6	wo hai mei mai hao piao
+我还没出地铁	6	wo hai mei chu di tie
+我还没吃午饭	6	wo hai mei chi wu fan
+我还没吃早饭	6	wo hai mei chi zao fan
+我还没吃晚饭	6	wo hai mei chi wan fan
+我还没开完会	6	wo hai mei kai wan hui
+我还没拿到	6	wo hai mei na dao
+我还没拿到快递	6	wo hai mei na dao kuai di
+我还没收到快递	6	wo hai mei shou dao kuai di
+我还没洗完澡	6	wo hai mei xi wan zao
+我还没订好酒店	6	wo hai mei ding hao jiu dian
+我还没进小区	6	wo hai mei jin xiao qu
+我这刚忙完	6	wo zhe gang mang wan
+我这边有回音	6	wo zhe bian you hui yin
+我这边没问题	6	wo zhe bian mei wen ti
+我退出再进	6	wo tui chu zai jin
+我顺便买点菜	6	wo shun bian mai dian cai
+我顺便买点菜吧	6	wo shun bian mai dian cai ba
+我顺便关下灯吧	6	wo shun bian guan xia deng ba
+我顺便关下窗吧	6	wo shun bian guan xia chuang ba
+我顺便发个链接吧	6	wo shun bian fa ge lian jie ba
+我顺便截个图吧	6	wo shun bian jie ge tu ba
+我顺便拍个照吧	6	wo shun bian pai ge zhao ba
+我顺便拿个外卖吧	6	wo shun bian na ge wai mai ba
+我顺便查一下吧	6	wo shun bian cha yi xia ba
+我顺便看下价格吧	6	wo shun bian kan xia jia ge ba
+我顺便签个字吧	6	wo shun bian qian ge zi ba
+我顺便试一下吧	6	wo shun bian shi yi xia ba
+我顺便问下价格吧	6	wo shun bian wen xia jia ge ba
+我马上回来啊	6	wo ma shang hui lai a
+截图发一下吧	6	jie tu fa yi xia ba
+截图发你了	6	jie tu fa ni le
+截图发我一下	6	jie tu fa wo yi xia
+截图发我一份	6	jie tu fa wo yi fen
+截图发我了吗	6	jie tu fa wo le ma
+截图发我看看	6	jie tu fa wo kan kan
+截图发给你了	6	jie tu fa gei ni le
+截图发过去了	6	jie tu fa guo qu le
+截图发过来吧	6	jie tu fa guo lai ba
+截图我发你了	6	jie tu wo fa ni le
+截图收到了吗	6	jie tu shou dao le ma
+房卡带了吗	6	fang ka dai le ma
+房卡带了没	6	fang ka dai le mei
+房卡找不到了	6	fang ka zhao bu dao le
+房卡拿了没	6	fang ka na le mei
+房卡放哪了	6	fang ka fang na le
+房卡放哪儿了	6	fang ka fang na er le
+房间号发一下吧	6	fang jian hao fa yi xia ba
+房间号发你了	6	fang jian hao fa ni le
+房间号发我一下	6	fang jian hao fa wo yi xia
+房间号发给我	6	fang jian hao fa gei wo
+房间号发过来吧	6	fang jian hao fa guo lai ba
+房间号我发你了	6	fang jian hao wo fa ni le
+手机号发一下吧	6	shou ji hao fa yi xia ba
+手机号发你了	6	shou ji hao fa ni le
+手机号发我一下	6	shou ji hao fa wo yi xia
+手机号发我了吗	6	shou ji hao fa wo le ma
+手机号发给你了	6	shou ji hao fa gei ni le
+手机号发给我	6	shou ji hao fa gei wo
+手机号发过去了	6	shou ji hao fa guo qu le
+手机号发过来吧	6	shou ji hao fa guo lai ba
+手机号我发你了	6	shou ji hao wo fa ni le
+手机忘带了	6	shou ji wang dai le
+手机找不到了	6	shou ji zhao bu dao le
+手机放哪儿了	6	shou ji fang na er le
+手机震动	6	shou ji zhen dong
+手表带了吗	6	shou biao dai le ma
+手表带了没	6	shou biao dai le mei
+手表忘带了	6	shou biao wang dai le
+手表找不到了	6	shou biao zhao bu dao le
+手表找到了吗	6	shou biao zhao dao le ma
+手表拿了没	6	shou biao na le mei
+手表放哪儿了	6	shou biao fang na er le
+打不到车了	6	da bu dao che le
+打不到车怎么办	6	da bu dao che zen me ban
+打到车了吗	6	da dao che le ma
+打印机不能用了	6	da yin ji bu neng yong le
+打印机连不上了	6	da yin ji lian bu shang le
+打印机连接不上	6	da yin ji lian jie bu shang
+扣款了吗	6	kou kuan le ma
+扫不出来了	6	sao bu chu lai le
+找不到路了	6	zhao bu dao lu le
+报告出来了吗	6	bao gao chu lai le ma
+抬头开个人的	6	tai tou kai ge ren de
+抱歉在开车	6	bao qian zai kai che
+抱歉没听清	6	bao qian mei ting qing
+抱歉没看见	6	bao qian mei kan jian
+拉拉队	6	la la dui
+拍错了能退吗	6	pai cuo le neng tui ma
+拿错了吗	6	na cuo le ma
+挂上号了吗	6	gua shang hao le ma
+按住说话没反应	6	an zhu shuo hua mei fan ying
+挤不上去了	6	ji bu shang qu le
+换乘站在哪	6	huan cheng zhan zai na
+排队要多久	6	pai dui yao duo jiu
+提交成功了	6	ti jiao cheng gong le
+提交成功了吗	6	ti jiao cheng gong le ma
+提前入住多少钱	6	ti qian ru zhu duo shao qian
+提醒我充电	6	ti xing wo chong dian
+提醒我关灯	6	ti xing wo guan deng
+提醒我关空调	6	ti xing wo guan kong tiao
+提醒我关窗户	6	ti xing wo guan chuang hu
+提醒我关门	6	ti xing wo guan men
+提醒我取快递	6	ti xing wo qu kuai di
+提醒我回我消息	6	ti xing wo hui wo xiao xi
+提醒我带伞	6	ti xing wo dai san
+提醒我带口罩	6	ti xing wo dai kou zhao
+提醒我带外套	6	ti xing wo dai wai tao
+提醒我带手机	6	ti xing wo dai shou ji
+提醒我带杯子	6	ti xing wo dai bei zi
+提醒我带水	6	ti xing wo dai shui
+提醒我带钥匙	6	ti xing wo dai yao shi
+提醒我拿外卖	6	ti xing wo na wai mai
+提醒我拿快递	6	ti xing wo na kuai di
+提醒我拿钥匙	6	ti xing wo na yao shi
+提醒我穿外套	6	ti xing wo chuan wai tao
+搞不定了	6	gao bu ding le
+搞不定怎么办	6	gao bu ding zen me ban
+收款码发你了	6	shou kuan ma fa ni le
+收款码发给我	6	shou kuan ma fa gei wo
+收款码发过去了	6	shou kuan ma fa guo qu le
+收款码发过来吧	6	shou kuan ma fa guo lai ba
+收货地址发你了	6	shou huo di zhi fa ni le
+收货地址发给我	6	shou huo di zhi fa gei wo
+收货地址发过来吧	6	shou huo di zhi fa guo lai ba
+收货地址我发你了	6	shou huo di zhi wo fa ni le
+改天去买菜吧	6	gai tian qu mai cai ba
+改天去兜风吧	6	gai tian qu dou feng ba
+改天去吃个饭吧	6	gai tian qu chi ge fan ba
+改天去吃火锅吧	6	gai tian qu chi huo guo ba
+改天去吃点东西吧	6	gai tian qu chi dian dong xi ba
+改天去吃饭吧	6	gai tian qu chi fan ba
+改天去唱歌吧	6	gai tian qu chang ge ba
+改天去喝咖啡吧	6	gai tian qu he ka fei ba
+改天去喝奶茶吧	6	gai tian qu he nai cha ba
+改天去打球吧	6	gai tian qu da qiu ba
+改天去拍照吧	6	gai tian qu pai zhao ba
+改天去游泳吧	6	gai tian qu you yong ba
+改天去看展吧	6	gai tian qu kan zhan ba
+改天去逛街吧	6	gai tian qu guang jie ba
+改天去逛超市吧	6	gai tian qu guang chao shi ba
+改天去遛狗吧	6	gai tian qu liu gou ba
+改签了什么时候	6	gai qian le shen me shi hou
+改签了吗	6	gai qian le ma
+数字标识	6	shu zi biao shi
+数据线在哪儿	6	shu ju xian zai na er
+数据线拿了没	6	shu ju xian na le mei
+数据线放哪了	6	shu ju xian fang na le
+文件到了没有	6	wen jian dao le mei you
+文件又过期了	6	wen jian you guo qi le
+文件发一下吧	6	wen jian fa yi xia ba
+文件发我一下	6	wen jian fa wo yi xia
+文件发我一份	6	wen jian fa wo yi fen
+文件发我了吗	6	wen jian fa wo le ma
+文件发我看看	6	wen jian fa wo kan kan
+文件发给你了	6	wen jian fa gei ni le
+文件发给我	6	wen jian fa gei wo
+文件发过去了	6	wen jian fa guo qu le
+文件发过来吧	6	wen jian fa guo lai ba
+文件我发你了	6	wen jian wo fa ni le
+文件拿到没有	6	wen jian na dao mei you
+文件收到了吗	6	wen jian shou dao le ma
+文件收到了吧	6	wen jian shou dao le ba
+文件收到了没	6	wen jian shou dao le mei
+文件收到啦	6	wen jian shou dao la
+文件收到没有	6	wen jian shou dao mei you
+文件给我发一下	6	wen jian gei wo fa yi xia
+文档发一下吧	6	wen dang fa yi xia ba
+文档发你了	6	wen dang fa ni le
+文档发我一下	6	wen dang fa wo yi xia
+文档发我一份	6	wen dang fa wo yi fen
+文档发我了吗	6	wen dang fa wo le ma
+文档发我看看	6	wen dang fa wo kan kan
+文档发给你了	6	wen dang fa gei ni le
+文档发给我	6	wen dang fa gei wo
+文档发过去了	6	wen dang fa guo qu le
+文档发过来吧	6	wen dang fa guo lai ba
+文档我发你了	6	wen dang wo fa ni le
+文档收到了吗	6	wen dang shou dao le ma
+文档给我发一下	6	wen dang gei wo fa yi xia
+断网了吗	6	duan wang le ma
+断网了怎么办	6	duan wang le zen me ban
+无线网不能用了	6	wu xian wang bu neng yong le
+无线网怎么连接	6	wu xian wang zen me lian jie
+无线网络不能用了	6	wu xian wang luo bu neng yong le
+早饭吃了吗	6	zao fan chi le ma
+时间表发你了	6	shi jian biao fa ni le
+时间表发我一份	6	shi jian biao fa wo yi fen
+时间表发给我	6	shi jian biao fa gei wo
+时间表发过去了	6	shi jian biao fa guo qu le
+时间表发过来吧	6	shi jian biao fa guo lai ba
+明天上午上班吗	6	ming tian shang wu shang ban ma
+明天上午方便吗	6	ming tian shang wu fang bian ma
+明天上午能到吗	6	ming tian shang wu neng dao ma
+明天下午在家吗	6	ming tian xia wu zai jia ma
+明天下午方便吗	6	ming tian xia wu fang bian ma
+明天下午有空吗	6	ming tian xia wu you kong ma
+明天下午有空没	6	ming tian xia wu you kong mei
+明天下午能到吗	6	ming tian xia wu neng dao ma
+明天不用早起	6	ming tian bu yong zao qi
+明天之前发给我	6	ming tian zhi qian fa gei wo
+明天再联系吧	6	ming tian zai lian xi ba
+明天去买菜吗	6	ming tian qu mai cai ma
+明天去兜风吗	6	ming tian qu dou feng ma
+明天去吃个饭吗	6	ming tian qu chi ge fan ma
+明天去吃火锅吗	6	ming tian qu chi huo guo ma
+明天去吃点东西吗	6	ming tian qu chi dian dong xi ma
+明天去吃饭吗	6	ming tian qu chi fan ma
+明天去唱歌吗	6	ming tian qu chang ge ma
+明天去喝咖啡吗	6	ming tian qu he ka fei ma
+明天去喝奶茶吗	6	ming tian qu he nai cha ma
+明天去打球吗	6	ming tian qu da qiu ma
+明天去散散步吗	6	ming tian qu san san bu ma
+明天去散步吗	6	ming tian qu san bu ma
+明天去游泳吗	6	ming tian qu you yong ma
+明天去爬山吗	6	ming tian qu pa shan ma
+明天去看展吗	6	ming tian qu kan zhan ma
+明天去看电影吗	6	ming tian qu kan dian ying ma
+明天去跑步吗	6	ming tian qu pao bu ma
+明天去逛街吗	6	ming tian qu guang jie ma
+明天去逛超市吗	6	ming tian qu guang chao shi ma
+明天去遛狗吗	6	ming tian qu liu gou ma
+明天放假了	6	ming tian fang jia le
+明天方便不	6	ming tian fang bian bu
+明天方便吗	6	ming tian fang bian ma
+明天早上几点集合	6	ming tian zao shang ji dian ji he
+明天晚上几点集合	6	ming tian wan shang ji dian ji he
+明天晚上方便吗	6	ming tian wan shang fang bian ma
+明天晚上能到吗	6	ming tian wan shang neng dao ma
+明天晚上还来吗	6	ming tian wan shang hai lai ma
+明天有事吗	6	ming tian you shi ma
+明天有雨吗	6	ming tian you yu ma
+明天能来吗	6	ming tian neng lai ma
+明天能过来吗	6	ming tian neng guo lai ma
+明天记得充电	6	ming tian ji de chong dian
+明天记得关灯	6	ming tian ji de guan deng
+明天记得关空调	6	ming tian ji de guan kong tiao
+明天记得关窗户	6	ming tian ji de guan chuang hu
+明天记得关门	6	ming tian ji de guan men
+明天记得取快递	6	ming tian ji de qu kuai di
+明天记得带伞	6	ming tian ji de dai san
+明天记得带充电器	6	ming tian ji de dai chong dian qi
+明天记得带充电宝	6	ming tian ji de dai chong dian bao
+明天记得带口罩	6	ming tian ji de dai kou zhao
+明天记得带外套	6	ming tian ji de dai wai tao
+明天记得带手机	6	ming tian ji de dai shou ji
+明天记得带杯子	6	ming tian ji de dai bei zi
+明天记得带水	6	ming tian ji de dai shui
+明天记得带钥匙	6	ming tian ji de dai yao shi
+明天记得拿外卖	6	ming tian ji de na wai mai
+明天记得拿快递	6	ming tian ji de na kuai di
+明天记得拿钥匙	6	ming tian ji de na yao shi
+明天记得穿外套	6	ming tian ji de chuan wai tao
+明天还去吗	6	ming tian hai qu ma
+是不是快到了	6	shi bu shi kuai dao le
+晚上去买菜吗	6	wan shang qu mai cai ma
+晚上去兜风吗	6	wan shang qu dou feng ma
+晚上去吃个饭吗	6	wan shang qu chi ge fan ma
+晚上去吃饭吗	6	wan shang qu chi fan ma
+晚上去喝咖啡吗	6	wan shang qu he ka fei ma
+晚上去喝奶茶吗	6	wan shang qu he nai cha ma
+晚上去打球吗	6	wan shang qu da qiu ma
+晚上去拍照吗	6	wan shang qu pai zhao ma
+晚上去散散步吗	6	wan shang qu san san bu ma
+晚上去散步吗	6	wan shang qu san bu ma
+晚上去游泳吗	6	wan shang qu you yong ma
+晚上去爬山吗	6	wan shang qu pa shan ma
+晚上去看展吗	6	wan shang qu kan zhan ma
+晚上去跑步吗	6	wan shang qu pao bu ma
+晚上去逛街吗	6	wan shang qu guang jie ma
+晚上去遛狗吗	6	wan shang qu liu gou ma
+晚上可以吗	6	wan shang ke yi ma
+晚上方便不	6	wan shang fang bian bu
+晚上方便吗	6	wan shang fang bian ma
+晚上早点回来	6	wan shang zao dian hui lai
+晚上有事吗	6	wan shang you shi ma
+晚上有安排吗	6	wan shang you an pai ma
+晚上能到吗	6	wan shang neng dao ma
+晚上还去吗	6	wan shang hai qu ma
+晚上还来吗	6	wan shang hai lai ma
+更新失败了	6	geng xin shi bai le
+最新版发给我	6	zui xin ban fa gei wo
+最新版在哪	6	zui xin ban zai na
+有别的颜色吗	6	you bie de yan se ma
+有回音怎么办	6	you hui yin zen me ban
+有大码吗	6	you da ma ma
+有时间聊一下	6	you shi jian liao yi xia
+有点冷了吗	6	you dian leng le ma
+有点饿了吗	6	you dian e le ma
+有破损吗	6	you po sun ma
+有空位了吗	6	you kong wei le ma
+有空位吗	6	you kong wei ma
+末班车几点出发	6	mo ban che ji dian chu fa
+末班车几点到	6	mo ban che ji dian dao
+末班车几点的	6	mo ban che ji dian de
+末班车到哪了	6	mo ban che dao na le
+末班车晚点了吗	6	mo ban che wan dian le ma
+标识变量	6	biao shi bian liang
+样品到了没有	6	yang pin dao le mei you
+样品拿到了吗	6	yang pin na dao le ma
+样品拿到没有	6	yang pin na dao mei you
+样品收到了吗	6	yang pin shou dao le ma
+样品收到了吧	6	yang pin shou dao le ba
+样品收到了没	6	yang pin shou dao le mei
+样品收到啦	6	yang pin shou dao la
+样品收到没有	6	yang pin shou dao mei you
+样品送到了吗	6	yang pin song dao le ma
+欧几里德算法	6	ou ji li de suan fa
+正常码吗	6	zheng chang ma ma
+水杯带了吗	6	shui bei dai le ma
+水杯带了没	6	shui bei dai le mei
+水杯忘带了	6	shui bei wang dai le
+水杯找不到了	6	shui bei zhao bu dao le
+水杯找到了吗	6	shui bei zhao dao le ma
+水杯拿了没	6	shui bei na le mei
+水杯放哪儿了	6	shui bei fang na er le
+水果到了没有	6	shui guo dao le mei you
+水果拿到了吗	6	shui guo na dao le ma
+水果拿到没有	6	shui guo na dao mei you
+水果收到了吗	6	shui guo shou dao le ma
+水果收到了吧	6	shui guo shou dao le ba
+水果收到了没	6	shui guo shou dao le mei
+水果收到啦	6	shui guo shou dao la
+水果收到没有	6	shui guo shou dao mei you
+水果送到了吗	6	shui guo song dao le ma
+水果送到哪了	6	shui guo song dao na le
+没买到票吗	6	mei mai dao piao ma
+没买到票怎么办	6	mei mai dao piao zen me ban
+没事慢慢来	6	mei shi man man lai
+没发成功吗	6	mei fa cheng gong ma
+没声音吗	6	mei sheng yin ma
+没声音怎么办	6	mei sheng yin zen me ban
+没拿到吗	6	mei na dao ma
+没收到码怎么办	6	mei shou dao ma zen me ban
+没有权限怎么办	6	mei you quan xian zen me ban
+没有网络了	6	mei you wang luo le
+注册成功了	6	zhu ce cheng gong le
+注册成功了吗	6	zhu ce cheng gong le ma
+注意脚下	6	zhu yi jiao xia
+消息发了吗	6	xiao xi fa le ma
+满减活动什么时候	6	man jian huo dong shen me shi hou
+火车几点出发	6	huo che ji dian chu fa
+火车几点到	6	huo che ji dian dao
+火车几点的	6	huo che ji dian de
+火车到哪了	6	huo che dao na le
+火车晚点了吗	6	huo che wan dian le ma
+点不开了	6	dian bu kai le
+热点不能用了	6	re dian bu neng yong le
+热点连不上了	6	re dian lian bu shang le
+热点连接不上	6	re dian lian jie bu shang
+照片传了吗	6	zhao pian chuan le ma
+照片发一下吧	6	zhao pian fa yi xia ba
+照片发你了	6	zhao pian fa ni le
+照片发我一下	6	zhao pian fa wo yi xia
+照片发我一份	6	zhao pian fa wo yi fen
+照片发我了吗	6	zhao pian fa wo le ma
+照片发我看看	6	zhao pian fa wo kan kan
+照片发给你了	6	zhao pian fa gei ni le
+照片发过去了	6	zhao pian fa guo qu le
+照片发过来吧	6	zhao pian fa guo lai ba
+照片我发你了	6	zhao pian wo fa ni le
+照片拿到了吗	6	zhao pian na dao le ma
+照片拿到没有	6	zhao pian na dao mei you
+照片收到了吗	6	zhao pian shou dao le ma
+照片收到了吧	6	zhao pian shou dao le ba
+照片收到了没	6	zhao pian shou dao le mei
+照片收到没有	6	zhao pian shou dao mei you
+照片给我发一下	6	zhao pian gei wo fa yi xia
+版本号在哪	6	ban ben hao zai na
+物流怎么不动了	6	wu liu zen me bu dong le
+猜数字游戏	6	cai shu zi you xi
+玩的开心吗	6	wan de kai xin ma
+现在上班吗	6	xian zai shang ban ma
+现在可以过来吗	6	xian zai ke yi guo lai ma
+现在方便不	6	xian zai fang bian bu
+现在有安排吗	6	xian zai you an pai ma
+现在有时间吗	6	xian zai you shi jian ma
+现在有时间没	6	xian zai you shi jian mei
+现在有空没	6	xian zai you kong mei
+现在能到吗	6	xian zai neng dao ma
+现在能来吗	6	xian zai neng lai ma
+现在还去吗	6	xian zai hai qu ma
+现在还来吗	6	xian zai hai lai ma
+申请权限了	6	shen qing quan xian le
+电子版发你了	6	dian zi ban fa ni le
+电子版发给我	6	dian zi ban fa gei wo
+电子版发过来吧	6	dian zi ban fa guo lai ba
+电子版我发你了	6	dian zi ban wo fa ni le
+电子版收到了吗	6	dian zi ban shou dao le ma
+电子版给我发一下	6	dian zi ban gei wo fa yi xia
+电梯坏了吗	6	dian ti huai le ma
+电脑在你那吗	6	dian nao zai ni na ma
+电脑带了吗	6	dian nao dai le ma
+电脑带了没	6	dian nao dai le mei
+电脑忘带了	6	dian nao wang dai le
+电脑找到了吗	6	dian nao zhao dao le ma
+电脑拿了没	6	dian nao na le mei
+电脑放哪了	6	dian nao fang na le
+电脑放哪儿了	6	dian nao fang na er le
+电话号码发过来吧	6	dian hua hao ma fa guo lai ba
+登录成功了	6	deng lu cheng gong le
+登录成功了吗	6	deng lu cheng gong le ma
+相机在哪儿	6	xiang ji zai na er
+相机带了吗	6	xiang ji dai le ma
+相机带了没	6	xiang ji dai le mei
+相机找不到了	6	xiang ji zhao bu dao le
+相机找到了吗	6	xiang ji zhao dao le ma
+相机放哪儿了	6	xiang ji fang na er le
+看得到了	6	kan de dao le
+看着有点糊	6	kan zhe you dian hu
+眼镜在哪儿	6	yan jing zai na er
+眼镜带了没	6	yan jing dai le mei
+眼镜忘带了	6	yan jing wang dai le
+眼镜找不到了	6	yan jing zhao bu dao le
+眼镜找到了吗	6	yan jing zhao dao le ma
+礼物拿到了吗	6	li wu na dao le ma
+礼物拿到没有	6	li wu na dao mei you
+礼物收到了吧	6	li wu shou dao le ba
+礼物收到没有	6	li wu shou dao mei you
+礼物送到哪了	6	li wu song dao na le
+票买好了吗	6	piao mai hao le ma
+程序设计语言	6	cheng xu she ji yu yan
+空间不足了	6	kong jian bu zu le
+等一下可以吗	6	deng yi xia ke yi ma
+等一下在家吗	6	deng yi xia zai jia ma
+等一下方便不	6	deng yi xia fang bian bu
+等一下方便吗	6	deng yi xia fang bian ma
+等一下有事吗	6	deng yi xia you shi ma
+等一下有安排吗	6	deng yi xia you an pai ma
+等一下有时间吗	6	deng yi xia you shi jian ma
+等一下有时间没	6	deng yi xia you shi jian mei
+等一下有空吗	6	deng yi xia you kong ma
+等一下有空没	6	deng yi xia you kong mei
+等一下能到吗	6	deng yi xia neng dao ma
+等一下还去吗	6	deng yi xia hai qu ma
+等一下还来吗	6	deng yi xia hai lai ma
+等下去买菜吗	6	deng xia qu mai cai ma
+等下去兜风吗	6	deng xia qu dou feng ma
+等下去吃个饭吗	6	deng xia qu chi ge fan ma
+等下去吃夜宵吗	6	deng xia qu chi ye xiao ma
+等下去吃火锅吗	6	deng xia qu chi huo guo ma
+等下去吃饭吗	6	deng xia qu chi fan ma
+等下去唱歌吗	6	deng xia qu chang ge ma
+等下去喝咖啡吗	6	deng xia qu he ka fei ma
+等下去喝奶茶吗	6	deng xia qu he nai cha ma
+等下去打球吗	6	deng xia qu da qiu ma
+等下去拍照吗	6	deng xia qu pai zhao ma
+等下去散散步吗	6	deng xia qu san san bu ma
+等下去散步吗	6	deng xia qu san bu ma
+等下去游泳吗	6	deng xia qu you yong ma
+等下去爬山吗	6	deng xia qu pa shan ma
+等下去看展吗	6	deng xia qu kan zhan ma
+等下去跑步吗	6	deng xia qu pao bu ma
+等下去逛街吗	6	deng xia qu guang jie ma
+等下去遛狗吗	6	deng xia qu liu gou ma
+等下帮我买点菜	6	deng xia bang wo mai dian cai
+等下帮我充下电	6	deng xia bang wo chong xia dian
+等下帮我关下灯	6	deng xia bang wo guan xia deng
+等下帮我关下窗	6	deng xia bang wo guan xia chuang
+等下帮我发个截图	6	deng xia bang wo fa ge jie tu
+等下帮我带杯咖啡	6	deng xia bang wo dai bei ka fei
+等下帮我带瓶水	6	deng xia bang wo dai ping shui
+等下帮我开下灯	6	deng xia bang wo kai xia deng
+等下帮我开个门	6	deng xia bang wo kai ge men
+等下帮我截个图	6	deng xia bang wo jie ge tu
+等下帮我打个电话	6	deng xia bang wo da ge dian hua
+等下帮我找一下	6	deng xia bang wo zhao yi xia
+等下帮我拍个照	6	deng xia bang wo pai ge zhao
+等下帮我签个字	6	deng xia bang wo qian ge zi
+等下帮我约个时间	6	deng xia bang wo yue ge shi jian
+等下帮我订个酒店	6	deng xia bang wo ding ge jiu dian
+等下帮我试一下	6	deng xia bang wo shi yi xia
+等会儿去兜风	6	deng hui er qu dou feng
+等会儿去吃个饭	6	deng hui er qu chi ge fan
+等会儿去吃夜宵	6	deng hui er qu chi ye xiao
+等会儿去吃火锅	6	deng hui er qu chi huo guo
+等会儿去吃烤肉	6	deng hui er qu chi kao rou
+等会儿去吃饭	6	deng hui er qu chi fan
+等会儿去唱歌	6	deng hui er qu chang ge
+等会儿去喝奶茶	6	deng hui er qu he nai cha
+等会儿去打球	6	deng hui er qu da qiu
+等会儿去散散步	6	deng hui er qu san san bu
+等会儿去爬山	6	deng hui er qu pa shan
+等会儿去看电影	6	deng hui er qu kan dian ying
+等会儿去跑步	6	deng hui er qu pao bu
+等会儿去逛超市	6	deng hui er qu guang chao shi
+等会儿去遛狗	6	deng hui er qu liu gou
+等我下班去找你	6	deng wo xia ban qu zhao ni
+等我到家再联系	6	deng wo dao jia zai lian xi
+等我到家发给你	6	deng wo dao jia fa gei ni
+等我到家打给你	6	deng wo dao jia da gei ni
+等我回去再看看	6	deng wo hui qu zai kan kan
+等我回去再给你打	6	deng wo hui qu zai gei ni da
+等我回去再联系	6	deng wo hui qu zai lian xi
+等我回去发给你	6	deng wo hui qu fa gei ni
+等我回去回你消息	6	deng wo hui qu hui ni xiao xi
+等我回去跟你说	6	deng wo hui qu gen ni shuo
+等我回来再看看	6	deng wo hui lai zai kan kan
+等我回来再聊吧	6	deng wo hui lai zai liao ba
+等我回来发给你	6	deng wo hui lai fa gei ni
+等我回来回你消息	6	deng wo hui lai hui ni xiao xi
+等我回来打给你	6	deng wo hui lai da gei ni
+等我回来联系你	6	deng wo hui lai lian xi ni
+等我回来跟你说	6	deng wo hui lai gen ni shuo
+等我忙完再给你打	6	deng wo mang wan zai gei ni da
+等我忙完发给你	6	deng wo mang wan fa gei ni
+等我忙完打给你	6	deng wo mang wan da gei ni
+等我忙完跟你说	6	deng wo mang wan gen ni shuo
+编辑好了发给我	6	bian ji hao le fa gei wo
+编辑好了吗	6	bian ji hao le ma
+网断了吗	6	wang duan le ma
+网络不能用了	6	wang luo bu neng yong le
+网络连上了吗	6	wang luo lian shang le ma
+网络连不上了	6	wang luo lian bu shang le
+网络连接不上	6	wang luo lian jie bu shang
+考试结束了吗	6	kao shi jie shu le ma
+耳机在哪儿	6	er ji zai na er
+耳机带了吗	6	er ji dai le ma
+耳机带了没	6	er ji dai le mei
+耳机忘带了	6	er ji wang dai le
+耳机找不到了	6	er ji zhao bu dao le
+耳机拿了没	6	er ji na le mei
+耳机放哪了	6	er ji fang na le
+耳机放哪儿了	6	er ji fang na er le
+耳机没电吗	6	er ji mei dian ma
+联系方式发你了	6	lian xi fang shi fa ni le
+联系方式发给我	6	lian xi fang shi fa gei wo
+联系方式发过去了	6	lian xi fang shi fa guo qu le
+联系电话发你了	6	lian xi dian hua fa ni le
+联系电话发给我	6	lian xi dian hua fa gei wo
+联系电话我发你了	6	lian xi dian hua wo fa ni le
+背包在你那吗	6	bei bao zai ni na ma
+背包带了吗	6	bei bao dai le ma
+背包带了没	6	bei bao dai le mei
+背包找到了吗	6	bei bao zhao dao le ma
+背包拿了没	6	bei bao na le mei
+背包放哪儿了	6	bei bao fang na er le
+能再发一下吗	6	neng zai fa yi xia ma
+能发货了吗	6	neng fa huo le ma
+能开发票吗	6	neng kai fa piao ma
+能改签了吗	6	neng gai qian le ma
+能改签吗	6	neng gai qian ma
+能放快递柜吗	6	neng fang kuai di gui ma
+航班几点出发	6	hang ban ji dian chu fa
+航班几点到	6	hang ban ji dian dao
+航班几点的	6	hang ban ji dian de
+航班到哪了	6	hang ban dao na le
+航班号发一下吧	6	hang ban hao fa yi xia ba
+航班号发你了	6	hang ban hao fa ni le
+航班号发我一下	6	hang ban hao fa wo yi xia
+航班号发我了吗	6	hang ban hao fa wo le ma
+航班号发给你了	6	hang ban hao fa gei ni le
+航班号发给我	6	hang ban hao fa gei wo
+航班号发过去了	6	hang ban hao fa guo qu le
+航班号发过来吧	6	hang ban hao fa guo lai ba
+航班号我发你了	6	hang ban hao wo fa ni le
+航班晚点了吗	6	hang ban wan dian le ma
+菜做好了	6	cai zuo hao le
+蓝牙不能用了	6	lan ya bu neng yong le
+蓝牙怎么连接	6	lan ya zen me lian jie
+蓝牙连上了吗	6	lan ya lian shang le ma
+蛋糕到了没有	6	dan gao dao le mei you
+蛋糕拿到了吗	6	dan gao na dao le ma
+蛋糕拿到没有	6	dan gao na dao mei you
+蛋糕收到了吗	6	dan gao shou dao le ma
+蛋糕收到了吧	6	dan gao shou dao le ba
+蛋糕收到了没	6	dan gao shou dao le mei
+蛋糕收到啦	6	dan gao shou dao la
+蛋糕收到没有	6	dan gao shou dao mei you
+蛋糕送到了吗	6	dan gao song dao le ma
+行李到了没有	6	xing li dao le mei you
+行李带了吗	6	xing li dai le ma
+行李带了没	6	xing li dai le mei
+行李找不到了	6	xing li zhao bu dao le
+行李找到了吗	6	xing li zhao dao le ma
+行李拿了没	6	xing li na le mei
+行李拿到没有	6	xing li na dao mei you
+行李收到了吗	6	xing li shou dao le ma
+行李收到了吧	6	xing li shou dao le ba
+行李收到了没	6	xing li shou dao le mei
+行李收到没有	6	xing li shou dao mei you
+行李放哪了	6	xing li fang na le
+行李放哪儿了	6	xing li fang na er le
+行李箱在哪儿	6	xing li xiang zai na er
+行李箱带了吗	6	xing li xiang dai le ma
+行李箱带了没	6	xing li xiang dai le mei
+行李箱忘带了	6	xing li xiang wang dai le
+行李箱放哪了	6	xing li xiang fang na le
+行李送到了吗	6	xing li song dao le ma
+行李送到哪了	6	xing li song dao na le
+行程单发你了	6	xing cheng dan fa ni le
+行程单发我一下	6	xing cheng dan fa wo yi xia
+行程单发我一份	6	xing cheng dan fa wo yi fen
+行程单发给我	6	xing cheng dan fa gei wo
+行程单发过来吧	6	xing cheng dan fa guo lai ba
+行程单我发你了	6	xing cheng dan wo fa ni le
+行程单收到了吗	6	xing cheng dan shou dao le ma
+行程单给我发一下	6	xing cheng dan gei wo fa yi xia
+衣服到了没有	6	yi fu dao le mei you
+衣服拿到了吗	6	yi fu na dao le ma
+衣服拿到没有	6	yi fu na dao mei you
+衣服收到了吗	6	yi fu shou dao le ma
+衣服收到了吧	6	yi fu shou dao le ba
+衣服收到了没	6	yi fu shou dao le mei
+衣服收到啦	6	yi fu shou dao la
+衣服收到没有	6	yi fu shou dao mei you
+衣服送到了吗	6	yi fu song dao le ma
+表格发一下吧	6	biao ge fa yi xia ba
+表格发你了	6	biao ge fa ni le
+表格发我一下	6	biao ge fa wo yi xia
+表格发我一份	6	biao ge fa wo yi fen
+表格发我了吗	6	biao ge fa wo le ma
+表格发我看看	6	biao ge fa wo kan kan
+表格发给你了	6	biao ge fa gei ni le
+表格发给我	6	biao ge fa gei wo
+表格发过去了	6	biao ge fa guo qu le
+表格发过来吧	6	biao ge fa guo lai ba
+表格我发你了	6	biao ge wo fa ni le
+表格收到了吗	6	biao ge shou dao le ma
+表格给我发一下	6	biao ge gei wo fa yi xia
+要不要去买菜	6	yao bu yao qu mai cai
+要不要去兜风	6	yao bu yao qu dou feng
+要不要去吃个饭	6	yao bu yao qu chi ge fan
+要不要去吃夜宵	6	yao bu yao qu chi ye xiao
+要不要去吃火锅	6	yao bu yao qu chi huo guo
+要不要去吃饭	6	yao bu yao qu chi fan
+要不要去唱歌	6	yao bu yao qu chang ge
+要不要去喝咖啡	6	yao bu yao qu he ka fei
+要不要去喝奶茶	6	yao bu yao qu he nai cha
+要不要去打球	6	yao bu yao qu da qiu
+要不要去拍照	6	yao bu yao qu pai zhao
+要不要去散步	6	yao bu yao qu san bu
+要不要去游泳	6	yao bu yao qu you yong
+要不要去爬山	6	yao bu yao qu pa shan
+要不要去看展	6	yao bu yao qu kan zhan
+要不要去看电影	6	yao bu yao qu kan dian ying
+要不要去跑步	6	yao bu yao qu pao bu
+要不要去逛街	6	yao bu yao qu guang jie
+要不要去逛超市	6	yao bu yao qu guang chao shi
+要不要去遛狗	6	yao bu yao qu liu gou
+要喝奶茶吗	6	yao he nai cha ma
+要记得关灯	6	yao ji de guan deng
+要记得关空调	6	yao ji de guan kong tiao
+要记得关窗户	6	yao ji de guan chuang hu
+要记得回我消息	6	yao ji de hui wo xiao xi
+要记得带上钥匙	6	yao ji de dai shang yao shi
+要记得带充电宝	6	yao ji de dai chong dian bao
+要记得带外套	6	yao ji de dai wai tao
+要记得带手机	6	yao ji de dai shou ji
+要记得带钥匙	6	yao ji de dai yao shi
+要记得拿外卖	6	yao ji de na wai mai
+要记得拿钥匙	6	yao ji de na yao shi
+视频发一下吧	6	shi pin fa yi xia ba
+视频发你了	6	shi pin fa ni le
+视频发我一下	6	shi pin fa wo yi xia
+视频发我一份	6	shi pin fa wo yi fen
+视频发我看看	6	shi pin fa wo kan kan
+视频发给你了	6	shi pin fa gei ni le
+视频发给我	6	shi pin fa gei wo
+视频发过去了	6	shi pin fa guo qu le
+视频发过来吧	6	shi pin fa guo lai ba
+视频我发你了	6	shi pin wo fa ni le
+视频给我发一下	6	shi pin gei wo fa yi xia
+订会议室了吗	6	ding hui yi shi le ma
+订会议室怎么订	6	ding hui yi shi zen me ding
+订单号发一下吧	6	ding dan hao fa yi xia ba
+订单号发你了	6	ding dan hao fa ni le
+订单号发我一下	6	ding dan hao fa wo yi xia
+订单号发给你了	6	ding dan hao fa gei ni le
+订单号发给我	6	ding dan hao fa gei wo
+订单号发过来吧	6	ding dan hao fa guo lai ba
+订单号我发你了	6	ding dan hao wo fa ni le
+订单号是多少	6	ding dan hao shi duo shao
+订单截图发过来吧	6	ding dan jie tu fa guo lai ba
+订单截图收到了吗	6	ding dan jie tu shou dao le ma
+订好位置了吗	6	ding hao wei zhi le ma
+认证失败了	6	ren zheng shi bai le
+记得关灯	6	ji de guan deng
+记得带充电器	6	ji de dai chong dian qi
+记得带充电宝	6	ji de dai chong dian bao
+记得带口罩	6	ji de dai kou zhao
+记得带外套	6	ji de dai wai tao
+记得带手机	6	ji de dai shou ji
+记得带杯子	6	ji de dai bei zi
+记得帮我买点菜	6	ji de bang wo mai dian cai
+记得帮我充下电	6	ji de bang wo chong xia dian
+记得帮我关下灯	6	ji de bang wo guan xia deng
+记得帮我关下窗	6	ji de bang wo guan xia chuang
+记得帮我发个位置	6	ji de bang wo fa ge wei zhi
+记得帮我发个截图	6	ji de bang wo fa ge jie tu
+记得帮我取个快递	6	ji de bang wo qu ge kuai di
+记得帮我复印一下	6	ji de bang wo fu yin yi xia
+记得帮我带杯咖啡	6	ji de bang wo dai bei ka fei
+记得帮我开个门	6	ji de bang wo kai ge men
+记得帮我截个图	6	ji de bang wo jie ge tu
+记得帮我打个电话	6	ji de bang wo da ge dian hua
+记得帮我打印一下	6	ji de bang wo da yin yi xia
+记得帮我拍个照	6	ji de bang wo pai ge zhao
+记得帮我看下价格	6	ji de bang wo kan xia jia ge
+记得帮我签个字	6	ji de bang wo qian ge zi
+记得帮我订个位置	6	ji de bang wo ding ge wei zhi
+记得帮我订个酒店	6	ji de bang wo ding ge jiu dian
+记得帮我试一下	6	ji de bang wo shi yi xia
+记得拿外卖	6	ji de na wai mai
+记得拿手机	6	ji de na shou ji
+记得拿钥匙	6	ji de na yao shi
+记得穿外套	6	ji de chuan wai tao
+记得给我打电话	6	ji de gei wo da dian hua
+识别不准了	6	shi bie bu zhun le
+词库更新了吗	6	ci ku geng xin le ma
+详细地址发你了	6	xiang xi di zhi fa ni le
+详细地址发我一下	6	xiang xi di zhi fa wo yi xia
+详细地址发给你了	6	xiang xi di zhi fa gei ni le
+详细地址发给我	6	xiang xi di zhi fa gei wo
+详细地址发过去了	6	xiang xi di zhi fa guo qu le
+详细地址我发你了	6	xiang xi di zhi wo fa ni le
+语音消息转文字	6	yu yin xiao xi zhuan wen zi
+请帮我买点菜	6	qing bang wo mai dian cai
+请帮我充下电	6	qing bang wo chong xia dian
+请帮我关下灯	6	qing bang wo guan xia deng
+请帮我关下空调	6	qing bang wo guan xia kong tiao
+请帮我关下窗	6	qing bang wo guan xia chuang
+请帮我发个定位	6	qing bang wo fa ge ding wei
+请帮我发个截图	6	qing bang wo fa ge jie tu
+请帮我取个快递	6	qing bang wo qu ge kuai di
+请帮我带杯咖啡	6	qing bang wo dai bei ka fei
+请帮我带瓶水	6	qing bang wo dai ping shui
+请帮我开下灯	6	qing bang wo kai xia deng
+请帮我开个门	6	qing bang wo kai ge men
+请帮我截个图	6	qing bang wo jie ge tu
+请帮我打个电话	6	qing bang wo da ge dian hua
+请帮我找一下	6	qing bang wo zhao yi xia
+请帮我拍个照	6	qing bang wo pai ge zhao
+请帮我查一下	6	qing bang wo cha yi xia
+请帮我留个位置	6	qing bang wo liu ge wei zhi
+请帮我签个字	6	qing bang wo qian ge zi
+请帮我约个时间	6	qing bang wo yue ge shi jian
+请帮我订个位置	6	qing bang wo ding ge wei zhi
+请帮我订个房间	6	qing bang wo ding ge fang jian
+请帮我订个酒店	6	qing bang wo ding ge jiu dian
+请帮我试一下	6	qing bang wo shi yi xia
+请帮我问下价格	6	qing bang wo wen xia jia ge
+请帮我预约一下	6	qing bang wo yu yue yi xia
+账号异常怎么办	6	zhang hao yi chang zen me ban
+资料到了没有	6	zi liao dao le mei you
+资料发一下吧	6	zi liao fa yi xia ba
+资料发我一下	6	zi liao fa wo yi xia
+资料发我了吗	6	zi liao fa wo le ma
+资料发我看看	6	zi liao fa wo kan kan
+资料发给你了	6	zi liao fa gei ni le
+资料发过去了	6	zi liao fa guo qu le
+资料发过来吧	6	zi liao fa guo lai ba
+资料我发你了	6	zi liao wo fa ni le
+资料我看过了	6	zi liao wo kan guo le
+资料拿到没有	6	zi liao na dao mei you
+资料收到了吗	6	zi liao shou dao le ma
+资料收到了吧	6	zi liao shou dao le ba
+资料收到了没	6	zi liao shou dao le mei
+资料收到啦	6	zi liao shou dao la
+资料收到没有	6	zi liao shou dao mei you
+资料给我发一下	6	zi liao gei wo fa yi xia
+走反了吗	6	zou fan le ma
+走路过去多久	6	zou lu guo qu duo jiu
+走错路吗	6	zou cuo lu ma
+赶上车了吗	6	gan shang che le ma
+路由器重启了	6	lu you qi chong qi le
+身份证带了吗	6	shen fen zheng dai le ma
+身份证带了没	6	shen fen zheng dai le mei
+身份证忘带了	6	shen fen zheng wang dai le
+身份证放哪了	6	shen fen zheng fang na le
+身体好点了吗	6	shen ti hao dian le ma
+车牌号发一下吧	6	che pai hao fa yi xia ba
+车牌号发你了	6	che pai hao fa ni le
+车牌号发我一下	6	che pai hao fa wo yi xia
+车牌号发我了吗	6	che pai hao fa wo le ma
+车牌号发给我	6	che pai hao fa gei wo
+车牌号发过去了	6	che pai hao fa guo qu le
+车牌号发过来吧	6	che pai hao fa guo lai ba
+车牌号我发你了	6	che pai hao wo fa ni le
+车牌尾号发我一下	6	che pai wei hao fa wo yi xia
+车牌尾号是多少	6	che pai wei hao shi duo shao
+车票退了	6	che piao tui le
+车票退了吗	6	che piao tui le ma
+车钥匙在哪儿	6	che yao shi zai na er
+车钥匙放哪了	6	che yao shi fang na le
+运费可以退吗	6	yun fei ke yi tui ma
+还在处理吗	6	hai zai chu li ma
+还有位置吗	6	hai you wei zhi ma
+还有余票吗	6	hai you yu piao ma
+还有现货吗	6	hai you xian huo ma
+还没买票吗	6	hai mei mai piao ma
+还没到饭点	6	hai mei dao fan dian
+还没派送吗	6	hai mei pai song ma
+还没退款吗	6	hai mei tui kuan ma
+还没退款怎么办	6	hai mei tui kuan zen me ban
+还难受吗	6	hai nan shou ma
+这个价格可以吗	6	zhe ge jia ge ke yi ma
+这个偏小吗	6	zhe ge pian xiao ma
+这个功能免费吗	6	zhe ge gong neng mian fei ma
+这个功能多少钱	6	zhe ge gong neng duo shao qian
+这个功能好用吗	6	zhe ge gong neng hao yong ma
+这个功能怎么关闭	6	zhe ge gong neng zen me guan bi
+这个功能怎么弄	6	zhe ge gong neng zen me nong
+这个功能怎么收费	6	zhe ge gong neng zen me shou fei
+这个功能怎么用	6	zhe ge gong neng zen me yong
+这个功能打不开	6	zhe ge gong neng da bu kai
+这个功能收费吗	6	zhe ge gong neng shou fei ma
+这个功能用不了	6	zhe ge gong neng yong bu liao
+这个功能还能用吗	6	zhe ge gong neng hai neng yong ma
+这个可以用吗	6	zhe ge ke yi yong ma
+这个好用吗	6	zhe ge hao yong ma
+这个怎么关闭	6	zhe ge zen me guan bi
+这个怎么取消	6	zhe ge zen me qu xiao
+这个怎么安装	6	zhe ge zen me an zhuang
+这个怎么弄	6	zhe ge zen me nong
+这个怎么打开	6	zhe ge zen me da kai
+这个怎么操作	6	zhe ge zen me cao zuo
+这个怎么收费	6	zhe ge zen me shou fei
+这个怎么设置	6	zhe ge zen me she zhi
+这个月有点忙	6	zhe ge yue you dian mang
+这个能用吗	6	zhe ge neng yong ma
+这个要钱吗	6	zhe ge yao qian ma
+这个软件免费吗	6	zhe ge ruan jian mian fei ma
+这个软件叫什么	6	zhe ge ruan jian jiao shen me
+这个软件多少钱	6	zhe ge ruan jian duo shao qian
+这个软件好用吗	6	zhe ge ruan jian hao yong ma
+这个软件怎么弄	6	zhe ge ruan jian zen me nong
+这个软件怎么打开	6	zhe ge ruan jian zen me da kai
+这个软件打不开	6	zhe ge ruan jian da bu kai
+这个软件收费吗	6	zhe ge ruan jian shou fei ma
+这个软件要钱吗	6	zhe ge ruan jian yao qian ma
+这个还能用吗	6	zhe ge hai neng yong ma
+这周有点忙	6	zhe zhou you dian mang
+这就发给你	6	zhe jiu fa gei ni
+这次我来安排	6	zhe ci wo lai an pai
+这边太吵了	6	zhe bian tai chao le
+退出登录吗	6	tui chu deng lu ma
+退货单号是多少	6	tui huo dan hao shi duo shao
+退货运费谁出	6	tui huo yun fei shei chu
+送到家了吗	6	song dao jia le ma
+送到家吗	6	song dao jia ma
+送到门口了吗	6	song dao men kou le ma
+通知权限在哪	6	tong zhi quan xian zai na
+那个免费吗	6	na ge mian fei ma
+那个叫什么	6	na ge jiao shen me
+那个可以用吗	6	na ge ke yi yong ma
+那个好用吗	6	na ge hao yong ma
+那个怎么关闭	6	na ge zen me guan bi
+那个怎么取消	6	na ge zen me qu xiao
+那个怎么安装	6	na ge zen me an zhuang
+那个怎么弄	6	na ge zen me nong
+那个怎么打开	6	na ge zen me da kai
+那个怎么操作	6	na ge zen me cao zuo
+那个怎么收费	6	na ge zen me shou fei
+那个怎么更新	6	na ge zen me geng xin
+那个怎么用	6	na ge zen me yong
+那个怎么设置	6	na ge zen me she zhi
+那个用不了	6	na ge yong bu liao
+那个能用吗	6	na ge neng yong ma
+那个要钱吗	6	na ge yao qian ma
+那个还能用吗	6	na ge hai neng yong ma
+邮箱发一下吧	6	you xiang fa yi xia ba
+邮箱发你了	6	you xiang fa ni le
+邮箱发我一下	6	you xiang fa wo yi xia
+邮箱发我了吗	6	you xiang fa wo le ma
+邮箱发给你了	6	you xiang fa gei ni le
+邮箱发给我	6	you xiang fa gei wo
+邮箱发过去了	6	you xiang fa guo qu le
+邮箱发过来吧	6	you xiang fa guo lai ba
+邮箱地址发你了	6	you xiang di zhi fa ni le
+邮箱地址发我一下	6	you xiang di zhi fa wo yi xia
+邮箱地址发给你了	6	you xiang di zhi fa gei ni le
+邮箱地址发给我	6	you xiang di zhi fa gei wo
+邮箱地址发过去了	6	you xiang di zhi fa guo qu le
+邮箱地址我发你了	6	you xiang di zhi wo fa ni le
+邮箱我发你了	6	you xiang wo fa ni le
+邮箱给我发一下	6	you xiang gei wo fa yi xia
+酒店地址发给我	6	jiu dian di zhi fa gei wo
+酒店地址发过来吧	6	jiu dian di zhi fa guo lai ba
+重复扣款了	6	chong fu kou kuan le
+重新拉个群	6	chong xin la ge qun
+重新登录了吗	6	chong xin deng lu le ma
+重新进去看看	6	chong xin jin qu kan kan
+钥匙找不到了	6	yao shi zhao bu dao le
+钥匙找到了吗	6	yao shi zhao dao le ma
+钥匙放哪儿了	6	yao shi fang na er le
+钥匙没带	6	yao shi mei dai
+钱包在你那吗	6	qian bao zai ni na ma
+钱包找不到了	6	qian bao zhao bu dao le
+钱包找到了吗	6	qian bao zhao dao le ma
+钱包拿了没	6	qian bao na le mei
+银行卡带了吗	6	yin hang ka dai le ma
+银行卡带了没	6	yin hang ka dai le mei
+银行卡忘带了	6	yin hang ka wang dai le
+银行卡找不到了	6	yin hang ka zhao bu dao le
+银行卡找到了吗	6	yin hang ka zhao dao le ma
+银行卡拿了没	6	yin hang ka na le mei
+银行卡放哪了	6	yin hang ka fang na le
+链接发一下吧	6	lian jie fa yi xia ba
+链接发你了	6	lian jie fa ni le
+链接发给你了	6	lian jie fa gei ni le
+链接发过去了	6	lian jie fa guo qu le
+链接发过来吧	6	lian jie fa guo lai ba
+链接我发你了	6	lian jie wo fa ni le
+链接给我发一下	6	lian jie gei wo fa yi xia
+门禁卡忘带了	6	men jin ka wang dai le
+闹钟响吗	6	nao zhong xiang ma
+雨伞忘带了	6	yu san wang dai le
+雨伞找不到了	6	yu san zhao bu dao le
+雨伞找到了吗	6	yu san zhao dao le ma
+雨伞放哪儿了	6	yu san fang na er le
+零食拿到没有	6	ling shi na dao mei you
+零食收到啦	6	ling shi shou dao la
+静音了吗	6	jing yin le ma
+页面空白怎么办	6	ye mian kong bai zen me ban
+顺便帮我买点菜	6	shun bian bang wo mai dian cai
+顺便帮我充下电	6	shun bian bang wo chong xia dian
+顺便帮我关下灯	6	shun bian bang wo guan xia deng
+顺便帮我关下窗	6	shun bian bang wo guan xia chuang
+顺便帮我发个截图	6	shun bian bang wo fa ge jie tu
+顺便帮我带杯咖啡	6	shun bian bang wo dai bei ka fei
+顺便帮我开个门	6	shun bian bang wo kai ge men
+顺便帮我截个图	6	shun bian bang wo jie ge tu
+顺便帮我打个电话	6	shun bian bang wo da ge dian hua
+顺便帮我找一下	6	shun bian bang wo zhao yi xia
+顺便帮我订个酒店	6	shun bian bang wo ding ge jiu dian
+顺便帮我试一下	6	shun bian bang wo shi yi xia
+预约挂号怎么弄	6	yu yue gua hao zen me nong
+飞机几点出发	6	fei ji ji dian chu fa
+餐具要吗	6	can ju yao ma
+饭做好了吗	6	fan zuo hao le ma
+饭凉了吗	6	fan liang le ma
+饭马上就好	6	fan ma shang jiu hao
+高铁上没信号	6	gao tie shang mei xin hao
+高铁几点出发	6	gao tie ji dian chu fa
+高铁到了吗	6	gao tie dao le ma
+高铁到哪了	6	gao tie dao na le
+高铁晚点了吗	6	gao tie wan dian le ma
+高铁站出站口	6	gao tie zhan chu zhan kou
+麻烦不要放辣	6	ma fan bu yao fang la
+麻烦你买点菜	6	ma fan ni mai dian cai
+麻烦你充下电	6	ma fan ni chong xia dian
+麻烦你关一下门	6	ma fan ni guan yi xia men
+麻烦你关下灯	6	ma fan ni guan xia deng
+麻烦你关下空调	6	ma fan ni guan xia kong tiao
+麻烦你关下窗	6	ma fan ni guan xia chuang
+麻烦你发个截图	6	ma fan ni fa ge jie tu
+麻烦你取个快递	6	ma fan ni qu ge kuai di
+麻烦你带杯咖啡	6	ma fan ni dai bei ka fei
+麻烦你带瓶水	6	ma fan ni dai ping shui
+麻烦你开下灯	6	ma fan ni kai xia deng
+麻烦你开下门	6	ma fan ni kai xia men
+麻烦你开个门	6	ma fan ni kai ge men
+麻烦你截个图	6	ma fan ni jie ge tu
+麻烦你打个电话	6	ma fan ni da ge dian hua
+麻烦你找一下	6	ma fan ni zhao yi xia
+麻烦你拍个照	6	ma fan ni pai ge zhao
+麻烦你拿个外卖	6	ma fan ni na ge wai mai
+麻烦你拿个快递	6	ma fan ni na ge kuai di
+麻烦你查一下	6	ma fan ni cha yi xia
+麻烦你看下价格	6	ma fan ni kan xia jia ge
+麻烦你签个字	6	ma fan ni qian ge zi
+麻烦你约个时间	6	ma fan ni yue ge shi jian
+麻烦你订个酒店	6	ma fan ni ding ge jiu dian
+麻烦你试一下	6	ma fan ni shi yi xia
+麻烦你问下价格	6	ma fan ni wen xia jia ge
+麻烦帮忙看下	6	ma fan bang mang kan xia
+麻烦帮我买点菜	6	ma fan bang wo mai dian cai
+麻烦帮我充下电	6	ma fan bang wo chong xia dian
+麻烦帮我关下灯	6	ma fan bang wo guan xia deng
+麻烦帮我关下窗	6	ma fan bang wo guan xia chuang
+麻烦帮我发个截图	6	ma fan bang wo fa ge jie tu
+麻烦帮我带杯咖啡	6	ma fan bang wo dai bei ka fei
+麻烦帮我截个图	6	ma fan bang wo jie ge tu
+麻烦帮我打个电话	6	ma fan bang wo da ge dian hua
+麻烦帮我找一下	6	ma fan bang wo zhao yi xia
+麻烦帮我改下	6	ma fan bang wo gai xia
+麻烦帮我订个酒店	6	ma fan bang wo ding ge jiu dian
+麻烦开一下门	6	ma fan kai yi xia men
+麻烦重新发下	6	ma fan chong xin fa xia
+麻辣烫多少钱	6	ma la tang duo shao qian
