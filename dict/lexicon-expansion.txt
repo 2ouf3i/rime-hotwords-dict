@@ -46996,3 +46996,2585 @@
 词元经济	50	ci yuan jing ji
 误闯天家	50	wu chuang tian jia
 高雅人士	50	gao ya ren shi
+
+# 2026-12-13 对标词形与公开词典交叉核音，编辑权重；回放见同日交接。
+七旬	50	qi xun
+上门客	50	shang men ke
+中帮	50	zhong bang
+乌漆墨黑	50	wu qi mo hei
+乐呵	50	le he
+仙贝	50	xian bei
+代填	50	dai tian
+伊面	50	yi mian
+优格	50	you ge
+低粉	50	di fen
+兜帽	50	dou mao
+农残	50	nong can
+冰湖	50	bing hu
+冻柜	50	dong gui
+准线	50	zhun xian
+切刀	50	qie dao
+力臂	50	li bi
+勾拳	50	gou quan
+医托	50	yi tuo
+千焦	50	qian jiao
+半托	50	ban tuo
+单趟	50	dan tang
+去背	50	qu bei
+叮铃	50	ding ling
+司康	50	si kang
+合叶	50	he ye
+同卵	50	tong luan
+后附	50	hou fu
+吨数	50	dun shu
+听友	50	ting you
+哦豁	50	o huo
+唇蜜	50	chun mi
+唐楼	50	tang lou
+啰里啰嗦	50	luo li luo suo
+嗦粉	50	suo fen
+嚎啕	50	hao tao
+坐厕	50	zuo ce
+垂感	50	chui gan
+塔扇	50	ta shan
+塞尺	50	sai chi
+墨条	50	mo tiao
+外袍	50	wai pao
+夙敌	50	su di
+头回	50	tou hui
+奶农	50	nai nong
+奶精	50	nai jing
+奶酥	50	nai su
+妥投	50	tuo tou
+姐俩	50	jie lia
+孳生	50	zi sheng
+宅配	50	zhai pei
+安抵	50	an di
+家轿	50	jia jiao
+宾果	50	bin guo
+密道	50	mi dao
+对谈	50	dui tan
+导乐	50	dao le
+封里	50	feng li
+尾注	50	wei zhu
+常模	50	chang mo
+幕间	50	mu jian
+幻肢	50	huan zhi
+座垫	50	zuo dian
+彩弹	50	cai dan
+彩泥	50	cai ni
+志怪	50	zhi guai
+快消	50	kuai xiao
+怪咖	50	guai ka
+恋综	50	lian zong
+息屏	50	xi ping
+悦纳	50	yue na
+手帐	50	shou zhang
+手影	50	shou ying
+手缝	50	shou feng
+手钻	50	shou zuan
+打颤	50	da zhan
+批卷	50	pi juan
+抱睡	50	bao shui
+拍客	50	pai ke
+拟声	50	ni sheng
+拾零	50	shi ling
+按扣	50	an kou
+挑檐	50	tiao yan
+排舞	50	pai wu
+排针	50	pai zhen
+摩旅	50	mo lv
+撅嘴	50	jue zui
+撑杆	50	cheng gan
+攀援	50	pan yuan
+放克	50	fang ke
+敲背	50	qiao bei
+暗爽	50	an shuang
+暴热	50	bao re
+曼陀铃	50	man tuo ling
+木槌	50	mu chui
+杀球	50	sha qiu
+松蘑	50	song mo
+板寸	50	ban cun
+板岩	50	ban yan
+果啤	50	guo pi
+栏架	50	lan jia
+棕垫	50	zong dian
+棚顶	50	peng ding
+椰皇	50	ye huang
+橱子	50	chu zi
+段数	50	duan shu
+母球	50	mu qiu
+氢键	50	qing jian
+沙司	50	sha si
+沙堡	50	sha bao
+沙姜	50	sha jiang
+沙锤	50	sha chui
+泳姿	50	yong zi
+浮窗	50	fu chuang
+深棕	50	shen zong
+滑鼠	50	hua shu
+滚边	50	gun bian
+澡巾	50	zao jin
+灯心草	50	deng xin cao
+炉顶	50	lu ding
+点断式	50	dian duan shi
+炼奶	50	lian nai
+烂俗	50	lan su
+烂好人	50	lan hao ren
+烧味	50	shao wei
+烧屏	50	shao ping
+煲剧	50	bao ju
+爆管	50	bao guan
+牙盘	50	ya pan
+猪柳	50	zhu liu
+猫饭	50	mao fan
+猫鼬	50	mao you
+现打	50	xian da
+瓶胚	50	ping pei
+留堂	50	liu tang
+留针	50	liu zhen
+白电	50	bai dian
+盘管	50	pan guan
+眼底镜	50	yan di jing
+睡饱	50	shui bao
+睡鼠	50	shui shu
+短债	50	duan zhai
+砂砾	50	sha li
+空少	50	kong shao
+窝料	50	wo liao
+竹篙	50	zhu gao
+笋尖	50	sun jian
+算准	50	suan zhun
+纤芯	50	xian xin
+纯素	50	chun su
+网售	50	wang shou
+羊油	50	yang you
+老梗	50	lao geng
+考砸	50	kao za
+肉垫	50	rou dian
+肉羹	50	rou geng
+胎便	50	tai bian
+胎龄	50	tai ling
+脆片	50	cui pian
+脓水	50	nong shui
+脚程	50	jiao cheng
+艾条	50	ai tiao
+芽孢	50	ya bao
+草裙	50	cao qun
+莓果	50	mei guo
+葵花子	50	kui hua zi
+蒜味	50	suan wei
+虾油	50	xia you
+蚁窝	50	yi wo
+血旺	50	xue wang
+血透	50	xue tou
+补回	50	bu hui
+补电	50	bu dian
+补登	50	bu deng
+补眠	50	bu mian
+裸分	50	luo fen
+解辣	50	jie la
+谱架	50	pu jia
+贝司	50	bei si
+足踝	50	zu huai
+路锥	50	lu zhui
+路队	50	lu dui
+踩空	50	cai kong
+蹭课	50	ceng ke
+车奴	50	che nu
+转蛋	50	zhuan dan
+软泥	50	ruan ni
+软饮	50	ruan yin
+辅具	50	fu ju
+近场通讯	50	jin chang tong xun
+进关	50	jin guan
+避障	50	bi zhang
+郊狼	50	jiao lang
+配型	50	pei xing
+醉枣	50	zui zao
+醒面	50	xing mian
+重辣	50	zhong la
+银元	50	yin yuan
+镁棒	50	mei bang
+长棍	50	chang gun
+门吸	50	men xi
+门垫	50	men dian
+门碰	50	men peng
+门铰	50	men jiao
+除颤	50	chu chan
+陪产	50	pei chan
+雨搭	50	yu da
+雪板	50	xue ban
+青枣	50	qing zao
+面镜	50	mian jing
+靴裤	50	xue ku
+频宽	50	pin kuan
+飞饼	50	fei bing
+食槽	50	shi cao
+食玩	50	shi wan
+馕饼	50	nang bing
+鳄龟	50	e gui
+麦胚	50	mai pei
+麦霸	50	mai ba
+
+# 2026-12-13 搜狗公开饮食（15201）与旅游（15183）细胞词库，逐词筛选及核音。
+丁村遗址	50	ding cun yi zhi
+三丁烩虾仁	50	san ding hui xia ren
+三文鱼馅饺子	50	san wen yu xian jiao zi
+三色鱼丸汤	50	san se yu wan tang
+三菌炖鸡	50	san jun dun ji
+东陵公园	50	dong ling gong yuan
+九龙城寨公园	50	jiu long cheng zhai gong yuan
+五女山山城	50	wu nv shan shan cheng
+交河古城	50	jiao he gu cheng
+关山地质公园	50	guan shan di zhi gong yuan
+冉庄地道战遗址	50	ran zhuang di dao zhan yi zhi
+冬瓜排骨海带汤	50	dong gua pai gu hai dai tang
+冬笋三黄鸡	50	dong sun san huang ji
+冬笋虾卷	50	dong sun xia juan
+冬笋雪菜黄鱼汤	50	dong sun xue cai huang yu tang
+凉拌白萝卜丝	50	liang ban bai luo bo si
+凤梨咖喱鸡	50	feng li ga li ji
+剁椒蒸鳊鱼	50	duo jiao zheng bian yu
+千岛湖石林	50	qian dao hu shi lin
+南宋官窑博物馆	50	nan song guan yao bo wu guan
+南山海上观音	50	nan shan hai shang guan yin
+南瓜红枣排骨汤	50	nan gua hong zao pai gu tang
+南瓜酸奶冻	50	nan gua suan nai dong
+博格达山	50	bo ge da shan
+卡布奇诺蛋糕	50	ka bu qi nuo dan gao
+卡拉库勒湖	50	ka la ku le hu
+吉林北山公园	50	ji lin bei shan gong yuan
+周村大烧饼	50	zhou cun da shao bing
+咖啡小蛋糕	50	ka fei xiao dan gao
+咖啡榛子蛋糕	50	ka fei zhen zi dan gao
+咖喱牛肉饺	50	ga li niu rou jiao
+天津中心公园	50	tian jin zhong xin gong yuan
+太湖源	50	tai hu yuan
+太阳岛公园	50	tai yang dao gong yuan
+姜葱基围虾	50	jiang cong ji wei xia
+孔林	50	kong lin
+学步桥	50	xue bu qiao
+安澜桥	50	an lan qiao
+尚湖	50	shang hu
+尧庙	50	yao miao
+山楂马蹄糕	50	shan zha ma ti gao
+山药炒虾仁	50	shan yao chao xia ren
+山药绿豆粥	50	shan yao lv dou zhou
+山顶洞人遗址	50	shan ding dong ren yi zhi
+崖州古城	50	ya zhou gu cheng
+川味糯米饭	50	chuan wei nuo mi fan
+巩华城	50	gong hua cheng
+干烧牛筋	50	gan shao niu jin
+干煸牛腩	50	gan bian niu nan
+干煸鸡丁	50	gan bian ji ding
+平菇蛋汤	50	ping gu dan tang
+广州文化公园	50	guang zhou wen hua gong yuan
+径山	50	jing shan
+怪味鸡片	50	guai wei ji pian
+抹茶蜂蜜蛋糕	50	mo cha feng mi dan gao
+新乐遗址	50	xin le yi zhi
+早餐蛋卷饼	50	zao can dan juan bing
+明故宫遗址	50	ming gu gong yi zhi
+木瓜墨鱼汤	50	mu gua mo yu tang
+杂粮核桃面包	50	za liang he tao mian bao
+李大钊故居	50	li da zhao gu ju
+杭州青山湖	50	hang zhou qing shan hu
+枸杞红枣乌鸡汤	50	gou qi hong zao wu ji tang
+枸杞莲子鸡汤	50	gou qi lian zi ji tang
+柠檬茶冻	50	ning meng cha dong
+桐君山	50	tong jun shan
+桑葚芝麻粥	50	sang shen zhi ma zhou
+楚布寺	50	chu bu si
+榴莲椰奶蛋糕	50	liu lian ye nai dan gao
+橄榄菜茄丁面	50	gan lan cai qie ding mian
+江津四面山	50	jiang jin si mian shan
+油泼鸡	50	you po ji
+油爆小虾	50	you bao xiao xia
+海口人民公园	50	hai kou ren min gong yuan
+海味豆腐汤	50	hai wei dou fu tang
+海米拌莴笋	50	hai mi ban wo sun
+海米烧茄子	50	hai mi shao qie zi
+淹城	50	yan cheng
+澳大利亚博物馆	50	ao da li ya bo wu guan
+炒西兰花	50	chao xi lan hua
+炝炒西兰花	50	qiang chao xi lan hua
+燕下都遗址	50	yan xia dou yi zhi
+猪血鱼片粥	50	zhu xue yu pian zhou
+琼台书院	50	qiong tai shu yuan
+甘熙故居	50	gan xi gu ju
+留园	50	liu yuan
+番茄拌豆腐	50	fan qie ban dou fu
+番茄炒西兰花	50	fan qie chao xi lan hua
+白堤	50	bai di
+白萝卜苹果汁	50	bai luo bo ping guo zhi
+糯米鸡肉卷	50	nuo mi ji rou juan
+素炒茭白丝	50	su chao jiao bai si
+紫糯米八宝饭	50	zi nuo mi ba bao fan
+红茶松饼	50	hong cha song bing
+红茶甜甜圈	50	hong cha tian tian quan
+红茶磅蛋糕	50	hong cha bang dan gao
+脆皮抹茶泡芙	50	cui pi mo cha pao fu
+舟山海鲜面	50	zhou shan hai xian mian
+芒果奶酪蛋糕	50	mang guo nai lao dan gao
+花果茶贝果	50	hua guo cha bei guo
+花生仁拌芹菜	50	hua sheng ren ban qin cai
+花生红米饭	50	hua sheng hong mi fan
+苏峪口森林公园	50	su yu kou sen lin gong yuan
+茄子粥	50	qie zi zhou
+蓝莓酸奶蛋糕	50	lan mei suan nai dan gao
+蔬菜厚蛋烧	50	shu cai hou dan shao
+虾米拌豆腐	50	xia mi ban dou fu
+虾米炒芹菜	50	xia mi chao qin cai
+虾米炒黄瓜	50	xia mi chao huang gua
+蛋黄土豆饼	50	dan huang tu dou bing
+蟹肉烧豆腐	50	xie rou shao dou fu
+西侯度遗址	50	xi hou du yi zhi
+西天目山	50	xi tian mu shan
+西湖三潭印月	50	xi hu san tan yin yue
+西湖博物馆	50	xi hu bo wu guan
+西湖平湖秋月	50	xi hu ping hu qiu yue
+西湖断桥残雪	50	xi hu duan qiao can xue
+西湖曲院风荷	50	xi hu qu yuan feng he
+西湖柳浪闻莺	50	xi hu liu lang wen ying
+西湖花港观鱼	50	xi hu hua gang guan yu
+西湖苏堤春晓	50	xi hu su di chun xiao
+西湖雷峰夕照	50	xi hu lei feng xi zhao
+豆腐炒韭菜	50	dou fu chao jiu cai
+豆芽拌粉条	50	dou ya ban fen tiao
+豆苗炒鸡片	50	dou miao chao ji pian
+豆豉拌凉粉	50	dou chi ban liang fen
+路易斯湖	50	lu yi si hu
+邺城遗址	50	ye cheng yi zhi
+郑板桥故居	50	zheng ban qiao gu ju
+郭沫若故居	50	guo mo ruo gu ju
+重庆磁器口古镇	50	chong qing ci qi kou gu zhen
+野葱炒牛肉	50	ye cong chao niu rou
+金沙土豆泥	50	jin sha tu dou ni
+金牛岭公园	50	jin niu ling gong yuan
+长白山瀑布	50	chang bai shan pu bu
+霍元甲故居	50	huo yuan jia gu ju
+韬奋故居	50	tao fen gu ju
+香菇鱼片粥	50	xiang gu yu pian zhou
+香葱炒豌豆	50	xiang cong chao wan dou
+香辣粉蒸肉	50	xiang la fen zheng rou
+高昌古城	50	gao chang gu cheng
+鲜炸虾饼	50	xian zha xia bing
+鲜蘑菇炖豆腐	50	xian mo gu dun dou fu
+黄丝桥古城	50	huang si qiao gu cheng
+黄瓜苹果汁	50	huang gua ping guo zhi
+黄米面凉糕	50	huang mi mian liang gao
+龙潭山公园	50	long tan shan gong yuan
+龟山电视塔	50	gui shan dian shi ta
+
+# 2026-12-13 已收录词在简拼／混拼中的候选排序，编辑权重。
+一个样	24000	yi ge yang
+一刻钟	12975	yi ke zhong
+一场空	8767	yi chang kong
+一手包办	4792	yi shou bao ban
+一把抓	10080	yi ba zhua
+一拥而上	13567	yi yong er shang
+一条心	7942	yi tiao xin
+一根筋	4897	yi gen jin
+一清早	2197	yi qing zao
+一眨眼	11527	yi zha yan
+一穷二白	9502	yi qiong er bai
+一肚子	21502	yi du zi
+一般般	12075	yi ban ban
+一览无遗	11797	yi lan wu yi
+一锅粥	6210	yi guo zhou
+一齐	24000	yi qi
+七巧板	5812	qi qiao ban
+万事	24000	wan shi
+三七二十一	3075	san qi er shi yi
+三叉戟	7837	san cha ji
+三叶草	16522	san ye cao
+三叶虫	3615	san ye chong
+三字经	15345	san zi jing
+三教九流	7245	san jiao jiu liu
+三角裤	7357	san jiao ku
+三长两短	6562	san chang liang duan
+上口	17220	shang kou
+上吊	22327	shang diao
+上回	24000	shang hui
+上好	7489	shang hao
+上座率	8647	shang zuo lv
+上心	11077	shang xin
+上部	8550	shang bu
+上钩	24000	shang gou
+下丘脑	16140	xia qiu nao
+下凡	23722	xia fan
+下半夜	4065	xia ban ye
+下半时	9315	xia ban shi
+下坠	22455	xia zhui
+下届	20542	xia jie
+下巴	11103	xia ba
+下蛋	12600	xia dan
+下议院	2332	xia yi yuan
+下贱	13912	xia jian
+下风	21277	xia feng
+不三不四	6225	bu san bu si
+不人道	7215	bu ren dao
+不倒翁	10597	bu dao weng
+不像话	6472	bu xiang hua
+不入流	7297	bu ru liu
+不及	23812	bu ji
+不周	16485	bu zhou
+不堪	12010	bu kan
+不声不响	13545	bu sheng bu xiang
+不好受	14790	bu hao shou
+不尽然	3982	bu jin ran
+不巧	19357	bu qiao
+不懈	4393	bu xie
+不育症	18075	bu yu zheng
+不要脸	20310	bu yao lian
+不赖	18060	bu lai
+丑话	2182	chou hua
+且慢	16612	qie man
+世故	19230	shi gu
+世面	20730	shi mian
+丙烷	19252	bing wan
+丝绒	24000	si rong
+丝绸	3504	si chou
+两下子	5940	liang xia zi
+丧葬费	13830	sang zang fei
+个人赛	11670	ge ren sai
+个把	24000	ge ba
+中南部	14610	zhong nan bu
+中子弹	2250	zhong zi dan
+中提琴	5985	zhong ti qin
+中立国	3465	zhong li guo
+中继站	3742	zhong ji zhan
+中饭	16687	zhong fan
+临死	20707	lin si
+主心骨	9630	zhu xin gu
+主谋	10267	zhu mou
+久等	15097	jiu deng
+久负盛名	19717	jiu fu sheng ming
+义卖	24000	yi mai
+乐善好施	8647	le shan hao shi
+乔迁	9892	qiao qian
+乡巴佬	6750	xiang ba lao
+书信	10792	shu xin
+书页	14857	shu ye
+乱叫	20242	luan jiao
+乱套	3487	luan tao
+乱子	11317	luan zi
+乱弹琴	2145	luan tan qin
+乱来	17805	luan lai
+乳糖	22252	ru tang
+乳酪	19125	ru lao
+了断	16582	liao duan
+争名夺利	2520	zheng ming duo li
+二人世界	12900	er ren shi jie
+二月份	12135	er yue fen
+亏心事	6562	kui xin shi
+亏欠	11895	kui qian
+云朵	23692	yun duo
+云雀	9885	yun que
+五金	24000	wu jin
+亚文化	7635	ya wen hua
+亚麻布	6412	ya ma bu
+亡命之徒	4417	wang ming zhi tu
+交心	19252	jiao xin
+交感神经	19357	jiao gan shen jing
+交接班	8850	jiao jie ban
+交织	23878	jiao zhi
+交际花	3660	jiao ji hua
+产房	14505	chan fang
+产科	24000	chan ke
+享福	13522	xiang fu
+亮闪闪	4890	liang shan shan
+亲爱	17880	qin ai
+什锦	10987	shi jin
+仁兄	24000	ren xiong
+仇敌	18427	chou di
+今日	14998	jin ri
+从长计议	6090	cong chang ji yi
+仓鼠	9877	cang shu
+付之东流	6592	fu zhi dong liu
+代课	8070	dai ke
+以北	8461	yi bei
+仪态	20850	yi tai
+仿制	5931	fang zhi
+伏特	16687	fu te
+休想	22050	xiu xiang
+休止符	6787	xiu zhi fu
+休闲鞋	20752	xiu xian xie
+优等	11152	you deng
+优等生	11175	you deng sheng
+会堂	24000	hui tang
+会客室	10477	hui ke shi
+传呼	18667	chuan hu
+传声器	5775	chuan sheng qi
+传家宝	5580	chuan jia bao
+传教	24000	chuan jiao
+传票	14407	chuan piao
+传话	11542	chuan hua
+传达室	9472	chuan da shi
+传送带	14812	chuan song dai
+伪善	7140	wei shan
+伯母	24000	bo mu
+伴娘	24000	ban niang
+伴舞	11947	ban wu
+伴郎	14790	ban lang
+伸懒腰	4080	shen lan yao
+低空	16657	di kong
+低能	15007	di neng
+低能儿	2775	di neng er
+低贱	7260	di jian
+住口	15637	zhu kou
+住嘴	7260	zhu zui
+住手	22372	zhu shou
+住院部	12562	zhu yuan bu
+体味	6706	ti wei
+体型	728	ti xing
+体操队	8160	ti cao dui
+体育界	12052	ti yu jie
+何不	8913	he bu
+何妨	21022	he fang
+作呕	6907	zuo ou
+作怪	18397	zuo guai
+作用力	20542	zuo yong li
+作祟	24000	zuo sui
+使不得	5730	shi bu de
+使然	4009	shi ran
+侄儿	22485	zhi er
+供应品	3607	gong ying pin
+供认不讳	8835	gong ren bu hui
+侦察机	18390	zhen cha ji
+便当	24000	bian dang
+便服	11137	bian fu
+便盆	4335	bian pen
+便车	6742	bian che
+俊俏	12232	jun qiao
+俘获	21922	fu huo
+保护人	5835	bao hu ren
+保温杯	8820	bao wen bei
+保皇党	937	bao huang dang
+保管员	13192	bao guan yuan
+保释	8797	bao shi
+信不过	5865	xin bu guo
+信物	21510	xin wu
+修士	17332	xiu shi
+修正主义	7582	xiu zheng zhu yi
+俱全	24000	ju quan
+倒流	22042	dao liu
+候补	21997	hou bu
+候车室	11145	hou che shi
+借书证	6997	jie shu zheng
+借宿	9615	jie su
+债主	18840	zhai zhu
+倾斜度	7822	qing xie du
+假名	20580	jia ming
+假惺惺	8670	jia xing xing
+假肢	18630	jia zhi
+假面具	5707	jia mian ju
+偏心	24000	pian xin
+偏袒	17092	pian tan
+做手脚	4980	zuo shou jiao
+做生日	2062	zuo sheng ri
+停火	13492	ting huo
+健将	10807	jian jiang
+健忘	24000	jian wang
+偷听	23010	tou ting
+偷渡	18697	tou du
+储藏室	18217	chu cang shi
+催眠药	3397	cui mian yao
+傻话	4507	sha hua
+傻里傻气	1890	sha li sha qi
+像样	13549	xiang yang
+僵局	23977	jiang ju
+僵持	24000	jiang chi
+儿戏	20040	er xi
+元音	19545	yuan yin
+充公	4125	chong gong
+先锋派	3405	xian feng pai
+光年	24000	guang nian
+光荣榜	6412	guang rong bang
+光谱仪	14010	guang pu yi
+兜兜	16515	dou dou
+兜圈子	7717	dou quan zi
+兜风	13672	dou feng
+入伙	23355	ru huo
+入土	10642	ru tu
+入迷	10162	ru mi
+全权	17707	quan quan
+公会	13332	gong hui
+公墓	3901	gong mu
+公寓楼	15907	gong yu lou
+公干	9390	gong gan
+公海	10492	gong hai
+公演	12975	gong yan
+公证人	7110	gong zheng ren
+公诉人	23617	gong su ren
+六边形	5587	liu bian xing
+关头	24000	guan tou
+兴许	15135	xing xu
+其它	18840	qi ta
+养女	10462	yang nv
+养家	14745	yang jia
+养母	7852	yang mu
+养父	14137	yang fu
+兼而有之	11662	jian er you zhi
+内伤	24000	nei shang
+内务	24000	nei wu
+内情	18555	nei qing
+冒昧	16837	mao mei
+冒汗	14767	mao han
+军事学	5092	jun shi xue
+军功章	3315	jun gong zhang
+军备	16192	jun bei
+军需	17842	jun xu
+冤大头	8265	yuan da tou
+冰棍	16065	bing gun
+冰棒	9112	bing bang
+冰球	12435	bing qiu
+冰镇	13875	bing zhen
+冰雕	13710	bing diao
+冲凉	13785	chong liang
+冲劲	16275	chong jin
+冲走	18007	chong zou
+决胜	24000	jue sheng
+冷冻库	2227	leng dong ku
+冷处理	5662	leng chu li
+冻死	23062	dong si
+净收入	23130	jing shou ru
+凉快	20850	liang kuai
+凋谢	24000	diao xie
+减价	13740	jian jia
+减掉	17565	jian diao
+凯子	4402	kai zi
+出列	4845	chu lie
+出勤	24000	chu qin
+出格	13567	chu ge
+出毛病	5752	chu mao bing
+出气	24000	chu qi
+出洋相	2782	chu yang xiang
+出狱	18742	chu yu
+出生证	4927	chu sheng zheng
+出纳员	9195	chu na yuan
+出警	12127	chu jing
+出诊	20362	chu zhen
+击剑	16830	ji jian
+刀削面	10657	dao xiao mian
+刀叉	17497	dao cha
+刀口	21180	dao kou
+分光计	952	fen guang ji
+分内	11115	fen nei
+分子式	19957	fen zi shi
+分文	16387	fen wen
+分析员	14835	fen xi yuan
+分析器	19522	fen xi qi
+分红	1912	fen hong
+刑场	13987	xing chang
+划得来	2010	hua de lai
+划清	9277	hua qing
+列车长	8737	lie che zhang
+列队	20640	lie dui
+刚正不阿	5122	gang zheng bu e
+创口	13275	chuang kou
+判刑	23557	pan xing
+判罚	17977	pan fa
+利刃	24000	li ren
+利害	14998	li hai
+利尿剂	14250	li niao ji
+利欲熏心	6240	li yu xun xin
+利索	19410	li suo
+利落	24000	li luo
+刮胡刀	4597	gua hu dao
+制冷剂	24000	zhi leng ji
+刺刀	24000	ci dao
+刺探	12202	ci tan
+剃刀	12382	ti dao
+前兆	18540	qian zhao
+前夫	24000	qian fu
+前科	10515	qian ke
+前院	9345	qian yuan
+剔牙	4035	ti ya
+剧作家	19365	ju zuo jia
+剩饭	16665	sheng fan
+剪草机	1432	jian cao ji
+副业	18007	fu ye
+副官	20955	fu guan
+副手	19522	fu shou
+割舍	16342	ge she
+办不到	14415	ban bu dao
+加仑	23182	jia lun
+加料	14677	jia liao
+动容	24000	dong rong
+动怒	10005	dong nu
+动物学	12652	dong wu xue
+动物界	7680	dong wu jie
+动笔	23385	dong bi
+动脉瘤	16200	dong mai liu
+助产	10177	zhu chan
+助兴	24000	zhu xing
+助威	18307	zhu wei
+助推器	14167	zhu tui qi
+劫匪	24000	jie fei
+劳改	11227	lao gai
+势利眼	2790	shi li yan
+勤务兵	4222	qin wu bing
+勺子	24000	shao zi
+勾搭	10725	gou da
+包办	24000	bao ban
+包机	6666	bao ji
+包票	14998	bao piao
+包装纸	18510	bao zhuang zhi
+化油器	22875	hua you qi
+化粪池	8602	hua fen chi
+医务	17655	yi wu
+医务室	24000	yi wu shi
+医科	18705	yi ke
+匿名信	6307	ni ming xin
+十二	14998	shi er
+十二分	12187	shi er fen
+十八	24000	shi ba
+十四行诗	3232	shi si hang shi
+千里眼	6367	qian li yan
+升官	20595	sheng guan
+升降机	21240	sheng jiang ji
+午餐会	2520	wu can hui
+半条命	11655	ban tiao ming
+半死	23167	ban si
+半死不活	7665	ban si bu huo
+半身不遂	6952	ban shen bu sui
+协调员	8797	xie tiao yuan
+卑劣	12067	bei lie
+单亲	15240	dan qin
+单元	6283	dan yuan
+单元房	4567	dan yuan fang
+单干	12292	dan gan
+单行道	7432	dan xing dao
+卖身	19267	mai shen
+占星术	5002	zhan xing shu
+占线	24000	zhan xian
+卡其	5700	ka qi
+卡宾枪	2625	ka bin qiang
+卡特尔	6172	ka te er
+卢比	24000	lu bi
+卫生棉	3810	wei sheng mian
+卫生球	1207	wei sheng qiu
+印刷术	13477	yin shua shu
+卷心菜	14010	juan xin cai
+卷笔刀	1350	juan bi dao
+压力计	6450	ya li ji
+压路机	22012	ya lu ji
+压轴戏	2392	ya zhou xi
+原处	24000	yuan chu
+原委	21900	yuan wei
+原状	21075	yuan zhuang
+原罪	22867	yuan zui
+去留	24000	qu liu
+参演	20700	can yan
+叉烧包	7908	cha shao bao
+及时雨	11610	ji shi yu
+双关语	2632	shuang guan yu
+双面胶	9360	shuang mian jiao
+反义词	12600	fan yi ci
+反光镜	16065	fan guang jing
+反派	10575	fan pai
+反胃	14467	fan wei
+发家	13335	fa jia
+发射机	24000	fa she ji
+发昏	6480	fa hun
+发晕	6862	fa yun
+发毛	14512	fa mao
+发狂	24000	fa kuang
+发痒	22590	fa yang
+发神经	5175	fa shen jing
+发福	16807	fa fu
+发臭	8032	fa chou
+发配	9967	fa pei
+发酒疯	1425	fa jiu feng
+发麻	24000	fa ma
+受精	24000	shou jing
+受难	17587	shou nan
+变卦	9450	bian gua
+变样	12382	bian yang
+叙事诗	5137	xu shi shi
+叛变	20872	pan bian
+叛国罪	1680	pan guo zui
+口供	23902	kou gong
+口哨	20842	kou shao
+口头语	6232	kou tou yu
+口子	19054	kou zi
+口误	7080	kou wu
+口风	10147	kou feng
+古板	11542	gu ban
+古生物	21015	gu sheng wu
+只说不做	1612	zhi shuo bu zuo
+叫唤	22267	jiao huan
+叫嚣	19890	jiao xiao
+叫法	22612	jiao fa
+叫花子	6502	jiao hua zi
+召集	8172	zhao ji
+可乐	15696	ke le
+可亲	21150	ke qin
+可恨	24000	ke hen
+可见光	17310	ke jian guang
+台子	19447	tai zi
+台球桌	3772	tai qiu zhuo
+右面	21292	you mian
+叶黄素	5040	ye huang su
+号外	18210	hao wai
+吃不开	14998	chi bu kai
+吃官司	2017	chi guan si
+吃得消	2955	chi de xiao
+吃老本	2955	chi lao ben
+吃闲饭	1657	chi xian fan
+合不来	3780	he bu lai
+合众国	5017	he zhong guo
+合十	9195	he shi
+合算	3309	he suan
+合计	19246	he ji
+合身	22072	he shen
+吉娃娃	12480	ji wa wa
+吊唁	10012	diao yan
+吊床	6915	diao chuang
+同一	7504	tong yi
+同年	2350	tong nian
+同心圆	7747	tong xin yuan
+同性	5901	tong xing
+同案犯	4125	tong an fan
+同步卫星	2385	tong bu wei xing
+同班	19057	tong ban
+同盟军	9622	tong meng jun
+同路人	7762	tong lu ren
+同音	19185	tong yin
+同音词	1447	tong yin ci
+名利场	4920	ming li chang
+名噪一时	4147	ming zao yi shi
+后备军	13417	hou bei jun
+后妈	9697	hou ma
+后尘	11970	hou chen
+后知后觉	6082	hou zhi hou jue
+后路	24000	hou lu
+吐露	22170	tu lu
+向阳花	1582	xiang yang hua
+吝啬鬼	4500	lin se gui
+否决权	11565	fou jue quan
+含羞草	8407	han xiu cao
+听得见	8602	ting de jian
+听筒	24000	ting tong
+听诊器	7462	ting zhen qi
+吮吸	21510	shun xi
+启用	14998	qi yong
+吵嘴	7275	chao zui
+吹风	24000	chui feng
+告密	11220	gao mi
+呜呼	22725	wu hu
+呜咽	24000	wu ye
+味蕾	11392	wei lei
+呼吸器	14040	hu xi qi
+呼啦圈	4447	hu la quan
+呼救	22815	hu jiu
+命名	24000	ming ming
+和稀泥	2512	huo xi ni
+咒骂	24000	zhou ma
+咔嚓	21892	ka cha
+咕噜	24000	gu lu
+咽下	22057	yan xia
+咽气	4432	yan qi
+品酒	18877	pin jiu
+哄骗	9195	hong pian
+哇哇	20872	wa wa
+响铃	15375	xiang ling
+哥俩	12420	ge lia
+哥特式	8910	ge te shi
+哨子	12780	shao zi
+哪门子	6645	na men zi
+哭诉	24000	ku su
+唬人	7312	hu ren
+唾弃	20437	tuo qi
+啤酒肚	6832	pi jiu du
+啧啧	24000	ze ze
+善变	23505	shan bian
+善后	18892	shan hou
+善心	24000	shan xin
+喇叭裤	3412	la ba ku
+喷气	21517	pen qi
+嗓门	24000	sang men
+嘴皮子	6472	zui pi zi
+嘴脸	24000	zui lian
+噩耗	17782	e hao
+嚎叫	24000	hao jiao
+囚徒	13095	qiu tu
+囚禁	24000	qiu jin
+四不像	3990	si bu xiang
+四环素	21555	si huan su
+四边形	10732	si bian xing
+四重奏	8025	si chong zou
+回击	21375	hui ji
+回嘴	3690	hui zui
+回头率	12570	hui tou lv
+回头路	6030	hui tou lu
+回形针	4822	hui xing zhen
+回溯	14205	hui su
+回电	18052	hui dian
+回绝	24000	hui jue
+回顾展	5482	hui gu zhan
+因循守旧	11130	yin xun shou jiu
+团员	2565	tuan yuan
+国旗	9834	guo qi
+圆周率	7320	yuan zhou lv
+土人	22620	tu ren
+圣水	20422	sheng shui
+在所不辞	3210	zai suo bu ci
+在理	20587	zai li
+在逃	18030	zai tao
+地心	13402	di xin
+地皮	24000	di pi
+地质学	24000	di zhi xue
+场子	23767	chang zi
+坏东西	6060	huai dong xi
+坐牢	23325	zuo lao
+坐骨神经	3870	zuo gu shen jing
+坠机	5272	zhui ji
+坦克车	2340	tan ke che
+垫子	21517	dian zi
+埋没	23325	mai mo
+堂妹	4605	tang mei
+堂姐	5775	tang jie
+堂弟	3217	tang di
+堕胎	24000	duo tai
+塔楼	24000	ta lou
+塞子	8272	sai zi
+塞车	15840	sai che
+填充物	15562	tian chong wu
+墓园	18472	mu yuan
+墨绿色	16950	mo lv se
+壁炉	23302	bi lu
+壮汉	23647	zhuang han
+壮胆	11550	zhuang dan
+声张	10162	sheng zhang
+声明书	9690	sheng ming shu
+复健	8226	fu jian
+复合	4717	fu he
+复生	24000	fu sheng
+复读机	11617	fu du ji
+外孙	19020	wai sun
+外来人	6255	wai lai ren
+外泄	20580	wai xie
+外皮	23062	wai pi
+多亏	23145	duo kui
+多嘴	14287	duo zui
+多年生	24000	duo nian sheng
+多疑	24000	duo yi
+多退少补	19267	duo tui shao bu
+夜校	14430	ye xiao
+够呛	13777	gou qiang
+够格	6690	gou ge
+大为	14025	da wei
+大丽花	5520	da li hua
+大前天	1995	da qian tian
+大力士	12892	da li shi
+大厦	10506	da sha
+大名	11293	da ming
+大后天	2610	da hou tian
+大烟	6727	da yan
+大白	24000	da bai
+大舌头	3787	da she tou
+大钱	860	da qian
+大陆架	10567	da lu jia
+大雅	327	da ya
+大马哈鱼	2752	da ma ha yu
+天晓得	5467	tian xiao de
+天理	24000	tian li
+天蓝色	16380	tian lan se
+太阳花	12885	tai yang hua
+失态	21900	shi tai
+失散	19027	shi san
+失禁	10185	shi jin
+失策	22650	shi ce
+失约	9060	shi yue
+失语症	2287	shi yu zheng
+失足	21330	shi zu
+头套	9015	tou tao
+头昏	24000	tou hun
+头晕目眩	17422	tou yun mu xuan
+夹子	21307	jia zi
+夹心	17032	jia xin
+夹板	24000	jia ban
+夹竹桃	8100	jia zhu tao
+奇兵	24000	qi bing
+奇袭	10687	qi xi
+奇遇	24000	qi yu
+奉承	8218	feng cheng
+奏乐	14998	zou yue
+奏鸣曲	16507	zou ming qu
+套套	16117	tao tao
+套子	14940	tao zi
+套话	14085	tao hua
+奠基石	3165	dian ji shi
+女伴	18892	nv ban
+奴隶主	10635	nu li zhu
+好使	19927	hao shi
+好恶	23325	hao wu
+好转	9075	hao zhuan
+如常	24000	ru chang
+妇科	12787	fu ke
+妙计	16117	miao ji
+姑妈	21472	gu ma
+威信	7120	wei xin
+威猛	24000	wei meng
+娃娃鱼	7657	wa wa yu
+娇生惯养	9952	jiao sheng guan yang
+娘胎	6862	niang tai
+婆娘	20497	po niang
+婚介所	9675	hun jie suo
+婚期	19725	hun qi
+嫌疑犯	12652	xian yi fan
+子午线	16620	zi wu xian
+子民	24000	zi min
+字条	23197	zi tiao
+存款单	5962	cun kuan dan
+孢子	3345	bao zi
+孤单	14998	gu dan
+孤身	20302	gu shen
+孬种	4830	nao zhong
+守夜	8625	shou ye
+守旧	14317	shou jiu
+安分	14025	an fen
+安好	12217	an hao
+安息	24000	an xi
+安插	10035	an cha
+安眠	18007	an mian
+安顿	20707	an dun
+完了	14283	wan le
+宏图	22425	hong tu
+官邸	19402	guan di
+定夺	5340	ding duo
+定局	13267	ding ju
+定心丸	13672	ding xin wan
+定罪	11014	ding zui
+实干家	4260	shi gan jia
+实弹	4762	shi dan
+实打实	6270	shi da shi
+审计员	4635	shen ji yuan
+审计长	10980	shen ji zhang
+审问	23572	shen wen
+客套话	7372	ke tao hua
+客气话	3712	ke qi hua
+害人不浅	3795	hai ren bu qian
+害处	18150	hai chu
+害臊	5250	hai sao
+家务活	9457	jia wu huo
+宽限	10005	kuan xian
+密友	21922	mi you
+密探	13687	mi tan
+富饶	24000	fu rao
+寒舍	5677	han she
+寸步不离	7770	cun bu bu li
+对称性	15960	dui chen xing
+寻呼机	14998	xun hu ji
+寻开心	3045	xun kai xin
+小叔子	7102	xiao shu zi
+小吃店	20017	xiao chi dian
+小姑子	3270	xiao gu zi
+小熊猫	7485	xiao xiong mao
+小皇帝	13035	xiao huang di
+小笼包	6765	xiao long bao
+小苏打	8767	xiao su da
+小辫子	9277	xiao bian zi
+小马	13702	xiao ma
+尖头	13185	jian tou
+就寝	18517	jiu qin
+局促不安	3892	ju cu bu an
+局势	14832	ju shi
+屁话	7462	pi hua
+居留权	8805	ju liu quan
+山核桃	24000	shan he tao
+山猫	20482	shan mao
+岔路	15180	cha lu
+岩浆	24000	yan jiang
+岳母	24000	yue mu
+岸上	4758	an shang
+崇拜者	13095	chong bai zhe
+崩塌	24000	beng ta
+崽子	4987	zai zi
+巡逻艇	4987	xun luo ting
+巡逻车	4447	xun luo che
+巡逻队	14265	xun luo dui
+巢穴	18840	chao xue
+工会	14998	gong hui
+工作队	22852	gong zuo dui
+工作餐	11880	gong zuo can
+工头	17887	gong tou
+工装裤	2572	gong zhuang ku
+左面	21705	zuo mian
+左顾右盼	15037	zuo gu you pan
+巨款	21435	ju kuan
+巨石	8332	ju shi
+巴结	17782	ba jie
+布景	24000	bu jing
+布谷鸟	4282	bu gu niao
+带刺	12022	dai ci
+带劲	7725	dai jin
+带菌者	4147	dai jun zhe
+席梦思	8100	xi meng si
+幕布	15915	mu bu
+幕府	15757	mu fu
+干冰	11317	gan bing
+干瘪	13477	gan bie
+干草	17670	gan cao
+干酪	14122	gan lao
+平分	24000	ping fen
+平白	9855	ping bai
+幸免	23347	xing mian
+幽会	14415	you hui
+广播员	3900	guang bo yuan
+广播室	4545	guang bo shi
+广播网	13012	guang bo wang
+庆典	12313	qing dian
+庆功	3238	qing gong
+庆贺	18990	qing he
+应战	21870	ying zhan
+应验	22605	ying yan
+底牌	14722	di pai
+底盘	15124	di pan
+底细	22297	di xi
+废掉	9375	fei diao
+废铁	13417	fei tie
+座上宾	2265	zuo shang bin
+庸医	7140	yong yi
+开创性	12765	kai chuang xing
+开外	24000	kai wai
+开小灶	2790	kai xiao zao
+开怀	24000	kai huai
+开房间	3277	kai fang jian
+开演	7275	kai yan
+开炮	12937	kai pao
+开眼	14452	kai yan
+开窍	16260	kai qiao
+开脱	15315	kai tuo
+开船	12922	kai chuan
+开饭	13357	kai fan
+异教徒	10237	yi jiao tu
+异端	19950	yi duan
+弟妹	18690	di mei
+张罗	2016	zhang luo
+弦乐	23550	xian yue
+弹劾	16672	tan he
+弹壳	8137	dan ke
+弹夹	11137	dan jia
+弹射	13665	tan she
+弹弓	13372	dan gong
+弹跳	22335	tan tiao
+强加	24000	qiang jia
+强心剂	8490	qiang xin ji
+强心针	5122	qiang xin zhen
+强权	23617	qiang quan
+当铺	17730	dang pu
+彩带	21082	cai dai
+影评	21210	ying ping
+彻夜	19920	che ye
+彻夜不眠	4890	che ye bu mian
+待人	7338	dai ren
+徒手	21375	tu shou
+得以	5511	de yi
+微风	9783	wei feng
+心安	20692	xin an
+心目	14998	xin mu
+心软	22755	xin ruan
+心里有数	9607	xin li you shu
+心领神会	19080	xin ling shen hui
+必杀技	23512	bi sha ji
+志愿兵	5310	zhi yuan bing
+忙活	24000	mang huo
+忠贞	24000	zhong zhen
+念珠	12735	nian zhu
+怀表	8437	huai biao
+急刹车	12660	ji sha che
+急救包	4882	ji jiu bao
+急转弯	9030	ji zhuan wan
+怪癖	11130	guai pi
+怪诞	13875	guai dan
+怪里怪气	2077	guai li guai qi
+怯场	8790	qie chang
+总归	20977	zong gui
+恒温器	3157	heng wen qi
+恣意妄为	2025	zi yi wang wei
+息事宁人	6502	xi shi ning ren
+恶霸	17542	e ba
+悔过	14910	hui guo
+悔过书	1477	hui guo shu
+悬浮	5539	xuan fu
+悲剧	14820	bei ju
+悲剧性	5475	bei ju xing
+情理	23640	qing li
+情面	9780	qing mian
+惊叹号	6772	jing tan hao
+惠顾	24000	hui gu
+惨案	24000	can an
+惨死	23025	can si
+惯犯	3765	guan fan
+惴惴不安	6952	zhui zhui bu an
+惹事	11385	re shi
+意识流	6840	yi shi liu
+愚笨	8565	yu ben
+感伤	14998	gan shang
+感受器	8602	gan shou qi
+感召力	22072	gan zhao li
+感触	8955	gan chu
+慢走	12690	man zou
+憋气	11857	bie qi
+懂行	11437	dong hang
+懊悔	24000	ao hui
+懒汉	11077	lan han
+懒虫	10995	lan chong
+懦夫	16282	nuo fu
+戏码	5805	xi ma
+成婚	18967	cheng hun
+我的天	15330	wo de tian
+戒酒	15367	jie jiu
+战况	19417	zhan kuang
+战机	11344	zhan ji
+战犯	18607	zhan fan
+戳穿	9997	chuo chuan
+户头	12997	hu tou
+扁桃腺	2025	bian tao xian
+手印	24000	shou yin
+手工艺	23175	shou gong yi
+手巾	12795	shou jin
+手推车	13350	shou tui che
+手提箱	5730	shou ti xiang
+手术台	10807	shou shu tai
+手纸	14850	shou zhi
+手绢	20235	shou juan
+手边	22155	shou bian
+手铐	23842	shou kao
+才干	5265	cai gan
+打不过	21525	da bu guo
+打哈欠	5580	da ha qian
+打圆场	7252	da yuan chang
+打字员	18510	da zi yuan
+打官腔	1155	da guan qiang
+打岔	7327	da cha
+打拍子	1815	da pai zi
+打掩护	1155	da yan hu
+打枪	4777	da qiang
+打桩机	2452	da zhuang ji
+打比方	3127	da bi fang
+打气	24000	da qi
+打油诗	8272	da you shi
+打翻	21540	da fan
+打草惊蛇	7987	da cao jing she
+打闹	24000	da nao
+打雪仗	5752	da xue zhang
+打雷	14775	da lei
+打鼓	13695	da gu
+扩大化	14970	kuo da hua
+扩音器	9765	kuo yin qi
+扩音机	5392	kuo yin ji
+扫兴	19590	sao xing
+扬名	23385	yang ming
+扳机	21135	ban ji
+扶梯	13357	fu ti
+找借口	24000	zhao jie kou
+承蒙	17737	cheng meng
+承重墙	5775	cheng zhong qiang
+把持	24000	ba chi
+把柄	22012	ba bing
+抓走	14392	zhua zou
+投票站	6615	tou piao zhan
+投胎	24000	tou tai
+投递员	4897	tou di yuan
+抗菌素	17775	kang jun su
+折叠椅	2782	zhe die yi
+抛锚	14925	pao mao
+护城河	14955	hu cheng he
+护手霜	15960	hu shou shuang
+护目镜	5842	hu mu jing
+报信	14917	bao xin
+披萨	900	pi sa
+抬举	11385	tai ju
+抱佛脚	2250	bao fo jiao
+抱有	5529	bao you
+抹脖子	1305	mo bo zi
+抹香鲸	4707	mo xiang jing
+押运	5131	ya yun
+押韵	16530	ya yun
+抽打	11257	chou da
+抽水机	5167	chou shui ji
+担架	24000	dan jia
+拆穿	9060	chai chuan
+拍子	21570	pai zi
+拐弯抹角	11167	guai wan mo jiao
+拐角	17670	guai jiao
+拔火罐	1120	ba huo guan
+拖住	13530	tuo zhu
+拖后腿	2715	tuo hou tui
+拙劣	19957	zhuo lie
+招摇	19230	zhao yao
+招架	21585	zhao jia
+拜读	21690	bai du
+拦路虎	10372	lan lu hu
+括约肌	16320	kuo yue ji
+拳王	16725	quan wang
+拷打	5662	kao da
+挂念	24000	gua nian
+指挥棒	13792	zhi hui bang
+指环	21592	zhi huan
+挑毛病	3832	tiao mao bing
+挡泥板	6480	dang ni ban
+挡路	6105	dang lu
+挨个	15652	ai ge
+挨揍	5572	ai zou
+挫折感	13695	cuo zhe gan
+捕猎	11475	bu lie
+捕鼠器	1717	bu shu qi
+换洗	15675	huan xi
+换班	7125	huan ban
+换钱	10537	huan qian
+捣碎	17332	dao sui
+掀翻	11685	xian fan
+掉队	15187	diao dui
+探亲	6358	tan qin
+探子	1114	tan zi
+探戈	16807	tan ge
+探照灯	13230	tan zhao deng
+探索性	15232	tan suo xing
+探视	20880	tan shi
+探长	11587	tan zhang
+接力棒	8805	jie li bang
+接待员	12300	jie dai yuan
+接待室	19702	jie dai shi
+接球	19852	jie qiu
+控制论	9847	kong zhi lun
+推卸	11287	tui xie
+推进器	11422	tui jin qi
+掩人耳目	8452	yan ren er mu
+掩体	13687	yan ti
+提款	18172	ti kuan
+提示音	22042	ti shi yin
+提货单	8107	ti huo dan
+插嘴	24000	cha zui
+插管	20190	cha guan
+插队	19702	cha dui
+援军	20902	yuan jun
+搅和	15795	jiao huo
+搜刮	15765	sou gua
+搜身	8287	sou shen
+搞鬼	9615	gao gui
+搪塞	20572	tang se
+搭讪	24000	da shan
+摄影棚	12180	she ying peng
+摄政王	8715	she zheng wang
+摆架子	4215	bai jia zi
+摇摇摆摆	5542	yao yao bai bai
+摇篮曲	8070	yao lan qu
+摇钱树	15397	yao qian shu
+摊子	22687	tan zi
+摊牌	12360	tan pai
+摒弃	6637	bing qi
+摩天楼	2940	mo tian lou
+撂挑子	1275	liao tiao zi
+撇下	11025	pie xia
+撒尿	19080	sa niao
+撕破	14857	si po
+撞见	22350	zhuang jian
+撞车	24000	zhuang che
+撤诉	20587	che su
+撤走	15067	che zou
+撰稿人	23145	zhuan gao ren
+撼动	24000	han dong
+擀面杖	4372	gan mian zhang
+操劳	19042	cao lao
+操纵杆	9195	cao zong gan
+擦掉	22717	ca diao
+支票簿	1057	zhi piao bu
+收割机	12502	shou ge ji
+收录机	9030	shou lu ji
+收缴	14955	shou jiao
+收银机	4912	shou yin ji
+改口	14962	gai kou
+改朝换代	8437	gai chao huan dai
+改期	22717	gai qi
+改过	24000	gai guo
+改革者	9900	gai ge zhe
+放哨	6555	fang shao
+放声	21870	fang sheng
+放射源	18322	fang she yuan
+放射线	12270	fang she xian
+放风	11580	fang feng
+政治化	11580	zheng zhi hua
+敌占区	3397	di zhan qu
+救星	20190	jiu xing
+救死扶伤	16725	jiu si fu shang
+救生筏	2932	jiu sheng fa
+救生艇	7207	jiu sheng ting
+救生衣	12555	jiu sheng yi
+教员	6666	jiao yuan
+教课	9765	jiao ke
+敢作敢为	4642	gan zuo gan wei
+敢情	14767	gan qing
+散会	10005	san hui
+散兵游勇	6090	san bing you yong
+散心	15892	san xin
+散播	20925	san bo
+敬爱	10747	jing ai
+数落	19807	shu luo
+文化宫	22770	wen hua gong
+斗嘴	11977	dou zui
+斗殴	16290	dou ou
+斗鸡	13522	dou ji
+料子	10785	liao zi
+斜眼	11812	xie yan
+断交	6742	duan jiao
+斯芬克斯	3832	si fen ke si
+新词	24000	xin ci
+方位	14080	fang wei
+方向感	12675	fang xiang gan
+施压	23947	shi ya
+无业	21855	wu ye
+无名	15382	wu ming
+无妨	22965	wu fang
+无底洞	12855	wu di dong
+无所不为	5167	wu suo bu wei
+无期	11670	wu qi
+无烟煤	10890	wu yan mei
+无瑕	24000	wu xia
+既往不咎	2887	ji wang bu jiu
+旧书	18315	jiu shu
+旧情	13665	jiu qing
+早产儿	14430	zao chan er
+早生贵子	3645	zao sheng gui zi
+早退	16260	zao tui
+旱鸭子	2467	han ya zi
+时不再来	4321	shi bu zai lai
+时而	11665	shi er
+时运	10455	shi yun
+时针	16477	shi zhen
+旷课	21300	kuang ke
+明早	17145	ming zao
+明晚	11212	ming wan
+昏厥	16297	hun jue
+易燃物	3787	yi ran wu
+易碎	23482	yi sui
+星星之火	14760	xing xing zhi huo
+春卷	23536	chun juan
+春梦	17017	chun meng
+春药	20332	chun yao
+显灵	14287	xian ling
+晃悠	16365	huang you
+晃荡	15855	huang dang
+晕船	8160	yun chuan
+晕车	18802	yun che
+晚会	22783	wan hui
+晚点	24000	wan dian
+普照	16275	pu zhao
+晴雨表	18037	qing yu biao
+暗号	22590	an hao
+暗处	18180	an chu
+暗暗	15525	an an
+暗语	8055	an yu
+暴徒	14520	bao tu
+暴怒	16177	bao nu
+暴风骤雨	8212	bao feng zhou yu
+曲别针	4582	qu bie zhen
+曲线图	14580	qu xian tu
+曲解	22200	qu jie
+曾祖父	7237	zeng zu fu
+最后通牒	6840	zui hou tong die
+有利有弊	5400	you li you bi
+有滋有味	13845	you zi you wei
+服输	14317	fu shu
+望眼欲穿	9180	wang yan yu chuan
+木料	24000	mu liao
+木筏	9667	mu fa
+朱古力	11737	zhu gu li
+机关枪	10515	ji guan qiang
+机动性	20745	ji dong xing
+机械师	7740	ji xie shi
+杀生	24000	sha sheng
+杂种	18045	za zhong
+权势	6019	quan shi
+杜撰	19972	du zhuan
+条子	24000	tiao zi
+条文	13783	tiao wen
+来劲	12120	lai jin
+来复枪	2115	lai fu qiang
+松果	6090	song guo
+板蓝根	15435	ban lan gen
+果子露	14998	guo zi lu
+果汁机	3405	guo zhi ji
+果酱	2998	guo jiang
+枪战	20197	qiang zhan
+枪杀	20482	qiang sha
+枪械	18982	qiang xie
+枪毙	22380	qiang bi
+枪炮	1656	qiang pao
+柏油	17985	bai you
+柔韧	24000	rou ren
+栀子花	10297	zhi zi hua
+树桩	12232	shu zhuang
+校规	20962	xiao gui
+核动力	15045	he dong li
+核弹	21397	he dan
+核查	19155	he cha
+核爆炸	7177	he bao zha
+核辐射	10657	he fu she
+桃色	13140	tao se
+桥段	13215	qiao duan
+梦乡	23392	meng xiang
+梳头	24000	shu tou
+梳妆台	15052	shu zhuang tai
+梳洗	17505	shu xi
+检疫	2245	jian yi
+棒子	20467	bang zi
+棚子	10162	peng zi
+椎间盘	1734	zhui jian pan
+榨汁机	11107	zha zhi ji
+榴弹	12817	liu dan
+横财	11550	heng cai
+橡木	20655	xiang mu
+欠债	18870	qian zhai
+次品	3276	ci pin
+欢欣鼓舞	16815	huan xin gu wu
+欺凌	17272	qi ling
+歇业	20662	xie ye
+歌喉	21960	ge hou
+止痛剂	3285	zhi tong ji
+止痛片	3735	zhi tong pian
+止痛药	15480	zhi tong yao
+正传	13890	zheng zhuan
+正电子	5827	zheng dian zi
+正轨	16290	zheng gui
+步话机	2880	bu hua ji
+武士	15292	wu shi
+武士道	7545	wu shi dao
+武断	21825	wu duan
+死命	16582	si ming
+死守	18307	si shou
+死对头	9885	si dui tou
+死板	20407	si ban
+死罪	14370	si zui
+死翘翘	3045	si qiao qiao
+死鬼	9277	si gui
+残渣	23700	can zha
+殖民主义	12315	zhi min zhu yi
+毁容	13815	hui rong
+毁约	9922	hui yue
+母性	21000	mu xing
+母老虎	6435	mu lao hu
+毒气弹	2917	du qi dan
+毒液	13357	du ye
+毒理学	13657	du li xue
+毒瘤	12420	du liu
+毒瘾	13672	du yin
+比索	10927	bi suo
+毛孩子	1725	mao hai zi
+毛线	24000	mao xian
+毫不	20128	hao bu
+毯子	24000	tan zi
+民间舞	7485	min jian wu
+气人	14998	qi ren
+气压计	3315	qi ya ji
+气枪	4980	qi qiang
+气死	23130	qi si
+氛围	6474	fen wei
+氮气	24000	dan qi
+水仙花	11580	shui xian hua
+水力学	6667	shui li xue
+水平仪	3675	shui ping yi
+水床	4312	shui chuang
+水族馆	15007	shui zu guan
+水枪	17340	shui qiang
+水沟	21427	shui gou
+水牛	23617	shui niu
+水獭	6120	shui ta
+水痘	14550	shui dou
+水蒸气	18645	shui zheng qi
+水蛭	11343	shui zhi
+水面	1944	shui mian
+永垂不朽	10035	yong chui bu xiu
+求人	24000	qiu ren
+求情	20467	qiu qing
+汉堡包	15502	han bao bao
+汗毛	12285	han mao
+汗津津	1207	han jin jin
+汗臭	2947	han chou
+污点	20797	wu dian
+污蔑	16035	wu mie
+汪汪	16650	wang wang
+沉住气	4995	chen zhu qi
+沉浸	22065	chen jin
+沉淀物	14632	chen dian wu
+沉船	22305	chen chuan
+沙发床	7987	sha fa chuang
+沙哑	1548	sha ya
+沙地	2797	sha di
+沙场	24000	sha chang
+沙子	10942	sha zi
+沙文主义	2842	sha wen zhu yi
+沙袋	13447	sha dai
+没劲	23220	mei jin
+没戏	19335	mei xi
+没说的	14998	mei shuo de
+没趣	8662	mei qu
+沥青	10764	li qing
+河水	13527	he shui
+河马	21690	he ma
+油乎乎	1102	you hu hu
+油嘴滑舌	6420	you zui hua she
+油布	4005	you bu
+油烟机	24000	you yan ji
+沼泽地	12877	zhao ze di
+沾边	9900	zhan bian
+泄愤	8280	xie fen
+泄气	24000	xie qi
+法兰绒	3067	fa lan rong
+法务	21952	fa wu
+法式	3412	fa shi
+泥巴	3595	ni ba
+泪汪汪	5452	lei wang wang
+泳衣	21037	yong yi
+泻药	8197	xie yao
+泼冷水	7035	po leng shui
+泼妇	11152	po fu
+洁癖	12540	jie pi
+洗发精	8655	xi fa jing
+洗衣房	16807	xi yi fang
+洪水猛兽	9877	hong shui meng shou
+活动房	3877	huo dong fang
+活口	8002	huo kou
+活命	20160	huo ming
+活埋	10485	huo mai
+派头	13500	pai tou
+流汗	21960	liu han
+流苏	20692	liu su
+流行语	13800	liu xing yu
+浆果	13800	jiang guo
+浑水摸鱼	6547	hun shui mo yu
+浑然不知	7837	hun ran bu zhi
+浓汤	9015	nong tang
+浣熊	4117	huan xiong
+浮夸	17347	fu kua
+浴盆	17850	yu pen
+海外版	12525	hai wai ban
+海洋学	4222	hai yang xue
+海狸	3630	hai li
+海豹	24000	hai bao
+消声器	14790	xiao sheng qi
+消火栓	18045	xiao huo shuan
+消防栓	7335	xiao fang shuan
+液氮	11197	ye dan
+淡水鱼	13312	dan shui yu
+淤泥	11755	yu ni
+深究	20715	shen jiu
+混账	10417	hun zhang
+混迹	18442	hun ji
+清心寡欲	4672	qing xin gua yu
+清闲	24000	qing xian
+渊博	23617	yuan bo
+渔具	24000	yu ju
+渔民	9172	yu min
+渣子	4582	zha zi
+温习	17070	wen xi
+游侠	24000	you xia
+游园会	4725	you yuan hui
+游泳衣	6885	you yong yi
+游牧	24000	you mu
+游轮	19582	you lun
+溜冰	16920	liu bing
+溜冰场	5932	liu bing chang
+溜冰鞋	4102	liu bing xie
+溺水	24000	ni shui
+滑头	6292	hua tou
+滑梯	12892	hua ti
+滑翔机	6945	hua xiang ji
+滚开	16132	gun kai
+滚蛋	12487	gun dan
+满员	12022	man yuan
+满嘴	20962	man zui
+漂亮话	1755	piao liang hua
+漏掉	24000	lou diao
+漩涡	5101	xuan wo
+潜台词	11310	qian tai ci
+潜水衣	2002	qian shui yi
+澡盆	5205	zao pen
+激怒	23865	ji nu
+火上浇油	8317	huo shang jiao you
+火坑	11220	huo keng
+火枪	13987	huo qiang
+火炉	3556	huo lu
+火箭弹	14632	huo jian dan
+火箭筒	10605	huo jian tong
+火红	22192	huo hong
+火药桶	2287	huo yao tong
+火葬场	8340	huo zang chang
+火龙果	16843	huo long guo
+灯芯绒	8332	deng xin rong
+灵车	6240	ling che
+灵验	17887	ling yan
+炮手	10492	pao shou
+炮灰	9367	pao hui
+炯炯有神	9645	jiong jiong you shen
+炸掉	12525	zha diao
+炸鱼	6510	zha yu
+点灯	18682	dian deng
+点破	11085	dian po
+炼狱	24000	lian yu
+炼金术	11430	lian jin shu
+烂摊子	7852	lan tan zi
+烂泥	15285	lan ni
+烈酒	18945	lie jiu
+烘焙	24000	hong bei
+烛台	23940	zhu tai
+烟瘾	12225	yan yin
+烟鬼	5655	yan gui
+烤炉	11535	kao lu
+烧毁	14998	shao hui
+热乎	7440	re hu
+热天	7560	re tian
+热水澡	15967	re shui zao
+热辣辣	1995	re la la
+焦糖	11910	jiao tang
+焦躁	22665	jiao zao
+煞风景	5392	sha feng jing
+照旧	18472	zhao jiu
+煽动性	3952	shan dong xing
+熄灯	17527	xi deng
+熊掌	23452	xiong zhang
+熏肉	5647	xun rou
+燕麦	24000	yan mai
+爆炸力	2970	bao zha li
+爆破手	1110	bao po shou
+爱爱	14998	ai ai
+父爱	20407	fu ai
+爹地	14998	die di
+爽约	4087	shuang yue
+爽身粉	5392	shuang shen fen
+片子	15457	pian zi
+牌局	7590	pai ju
+牙医	24000	ya yi
+牛脾气	2722	niu pi qi
+牛角	24000	niu jiao
+牢房	24000	lao fang
+牢靠	15600	lao kao
+牲口	24000	sheng kou
+牵引力	18825	qian yin li
+牵强	24000	qian qiang
+特使	21667	te shi
+特大号	3495	te da hao
+犯得着	2610	fan de zhao
+犯法	24000	fan fa
+狒狒	6045	fei fei
+狗东西	3150	gou dong xi
+狗崽子	1642	gou zai zi
+狗腿子	2925	gou tui zi
+狠毒	22117	hen du
+独创性	22162	du chuang xing
+独吞	6225	du tun
+独居	20497	du ju
+独生女	7672	du sheng nv
+独舞	16237	du wu
+独角戏	6405	du jiao xi
+独轮车	3555	du lun che
+狼藉	8130	lang ji
+猎鹰	17085	lie ying
+猛打	9292	meng da
+猛攻	17842	meng gong
+猜忌	19432	cai ji
+猫腻	20910	mao ni
+獠牙	13042	liao ya
+玄武岩	11197	xuan wu yan
+玉米粒	6840	yu mi li
+玉蜀黍	1567	yu shu shu
+王冠	24000	wang guan
+王后	5577	wang hou
+玩火	9052	wan huo
+玩牌	10267	wan pai
+玩物	17430	wan wu
+现代舞	14407	xian dai wu
+现钱	6720	xian qian
+玷污	24000	dian wu
+瓜子脸	14998	gua zi lian
+甄选	24000	zhen xuan
+甘蓝	13515	gan lan
+甜菜	24000	tian cai
+生殖腺	2722	sheng zhi xian
+生火	24000	sheng huo
+生肉	10140	sheng rou
+生鱼片	12037	sheng yu pian
+甲基	8032	jia ji
+电吉他	15180	dian ji ta
+电子学	21675	dian zi xue
+电子表	9810	dian zi biao
+电报机	1297	dian bao ji
+电解液	19770	dian jie ye
+电锯	13440	dian ju
+男中音	6000	nan zhong yin
+男低音	3337	nan di yin
+男厕	3097	nan ce
+男爵	24000	nan jue
+男童	14857	nan tong
+畏缩不前	3105	wei suo bu qian
+畏首畏尾	5520	wei shou wei wei
+留情	15210	liu qing
+留级	10777	liu ji
+疯人院	11377	feng ren yuan
+疯癫	19342	feng dian
+病恹恹	2160	bing yan yan
+痒痒	17040	yang yang
+痛处	11677	tong chu
+痛感	19080	tong gan
+瘪三	3060	bie san
+瘾君子	6105	yin jun zi
+癖好	12900	pi hao
+白兔	13897	bai tu
+白吃	12547	bai chi
+白搭	10642	bai da
+白旗	12817	bai qi
+白白	9016	bai bai
+白米饭	5707	bai mi fan
+白纸黑字	9922	bai zhi hei zi
+百分	4687	bai fen
+百叶窗	17850	bai ye chuang
+百货店	21495	bai huo dian
+皇族	24000	huang zu
+皮夹	1887	pi jia
+皮箱	16920	pi xiang
+皮衣	24000	pi yi
+皮鞭	13005	pi bian
+皱巴巴	960	zhou ba ba
+盆子	10762	pen zi
+盎然	24000	ang ran
+监护权	6472	jian hu quan
+盘旋	14998	pan xuan
+盘查	12577	pan cha
+盥洗室	6510	guan xi shi
+直勾勾	10455	zhi gou gou
+直来直去	6052	zhi lai zhi qu
+直流电	13507	zhi liu dian
+相投	14227	xiang tou
+眉目	23970	mei mu
+看头	16867	kan tou
+真实感	15427	zhen shi gan
+真谛	8367	zhen di
+眷顾	24000	juan gu
+眼睫毛	8085	yan jie mao
+眼罩	16965	yan zhao
+眼镜蛇	15757	yan jing she
+着魔	7687	zhao mo
+睁眼瞎	1440	zheng yan xia
+睡袍	8242	shui pao
+瞎扯	6862	xia che
+瞎说	18007	xia shuo
+矛头	23490	mao tou
+短命	24000	duan ming
+短袖	22222	duan xiu
+矮胖	7912	ai pang
+码子	388	ma zi
+砖块	19860	zhuan kuai
+破冰船	1912	po bing chuan
+破处	3307	po chu
+破折号	4387	po zhe hao
+破纪录	3757	po ji lu
+硕大	15667	shuo da
+硝酸甘油	9547	xiao suan gan you
+硝酸盐	15030	xiao suan yan
+硫化氢	16837	liu hua qing
+硬仗	12157	ying zhang
+硬撑	6000	ying cheng
+硬汉	14692	ying han
+硬邦邦	5940	ying bang bang
+硬骨头	7680	ying gu tou
+碍事	7447	ai shi
+碎裂	24000	sui lie
+碘化钾	4545	dian hua jia
+碰钉子	2955	peng ding zi
+碰面	21795	peng mian
+碾碎	8887	nian sui
+磁共振	9630	ci gong zhen
+磁石	15862	ci shi
+磨刀石	4365	mo dao shi
+磨牙	22177	mo ya
+磨砂玻璃	4957	mo sha bo li
+磨蹭	13507	mo ceng
+示威者	4365	shi wei zhe
+礼拜堂	5707	li bai tang
+祖传	24000	zu chuan
+祖师爷	10590	zu shi ye
+神经性	19282	shen jing xing
+神魂	8925	shen hun
+票根	3270	piao gen
+祭品	22020	ji pin
+禁不起	7177	jin bu qi
+禁欲	15675	jin yu
+禁烟	19845	jin yan
+禁赛	7725	jin sai
+福尔马林	10612	fu er ma lin
+离心力	13005	li xin li
+私奔	24000	si ben
+秃顶	10447	tu ding
+种植园	8190	zhong zhi yuan
+稀客	3225	xi ke
+稀烂	7110	xi lan
+穷凶极恶	9442	qiong xiong ji e
+空位	23332	kong wei
+空余	17550	kong yu
+空子	20460	kong zi
+空想家	997	kong xiang jia
+空手	24000	kong shou
+空隙	7107	kong xi
+窃听	24000	qie ting
+窍门	6058	qiao men
+窝心	7605	wo xin
+窝里斗	4387	wo li dou
+窥探	22515	kui tan
+立定	10890	li ding
+立正	18007	li zheng
+竖琴	13395	shu qin
+站岗	15217	zhan gang
+童子军	5632	tong zi jun
+笑面虎	2197	xiao mian hu
+符咒	20055	fu zhou
+第一流	23467	di yi liu
+等不及	11520	deng bu ji
+筑巢	10515	zhu chao
+答谢	2383	da xie
+答辩	4999	da bian
+算不得	10335	suan bu de
+算术	3237	suan shu
+管乐器	3060	guan yue qi
+管闲事	7560	guan xian shi
+管风琴	7080	guan feng qin
+篓子	5580	lou zi
+篮子	24000	lan zi
+篱笆	24000	li ba
+类人猿	4237	lei ren yuan
+糊口	12645	hu kou
+糊涂虫	3810	hu tu chong
+系列片	9405	xi lie pian
+系数	24000	xi shu
+素食者	10807	su shi zhe
+紧箍咒	12690	jin gu zhou
+累累	24000	lei lei
+繁琐	14998	fan suo
+红极一时	10725	hong ji yi shi
+纪念章	14265	ji nian zhang
+纰漏	12277	pi lou
+纵向	14113	zong xiang
+纵火犯	1125	zong huo fan
+纸牌	19935	zhi pai
+纸老虎	8895	zhi lao hu
+纺织厂	16507	fang zhi chang
+练习册	14557	lian xi ce
+练习场	16882	lian xi chang
+组织胺	5677	zu zhi an
+细胞核	16275	xi bao he
+细说	21547	xi shuo
+织布机	4972	zhi bu ji
+绊倒	18195	ban dao
+绊脚石	16710	ban jiao shi
+经手	16545	jing shou
+经纪	8332	jing ji
+绑匪	17145	bang fei
+结晶体	7657	jie jing ti
+绕圈子	3615	rao quan zi
+绕道	24000	rao dao
+给面子	6705	gei mian zi
+绝地	20205	jue di
+绝境	24000	jue jing
+绝症	19297	jue zheng
+绝食	14760	jue shi
+绞盘	7155	jiao pan
+绞肉机	4402	jiao rou ji
+统一体	19200	tong yi ti
+绿宝石	13365	lv bao shi
+缴械	14998	jiao xie
+网球赛	3667	wang qiu sai
+网路	14998	wang lu
+罪证	12307	zui zheng
+置身事外	7432	zhi shen shi wai
+羊羔	14145	yang gao
+羊角	15997	yang jiao
+美感	13708	mei gan
+美食家	12547	mei shi jia
+美餐	8917	mei can
+群居	12465	qun ju
+翻修	14497	fan xiu
+翻脸	24000	fan lian
+翻船	6337	fan chuan
+翻跟头	3120	fan gen tou
+老东西	8130	lao dong xi
+老两口	14700	lao liang kou
+老大妈	3750	lao da ma
+老底	5212	lao di
+老搭档	5722	lao da dang
+老早	15090	lao zao
+老本	8460	lao ben
+老皇历	1522	lao huang li
+老茧	7410	lao jian
+耳旁风	1717	er pang feng
+耳濡目染	15397	er ru mu ran
+耸肩	10020	song jian
+职能	7113	zhi neng
+联播	16657	lian bo
+聚光灯	14452	ju guang deng
+肃静	7950	su jing
+肉中刺	1642	rou zhong ci
+肉搏战	5310	rou bo zhan
+肉饼	10890	rou bing
+肉麻	23197	rou ma
+肌腱	16545	ji jian
+肚脐	3186	du qi
+肠子	24000	chang zi
+肥皂泡	7050	fei zao pao
+肩胛骨	7080	jian jia gu
+肺活量	13740	fei huo liang
+肺病	13815	fei bing
+肺腑	11992	fei fu
+肾衰竭	6682	shen shuai jie
+胆敢	20407	dan gan
+胆结石	13275	dan jie shi
+背带	20032	bei dai
+背靠背	10597	bei kao bei
+背黑锅	4335	bei hei guo
+胎记	11070	tai ji
+胡桃	15022	hu tao
+胡话	5992	hu hua
+胡闹	24000	hu nao
+胫骨	12712	jing gu
+胰腺炎	17160	yi xian yan
+胳膊肘	5940	ge bo zhou
+胶布	18945	jiao bu
+胸骨	20527	xiong gu
+脊背	22852	ji bei
+脊髓	18525	ji sui
+脏乱	12270	zang luan
+脐带	21585	qi dai
+脑壳	15727	nao ke
+脑浆	7545	nao jiang
+脑瓜	4710	nao gua
+脑瓜子	1507	nao gua zi
+脚脖子	2400	jiao bo zi
+脱光	12202	tuo guang
+脱手	24000	tuo shou
+脱脂	20055	tuo zhi
+脱臼	8055	tuo jiu
+腊肠	9772	la chang
+腔调	18142	qiang diao
+腹腔	4381	fu qiang
+腿脚	19740	tui jiao
+膀子	12990	bang zi
+膀胱炎	10687	pang guang yan
+膳食	9019	shan shi
+臂膀	22935	bi bang
+自作聪明	8370	zi zuo cong ming
+自保	24000	zi bao
+自大狂	2497	zi da kuang
+自夸	13717	zi kua
+自家人	8362	zi jia ren
+自封	12997	zi feng
+自燃	22665	zi ran
+自由党	8767	zi you dang
+自由式	12022	zi you shi
+自由王国	3322	zi you wang guo
+自由职业	18652	zi you zhi ye
+自诩	21555	zi xu
+自闭症	18667	zi bi zheng
+自问	19477	zi wen
+自高自大	3907	zi gao zi da
+臭氧层	23550	chou yang ceng
+臭虫	11302	chou chong
+至亲	11557	zhi qin
+至极	21514	zhi ji
+致癌物	21427	zhi ai wu
+舞伴	14287	wu ban
+舞池	22132	wu chi
+般配	15450	ban pei
+舰长	23242	jian zhang
+船体	22695	chuan ti
+色拉	18667	se la
+艺术史	15435	yi shu shi
+花圈	16807	hua quan
+花店	9651	hua dian
+花招	19485	hua zhao
+花环	18517	hua huan
+花纹	13599	hua wen
+苍蝇拍	1770	cang ying pai
+苔藓	19080	tai xian
+苜蓿	3702	mu xu
+苦力	23497	ku li
+苦心经营	11880	ku xin jing ying
+苦日子	7342	ku ri zi
+苦楚	16942	ku chu
+苦行僧	10200	ku xing seng
+苯乙烯	22717	ben yi xi
+茁壮	15952	zhuo zhuang
+茶点	19747	cha dian
+草包	8452	cao bao
+草皮	22095	cao pi
+荒岛	16845	huang dao
+荡妇	11475	dang fu
+药剂师	11287	yao ji shi
+药性	21967	yao xing
+药片	24000	yao pian
+药物学	4830	yao wu xue
+药理学	24000	yao li xue
+荷包蛋	7995	he bao dan
+莴苣	13035	wo ju
+菊花茶	9960	ju hua cha
+萨摩耶	3967	sa mo ye
+葡萄园	20160	pu tao yuan
+葬送	15810	zang song
+蒸汽机	14212	zheng qi ji
+蓄水池	13777	xu shui chi
+薯条	24000	shu tiao
+虎口	10678	hu kou
+虚度	11715	xu du
+虱子	14640	shi zi
+蚂蚱	11775	ma zha
+蛆虫	5512	qu chong
+蛇头	12562	she tou
+蛊惑	20482	gu huo
+蛋壳	24000	dan ke
+蛮横	18570	man heng
+蜂巢	24000	feng chao
+蜂鸟	8572	feng niao
+蜘蛛网	13815	zhi zhu wang
+蜜糖	17700	mi tang
+蜜饯	19957	mi jian
+蜷缩	24000	quan suo
+蝗虫	22417	huang chong
+螳螂	20047	tang lang
+螺丝钉	14730	luo si ding
+螺旋桨	16147	luo xuan jiang
+蟾蜍	15510	chan chu
+蠢货	6810	chun huo
+行善	24000	xing shan
+行李架	11737	xing li jia
+补过	5385	bu guo
+衬衣	14998	chen yi
+衬裤	2557	chen ku
+袋鼠	24000	dai shu
+袍子	14557	pao zi
+袒护	10290	tan hu
+被单	21375	bei dan
+被害者	6855	bei hai zhe
+被窝	23025	bei wo
+裂口	14175	lie kou
+装傻	16177	zhuang sha
+装聋作哑	4987	zhuang long zuo ya
+装车	2677	zhuang che
+裤腰带	5752	ku yao dai
+裤衩	14407	ku cha
+裤裆	11452	ku dang
+褶皱	19245	zhe zhou
+西半球	4267	xi ban qiu
+西洋参	18285	xi yang shen
+西点	499	xi dian
+西葫芦	16335	xi hu lu
+要价	24000	yao jia
+要冲	19537	yao chong
+要饭	11040	yao fan
+覆灭	15870	fu mie
+见习生	7560	jian xi sheng
+见外	11017	jian wai
+见好就收	7387	jian hao jiu shou
+见面礼	11602	jian mian li
+观光客	12067	guan guang ke
+观望	14244	guan wang
+觊觎	20505	ji yu
+角膜炎	11272	jiao mo yan
+解毒剂	3877	jie du ji
+解闷	13327	jie men
+警力	12526	jing li
+警服	15750	jing fu
+警犬	19005	jing quan
+警醒	24000	jing xing
+计价器	11182	ji jia qi
+计算尺	967	ji suan chi
+订制	489	ding zhi
+认命	19050	ren ming
+认领	16507	ren ling
+让开	24000	rang kai
+训话	9885	xun hua
+议会	14259	yi hui
+议案	8598	yi an
+记仇	6165	ji chou
+记分	24000	ji fen
+记录员	10620	ji lu yuan
+评为	2629	ping wei
+识别码	15375	shi bie ma
+识相	8835	shi xiang
+诉状	19162	su zhuang
+诊室	19845	zhen shi
+试用品	4837	shi yong pin
+试飞员	12960	shi fei yuan
+试验场	9517	shi yan chang
+诙谐	11197	hui xie
+诡计	24000	gui ji
+语义学	2655	yu yi xue
+误伤	13237	wu shang
+误判	12525	wu pan
+误杀	9150	wu sha
+说一不二	5805	shuo yi bu er
+请假条	4042	qing jia tiao
+请帖	7687	qing tie
+请愿书	2497	qing yuan shu
+诸事	18105	zhu shi
+读数	21174	du shu
+课程表	16627	ke cheng biao
+课间	24000	ke jian
+课间操	7215	ke jian cao
+调头	459	diao tou
+谈判桌	3210	tan pan zhuo
+谜语	24000	mi yu
+谢罪	14505	xie zui
+谣传	13020	yao chuan
+谦卑	24000	qian bei
+谷氨酸	13762	gu an suan
+贝斯	13372	bei si
+贝雷帽	4995	bei lei mao
+贞操	24000	zhen cao
+负荷	2365	fu he
+败家子	14340	bai jia zi
+败类	24000	bai lei
+贪吃	16807	tan chi
+贪生怕死	6810	tan sheng pa si
+贬义词	6045	bian yi ci
+贱骨头	1762	jian gu tou
+贵妇	19350	gui fu
+贵姓	11160	gui xing
+费解	19050	fei jie
+赃款	21105	zang kuan
+赌钱	10357	du qian
+赎金	11160	shu jin
+赏光	3517	shang guang
+赐福	12022	ci fu
+赖账	11242	lai zhang
+赛段	21442	sai duan
+赛车场	10290	sai che chang
+赛马场	7155	sai ma chang
+赞歌	14812	zan ge
+赡养费	10417	shan yang fei
+赤脚医生	4515	chi jiao yi sheng
+走失	18915	zou shi
+走散	7117	zou san
+走火	7365	zou huo
+走狗	17242	zou gou
+走过场	20812	zou guo chang
+走运	14998	zou yun
+赶不及	1927	gan bu ji
+赶时髦	10432	gan shi mao
+起劲	20767	qi jin
+起子	940	qi zi
+起步	17103	qi bu
+起泡	23820	qi pao
+起落架	11992	qi luo jia
+起跳	22080	qi tiao
+趁早	24000	chen zao
+超度	19477	chao du
+超模	4882	chao mo
+超现实	8085	chao xian shi
+跑腿	16290	pao tui
+路障	11430	lu zhang
+跳伞	23190	tiao san
+跳棋	7515	tiao qi
+跷跷板	5137	qiao qiao ban
+跺脚	24000	duo jiao
+踢腿	9705	ti tui
+踢踏舞	5970	ti ta wu
+踩高跷	3142	cai gao qiao
+蹊跷	21922	qi qiao
+身家	24000	shen jia
+身心俱疲	5932	shen xin ju pi
+躺椅	15682	tang yi
+转台	10372	zhuan tai
+转向灯	19552	zhuan xiang deng
+转圈	17535	zhuan quan
+转嫁	24000	zhuan jia
+转念	24000	zhuan nian
+转氨酶	16185	zhuan an mei
+转轮	15772	zhuan lun
+软禁	12397	ruan jin
+软糖	7012	ruan tang
+轻伤	24000	qing shang
+轻狂	16485	qing kuang
+较真	16177	jiao zhen
+辐射能	4890	fu she neng
+输家	10770	shu jia
+输油管	3495	shu you guan
+辞掉	15112	ci diao
+边线	2257	bian xian
+过场	13770	guo chang
+过目	18367	guo mu
+过门	14332	guo men
+近日	13332	jin ri
+近照	24000	jin zhao
+近路	3472	jin lu
+返校	19147	fan xiao
+返航	13822	fan hang
+还击	24000	huan ji
+还手	24000	huan shou
+远航	24000	yuan hang
+违禁	24000	wei jin
+连裤袜	3262	lian ku wa
+连轴转	2362	lian zhou zhuan
+迷住	20002	mi zhu
+迷你裙	9855	mi ni qun
+迷幻药	4575	mi huan yao
+迷途	17602	mi tu
+追逐赛	2182	zhui zhu sai
+退场	24000	tui chang
+退步	22560	tui bu
+退让	24000	tui rang
+送死	19927	song si
+逃亡者	2595	tao wang zhe
+逃兵	13237	tao bing
+逃税	15442	tao shui
+逃课	23212	tao ke
+逆行	23257	ni xing
+透漏	14998	tou lou
+透视图	5925	tou shi tu
+逐客令	3727	zhu ke ling
+逞强	15165	cheng qiang
+速成班	5280	su cheng ban
+造船厂	20452	zao chuan chang
+逻辑学	14857	luo ji xue
+逾越	23752	yu yue
+遗产税	22894	yi chan shui
+遗传性	18900	yi chuan xing
+遭殃	16890	zao yang
+遮天蔽日	8685	zhe tian bi ri
+遮羞布	5640	zhe xiu bu
+避雷针	11865	bi lei zhen
+邮轮	21075	you lun
+邮递员	11197	you di yuan
+邻家	22792	lin jia
+酒吧	5107	jiu ba
+酒味	13455	jiu wei
+酒窖	10875	jiu jiao
+酷刑	22845	ku xing
+酸辣粉	7656	suan la fen
+醉汉	13080	zui han
+醒酒	15330	xing jiu
+里拉	17280	li la
+重振	22695	chong zhen
+重提	11700	chong ti
+重武器	3742	zhong wu qi
+重生	14998	chong sheng
+重音	14977	zhong yin
+野兔	23625	ye tu
+野味	22995	ye wei
+野鸡	19642	ye ji
+量级	21375	liang ji
+金库	23625	jin ku
+金星	10636	jin xing
+金箍棒	8677	jin gu bang
+金针菇	20713	jin zhen gu
+钢筋	12156	gang jin
+钱袋	16372	qian dai
+钻空子	8812	zuan kong zi
+铁丝网	16027	tie si wang
+铁拳	13050	tie quan
+铁轨	19860	tie gui
+铁锹	13057	tie qiao
+铃铛	21855	ling dang
+铅笔盒	3232	qian bi he
+铺子	19350	pu zi
+铺床	4717	pu chuang
+铺路	8152	pu lu
+链子	20692	lian zi
+锁链	19702	suo lian
+锁骨	23212	suo gu
+错乱	18097	cuo luan
+错怪	7695	cuo guai
+错车	2257	cuo che
+锯子	5505	ju zi
+镇子	12577	zhen zi
+镇痛剂	2197	zhen tong ji
+镇静药	3630	zhen jing yao
+镊子	15652	nie zi
+长号	14998	chang hao
+长夜	17677	chang ye
+长毛绒	4740	chang mao rong
+长眠	17280	chang mian
+长矛	24000	chang mao
+长笛	18307	chang di
+长臂猿	6487	chang bi yuan
+长袜	4425	chang wa
+长进	24000	zhang jin
+门牌	21112	men pai
+门牙	16327	men ya
+闪开	23025	shan kai
+闪电战	5535	shan dian zhan
+闭门羹	5662	bi men geng
+问询	15802	wen xun
+闯祸	8542	chuang huo
+闲扯	5280	xian che
+间歇	20632	jian xie
+闺房	21720	gui fang
+队服	13065	dui fu
+防卫	7719	fang wei
+防弹	13380	fang dan
+防弹衣	9330	fang dan yi
+防治	7503	fang zhi
+阴暗	14998	yin an
+阵子	14017	zhen zi
+阵痛	24000	zhen tong
+陀螺	23977	tuo luo
+附属品	8385	fu shu pin
+陈列室	16177	chen lie shi
+除臭剂	5970	chu chou ji
+陨落	11595	yun luo
+随机性	15105	sui ji xing
+隐晦	14767	yin hui
+隐退	12232	yin tui
+隔夜	21322	ge ye
+隔板	20617	ge ban
+难保	24000	nan bao
+难倒	12045	nan dao
+难吃	16185	nan chi
+难懂	21855	nan dong
+难闻	23535	nan wen
+雄赳赳	3810	xiong jiu jiu
+雅皮士	1620	ya pi shi
+集邮册	1087	ji you ce
+雌雄	23415	ci xiong
+雨刮器	10417	yu gua qi
+雨滴	24000	yu di
+雪崩	23775	xue beng
+雪球	24000	xue qiu
+雪花膏	3577	xue hua gao
+雪茄烟	7215	xue jia yan
+零碎	17250	ling sui
+雷管	14400	lei guan
+露一手	4327	lou yi shou
+露脸	19920	lou lian
+露马脚	1327	lou ma jiao
+露骨	18667	lu gu
+霹雳舞	3240	pi li wu
+静候	15990	jing hou
+靠垫	24000	kao dian
+靠岸	14355	kao an
+靠边	14235	kao bian
+面包店	6727	mian bao dian
+面包房	6127	mian bao fang
+鞋垫	24000	xie dian
+鞋跟	15727	xie gen
+鞭打	14445	bian da
+音信	10522	yin xin
+音速	24000	yin su
+顶嘴	12775	ding zui
+顶撞	14362	ding zhuang
+顶班	12166	ding ban
+顺口	20850	shun kou
+顺带	15450	shun dai
+顺手牵羊	7252	shun shou qian yang
+顺眼	23002	shun yan
+顺道	16702	shun dao
+顽童	15817	wan tong
+预兆	23730	yu zhao
+预言家	8940	yu yan jia
+预订	14998	yu ding
+预谋	14617	yu mou
+预选	21945	yu xuan
+预防针	6442	yu fang zhen
+颅骨	17467	lu gu
+领唱	5737	ling chang
+领子	21075	ling zi
+领情	11175	ling qing
+领结	9150	ling jie
+领路	9397	ling lu
+颈椎	8787	jing zhui
+风尚	9931	feng shang
+风油精	9097	feng you jing
+飞艇	17565	fei ting
+食物链	13470	shi wu lian
+食言	8535	shi yan
+餐巾纸	13875	can jin zhi
+餐车	10200	can che
+饥荒	21847	ji huang
+饭厅	13297	fan ting
+饭桶	8925	fan tong
+饶恕	15015	rao shu
+馆子	16380	guan zi
+馊主意	4897	sou zhu yi
+首要	14998	shou yao
+香槟酒	18216	xiang bin jiu
+马夫	18247	ma fu
+马术	24000	ma shu
+马背	18817	ma bei
+马脚	6615	ma jiao
+驯服	22402	xun fu
+驾驶舱	12697	jia shi cang
+验钞机	6112	yan chao ji
+骨气	14490	gu qi
+骨骼	13455	gu ge
+骰子	22860	tou zi
+骸骨	15105	hai gu
+高压电	9817	gao ya dian
+高帽子	3345	gao mao zi
+高脚杯	4627	gao jiao bei
+高见	22305	gao jian
+鬼混	12465	gui hun
+鬼脸	22117	gui lian
+魁梧	17895	kui wu
+鱼片	22072	yu pian
+鱼饵	13485	yu er
+鲑鱼	415	gui yu
+鲸鱼	23857	jing yu
+鸡胸	3367	ji xiong
+鸣笛	10342	ming di
+鹌鹑	18465	an chun
+鹿角	11527	lu jiao
+麋鹿	18307	mi lu
+麝香	3912	she xiang
+麦克	8332	mai ke
+麦片	18180	mai pian
+麻利	16417	ma li
+麻布	14272	ma bu
+麻疹	22087	ma zhen
+麻药	12667	ma yao
+麻醉师	3667	ma zui shi
+麻醉药	18345	ma zui yao
+麻黄碱	7702	ma huang jian
+麻黄素	8572	ma huang su
+黄褐色	16905	huang he se
+黑市	16605	hei shi
+黑手党	10942	hei shou dang
+黑桃	9780	hei tao
+黑洞洞	8685	hei dong dong
+黑脸	20557	hei lian
+黑钱	7537	hei qian
+黑麦	4740	hei mai
+默许	24000	mo xu
+鼓手	24000	gu shou
+鼓鼓的	12480	gu gu de
+鼹鼠	10297	yan shu
+鼻窦炎	19462	bi dou yan
+鼻音	9637	bi yin
+鼾声	17947	han sheng
+龙争虎斗	6067	long zheng hu dou
+
+# 2026-12-13 日常同音词，经字幕语境覆盖与实际候选核对；数值为编辑权重。
+号码	18000	hao ma
+叫做	42000	jiao zuo
+嫉妒	90000	ji du
+救救	38000	jiu jiu
+会合	38000	hui he
+洗洗	43000	xi xi
+医护	29000	yi hu
+屋檐	27000	wu yan
+磨练	15000	mo lian
+散架	13500	san jia
+比划	18000	bi hua
+记忆力	45000	ji yi li
+脚趾头	8000	jiao zhi tou
+线路	65000	xian lu
+付账	42000	fu zhang
+铲子	24500	chan zi
+双关	12300	shuang guan
+便衣	38100	bian yi
+没辙	16500	mei zhe
+哇塞	23500	wa sai
+手气	29500	shou qi
+站台	88000	zhan tai
+请柬	37800	qing jian

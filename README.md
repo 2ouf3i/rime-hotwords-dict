@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+Chinese dictionary `7db394ef`, nine-key rankings and public next words are documented in [the December 13 update](updates/2026-12-13-common-word-ranking/README.md).
+
 ## Main dictionary 268d6127 (2026-10-22)
 
 Adds 1,014 reviewed word forms and everyday expressions, and adjusts 12 existing word-and-reading weights relative to 56e65d82. Coverage focuses on conversational coordination, travel and parcels, and work/document confirmations. The main table has 900,730 entries; the auto-reading table remains byte-for-byte unchanged at 981,641 entries. Including the legacy dictionary, there are 1,889,344 distinct word forms and 7,543 formal expansion entries.
