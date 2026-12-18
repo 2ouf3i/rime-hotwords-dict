@@ -1,5 +1,7 @@
 # Data sources and licenses
 
+The [December 18 ranking update](updates/2026-12-18-ranking/README.md) reuses the December 16 sources, credits and licenses. The Chinese dictionary uses [rime-ice](https://github.com/iDvel/rime-ice/tree/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25) under GPL-3.0. Ninan adjusted candidate weights using public frequency references and common usage.
+
 ## rime-ice — GPL-3.0
 
 [rime-ice](https://github.com/iDvel/rime-ice), by iDvel and contributors. This release uses commit `da1fbe602e38f26db846fa10120ee64c2b0324c0`. Its dictionary source comments retain the original upstream credits. The generated derivative dictionaries and our build scripts are distributed under GPL-3.0; see LICENSE.

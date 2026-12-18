@@ -565,7 +565,7 @@
 开学	4000	kai xue	all	s2	工作学习
 开学了	4000	kai xue le	all	s2	学校
 看病	4000	kan bing	all	s2	健康
-看电影	4000	kan dian ying	all	nw-key+s2	日常活动
+看电影	36000	kan dian ying	all	nw-key+s2	日常活动
 砍价	4000	kan jia	all	s2	生活消费
 看剧	4000	kan ju	all	s2	社交与App
 看书	4000	kan shu	all	nw-succ+s2	娱乐运动
@@ -1145,7 +1145,7 @@
 星期四	4000	xing qi si	all	s2	时间
 星期天	4000	xing qi tian	all	nw-key+s2	时间
 星期五	4000	xing qi wu	all	nw-key+s2	时间
-星期一	4000	xing qi yi	all	nw-key+s2	时间
+星期一	36000	xing qi yi	all	nw-key+s2	时间
 兄弟	4000	xiong di	all	s2	称呼
 修改	4000	xiu gai	all	nw-key+nw-succ+s2	工作学习
 休假	4000	xiu jia	all	nw-key+s2	工作学习
@@ -1180,7 +1180,7 @@
 遗憾	4000	yi han	all	s2	情绪与网络口语
 以后	4000	yi hou	all	s2	时间
 一会	4000	yi hui	all	nw-key+s2	常用代词副词
-一会儿	4000	yi hui er	all	nw-key+nw-succ+s2	时间
+一会儿	36000	yi hui er	all	nw-key+nw-succ+s2	时间
 一会见	4000	yi hui jian	all	nw-join+nw-key+s2	寒暄应答
 已经	4000	yi jing	all	s2	常用代词副词
 一路平安	4000	yi lu ping an	all	nw-join+nw-succ+s2	寒暄应答
@@ -1220,7 +1220,7 @@
 优惠券	4000	you hui quan	all	nw-join+nw-key+s2	生活消费
 邮件	4000	you jian	all	nw-key+nw-succ+s2	工作学习
 有空吗	4000	you kong ma	all	nw-join+nw-succ+s2	寒暄应答
-有没有	4000	you mei you	all	nw-key+nw-succ+s2	寒暄应答
+有没有	84000	you mei you	all	nw-key+nw-succ+s2	寒暄应答
 尤其	4000	you qi	all	s2	常用代词副词
 有趣	4000	you qu	all	s2	情绪与网络口语
 有时候	4000	you shi hou	all	s2	时间
@@ -1277,12 +1277,12 @@
 早上好	4000	zao shang hao	all	nw-join+nw-key+nw-succ+s2	寒暄应答
 早睡	4000	zao shui	all	s2	健康
 怎么	4000	zen me	all	nw-key+s2	常用代词副词
-怎么办	8000	zen me ban	all	nw-succ+s2	寒暄应答
+怎么办	36000	zen me ban	all	nw-succ+s2	寒暄应答
 怎么会	4000	zen me hui	all	s2	日常活动
 怎么回事	4000	zen me hui shi	all	nw-key+nw-succ+s2	日常活动
 怎么了	4000	zen me le	all	nw-key+s2	寒暄应答
-怎么说	4000	zen me shuo	all	nw-succ+s2	日常活动
-怎么样	4000	zen me yang	all	nw-succ+s2	寒暄应答
+怎么说	36000	zen me shuo	all	nw-succ+s2	日常活动
+怎么样	96000	zen me yang	all	nw-succ+s2	寒暄应答
 怎样	4000	zen yang	all	s2	常用代词副词
 炸鸡	4000	zha ji	all	s2	饮食
 宅家	4000	zhai jia	all	s2	日常活动
@@ -1307,7 +1307,7 @@
 直播	4000	zhi bo	all	s2	社交与App
 直播间	4000	zhi bo jian	all	s2	社交与App
 知道啦	4000	zhi dao la	all	s2	寒暄应答
-知道了	4000	zhi dao le	all	nw-succ+s2	寒暄应答
+知道了	36000	zhi dao le	all	nw-succ+s2	寒暄应答
 置顶	4000	zhi ding	all	s2	社交与App
 支付宝	4000	zhi fu bao	all	s2	社交与App
 之后	4000	zhi hou	all	nw-succ+s2	时间
@@ -1418,7 +1418,7 @@
 不太方便	1000	bu tai fang bian	all	nw-join+nw-key	公共联想键
 不太清楚	1000	bu tai qing chu	all	nw-join+nw-key	公共联想键
 不太舒服	1000	bu tai shu fu	all	nw-key	公共联想键
-不喜欢	1000	bu xi huan	all	nw-key	公共联想键
+不喜欢	36000	bu xi huan	all	nw-key	公共联想键
 不行	1000	bu xing	all	nw-succ	公共联想后继
 不要	1000	bu yao	all	nw-key	公共联想键
 不要着急	1000	bu yao zhao ji	all	nw-join+nw-key	公共联想键
@@ -1722,7 +1722,7 @@
 会好的	1000	hui hao de	all	nw-succ	公共联想后继
 回家了	1000	hui jia le	all	nw-join+nw-key	公共联想键
 回来后	1000	hui lai hou	all	nw-key	公共联想键
-回来了	1000	hui lai le	all	nw-join+nw-succ	公共联想后继
+回来了	36000	hui lai le	all	nw-join+nw-succ	公共联想后继
 回来了吗	1000	hui lai le ma	all	nw-succ	公共联想后继
 回你	1000	hui ni	all	nw-succ	公共联想后继
 回去	1000	hui qu	all	nw-succ	公共联想后继
@@ -1769,7 +1769,7 @@
 借钱	1000	jie qian	all	nw-key	公共联想键
 解释一下	1000	jie shi yi xia	all	nw-key	公共联想键
 结束	1000	jie shu	all	nw-succ	公共联想后继
-结束了	1000	jie shu le	all	nw-succ	公共联想后继
+结束了	36000	jie shu le	all	nw-succ	公共联想后继
 接送	1000	jie song	all	nw-succ	公共联想后继
 截止日期	1000	jie zhi ri qi	all	nw-join+nw-key	公共联想键
 截止时间	1000	jie zhi shi jian	all	nw-join+nw-key	公共联想键
@@ -1923,7 +1923,7 @@
 哪天	1000	na tian	all	nw-key	公共联想键
 难怪	1000	nan guai	all	nw-key	公共联想键
 内容	1000	nei rong	all	nw-succ	公共联想后继
-能不能	1000	neng bu neng	all	nw-key	公共联想键
+能不能	6300	neng bu neng	all	nw-key	公共联想键
 能来	1000	neng lai	all	nw-succ	公共联想后继
 能理解	1000	neng li jie	all	nw-succ	公共联想后继
 能用吗	1000	neng yong ma	all	nw-succ	公共联想后继
@@ -2033,7 +2033,7 @@
 什么电影	1000	shen me dian ying	all	nw-key	公共联想键
 什么建议	1000	shen me jian yi	all	nw-key	公共联想键
 什么剧	1000	shen me ju	all	nw-succ	公共联想后继
-什么时候	1000	shen me shi hou	all	nw-key+nw-succ	公共联想键
+什么时候	24000	shen me shi hou	all	nw-key+nw-succ	公共联想键
 什么时间	1000	shen me shi jian	all	nw-key	公共联想键
 什么书	1000	shen me shu	all	nw-succ	公共联想后继
 什么问题	1000	shen me wen ti	all	nw-key	公共联想键
@@ -2186,7 +2186,7 @@
 我确认下	1000	wo que ren xia	all	nw-succ	公共联想后继
 我试试	1000	wo shi shi	all	nw-succ	公共联想后继
 我问问	1000	wo wen wen	all	nw-key+nw-succ	公共联想键
-我喜欢	1000	wo xi huan	all	nw-key	公共联想键
+我喜欢	95000	wo xi huan	all	nw-key	公共联想键
 我先	1000	wo xian	all	nw-key	公共联想键
 我先忙	1000	wo xian mang	all	nw-key	公共联想键
 我先去	1000	wo xian qu	all	nw-key	公共联想键
@@ -2209,7 +2209,7 @@
 我在忙	1000	wo zai mang	all	nw-key	公共联想键
 我再问问	1000	wo zai wen wen	all	nw-join+nw-succ	公共联想后继
 我找找	1000	wo zhao zhao	all	nw-succ	公共联想后继
-我知道	4000	wo zhi dao	all	nw-key	公共联想键
+我知道	199500	wo zhi dao	all	nw-key	公共联想键
 我知道了	1000	wo zhi dao le	all	nw-join+nw-key	公共联想键
 我最近	1000	wo zui jin	all	nw-key	公共联想键
 午觉	1000	wu jiao	all	nw-succ	公共联想后继
@@ -2460,7 +2460,7 @@
 这个项目	1000	zhe ge xiang mu	all	nw-key	公共联想键
 这家	1000	zhe jia	all	nw-key	公共联想键
 这家店	1000	zhe jia dian	all	nw-join+nw-key	公共联想键
-这件事	1000	zhe jian shi	all	nw-succ	公共联想后继
+这件事	36000	zhe jian shi	all	nw-succ	公共联想后继
 这里	1000	zhe li	all	nw-succ	公共联想后继
 这么回事	1000	zhe me hui shi	all	nw-succ	公共联想后继
 这么快	1000	zhe me kuai	all	nw-succ	公共联想后继
@@ -16870,7 +16870,7 @@
 尾款交了吗	95	wei kuan jiao le ma	ota-initials	ninan-editorial	日常短句
 尾款交了没	95	wei kuan jiao le mei	ota-initials	ninan-editorial	日常短句
 屏幕多少钱	95	ping mu duo shao qian	ota-initials	ninan-editorial	日常短句
-工作了吗	295	gong zuo le ma	ota-initials	ninan-editorial	对话和办事
+工作了吗	442	gong zuo le ma	ota-initials	ninan-editorial	对话和办事
 差不多呢	155	cha bu duo ne	ota-initials	ninan-editorial	对话和办事
 已经下班了	95	yi jing xia ban le	ota-initials	ninan-editorial	日常短句
 已经做好了	95	yi jing zuo hao le	ota-initials	ninan-editorial	日常短句
@@ -17038,7 +17038,7 @@
 我下站就到了	95	wo xia zhan jiu dao le	ota-initials	ninan-editorial	日常短句
 我下课再回你	95	wo xia ke zai hui ni	ota-initials	ninan-editorial	日常短句
 我下飞机再回你	95	wo xia fei ji zai hui ni	ota-initials	ninan-editorial	日常短句
-我不知道	11600	wo bu zhi dao	ota-initials	ninan-editorial	高频口语
+我不知道	93000	wo bu zhi dao	ota-initials	ninan-editorial	高频口语
 我也出发了	95	wo ye chu fa le	ota-initials	ninan-editorial	日常短句
 我也吃好了	95	wo ye chi hao le	ota-initials	ninan-editorial	日常短句
 我也没时间	95	wo ye mei shi jian	ota-initials	ninan-editorial	日常短句
@@ -20827,3 +20827,8 @@
 牵涉	480	qian she	ota	ninan-base	既有补全保留
 邂逅	504	xie hou	ota	ninan-base	既有补全保留
 韵味	504	yun wei	ota	ninan-base	既有补全保留
+
+# 常用词声母排序，独立表沿用原词和完整读音。
+不太好	36000	bu tai hao	ota	ninan-editorial	常用口语调序
+看不见	36000	kan bu jian	ota	ninan-editorial	常用口语调序
+非常好	36000	fei chang hao	ota	ninan-editorial	常用口语调序

@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+Chinese dictionary `507ba586` and its paired nine-key candidate rankings are documented in the [December 18 update](updates/2026-12-18-ranking/README.md).
+
 Chinese dictionary `b608104c`, nine-key rankings and public next words are documented in [the December 16 daily phrases update](updates/2026-12-16-daily-phrases/README.md).
 
 Chinese dictionary `5e143486`, nine-key rankings and public next words are documented in [the December 13 initials and daily phrases update](updates/2026-12-13-initials-daily/README.md).
