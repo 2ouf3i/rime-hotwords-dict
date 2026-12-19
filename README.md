@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+See the [December 19 evening update](updates/2026-12-19-evening/README.md) for Chinese dictionary 02098136 and its paired nine-key index.
+
 Chinese dictionary 789f4306, nine-key rankings and next-word suggestions are documented in the [December 19 update](updates/2026-12-19-ranking/README.md).
 
 Chinese dictionary `507ba586` and its paired nine-key candidate rankings are documented in the [December 18 update](updates/2026-12-18-ranking/README.md).

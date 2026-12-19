@@ -363,7 +363,7 @@
 耽误你	50	dan wu ni
 到点了	50	dao dian le
 到货了	50	dao huo le
-倒下了	50	dao xia le
+倒下了	626	dao xia le
 等你哦	2000	deng ni o
 等我吧	50	deng wo ba
 等我妈	50	deng wo ma
@@ -406,7 +406,7 @@
 都有课	50	dou you ke
 都在说	50	dou zai shuo
 都找了	50	dou zhao le
-读完了	50	du wan le
+读完了	681	du wan le
 恶心我	50	e xin wo
 嗯嗯对	2000	en en dui
 嗯是的	50	en shi de
@@ -468,7 +468,7 @@
 给你做	50	gei ni zuo
 给您发	50	gei nin fa
 给钱了	50	gei qian le
-给他买	50	gei ta mai
+给他买	984	gei ta mai
 给他找	50	gei ta zhao
 给我报	50	gei wo bao
 给我喝	5	gei wo he
@@ -632,7 +632,7 @@
 哭死了	50	ku si le
 拉黑你	50	la hei ni
 来人了	50	lai ren le
-来学校	50	lai xue xiao
+来学校	898	lai xue xiao
 浪费我	50	lang fei wo
 老多了	50	lao duo le
 老贵了	50	lao gui le
@@ -775,7 +775,7 @@
 你们有	50	ni men you
 你拿了	50	ni na le
 你平常	50	ni ping chang
-你平时	50	ni ping shi
+你平时	696	ni ping shi
 你起的	50	ni qi de
 你前任	50	ni qian ren
 你请我	50	ni qing wo
@@ -873,7 +873,7 @@
 他每次	50	ta mei ci
 他没钱	50	ta mei qian
 他问你	50	ta wen ni
-他以前	50	ta yi qian
+他以前	1656	ta yi qian
 他早上	50	ta zao shang
 谈完了	50	tan wan le
 躺着了	50	tang zhe le
@@ -917,7 +917,7 @@
 我公公	50	wo gong gong
 我闺蜜	50	wo gui mi
 我回你	50	wo hui ni
-我家的	50	wo jia de
+我家的	1448	wo jia de
 我见你	50	wo jian ni
 我讲的	50	wo jiang de
 我结婚	50	wo jie hun
@@ -1038,7 +1038,7 @@
 要开会	50	yao kai hui
 要看看	50	yao kan kan
 要没了	50	yao mei le
-要明天	1600	yao ming tian
+要明天	4164	yao ming tian
 要排队	50	yao pai dui
 要起床	50	yao qi chuang
 要签字	50	yao qian zi
@@ -1135,7 +1135,7 @@
 这么爽	50	zhe me shuang
 这些了	50	zhe xie le
 直播了	50	zhi bo le
-煮好了	50	zhu hao le
+煮好了	490	zhu hao le
 转点钱	50	zhuan dian qian
 转多少	50	zhuan duo shao
 做饭了	50	zuo fan le
@@ -1231,7 +1231,7 @@
 不要插队	50	bu yao cha dui
 不要我了	50	bu yao wo le
 不要吓我	50	bu yao xia wo
-不要找我	50	bu yao zhao wo
+不要找我	626	bu yao zhao wo
 不一定去	50	bu yi ding qu
 不用回了	50	bu yong hui le
 不用你说	50	bu yong ni shuo
@@ -1476,7 +1476,7 @@
 好多次了	50	hao duo ci le
 好多了吧	716	hao duo le ba
 好多年了	50	hao duo nian le
-好好玩吧	1600	hao hao wan ba
+好好玩吧	4673	hao hao wan ba
 好好洗洗	5	hao hao xi xi
 好很多了	50	hao hen duo le
 好几遍了	50	hao ji bian le
@@ -1571,7 +1571,7 @@
 就吃完了	50	jiu chi wan le
 就出去了	50	jiu chu qu le
 就出去玩	2000	jiu chu qu wan
-就打电话	1600	jiu da dian hua
+就打电话	4320	jiu da dian hua
 就放心了	50	jiu fang xin le
 就分手了	50	jiu fen shou le
 就感冒了	50	jiu gan mao le
@@ -1922,11 +1922,11 @@
 啥都没有	50	sha dou mei you
 啥年代了	50	sha nian dai le
 啥时候发	50	sha shi hou fa
-啥时候回	2580	sha shi hou hui
+啥时候回	6966	sha shi hou hui
 啥时候开	50	sha shi hou kai
 上班了呀	1600	shang ban le ya
 上到几点	50	shang dao ji dian
-商量好了	1600	shang liang hao le
+商量好了	4320	shang liang hao le
 上什么班	50	shang shen me ban
 上午没课	50	shang wu mei ke
 上学去了	348	shang xue qu le
@@ -1939,7 +1939,7 @@
 是不行的	50	shi bu xing de
 是不一样	50	shi bu yi yang
 是差不多	50	shi cha bu duo
-是否方便	1600	shi fou fang bian
+是否方便	4320	shi fou fang bian
 是肯定的	348	shi ken ding de
 是免费的	50	shi mian fei de
 是哪里人	2000	shi na li ren
@@ -2016,7 +2016,7 @@
 太折磨了	50	tai zhe mo le
 踢出来了	50	ti chu lai le
 提交了吗	50	ti jiao le ma
-听不太清	50	ting bu tai qing
+听不太清	300	ting bu tai qing
 挺好的呢	50	ting hao de ne
 挺可爱的	2000	ting ke ai de
 挺明显的	50	ting ming xian de
@@ -2436,7 +2436,7 @@
 有人喜欢	1600	you ren xi huan
 有人一起	50	you ren yi qi
 有人找我	2000	you ren zhao wo
-有人知道	50	you ren zhi dao
+有人知道	1750	you ren zhi dao
 有啥办法	50	you sha ban fa
 有啥好处	50	you sha hao chu
 有摄像头	50	you she xiang tou
@@ -2453,13 +2453,13 @@
 咋这么早	50	za zhe me zao
 在被窝里	50	zai bei wo li
 在不在家	50	zai bu zai jia
-在吃饭吗	1600	zai chi fan ma
+在吃饭吗	4673	zai chi fan ma
 在大街上	50	zai da jie shang
 在电脑上	50	zai dian nao shang
 再发我下	2000	zai fa wo xia
 再回去吧	50	zai hui qu ba
 在教室里	547	zai jiao shi li
-再看一下	50	zai kan yi xia
+再看一下	40000	zai kan yi xia
 再来找你	50	zai lai zhao ni
 在沙发上	632	zai sha fa shang
 在实验室	50	zai shi yan shi
@@ -3288,7 +3288,7 @@
 早早睡	50	zao zao shui
 住一块	50	zhu yi kuai
 装完车	50	zhuang wan che
-自己吃	50	zi ji chi
+自己吃	590	zi ji chi
 自己住	50	zi ji zhu
 作业票	50	zuo ye piao
 爱不爱吃	2000	ai bu ai chi
@@ -3438,7 +3438,7 @@
 学习到了	50	xue xi dao le
 要等好久	50	yao deng hao jiu
 要那么久	50	yao na me jiu
-要是不行	50	yao shi bu xing
+要是不行	891	yao shi bu xing
 也查不到	50	ye cha bu dao
 也太慢了	5	ye tai man le
 一大早上	50	yi da zao shang
@@ -3966,7 +3966,7 @@
 渠道服	50	qu dao fu
 上报了	50	shang bao le
 是几号	50	shi ji hao
-是哪位	50	shi na wei
+是哪位	1500	shi na wei
 睡着没	50	shui zhao mei
 说点事	50	shuo dian shi
 说晚了	50	shuo wan le
@@ -3988,7 +3988,7 @@
 也不走	50	ye bu zou
 也没拿	50	ye mei na
 有品味	50	you pin wei
-有座位	50	you zuo wei
+有座位	1260	you zuo wei
 早安啊	2000	zao an a
 怎么付	50	zen me fu
 这么卡	50	zhe me ka
@@ -4003,7 +4003,7 @@
 倒也没有	50	dao ye mei you
 都考不上	2000	dou kao bu shang
 都这么贵	50	dou zhe me gui
-发给别人	50	fa gei bie ren
+发给别人	300	fa gei bie ren
 刚出生的	50	gang chu sheng de
 刚发过来	50	gang fa guo lai
 刚刚不是	50	gang gang bu shi
@@ -4040,7 +4040,7 @@
 三到五天	50	san dao wu tian
 上一休一	50	shang yi xiu yi
 神神叨叨	50	shen shen dao dao
-是没用的	50	shi mei yong de
+是没用的	984	shi mei yong de
 是有原因	50	shi you yuan yin
 我猜一下	50	wo cai yi xia
 我都没见	50	wo dou mei jian
@@ -4866,7 +4866,7 @@
 读图	6000	du tu
 阅示	6000	yue shi
 随堂	6000	sui tang
-随大流	49	sui da liu
+随大流	716	sui da liu
 奶泡机	6000	nai pao ji
 七味粉	6000	qi wei fen
 导爆管	1	dao bao guan
@@ -6180,7 +6180,7 @@
 已经签了	1000	yi jing qian le
 已经说了	1000	yi jing shuo le
 已经走完	1000	yi jing zou wan
-已经超过	1000	yi jing chao guo
+已经超过	4017	yi jing chao guo
 已经退了	1000	yi jing tui le
 已经问了	1000	yi jing wen le
 已经下单了	1000	yi jing xia dan le
@@ -6577,7 +6577,7 @@
 我去吃	1000	wo qu chi
 我去忙	1000	wo qu mang
 我就到	1	wo jiu dao
-我就来	1000	wo jiu lai
+我就来	2798	wo jiu lai
 我来吃	1000	wo lai chi
 我来拿	1000	wo lai na
 我来看	1000	wo lai kan
@@ -6640,7 +6640,7 @@
 你来拿吧	1000	ni lai na ba
 你没上班	3000	ni mei shang ban
 你没下班	1000	ni mei xia ban
-你没事了	1000	ni mei shi le
+你没事了	3187	ni mei shi le
 你没写完	1000	ni mei xie wan
 你没出去	1000	ni mei chu qu
 你没出来	1000	ni mei chu lai
@@ -7043,7 +7043,7 @@
 你坐地铁	1000	ni zuo di tie
 你坐高铁	1000	ni zuo gao tie
 你家地址	1000	ni jia di zhi
-你收到货	1000	ni shou dao huo
+你收到货	2798	ni shou dao huo
 你有快递	1000	ni you kuai di
 你点外卖	4300	ni dian wai mai
 停一下车	1000	ting yi xia che
@@ -7155,7 +7155,7 @@
 拒绝收货	1000	ju jue shou huo
 拿完快递	1000	na wan kuai di
 按期付款	1000	an qi fu kuan
-收货付款	3000	shou huo fu kuan
+收货付款	8100	shou huo fu kuan
 收货数量	1000	shou huo shu liang
 收货方式	1000	shou huo fang shi
 收货日期	1600	shou huo ri qi
@@ -7469,7 +7469,7 @@
 弄完了没	1000	nong wan le mei
 忙完找我	1000	mang wan zhao wo
 忙没忙完	1000	mang mei mang wan
-快上班了	1480	kuai shang ban le
+快上班了	3996	kuai shang ban le
 快休息吧	1000	kuai xiu xi ba
 快弄完了	1000	kuai nong wan le
 您核对下	1000	nin he dui xia
@@ -7550,7 +7550,7 @@
 能问一下	1000	neng wen yi xia
 自己安排	1000	zi ji an pai
 草拟合同	1000	cao ni he tong
-草签合同	1	cao qian he tong
+草签合同	200	cao qian he tong
 资料发我	1000	zi liao fa wo
 资料给你	1000	zi liao gei ni
 资料给我	1000	zi liao gei wo
@@ -7812,7 +7812,7 @@
 消息没提醒我	1	xiao xi mei ti xing wo
 我这边没提醒	1	wo zhe bian mei ti xing
 刚才没看手机	1	gang cai mei kan shou ji
-我先充会电	1	wo xian chong hui dian
+我先充会电	200	wo xian chong hui dian
 我去充一下电	1	wo qu chong yi xia dian
 我现在不方便	1	wo xian zai bu fang bian
 我这边不方便	1	wo zhe bian bu fang bian
@@ -7964,19 +7964,19 @@
 你在哪个路口	1	ni zai na ge lu kou
 你别走错出口	1	ni bie zou cuo chu kou
 我走到正门了	1	wo zou dao zheng men le
-我到侧门了	1	wo dao ce men le
+我到侧门了	200	wo dao ce men le
 我在地下入口	1	wo zai di xia ru kou
 高铁票改签了	1	gao tie piao gai qian le
 我把票退了吧	1	wo ba piao tui le ba
 我还没买到票	1	wo hai mei mai dao piao
 我订好车票了	1	wo ding hao che piao le
 我已经进站了	1	wo yi jing jin zhan le
-我正在候车呢	1	wo zheng zai hou che ne
+我正在候车呢	200	wo zheng zai hou che ne
 我快到检票口	1	wo kuai dao jian piao kou
 我准备检票了	1	wo zhun bei jian piao le
 航班延误了	1	hang ban yan wu le
 我正在过安检	1	wo zheng zai guo an jian
-我刚过完安检	1	wo gang guo wan an jian
+我刚过完安检	200	wo gang guo wan an jian
 我还在等行李	1	wo hai zai deng xing li
 我拿到行李了	1	wo na dao xing li le
 我已经落地了	1	wo yi jing luo di le
@@ -8182,7 +8182,7 @@
 我把初稿发你	1	wo ba chu gao fa ni
 我改完发给你	1	wo gai wan fa gei ni
 我根据反馈修改	1	wo gen ju fan kui xiu gai
-我再改一版吧	1	wo zai gai yi ban ba
+我再改一版吧	200	wo zai gai yi ban ba
 我发你最终版	1	wo fa ni zui zhong ban
 我把版本标清楚	1	wo ba ban ben biao qing chu
 我保留一份原稿	1	wo bao liu yi fen yuan gao
@@ -8488,7 +8488,7 @@
 我把歌单发你	1	wo ba ge dan fa ni
 我发你这首歌	1	wo fa ni zhe shou ge
 我给你推荐一本	1	wo gei ni tui jian yi ben
-我把书名发你	1	wo ba shu ming fa ni
+我把书名发你	200	wo ba shu ming fa ni
 我看了一下简介	1	wo kan le yi xia jian jie
 尺码建议	1	chi ma jian yi
 尺码对照	1	chi ma dui zhao
@@ -8527,7 +8527,7 @@
 补发一下	1	bu fa yi xia
 包裹丢了	1	bao guo diu le
 开张发票	1	kai zhang fa piao
-抬头信息	1	tai tou xin xi
+抬头信息	200	tai tou xin xi
 发票邮箱	1	fa piao you xiang
 充上电了	1	chong shang dian le
 验证码呢	1	yan zheng ma ne
@@ -8543,7 +8543,7 @@
 忙完再说	1	mang wan zai shuo
 慢慢说吧	1	man man shuo ba
 那先这样	1	na xian zhe yang
-收到再说	1	shou dao zai shuo
+收到再说	200	shou dao zai shuo
 收到告诉我	1	shou dao gao su wo
 看到回我	1	kan dao hui wo
 看到回复	1	kan dao hui fu
@@ -8555,7 +8555,7 @@
 周末有空吗	1	zhou mo you kong ma
 几点方便	1	ji dian fang bian
 什么时候方便	1	shen me shi hou fang bian
-差不多到了	1	cha bu duo dao le
+差不多到了	200	cha bu duo dao le
 在门口等	1	zai men kou deng
 在楼下等	1	zai lou xia deng
 在这等你	1	zai zhe deng ni
@@ -8591,7 +8591,7 @@
 处理好了吗	1	chu li hao le ma
 我处理好了	1	wo chu li hao le
 还在处理	1	hai zai chu li
-稍后发你	1	shao hou fa ni
+稍后发你	200	shao hou fa ni
 一会发你	1	yi hui fa ni
 已经发你了	1	yi jing fa ni le
 再帮我看下	1	zai bang wo kan xia
@@ -8613,13 +8613,13 @@
 还没收到货	1	hai mei shou dao huo
 收到包裹了	1	shou dao bao guo le
 放到门口	1	fang dao men kou
-放在前台	1	fang zai qian tai
+放在前台	200	fang zai qian tai
 放在驿站	1	fang zai yi zhan
 放进快递柜	1	fang jin kuai di gui
 帮我签收	1	bang wo qian shou
 可以退吗	1	ke yi tui ma
 可以换吗	1	ke yi huan ma
-帮我退款	1	bang wo tui kuan
+帮我退款	200	bang wo tui kuan
 退回去了	1	tui hui qu le
 退款收到了	1	tui kuan shou dao le
 钱退回来	1	qian tui hui lai
@@ -8628,7 +8628,7 @@
 寄出去了吗	1	ji chu qu le ma
 帮我截个图	1	bang wo jie ge tu
 给我发个图	1	gei wo fa ge tu
-发张截图	1	fa zhang jie tu
+发张截图	200	fa zhang jie tu
 截屏发我	1	jie ping fa wo
 录屏发我	1	lu ping fa wo
 拍一下发我	1	pai yi xia fa wo
@@ -8663,7 +8663,7 @@
 我看看先	1	wo kan kan xian
 帮我试试	1	bang wo shi shi
 我想想看	1	wo xiang xiang kan
-暂时这样	1	zan shi zhe yang
+暂时这样	200	zan shi zhe yang
 有道理呀	1	you dao li ya
 又被笑到	2	you bei xiao dao
 
@@ -8891,12 +8891,12 @@
 突然忘了	1375	tu ran wang le
 明天拿	50	ming tian na
 先说好了	700	xian shuo hao le
-起了没	400	qi le mei
+起了没	2390	qi le mei
 中午起床	700	zhong wu qi chuang
 这两个星期	700	zhe liang ge xing qi
 一起约	400	yi qi yue
 这个周日	55	zhe ge zhou ri
-我拿回家	700	wo na hui jia
+我拿回家	3162	wo na hui jia
 你带回家	700	ni dai hui jia
 收不收到	700	shou bu shou dao
 我去洗碗	70	wo qu xi wan
@@ -9070,7 +9070,7 @@
 现金收据	380	xian jin shou ju
 买单了	2700	mai dan le
 没发我	4050	mei fa wo
-去楼上	220	qu lou shang
+去楼上	1312	qu lou shang
 先退了	220	xian tui le
 大马路上	380	da ma lu shang
 全退了	70	quan tui le
@@ -9100,7 +9100,7 @@
 改成什么	1600	gai cheng shen me
 接不接我	45	jie bu jie wo
 昨天几点	380	zuo tian ji dian
-挺好找的	25	ting hao zhao de
+挺好找的	598	ting hao zhao de
 看完再说	380	kan wan zai shuo
 等不等我	1041	deng bu deng wo
 帮不帮我	380	bang bu bang wo
@@ -9149,7 +9149,7 @@
 问了一下	900	wen le yi xia
 发不出去	1800	fa bu chu qu
 完不成	90000	wan bu cheng
-去之前	300	qu zhi qian
+去之前	1704	qu zhi qian
 不得已	114000	bu de yi
 再安排	10500	zai an pai
 油麦菜	11000	you mai cai
@@ -9157,7 +9157,7 @@
 着凉了	15800	zhao liang le
 保安亭	1100	bao an ting
 这个价	29900	zhe ge jia
-要学习	2050	yao xue xi
+要学习	6805	yao xue xi
 没拿	10000	mei na
 没接	37000	mei jie
 首付	10800	shou fu
@@ -10053,7 +10053,7 @@
 我先洗头	150	wo xian xi tou
 我先下载	5	wo xian xia zai
 我先学习	150	wo xian xue xi
-我想吃火锅	200	wo xiang chi huo guo
+我想吃火锅	1652	wo xiang chi huo guo
 我想辞职	150	wo xiang ci zhi
 我想打电话	200	wo xiang da dian hua
 我想等你	150	wo xiang deng ni
@@ -10095,7 +10095,7 @@
 我找你吧	150	wo zhao ni ba
 我找你了	150	wo zhao ni le
 我转发了	150	wo zhuan fa le
-我走不动	5	wo zou bu dong
+我走不动	175	wo zou bu dong
 我做饭了	5	wo zuo fan le
 我做饭呢	150	wo zuo fan ne
 我做饭去了	200	wo zuo fan qu le
@@ -10215,7 +10215,7 @@
 已经提交	150	yi jing ti jiao
 印好了	60	yin hao le
 用我电脑	150	yong wo dian nao
-用信用卡	150	yong xin yong ka
+用信用卡	2087	yong xin yong ka
 有班车	60	you ban che
 油炒面	60	you chao mian
 有尺码	60	you chi ma
@@ -10268,7 +10268,7 @@
 预约好了	150	yu yue hao le
 原订单	60	yuan ding dan
 月度汇报	150	yue du hui bao
-运动完了	3000	yun dong wan le
+运动完了	8100	yun dong wan le
 运费险吗	150	yun fei xian ma
 运费已付	150	yun fei yi fu
 在炒菜	60	zai chao cai
@@ -11247,7 +11247,7 @@
 这边声音有延迟	5	zhe bian sheng yin you yan chi
 这边听不到你说话	5	zhe bian ting bu dao ni shuo hua
 折叠晾衣杆	5	zhe die liang yi gan
-折叠支架	4050	zhe die zhi jia
+折叠支架	10935	zhe die zhi jia
 这份帮我打包	5	zhe fen bang wo da bao
 这份不要辣油	5	zhe fen bu yao la you
 这份麻烦多点汤	5	zhe fen ma fan duo dian tang
@@ -11385,7 +11385,7 @@
 充电线保护套	5	chong dian xian bao hu tao
 充电线放在鞋柜上	5	chong dian xian fang zai xie gui shang
 充电线在我包里	5	chong dian xian zai wo bao li
-充话费吧	1600	chong hua fei ba
+充话费吧	4780	chong hua fei ba
 宠物储粮桶	5	chong wu chu liang tong
 宠物梳毛器	5	chong wu shu mao qi
 宠物外出包	5	chong wu wai chu bao
@@ -11560,7 +11560,7 @@
 还有人在等吗	5	hai you ren zai deng ma
 还有谁要带杯咖啡	5	hai you shui yao dai bei ka fei
 还有谁要加份水果	5	hai you shui yao jia fen shui guo
-喝粥吧	5	he zhou ba
+喝粥吧	125	he zhou ba
 喝粥了	5	he zhou le
 黑麦吐司	5	hei mai tu si
 黑芝麻餐包	5	hei zhi ma can bao
@@ -11877,12 +11877,12 @@
 收到后发到项目群	5	shou dao hou fa dao xiang mu qun
 收到后请回个消息	5	shou dao hou qing hui ge xiao xi
 手机补光灯	5	shou ji bu guang deng
-手机防丢绳	5	shou ji fang diu sheng
+手机防丢绳	200	shou ji fang diu sheng
 手机防窥膜	5	shou ji fang kui mo
 手机挂脖绳	5	shou ji gua bo sheng
 手机夹具	5	shou ji jia ju
 手机清洁套装	5	shou ji qing jie tao zhuang
-手机收纳包	5	shou ji shou na bao
+手机收纳包	200	shou ji shou na bao
 收款截图	1600	shou kuan jie tu
 收拾东西了	1600	shou shi dong xi le
 手撕吐司	5	shou si tu si
@@ -12095,7 +12095,7 @@
 先帮我占个位	5	xian bang wo zhan ge wei
 先别给我回电	5	xian bie gei wo hui dian
 先别关门	5	xian bie guan men
-先过来坐会儿	5	xian guo lai zuo hui er
+先过来坐会儿	200	xian guo lai zuo hui er
 先忙你的事	5	xian mang ni de shi
 鲜切牛肉	5	xian qie niu rou
 显示器电源适配器	5	xian shi qi dian yuan shi pei qi
@@ -12199,7 +12199,7 @@
 在看视频	4050	zai kan shi pin
 在看书	5	zai kan shu
 在看直播	1600	zai kan zhi bo
-在买东西	1600	zai mai dong xi
+在买东西	4780	zai mai dong xi
 在拍照	5	zai pai zhao
 在跑步	14000	zai pao bu
 在刷牙	5	zai shua ya
@@ -12298,11 +12298,11 @@
 便携票据夹	5	bian xie piao ju jia
 便携订书机	142	bian xie ding shu ji
 便携读卡器	5	bian xie du ka qi
-保温焖烧杯	5	bao wen men shao bei
+保温焖烧杯	125	bao wen men shao bei
 保鲜膜切割器	5	bao xian mo qie ge qi
 候车室座位号	5	hou che shi zuo wei hao
-借阅到期日	5	jie yue dao qi ri
-借阅登记卡	5	jie yue deng ji ka
+借阅到期日	175	jie yue dao qi ri
+借阅登记卡	175	jie yue deng ji ka
 停车楼入口	5	ting che lou ru kou
 停车缴费码	5	ting che jiao fei ma
 儿童遮阳帽	5	er tong zhe yang mao
@@ -12647,7 +12647,7 @@
 烘焙油纸杯	5	hong bei you zhi bei
 烤红薯块	5	kao hong shu kuai
 热燕麦拿铁	5	re yan mai na tie
-煎蛋模具	5	jian dan mu ju
+煎蛋模具	125	jian dan mu ju
 煎豆腐块	5	jian dou fu kuai
 煮点热汤面	5	zhu dian re tang mian
 物业报修记录	5	wu ye bao xiu ji lu
@@ -12692,7 +12692,7 @@
 等我问清楚再说	5	deng wo wen qing chu zai shuo
 米桶量杯	5	mi tong liang bei
 米饭装半份	5	mi fan zhuang ban fen
-紫米酸奶	4050	zi mi suan nai
+紫米酸奶	10935	zi mi suan nai
 线上参会链接	5	xian shang can hui lian jie
 给你留了菜	5	gei ni liu le cai
 给我个打包盒	5	gei wo ge da bao he
@@ -12732,7 +12732,7 @@
 记得带上垃圾袋	5	ji de dai shang la ji dai
 记得带上外套	5	ji de dai shang wai tao
 记得带上学生证	5	ji de dai shang xue sheng zheng
-记得带上水壶	5	ji de dai shang shui hu
+记得带上水壶	200	ji de dai shang shui hu
 记得带上水杯	5	ji de dai shang shui bei
 记得带上泳帽	5	ji de dai shang yong mao
 记得带上登机牌	5	ji de dai shang deng ji pai
@@ -12819,7 +12819,7 @@
 下雨吗	14000	xia yu ma
 不下雨的话	5	bu xia yu de hua
 不只是你	5	bu zhi shi ni
-不咋地	5	bu za di
+不咋地	125	bu za di
 不坐了	5	bu zuo le
 不够吗	4050	bu gou ma
 不好意思打扰您	5	bu hao yi si da rao nin
@@ -12829,14 +12829,14 @@
 不给你了	5	bu gei ni le
 不能出去	2333	bu neng chu qu
 不谈了	5	bu tan le
-不走吗	5	bu zou ma
+不走吗	175	bu zou ma
 之后呢	5	zhi hou ne
 也不想去	5	ye bu xiang qu
 也许你说得对	5	ye xu ni shuo de dui
 买到啦	5	mai dao la
 今天不下雨	142	jin tian bu xia yu
 他不想去	5	ta bu xiang qu
-他不来了	5	ta bu lai le
+他不来了	175	ta bu lai le
 他们到了	5	ta men dao le
 他们都知道	5	ta men dou zhi dao
 他在学校	5	ta zai xue xiao
@@ -12878,7 +12878,7 @@
 你太棒了	5	ni tai bang le
 你好细心	5	ni hao xi xin
 你学什么	1600	ni xue shen me
-你应该去	5	ni ying gai qu
+你应该去	175	ni ying gai qu
 你往前走	5	ni wang qian zou
 你怎么还不睡觉	5	ni zen me hai bu shui jiao
 你想知道吗	5	ni xiang zhi dao ma
@@ -12895,7 +12895,7 @@
 你选哪个	5	ni xuan na ge
 你醒了没	5	ni xing le mei
 修了吗	5	xiu le ma
-停了吗	5	ting le ma
+停了吗	175	ting le ma
 偶尔吧	5	ou er ba
 先溜了	5	xian liu le
 再这样下去	5	zai zhe yang xia qu
@@ -12928,18 +12928,18 @@
 如果方便	5	ru guo fang bian
 如果方便的话	5	ru guo fang bian de hua
 小心扒手	5	xiao xin pa shou
-就告诉我	1600	jiu gao su wo
+就告诉我	4780	jiu gao su wo
 就来不及了	5	jiu lai bu ji le
 幸运的是	5	xing yun de shi
 很好吃的	5	hen hao chi de
 快点开始	716	kuai dian kai shi
 怎么会有	162	zen me hui you
-怪吓人的	5	guai xia ren de
+怪吓人的	175	guai xia ren de
 恭喜你了	142	gong xi ni le
 您有空吗	1600	nin you kong ma
 您说得对	5	nin shuo de dui
 我一个人去	5	wo yi ge ren qu
-我上学	5	wo shang xue
+我上学	175	wo shang xue
 我不会喝酒	5	wo bu hui he jiu
 我不冷	5	wo bu leng
 我不吃肉	142	wo bu chi rou
@@ -12955,7 +12955,7 @@
 我们就走	142	wo men jiu zou
 我会告诉你	5	wo hui gao su ni
 我会告诉她	5	wo hui gao su ta
-我会帮你	5	wo hui bang ni
+我会帮你	175	wo hui bang ni
 我会帮你的	5	wo hui bang ni de
 我值班	5	wo zhi ban
 我做东	5	wo zuo dong
@@ -13030,7 +13030,7 @@
 我有点忙	5	wo you dian mang
 我有点担心	5	wo you dian dan xin
 我有点累	5	wo you dian lei
-我有空	5	wo you kong
+我有空	175	wo you kong
 我朋友说	5	wo peng you shuo
 我正好	5	wo zheng hao
 我比你高	5	wo bi ni gao
@@ -13089,7 +13089,7 @@
 有人说过	5	you ren shuo guo
 有人走了	5	you ren zou le
 有什么区别吗	5	you shen me qu bie ma
-有可能吗	5	you ke neng ma
+有可能吗	175	you ke neng ma
 有没有雨	5	you mei you yu
 有钱的话	1600	you qian de hua
 来瞧瞧	5	lai qiao qiao
@@ -13195,7 +13195,7 @@
 中药调剂员	5	zhong yao tiao ji yuan
 为什么问	5	wei shen me wen
 乌鱼片	5	wu yu pian
-也不告诉你	5	ye bu gao su ni
+也不告诉你	125	ye bu gao su ni
 习字册	5	xi zi ce
 买完单	5	mai wan dan
 买点水	5	mai dian shui
@@ -13206,13 +13206,13 @@
 交完费	5	jiao wan fei
 交房费	5	jiao fang fei
 从动盘	5	cong dong pan
-他不见了	5	ta bu jian le
+他不见了	125	ta bu jian le
 他什么意思	5	ta shen me yi si
 他们是谁	5	ta men shi shui
 他多大了	5	ta duo da le
 他结婚了	5	ta jie hun le
 伸缩扣	5	shen suo kou
-但我不能	5	dan wo bu neng
+但我不能	175	dan wo bu neng
 作业做完了	5	zuo ye zuo wan le
 你为什么不去	5	ni wei shen me bu qu
 你为什么说谎	1600	ni wei shen me shuo huang
@@ -13259,7 +13259,7 @@
 吃了点菜	142	chi le dian cai
 听说你要结婚了	5	ting shuo ni yao jie hun le
 吹塑纸	5	chui su zhi
-吹完头	1600	chui wan tou
+吹完头	4780	chui wan tou
 咸骨粥	5	xian gu zhou
 哨塔	5	shao ta
 喝了点汤	142	he le dian tang
@@ -13268,7 +13268,7 @@
 喝过水	4050	he guo shui
 园长室	5	yuan zhang shi
 国宴厅	5	guo yan ting
-在冰箱里	5	zai bing xiang li
+在冰箱里	175	zai bing xiang li
 在办公室吗	142	zai ban gong shi ma
 在医院吗	5	zai yi yuan ma
 在喝水	5	zai he shui
@@ -13417,7 +13417,7 @@
 还在医院	5	hai zai yi yuan
 这个号码	5	zhe ge hao ma
 这个订单	5	zhe ge ding dan
-这些照片	5	zhe xie zhao pian
+这些照片	175	zhe xie zhao pian
 这是一个事实	5	zhe shi yi ge shi shi
 这种天气	142	zhe zhong tian qi
 连音线	5	lian yin xian
@@ -13535,7 +13535,7 @@
 快递中转	5	kuai di zhong zhuan
 快递室	5	kuai di shi
 快递给你	5	kuai di gei ni
-怎么收费的	5	zen me shou fei de
+怎么收费的	125	zen me shou fei de
 怎么连接	5	zen me lian jie
 总表格	5	zong biao ge
 成功连接	5	cheng gong lian jie
@@ -13692,7 +13692,7 @@
 
 # 2026-12-05：日常收件、天气、家务和出行用语，按本地对标词形与读音复核。
 一起打包	5	yi qi da bao
-一键断电	4050	yi jian duan dian
+一键断电	10935	yi jian duan dian
 三个包裹	5	san ge bao guo
 三明治店	1600	san ming zhi dian
 三相插头	5	san xiang cha tou
@@ -13744,7 +13744,7 @@
 吃午饭啦	5	chi wu fan la
 吃夜宵吗	1600	chi ye xiao ma
 咳嗽好了	5	ke sou hao le
-哪个快递	5	na ge kuai di
+哪个快递	175	na ge kuai di
 哪里下雪	5	na li xia xue
 哪里报名	5	na li bao ming
 喉咙哑了	5	hou long ya le
@@ -13768,7 +13768,7 @@
 已经报名	4050	yi jing bao ming
 已经退款	1600	yi jing tui kuan
 已经预约	5	yi jing yu yue
-带个外套	1600	dai ge wai tao
+带个外套	4780	dai ge wai tao
 带发票	5	dai fa piao
 带收据	5	dai shou ju
 带饭盒	5	dai fan he
@@ -13785,7 +13785,7 @@
 我抽屉里	5	wo chou ti li
 戴口罩吧	5	dai kou zhao ba
 户外游泳	5	hu wai you yong
-手机挂号	1600	shou ji gua hao
+手机挂号	4780	shou ji gua hao
 打包发我	5	da bao fa wo
 打包给我	5	da bao gei wo
 打快递单	1600	da kuai di dan
@@ -13818,7 +13818,7 @@
 有插座	5	you cha zuo
 有收据	5	you shou ju
 有早餐吗	5	you zao can ma
-有游泳池	5	you you yong chi
+有游泳池	175	you you yong chi
 有点过敏	5	you dian guo min
 有红绿灯	142	you hong lv deng
 有车位吗	4050	you che wei ma
@@ -13866,7 +13866,7 @@
 秋冬围巾	1600	qiu dong wei jin
 穿外套了	5	chuan wai tao le
 穿毛衣了	5	chuan mao yi le
-窗户漏风	4050	chuang hu lou feng
+窗户漏风	10935	chuang hu lou feng
 窗户锁	5	chuang hu suo
 竹牙刷	5	zhu ya shua
 算运费	5	suan yun fei
@@ -13885,7 +13885,7 @@
 要降温了	4050	yao jiang wen le
 要预约吗	5	yao yu yue ma
 订餐费	5	ding can fei
-该收拾了	5	gai shou shi le
+该收拾了	175	gai shou shi le
 该洗澡了	5	gai xi zao le
 请拍照	5	qing pai zhao
 贝果面包	5	bei guo mian bao
@@ -13902,7 +13902,7 @@
 这个包裹	5	zhe ge bao guo
 这款外套	142	zhe kuan wai tao
 这款毛衣	2660	zhe kuan mao yi
-进行消毒	5	jin xing xiao du
+进行消毒	125	jin xing xiao du
 进车库	5	jin che ku
 退回运费	5	tui hui yun fei
 退款了吗	5	tui kuan le ma
@@ -13962,7 +13962,7 @@
 做个表格	5	zuo ge biao ge
 先传文件	4050	xian chuan wen jian
 先发地址	5	xian fa di zhi
-先回邮件	2700	xian hui you jian
+先回邮件	7290	xian hui you jian
 先开麦	5	xian kai mai
 刚传文件	1600	gang chuan wen jian
 刚发邮件	1600	gang fa you jian
@@ -13977,7 +13977,7 @@
 发我位置	5	fa wo wei zhi
 发我定位	4050	fa wo ding wei
 发我门牌号	5	fa wo men pai hao
-发文档	5	fa wen dang
+发文档	175	fa wen dang
 发给你定位	2700	fa gei ni ding wei
 发给你截图	70	fa gei ni jie tu
 发给你文件	5	fa gei ni wen jian
@@ -14007,7 +14007,7 @@
 安排进度	5	an pai jin du
 寄文件	5	ji wen jian
 对应位置	5	dui ying wei zhi
-对方号码	5	dui fang hao ma
+对方号码	175	dui fang hao ma
 屏幕朗读	5	ping mu lang du
 屏幕破裂	5	ping mu po lie
 屏幕碎裂	5	ping mu sui lie
@@ -14190,7 +14190,7 @@
 这周五要加班吗	5	zhe zhou wu yao jia ban ma
 这周五要开会吗	5	zhe zhou wu yao kai hui ma
 这封邮件	5	zhe feng you jian
-这张表格	5	zhe zhang biao ge
+这张表格	175	zhe zhang biao ge
 这是地址	716	zhe shi di zhi
 进不去会议	5	jin bu qu hui yi
 进度检查	5	jin du jian cha
@@ -14244,7 +14244,7 @@
 到货联系	4050	dao huo lian xi
 前台帮忙	4050	qian tai bang mang
 办理退货	1600	ban li tui huo
-加双筷子	2660	jia shuang kuai zi
+加双筷子	7182	jia shuang kuai zi
 加急配送	5	jia ji pei song
 包装一下	716	bao zhuang yi xia
 即时库存	1600	ji shi ku cun
@@ -14394,7 +14394,7 @@
 查库存	5	cha ku cun
 查行李	5	cha xing li
 标准尺码	716	biao zhun chi ma
-款式很多	4050	kuan shi hen duo
+款式很多	10935	kuan shi hen duo
 每个颜色	4050	mei ge yan se
 汤要趁热喝	5	tang yao chen re he
 没包装	5	mei bao zhuang
@@ -14511,7 +14511,7 @@
 作业忘带了	142	zuo ye wang dai le
 作业统计	5	zuo ye tong ji
 保温杯垫	5	bao wen bei dian
-借课本	5	jie ke ben
+借课本	175	jie ke ben
 儿童衣架	142	er tong yi jia
 先拿雨伞	5	xian na yu san
 先擦桌子	716	xian ca zhuo zi
@@ -14675,7 +14675,7 @@
 记得带学生卡	5	ji de dai xue sheng ka
 记得带身份证件	5	ji de dai shen fen zheng jian
 记得带运动鞋	5	ji de dai yun dong xie
-记得带雨衣	5	ji de dai yu yi
+记得带雨衣	175	ji de dai yu yi
 记得拖地板	5	ji de tuo di ban
 记得拿上钥匙	5	ji de na shang yao shi
 记得拿外套	5	ji de na wai tao
@@ -14747,7 +14747,7 @@
 先把柜门关上	5	xian ba gui men guan shang
 先把水烧上	5	xian ba shui shao shang
 先把米洗了	5	xian ba mi xi le
-公交站见	4050	gong jiao zhan jian
+公交站见	10935	gong jiao zhan jian
 关一下柜门	5	guan yi xia gui men
 关一下水阀	5	guan yi xia shui fa
 出站换乘	5	chu zhan huan cheng
@@ -14814,7 +14814,7 @@
 开柜密码	5	kai gui mi ma
 往哪个出口走	5	wang na ge chu kou zou
 忘带复印件	142	wang dai fu yin jian
-快速换乘	4050	kuai su huan cheng
+快速换乘	10935	kuai su huan cheng
 我先去换乘	5	wo xian qu huan cheng
 我先跑了	5	wo xian pao le
 我刚出地铁	5	wo gang chu di tie
@@ -14854,7 +14854,7 @@
 抹布挂起来	5	ma bu gua qi lai
 拿个盘子来	5	na ge pan zi lai
 换乘指示	5	huan cheng zhi shi
-换了是我	1600	huan le shi wo
+换了是我	4320	huan le shi wo
 换了趟车	142	huan le tang che
 插座松了	5	cha zuo song le
 插座没电了	5	cha zuo mei dian le
@@ -14924,7 +14924,7 @@
 耳机忘拿了	5	er ji wang na le
 耳机落车上了	5	er ji la che shang le
 联系物业报修	5	lian xi wu ye bao xiu
-自助还书机	4050	zi zhu huan shu ji
+自助还书机	10935	zi zhu huan shu ji
 自取点关门了	5	zi qu dian guan men le
 自提点在哪	5	zi ti dian zai na
 菜放冰箱了	5	cai fang bing xiang le
@@ -15630,7 +15630,7 @@
 他们打电话	5	ta men da dian hua
 他们找到了	5	ta men zhao dao le
 他们找我	5	ta men zhao wo
-他们担心	5	ta men dan xin
+他们担心	175	ta men dan xin
 他们排队	5	ta men pai dui
 他们推迟	5	ta men tui chi
 他们推迟了	5	ta men tui chi le
@@ -15686,7 +15686,7 @@
 他准备了	5	ta zhun bei le
 他准备回家	5	ta zhun bei hui jia
 他准备回家了	5	ta zhun bei hui jia le
-他出去了	5	ta chu qu le
+他出去了	175	ta chu qu le
 他出去了吗	5	ta chu qu le ma
 他出去了吧	5	ta chu qu le ba
 他出发	5	ta chu fa
@@ -15788,7 +15788,7 @@
 他报销	5	ta bao xiao
 他拍照	5	ta pai zhao
 他拿走	5	ta na zou
-他拿走了	5	ta na zou le
+他拿走了	175	ta na zou le
 他提前	5	ta ti qian
 他搬走	5	ta ban zou
 他搬走了	5	ta ban zou le
@@ -15857,9 +15857,9 @@
 他的电话号码了	5	ta de dian hua hao ma le
 他的礼物	5	ta de li wu
 他的笔记	5	ta de bi ji
-他的答案	5	ta de da an
+他的答案	200	ta de da an
 他的背包	5	ta de bei bao
-他的行李	5	ta de xing li
+他的行李	200	ta de xing li
 他的衣服	5	ta de yi fu
 他的袜子	5	ta de wa zi
 他的论文	5	ta de lun wen
@@ -16190,7 +16190,7 @@
 你去看医生了吗	5	ni qu kan yi sheng le ma
 你去看病	5	ni qu kan bing
 你去看病吧	5	ni qu kan bing ba
-你去睡觉	5	ni qu shui jiao
+你去睡觉	175	ni qu shui jiao
 你去超市的时候	5	ni qu chao shi de shi hou
 你去跑步	5	ni qu pao bu
 你参加了	5	ni can jia le
@@ -16880,7 +16880,7 @@
 冰箱空了	5	bing xiang kong le
 冰箱脏了	5	bing xiang zang le
 冰箱里有优格	5	bing xiang li you you ge
-决定一下	5	jue ding yi xia
+决定一下	200	jue ding yi xia
 决定出去	5	jue ding chu qu
 决定推迟	5	jue ding tui chi
 决定结束	5	jue ding jie shu
@@ -16905,7 +16905,7 @@
 减肥了啊	5	jian fei le a
 几分钟后见	1600	ji fen zhong hou jian
 出去一下	5	chu qu yi xia
-出去之前	5	chu qu zhi qian
+出去之前	175	chu qu zhi qian
 出去了吗	5	chu qu le ma
 出去了吧	5	chu qu le ba
 出去怎么样	5	chu qu zen me yang
@@ -16919,7 +16919,7 @@
 出口流程	5	chu kou liu cheng
 出口费用	5	chu kou fei yong
 出国了啊	5	chu guo le a
-出国吗	5	chu guo ma
+出国吗	175	chu guo ma
 出图了	5	chu tu le
 出差了吗	5	chu chai le ma
 出差了呢	5	chu chai le ne
@@ -17472,7 +17472,7 @@
 可以休息了	5	ke yi xiu xi le
 可以优先	5	ke yi you xian
 可以促进	5	ke yi cu jin
-可以保护	1600	ke yi bao hu
+可以保护	4780	ke yi bao hu
 可以借用	148	ke yi jie yong
 可以做出	5	ke yi zuo chu
 可以做梦	5	ke yi zuo meng
@@ -17559,7 +17559,7 @@
 可以进去了	5	ke yi jin qu le
 可以进来吗	5	ke yi jin lai ma
 可以长期	5	ke yi chang qi
-可以顺便	1600	ke yi shun bian
+可以顺便	4780	ke yi shun bian
 可以马上	5	ke yi ma shang
 可怕吧	5	ke pa ba
 可怜了嘛	5	ke lian le ma
@@ -17994,7 +17994,7 @@
 她没有注意	5	ta mei you zhu yi
 她洗碗	5	ta xi wan
 她游泳	5	ta you yong
-她生病了	5	ta sheng bing le
+她生病了	175	ta sheng bing le
 她的书包	5	ta de shu bao
 她的伞	5	ta de san
 她的伞了	5	ta de san le
@@ -18136,7 +18136,7 @@
 定稿了吗	5	ding gao le ma
 宝宝正在睡觉	5	bao bao zheng zai shui jiao
 实现了吗	5	shi xian le ma
-审核了吗	4300	shen he le ma
+审核了吗	11610	shen he le ma
 审核好了	5	shen he hao le
 客气了啊	5	ke qi le a
 害怕了吗	5	hai pa le ma
@@ -18327,7 +18327,7 @@
 已经开票	5	yi jing kai piao
 已经影响	5	yi jing ying xiang
 已经恢复	5	yi jing hui fu
-已经成立	1600	yi jing cheng li
+已经成立	4320	yi jing cheng li
 已经截图	5	yi jing jie tu
 已经打包	5	yi jing da bao
 已经打印	5	yi jing da yin
@@ -18519,7 +18519,7 @@
 应该回去了	5	ying gai hui qu le
 应该回家	5	ying gai hui jia
 应该带伞	5	ying gai dai san
-应该开始	5	ying gai kai shi
+应该开始	175	ying gai kai shi
 应该打扫	5	ying gai da sao
 应该打电话	5	ying gai da dian hua
 应该担心	5	ying gai dan xin
@@ -18665,7 +18665,7 @@
 忘了拿伞	5	wang le na san
 忘了没有	5	wang le mei you
 忘了过去	5	wang le guo qu
-忘了锁门	5	wang le suo men
+忘了锁门	175	wang le suo men
 忘了锁门吗	5	wang le suo men ma
 忘带雨伞	5	wang dai yu san
 忘记他吧	716	wang ji ta ba
@@ -18950,7 +18950,7 @@
 我们今天放假	5	wo men jin tian fang jia
 我们今晚出去	5	wo men jin wan chu qu
 我们付款	5	wo men fu kuan
-我们休息	5	wo men xiu xi
+我们休息	175	wo men xiu xi
 我们休息一下	5	wo men xiu xi yi xia
 我们休息一下吧	5	wo men xiu xi yi xia ba
 我们休息一会	5	wo men xiu xi yi hui
@@ -19009,7 +19009,7 @@
 我们吃生鱼	5	wo men chi sheng yu
 我们吃苹果	5	wo men chi ping guo
 我们吃面包	5	wo men chi mian bao
-我们同意	5	wo men tong yi
+我们同意	175	wo men tong yi
 我们同意了	5	wo men tong yi le
 我们后天出发	5	wo men hou tian chu fa
 我们听音乐	5	wo men ting yin yue
@@ -19956,7 +19956,7 @@
 我的报告了吗	5	wo de bao gao le ma
 我的报告吗	5	wo de bao gao ma
 我的杯子	5	wo de bei zi
-我的消息	5	wo de xiao xi
+我的消息	175	wo de xiao xi
 我的照片吗	5	wo de zhao pian ma
 我的牙刷	5	wo de ya shua
 我的电池	5	wo de dian chi
@@ -20087,7 +20087,7 @@
 我要领钥匙	2	wo yao ling yao shi
 我觉得冷	5	wo jue de leng
 我觉得没问题	5	wo jue de mei wen ti
-我解释一下	5	wo jie shi yi xia
+我解释一下	175	wo jie shi yi xia
 我解释了	5	wo jie shi le
 我解锁了	5	wo jie suo le
 我认可	5	wo ren ke
@@ -20552,7 +20552,7 @@
 收款吧	5	shou kuan ba
 收货之前	2	shou huo zhi qian
 收货之后	5	shou huo zhi hou
-收货了吗	4300	shou huo le ma
+收货了吗	11610	shou huo le ma
 收货了没	2	shou huo le mei
 收货就行	2	shou huo jiu xing
 收费记录	5	shou fei ji lu
@@ -20606,7 +20606,7 @@
 整理资料了没	2	zheng li zi liao le mei
 文件不见了	5	wen jian bu jian le
 文件在哪里	5	wen jian zai na li
-文件已损坏	1600	wen jian yi sun huai
+文件已损坏	4320	wen jian yi sun huai
 斗争结束了	5	dou zheng jie shu le
 断网的时候	5	duan wang de shi hou
 新月出来了	5	xin yue chu lai le
@@ -20736,7 +20736,7 @@
 明天打电话给我	5	ming tian da dian hua gei wo
 明天打算做什么	5	ming tian da suan zuo shen me
 明天找我	5	ming tian zhao wo
-明天提货	5	ming tian ti huo
+明天提货	200	ming tian ti huo
 明天收到	5	ming tian shou dao
 明天放假吗	5	ming tian fang jia ma
 明天是个大日子	5	ming tian shi ge da ri zi
@@ -20789,7 +20789,7 @@
 昨天你滑雪了吗	5	zuo tian ni hua xue le ma
 昨天出发	5	zuo tian chu fa
 昨天出发去了	5	zuo tian chu fa qu le
-昨天到家	5	zuo tian dao jia
+昨天到家	125	zuo tian dao jia
 昨天到货	5	zuo tian dao huo
 昨天加班	5	zuo tian jia ban
 昨天去学校	5	zuo tian qu xue xiao
@@ -20828,7 +20828,7 @@
 晚上之前	5	wan shang zhi qian
 晚上去了	5	wan shang qu le
 晚上好了	5	wan shang hao le
-晚上好吗	5	wan shang hao ma
+晚上好吗	200	wan shang hao ma
 晚饭吧	5	wan fan ba
 晚饭我请客	5	wan fan wo qing ke
 普通吧	5	pu tong ba
@@ -20912,7 +20912,7 @@
 有网站吗	5	you wang zhan ma
 有钥匙吗	5	you yao shi ma
 有零钱吗	5	you ling qian ma
-机场吗	5	ji chang ma
+机场吗	175	ji chang ma
 机场很近	5	ji chang hen jin
 机械费用	5	ji xie fei yong
 材料将被提供	5	cai liao jiang bei ti gong
@@ -20973,7 +20973,7 @@
 模仿一下	5	mo fang yi xia
 欺负一下	5	qi fu yi xia
 欺负不了	5	qi fu bu liao
-正在使用	5	zheng zai shi yong
+正在使用	175	zheng zai shi yong
 正在修改	5	zheng zai xiu gai
 正在值班	5	zheng zai zhi ban
 正在做饭	5	zheng zai zuo fan
@@ -21221,7 +21221,7 @@
 父亲在房间里	5	fu qin zai fang jian li
 爸爸去上班了	5	ba ba qu shang ban le
 爸爸回家了	5	ba ba hui jia le
-爸爸在哪	5	ba ba zai na
+爸爸在哪	175	ba ba zai na
 爸爸看书	5	ba ba kan shu
 牙膏在哪里	5	ya gao zai na li
 牛奶变质了	5	niu nai bian zhi le
@@ -21352,7 +21352,7 @@
 看医生了	5	kan yi sheng le
 看医生了吗	5	kan yi sheng le ma
 看医生吗	5	kan yi sheng ma
-看医生吧	1600	kan yi sheng ba
+看医生吧	4780	kan yi sheng ba
 看导航了没	2	kan dao hang le mei
 看房吧	5	kan fang ba
 看房呢	5	kan fang ne
@@ -22666,7 +22666,7 @@
 麻烦帮我查件	2	ma fan bang wo cha jian
 麻烦帮我查余额	2	ma fan bang wo cha yu e
 麻烦帮我补交材料	2	ma fan bang wo bu jiao cai liao
-麻烦帮我补货	2	ma fan bang wo bu huo
+麻烦帮我补货	200	ma fan bang wo bu huo
 麻烦帮我订位	2	ma fan bang wo ding wei
 麻烦帮我订座	2	ma fan bang wo ding zuo
 鼠标坏了	5	shu biao huai le
@@ -22692,7 +22692,7 @@
 技艺	79076	ji yi
 指尖	336471	zhi jian
 捕鱼	45302	bu yu
-提包	2006	ti bao
+提包	2828	ti bao
 搭话	16511	da hua
 旧事	45706	jiu shi
 极了	2378	ji le
@@ -22762,7 +22762,7 @@
 营地位置	120	ying di wei zhi
 补贴名额	120	bu tie ming e
 补贴资格	120	bu tie zi ge
-试戴一下	3000	shi dai yi xia
+试戴一下	8100	shi dai yi xia
 购新补贴	120	gou xin bu tie
 赛事票根	120	sai shi piao gen
 转账备注	1600	zhuan zhang bei zhu
@@ -47476,7 +47476,7 @@
 五金	24000	wu jin
 亚文化	7635	ya wen hua
 亚麻布	6412	ya ma bu
-亡命之徒	4417	wang ming zhi tu
+亡命之徒	11926	wang ming zhi tu
 交心	19252	jiao xin
 交感神经	19357	jiao gan shen jing
 交接班	8850	jiao jie ban
@@ -47667,7 +47667,7 @@
 分文	16387	fen wen
 分析员	14835	fen xi yuan
 分析器	19522	fen xi qi
-分红	1912	fen hong
+分红	2696	fen hong
 刑场	13987	xing chang
 划得来	2010	hua de lai
 划清	9277	hua qing
@@ -47771,7 +47771,7 @@
 参演	20700	can yan
 叉烧包	7908	cha shao bao
 及时雨	11610	ji shi yu
-双关语	2632	shuang guan yu
+双关语	4610	shuang guan yu
 双面胶	9360	shuang mian jiao
 反义词	12600	fan yi ci
 反光镜	16065	fan guang jing
@@ -48437,7 +48437,7 @@
 无期	11670	wu qi
 无烟煤	10890	wu yan mei
 无瑕	24000	wu xia
-既往不咎	2887	ji wang bu jiu
+既往不咎	7795	ji wang bu jiu
 旧书	18315	jiu shu
 旧情	13665	jiu qing
 早产儿	14430	zao chan er
@@ -49593,7 +49593,7 @@
 一上来	39000	yi shang lai
 一下午	58000	yi xia wu
 一下啊	1012	yi xia a
-一下子就	651	yi xia zi jiu
+一下子就	3476	yi xia zi jiu
 一下而已	518	yi xia er yi
 一下车	1162	yi xia che
 一下雨	3061	yi xia yu
@@ -49621,8 +49621,8 @@
 一个文件	176	yi ge wen jian
 一个月的	897	yi ge yue de
 一个桶	609	yi ge tong
-一个梦	1239	yi ge meng
-一个游戏	763	yi ge you xi
+一个梦	4471	yi ge meng
+一个游戏	2444	yi ge you xi
 一个道理	838	yi ge dao li
 一个钟	12105	yi ge zhong
 一个锅	619	yi ge guo
@@ -49727,7 +49727,7 @@
 一家门	1326	yi jia men
 一小会	12488	yi xiao hui
 一小会儿	737	yi xiao hui er
-一小时后	10545	yi xiao shi hou
+一小时后	23000	yi xiao shi hou
 一小段	26035	yi xiao duan
 一小袋	725	yi xiao dai
 一层层	22718	yi ceng ceng
@@ -50669,7 +50669,7 @@
 不赶趟	1450	bu gan tang
 不足道	1545	bu zu dao
 不跟人	1089	bu gen ren
-不跟我	1083	bu gen wo
+不跟我	4579	bu gen wo
 不输不赢	720	bu shu bu ying
 不过不是	681	bu guo bu shi
 不过呢	735	bu guo ne
@@ -50691,7 +50691,7 @@
 不醉不休	1791	bu zui bu xiu
 不锈铁	2876	bu xiu tie
 不错嘛	859	bu cuo ma
-不错的	1100	bu cuo de
+不错的	4615	bu cuo de
 不长不短	1469	bu chang bu duan
 不问了	1011	bu wen le
 不问问	827	bu wen wen
@@ -50969,7 +50969,7 @@
 乖得很	240	guai de hen
 乘其不备	1251	cheng qi bu bei
 乘务	16049	cheng wu
-乘法表	923	cheng fa biao
+乘法表	2688	cheng fa biao
 乘除法	1445	cheng chu fa
 九万	10277	jiu wan
 九万里	4910	jiu wan li
@@ -51019,19 +51019,19 @@
 也不希望	190	ye bu xi wang
 也不干	1052	ye bu gan
 也不想	1153	ye bu xiang
-也不懂	991	ye bu dong
+也不懂	5655	ye bu dong
 也不打了	705	ye bu da le
 也不敢	1049	ye bu gan
-也不是	1446	ye bu shi
+也不是	3253	ye bu shi
 也不是个	693	ye bu shi ge
 也不是啦	570	ye bu shi la
 也不止	20693	ye bu zhi
 也不比	571	ye bu bi
 也不玩了	1220	ye bu wan le
-也不肯	767	ye bu ken
+也不肯	2451	ye bu ken
 也不至于	1018	ye bu zhi yu
 也不要了	777	ye bu yao le
-也不见	883	ye bu jian
+也不见	1986	ye bu jian
 也不认识	6519	ye bu ren shi
 也不说了	752	ye bu shuo le
 也不过是	595	ye bu guo shi
@@ -51094,7 +51094,7 @@
 买一箱	832	mai yi xiang
 买不	4111	mai bu
 买不得	5664	mai bu de
-买了个	1144	mai le ge
+买了个	4296	mai le ge
 买了吗	9000	mai le ma
 买了房	727	mai le fang
 买什么车	196	mai shen me che
@@ -51321,7 +51321,7 @@
 人不能	808	ren bu neng
 人不见	631	ren bu jian
 人不齐	765	ren bu qi
-人人都是	588	ren ren dou shi
+人人都是	2146	ren ren dou shi
 人参果	31596	ren shen guo
 人多的	944	ren duo de
 人头费	3985	ren tou fei
@@ -51377,7 +51377,7 @@
 今中午	897	jin zhong wu
 今天上班	1430	jin tian shang ban
 今天去	9000	jin tian qu
-今天又	2237	jin tian you
+今天又	6581	jin tian you
 今天星期几	414	jin tian xing qi ji
 今年底	21117	jin nian di
 今日油价	534	jin ri you jia
@@ -51413,7 +51413,7 @@
 他出去	12398	ta chu qu
 他出来	11801	ta chu lai
 他又说	18107	ta you shuo
-他叫什么	626	ta jiao shen me
+他叫什么	3178	ta jiao shen me
 他叫我	7102	ta jiao wo
 他和他	8014	ta he ta
 他哭了	4949	ta ku le
@@ -51430,7 +51430,7 @@
 他的意思	10539	ta de yi si
 他睡了	1356	ta shui le
 他睡觉	791	ta shui jiao
-他给我	4817	ta gei wo
+他给我	15770	ta gei wo
 他要是	1067	ta yao shi
 他说他	276	ta shuo ta
 他赢了	630	ta ying le
@@ -51561,7 +51561,7 @@
 传奇式	3564	chuan qi shi
 传承人	634	chuan cheng ren
 传照片	611	chuan zhao pian
-传给我	806	chuan gei wo
+传给我	2512	chuan gei wo
 传统艺能	163	chuan tong yi neng
 传菜员	196	chuan cai yuan
 传讯	18278	chuan xun
@@ -51711,7 +51711,7 @@
 你们和	639	ni men he
 你们就	885	ni men jiu
 你们就是	729	ni men jiu shi
-你们是	1100	ni men shi
+你们是	7536	ni men shi
 你们玩	982	ni men wan
 你们看	904	ni men kan
 你们组	860	ni men zu
@@ -51725,7 +51725,7 @@
 你做完	736	ni zuo wan
 你做得到	508	ni zuo de dao
 你做的	1085	ni zuo de
-你儿子	1186	ni er zi
+你儿子	4388	ni er zi
 你先上	761	ni xian shang
 你关了	1129	ni guan le
 你凭什么	867	ni ping shen me
@@ -51763,7 +51763,7 @@
 你在哪呢	304	ni zai na ne
 你在哪边	630	ni zai na bian
 你在搞什么	712	ni zai gao shen me
-你在那儿	1600	ni zai na er
+你在那儿	4911	ni zai na er
 你奈我何	495	ni nai wo he
 你女儿	1041	ni nv er
 你好坏	4572	ni hao huai
@@ -52042,7 +52042,7 @@
 倒垃圾	9315	dao la ji
 倒大霉	1964	dao da mei
 倒头就睡	981	dao tou jiu shui
-倒打一耙	4328	dao da yi pa
+倒打一耙	11686	dao da yi pa
 倒数第一	8261	dao shu di yi
 倒是不错	494	dao shi bu cuo
 倒是有	758	dao shi you
@@ -52235,7 +52235,7 @@
 先开始	2082	xian kai shi
 先息后本	840	xian xi hou ben
 先放着	836	xian fang zhe
-先斩后奏	8913	xian zhan hou zou
+先斩后奏	23000	xian zhan hou zou
 先来吧	662	xian lai ba
 先欠着	733	xian qian zhe
 先等等	854	xian deng deng
@@ -52444,7 +52444,7 @@
 关好门	3046	guan hao men
 关山难越	395	guan shan nan yue
 关心人	664	guan xin ren
-关心你	950	guan xin ni
+关心你	2727	guan xin ni
 关汉卿	10303	guan han qing
 关注着	34588	guan zhu zhe
 关电视	1528	guan dian shi
@@ -52555,7 +52555,7 @@
 再见吧	8080	zai jian ba
 再见面	13136	zai jian mian
 再试一下	9000	zai shi yi xia
-再跟我	1323	zai gen wo
+再跟我	5061	zai gen wo
 再这么	16688	zai zhe me
 再这样	31136	zai zhe yang
 再进去	3419	zai jin qu
@@ -52607,7 +52607,7 @@
 冲了个澡	863	chong le ge zao
 冲出去	24757	chong chu qu
 冲出来	23097	chong chu lai
-冲动是魔鬼	516	chong dong shi mo gui
+冲动是魔鬼	2010	chong dong shi mo gui
 冲洗器	4722	chong xi qi
 冲锋衣	19906	chong feng yi
 决不会	634	jue bu hui
@@ -53549,7 +53549,7 @@
 原封	5272	yuan feng
 原文件	38371	yuan wen jian
 原有的	725	yuan you de
-原来你	774	yuan lai ni
+原来你	3871	yuan lai ni
 原来是这样	2059	yuan lai shi zhe yang
 原来的	1071	yuan lai de
 原片	10251	yuan pian
@@ -54394,7 +54394,7 @@
 哪有卖	588	na you mai
 哪有那么	805	na you na me
 哪有那么多	831	na you na me duo
-哪本书	650	na ben shu
+哪本书	2897	na ben shu
 哪条线	1228	na tiao xian
 哪来的	1161	na lai de
 哪根筋	667	na gen jin
@@ -54519,7 +54519,7 @@
 喝个水	642	he ge shui
 喝个茶	706	he ge cha
 喝了一点	219	he le yi dian
-喝了水	675	he le shui
+喝了水	2556	he le shui
 喝了汤	190	he le tang
 喝了药	735	he le yao
 喝了酒	12164	he le jiu
@@ -54616,7 +54616,7 @@
 四条腿	5769	si tiao tui
 四核的	2982	si he de
 四海一家	2215	si hai yi jia
-四海为家	11499	si hai wei jia
+四海为家	23000	si hai wei jia
 四海兄弟	450	si hai xiong di
 四渡赤水	5696	si du chi shui
 四点出发	561	si dian chu fa
@@ -54907,7 +54907,7 @@
 坐南朝北	422	zuo nan chao bei
 坐卧不安	4628	zuo wo bu an
 坐在地上	1557	zuo zai di shang
-坐在这里	745	zuo zai zhe li
+坐在这里	2415	zuo zai zhe li
 坐在那里	42899	zuo zai na li
 坐地铁	13607	zuo di tie
 坐得住	674	zuo de zhu
@@ -55675,9 +55675,9 @@
 奶油芝士	1399	nai you zhi shi
 奶糖	7371	nai tang
 奶茶妹妹	451	nai cha mei mei
-她一个人	737	ta yi ge ren
+她一个人	3777	ta yi ge ren
 她不会	34144	ta bu hui
-她不喜欢	787	ta bu xi huan
+她不喜欢	5746	ta bu xi huan
 她不是	43500	ta bu shi
 她不知道	839	ta bu zhi dao
 她以为	255	ta yi wei
@@ -55698,7 +55698,7 @@
 她没有	841	ta mei you
 她男朋友	246	ta nan peng you
 她睡了	1208	ta shui le
-她给我	2947	ta gei wo
+她给我	8159	ta gei wo
 她要是	1356	ta yao shi
 她说的	1554	ta shuo de
 她跟我说	794	ta gen wo shuo
@@ -55728,7 +55728,7 @@
 好像今天	503	hao xiang jin tian
 好像会	3323	hao xiang hui
 好像昨天	132	hao xiang zuo tian
-好像有	958	hao xiang you
+好像有	5275	hao xiang you
 好像有吧	514	hao xiang you ba
 好像要	13486	hao xiang yao
 好像还有	209	hao xiang hai you
@@ -56070,7 +56070,7 @@
 实践报告	1809	shi jian bao gao
 实践课	699	shi jian ke
 实锤了	1262	shi chui le
-实际上是	603	shi ji shang shi
+实际上是	2173	shi ji shang shi
 实验员	5156	shi yan yuan
 实验设计	9914	shi yan she ji
 实验课	18802	shi yan ke
@@ -56336,7 +56336,7 @@
 小白点	5307	xiao bai dian
 小白船	540	xiao bai chuan
 小百合	12162	xiao bai he
-小的时候	1373	xiao de shi hou
+小的时候	5569	xiao de shi hou
 小皮球	1387	xiao pi qiu
 小盆友	6010	xiao pen you
 小知识	15915	xiao zhi shi
@@ -56687,7 +56687,7 @@
 差远了	11316	cha yuan le
 差速锁	3871	cha su suo
 已下载	12808	yi xia zai
-已付款	263	yi fu kuan
+已付款	1578	yi fu kuan
 已加入	20538	yi jia ru
 已发送	9884	yi fa song
 已回复	707	yi hui fu
@@ -57016,7 +57016,7 @@
 开眼了	666	kai yan le
 开着会	628	kai zhe hui
 开着窗	560	kai zhe chuang
-开着窗户	1600	kai zhe chuang hu
+开着窗户	3962	kai zhe chuang hu
 开着门	240	kai zhe men
 开票员	972	kai piao yuan
 开空调	296	kai kong tiao
@@ -57070,7 +57070,7 @@
 引擎盖	9065	yin qing gai
 引流管	4125	yin liu guan
 引火烧身	5866	yin huo shao shen
-引经据典	12436	yin jing ju dian
+引经据典	23000	yin jing ju dian
 引蛇出洞	2628	yin she chu dong
 引起重视	537	yin qi zhong shi
 引路人	12062	yin lu ren
@@ -57449,7 +57449,7 @@
 怎么聊	15819	zen me liao
 怎么补	741	zen me bu
 怎么要	751	zen me yao
-怎么读	931	zen me du
+怎么读	3467	zen me du
 怎么过	941	zen me guo
 怎么都是	788	zen me dou shi
 怎么都行	727	zen me dou xing
@@ -57585,7 +57585,7 @@
 想一个	1451	xiang yi ge
 想下去	3312	xiang xia qu
 想买个	1010	xiang mai ge
-想买什么	637	xiang mai shen me
+想买什么	2233	xiang mai shen me
 想买车	3232	xiang mai che
 想了一下	220	xiang le yi xia
 想了半天	706	xiang le ban tian
@@ -57706,12 +57706,12 @@
 我一回	651	wo yi hui
 我一度	3583	wo yi du
 我一样	42582	wo yi yang
-我一直都	773	wo yi zhi dou
+我一直都	6512	wo yi zhi dou
 我一脸	1056	wo yi lian
 我上不去	1175	wo shang bu qu
 我上了	12190	wo shang le
 我上来	1924	wo shang lai
-我上次	1196	wo shang ci
+我上次	3403	wo shang ci
 我上班	6244	wo shang ban
 我下个月	931	wo xia ge yue
 我下了	1019	wo xia le
@@ -57726,7 +57726,7 @@
 我不告诉你	2854	wo bu gao su ni
 我不哭	3025	wo bu ku
 我不太会	837	wo bu tai hui
-我不干	877	wo bu gan
+我不干	2620	wo bu gan
 我不干了	845	wo bu gan le
 我不愿	20729	wo bu yuan
 我不打	1819	wo bu da
@@ -57863,7 +57863,7 @@
 我定的	705	wo ding de
 我害怕你	661	wo hai pa ni
 我家人	14000	wo jia ren
-我家里	1107	wo jia li
+我家里	4226	wo jia li
 我寂寞	5314	wo ji mo
 我小时候	26501	wo xiao shi hou
 我就不信	266	wo jiu bu xin
@@ -57902,7 +57902,7 @@
 我想想	10194	wo xiang xiang
 我想打	849	wo xiang da
 我想找	12514	wo xiang zhao
-我想的	1027	wo xiang de
+我想的	2310	wo xiang de
 我想着	11720	wo xiang zhe
 我意已决	462	wo yi yi jue
 我手机号	828	wo shou ji hao
@@ -57916,7 +57916,7 @@
 我抢	18048	wo qiang
 我报了	893	wo bao le
 我抱着	21079	wo bao zhe
-我拒绝	926	wo ju jue
+我拒绝	4234	wo ju jue
 我拖着	588	wo tuo zhe
 我挂了	900	wo gua le
 我推荐	14000	wo tui jian
@@ -57985,7 +57985,7 @@
 我玩了	1345	wo wan le
 我玩会	790	wo wan hui
 我生日	8232	wo sheng ri
-我生气	1013	wo sheng qi
+我生气	2655	wo sheng qi
 我电脑上	689	wo dian nao shang
 我电话	13866	wo dian hua
 我疯了	5147	wo feng le
@@ -58074,7 +58074,7 @@
 我都是	37388	wo dou shi
 我都晕了	568	wo dou yun le
 我都有	998	wo dou you
-我都要	1110	wo dou yao
+我都要	3278	wo dou yao
 我醉了	3029	wo zui le
 我重新	1041	wo chong xin
 我长大了	14408	wo zhang da le
@@ -58146,7 +58146,7 @@
 手机上	1130	shou ji shang
 手机包	1228	shou ji bao
 手机型号	2358	shou ji xing hao
-手机壁纸	3944	shou ji bi zhi
+手机壁纸	10649	shou ji bi zhi
 手机壳	324	shou ji ke
 手机套	648	shou ji tao
 手机店	905	shou ji dian
@@ -58651,7 +58651,7 @@
 拼什么	246	pin shen me
 拼盘	17002	pin pan
 拾起来	4830	shi qi lai
-拾金不昧	7708	shi jin bu mei
+拾金不昧	20812	shi jin bu mei
 拾音器	16200	shi yin qi
 拿一个	30051	na yi ge
 拿一盒	696	na yi he
@@ -59225,7 +59225,7 @@
 敕勒歌	602	chi le ge
 教书匠	7192	jiao shu jiang
 教什么	644	jiao shen me
-教他们	758	jiao ta men
+教他们	2709	jiao ta men
 教出来	1101	jiao chu lai
 教务科	7994	jiao wu ke
 教大家	15304	jiao da jia
@@ -59465,7 +59465,7 @@
 无经验	4308	wu jing yan
 无聊中	3787	wu liao zhong
 无聊啊	9818	wu liao a
-无聊的	982	wu liao de
+无聊的	3083	wu liao de
 无聊至极	186	wu liao zhi ji
 无肉不欢	188	wu rou bu huan
 无肩带	1799	wu jian dai
@@ -59614,7 +59614,7 @@
 是什么事	1044	shi shen me shi
 是什么歌	624	shi shen me ge
 是你么	657	shi ni me
-是你们	1024	shi ni men
+是你们	6297	shi ni men
 是你吗	9944	shi ni ma
 是兄弟	16626	shi xiong di
 是咋回事	801	shi za hui shi
@@ -59629,7 +59629,7 @@
 是很好	672	shi hen hao
 是微信	215	shi wei xin
 是怎么	1054	shi zen me
-是怎样的	746	shi zen yang de
+是怎样的	3469	shi zen yang de
 是我的错	884	shi wo de cuo
 是我错了	7003	shi wo cuo le
 是有点	3472	shi you dian
@@ -59771,7 +59771,7 @@
 最大努力	19854	zui da nu li
 最好不相见	478	zui hao bu xiang jian
 最好不过	3530	zui hao bu guo
-最好别	664	zui hao bie
+最好别	3873	zui hao bie
 最好有	33855	zui hao you
 最好看	12820	zui hao kan
 最完美的	650	zui wan mei de
@@ -60044,7 +60044,7 @@
 有野心	7461	you ye xin
 有钱有闲	198	you qian you xian
 有钱赚	13795	you qian zhuan
-有错误	742	you cuo wu
+有错误	3095	you cuo wu
 有问有答	2407	you wen you da
 有问题么	612	you wen ti me
 有限制	26482	you xian zhi
@@ -60100,7 +60100,7 @@
 本命	19009	ben ming
 本宫	10488	ben gong
 本家	16465	ben jia
-本打算	687	ben da suan
+本打算	2579	ben da suan
 本来就很	573	ben lai jiu hen
 本来想说	666	ben lai xiang shuo
 本来有	10492	ben lai you
@@ -60192,7 +60192,7 @@
 来的人	29775	lai de ren
 来见我	14000	lai jian wo
 来过了	8276	lai guo le
-来这儿	729	lai zhe er
+来这儿	6324	lai zhe er
 来迟了	14000	lai chi le
 杨枝甘露	988	yang zhi gan lu
 杨氏模量	168	yang shi mo liang
@@ -60630,7 +60630,7 @@
 毛细管	22544	mao xi guan
 毫不意外	463	hao bu yi wai
 毫不迟疑	9630	hao bu chi yi
-毫无疑义	431	hao wu yi yi
+毫无疑义	1837	hao wu yi yi
 毫无难度	400	hao wu nan du
 毫米波	9276	hao mi bo
 民航机	1310	min hang ji
@@ -60955,7 +60955,7 @@
 没有你	1067	mei you ni
 没有写	759	mei you xie
 没有卖	690	mei you mai
-没有压力	1600	mei you ya li
+没有压力	4320	mei you ya li
 没有吧	12576	mei you ba
 没有呀	10739	mei you ya
 没有哭	640	mei you ku
@@ -61054,7 +61054,7 @@
 没说啥	1009	mei shuo sha
 没说清楚	786	mei shuo qing chu
 没说错	234	mei shuo cuo
-没读过	627	mei du guo
+没读过	2089	mei du guo
 没课	18498	mei ke
 没质量	603	mei zhi liang
 没走完	646	mei zou wan
@@ -61099,7 +61099,7 @@
 油焖大虾	1983	you men da xia
 油爆虾	1995	you bao xia
 油画布	1547	you hua bu
-油盐酱醋	5581	you yan jiang cu
+油盐酱醋	15069	you yan jiang cu
 油箱盖	5142	you xiang gai
 油纸伞	4202	you zhi san
 油缸	21552	you gang
@@ -62555,7 +62555,7 @@
 盖一下	819	gai yi xia
 盖了章	687	gai le zhang
 盖头	13847	gai tou
-盖好了	808	gai hao le
+盖好了	3397	gai hao le
 盖完章	10474	gai wan zhang
 盖房	14134	gai fang
 盖起来	4983	gai qi lai
@@ -62603,7 +62603,7 @@
 相对应的	561	xiang dui ying de
 相应的	800	xiang ying de
 相当多	26543	xiang dang duo
-相当好	796	xiang dang hao
+相当好	2496	xiang dang hao
 相思之苦	8027	xiang si zhi ku
 相思成疾	2071	xiang si cheng ji
 相思病	3996	xiang si bing
@@ -62723,7 +62723,7 @@
 真没意思	875	zhen mei yi si
 真烦	5615	zhen fan
 真的不是	796	zhen de bu shi
-真的好	916	zhen de hao
+真的好	4863	zhen de hao
 真的希望	472	zhen de xi wang
 真的是我	3722	zhen de shi wo
 真的有	3283	zhen de you
@@ -63154,7 +63154,7 @@
 竖起来	6170	shu qi lai
 站不住	10452	zhan bu zhu
 站不稳	9363	zhan bu wen
-站了起来	543	zhan le qi lai
+站了起来	3242	zhan le qi lai
 站内信	611	zhan nei xin
 站务员	1353	zhan wu yuan
 站得住	4726	zhan de zhu
@@ -63320,7 +63320,7 @@
 筒子楼	3495	tong zi lou
 答对了	40784	da dui le
 答应不爱你	381	da ying bu ai ni
-答应过	706	da ying guo
+答应过	2614	da ying guo
 答辩完	1351	da bian wan
 答辩状	9060	da bian zhuang
 答错了	1754	da cuo le
@@ -63346,7 +63346,7 @@
 简单的	30522	jian dan de
 简易房	2186	jian yi fang
 简易版	2186	jian yi ban
-简直就是	861	jian zhi jiu shi
+简直就是	2887	jian zhi jiu shi
 简短的	43500	jian duan de
 简言之	36072	jian yan zhi
 简谐运动	1631	jian xie yun dong
@@ -63419,7 +63419,7 @@
 精神性	14814	jing shen xing
 精神损失	7010	jing shen sun shi
 精神涣散	1330	jing shen huan san
-精神焕发	11103	jing shen huan fa
+精神焕发	23000	jing shen huan fa
 精神衰弱	1014	jing shen shuai ruo
 精神食粮	16030	jing shen shi liang
 精算师	733	jing suan shi
@@ -63843,7 +63843,7 @@
 老主顾	3490	lao zhu gu
 老人味	757	lao ren wei
 老人头	5049	lao ren tou
-老伙计	4375	lao huo ji
+老伙计	14718	lao huo ji
 老会员	777	lao hui yuan
 老佛爷	11830	lao fo ye
 老公啊	4857	lao gong a
@@ -63867,8 +63867,8 @@
 老少爷们	158	lao shao ye men
 老少皆宜	13316	lao shao jie yi
 老巢	12478	lao chao
-老师好	14319	lao shi hao
-老师说	1046	lao shi shuo
+老师好	42637	lao shi hao
+老师说	6364	lao shi shuo
 老成都	1086	lao cheng du
 老抽	9120	lao chou
 老是说	1305	lao shi shuo
@@ -64186,17 +64186,17 @@
 自己去	6166	zi ji qu
 自己家	43500	zi ji jia
 自己就	763	zi ji jiu
-自己想	891	zi ji xiang
+自己想	3804	zi ji xiang
 自己想的	616	zi ji xiang de
 自己打	39000	zi ji da
 自己找	43500	zi ji zhao
 自己搞	783	zi ji gao
 自己改	759	zi ji gai
-自己用	916	zi ji yong
+自己用	2525	zi ji yong
 自己留着	714	zi ji liu zhe
 自己觉得	732	zi ji jue de
 自己身上	775	zi ji shen shang
-自己选择	701	zi ji xuan ze
+自己选择	2605	zi ji xuan ze
 自带的	923	zi dai de
 自律性	17188	zi lv xing
 自愧不如	11873	zi kui bu ru
@@ -64467,7 +64467,7 @@
 萨米尔	787	sa mi er
 萨缪尔森	3892	sa miu er sen
 萨顶顶	657	sa ding ding
-落下来	718	luo xia lai
+落下来	3044	luo xia lai
 落地成盒	690	luo di cheng he
 落地窗	26862	luo di chuang
 落地页	679	luo di ye
@@ -64778,7 +64778,7 @@
 要点脸	739	yao dian lian
 要离职	778	yao li zhi
 要等到	36072	yao deng dao
-要给我	1064	yao gei wo
+要给我	5860	yao gei wo
 要脸	13570	yao lian
 要自由	588	yao zi you
 要记住	43500	yao ji zhu
@@ -65013,7 +65013,7 @@
 话梅	11526	hua mei
 话说回来	29962	hua shuo hui lai
 该买	2031	gai mai
-该做的事	622	gai zuo de shi
+该做的事	2454	gai zuo de shi
 该做饭了	889	gai zuo fan le
 该喝喝	232	gai he he
 该多好	18256	gai duo hao
@@ -65041,7 +65041,7 @@
 诱导性	2749	you dao xing
 诱拐	7160	you guai
 说一下嘛	191	shuo yi xia ma
-说一句话	1142	shuo yi ju hua
+说一句话	3325	shuo yi ju hua
 说下就下	184	shuo xia jiu xia
 说不了话	230	shuo bu liao hua
 说不出话	34185	shuo bu chu hua
@@ -65334,7 +65334,7 @@
 走廊里	23692	zou lang li
 走开了	25854	zou kai le
 走得早	552	zou de zao
-走的时候	1007	zou de shi hou
+走的时候	3122	zou de shi hou
 走读	10647	zou du
 走远了	1921	zou yuan le
 走错了	5733	zou cuo le
@@ -65369,7 +65369,7 @@
 起得早	14000	qi de zao
 起得来	967	qi de lai
 起承转合	3276	qi cheng zhuan he
-起来没	286	qi lai mei
+起来没	1921	qi lai mei
 起来的	2016	qi lai de
 起步价	12983	qi bu jia
 起没起来	505	qi mei qi lai
@@ -65439,7 +65439,7 @@
 跑的快	582	pao de kuai
 跑起来	22650	pao qi lai
 跑酷	973	pao ku
-跟他们说	876	gen ta men shuo
+跟他们说	2619	gen ta men shuo
 跟你讲	1722	gen ni jiang
 跟妆	11230	gen zhuang
 跟得上	14272	gen de shang
@@ -65661,7 +65661,7 @@
 运动战	7352	yun dong zhan
 运动版	11810	yun dong ban
 运动病	338	yun dong bing
-运动神经	5420	yun dong shen jing
+运动神经	14634	yun dong shen jing
 运动衣	4976	yun dong yi
 运动袜	4615	yun dong wa
 运动裤	4616	yun dong ku
@@ -65812,7 +65812,7 @@
 这个倒是	707	zhe ge dao shi
 这个呢	7659	zhe ge ne
 这个啊	15705	zhe ge a
-这个图	984	zhe ge tu
+这个图	3086	zhe ge tu
 这个店	936	zhe ge dian
 这个意思	24503	zhe ge yi si
 这个数	32967	zhe ge shu
@@ -66145,7 +66145,7 @@
 遵化	4932	zun hua
 遵章守纪	10918	zun zhang shou ji
 避而不见	4920	bi er bu jian
-避而不谈	12103	bi er bu tan
+避而不谈	23000	bi er bu tan
 避避风头	2279	bi bi feng tou
 避雷器	19169	bi lei qi
 避震器	14015	bi zhen qi
@@ -66328,7 +66328,7 @@
 都是兄弟	598	dou shi xiong di
 都是在	922	dou shi zai
 都是我	1041	dou shi wo
-都是朋友	703	dou shi peng you
+都是朋友	3098	dou shi peng you
 都是这个	242	dou shi zhe ge
 都晓得	850	dou xiao de
 都有钱	814	dou you qian
@@ -66868,7 +66868,7 @@
 难以言喻	506	nan yi yan yu
 难伺候	754	nan ci hou
 难道不是么	606	nan dao bu shi me
-难道是	1001	nan dao shi
+难道是	2252	nan dao shi
 雁过留声	8956	yan guo liu sheng
 雅俗共赏	14967	ya su gong shang
 雅兴	12876	ya xing
@@ -67399,7 +67399,7 @@
 鼎泰丰	528	ding tai feng
 鼎湖	9182	ding hu
 鼓励你	718	gu li ni
-鼓励我	790	gu li wo
+鼓励我	2765	gu li wo
 鼓鼓劲	516	gu gu jin
 鼠曲草	533	shu qu cao
 鼻中隔	625	bi zhong ge
@@ -70106,13 +70106,13 @@
 买新的	10	mai xin de
 五点十分	10	wu dian shi fen
 今天还是	10	jin tian hai shi
-他昨天	10	ta zuo tian
+他昨天	350	ta zuo tian
 休不了	10	xiu bu liao
 优势的话	15	you shi de hua
 估计今天	10	gu ji jin tian
 你们宿舍	10	ni men su she
 你可以先看看	10	ni ke yi xian kan kan
-你在那边	10	ni zai na bian
+你在那边	280	ni zai na bian
 你想去哪玩儿	10	ni xiang qu na wan er
 你想喝什么	3000	ni xiang he shen me
 你还需要什么	10	ni hai xu yao shen me
@@ -70201,7 +70201,7 @@
 这两样	10	zhe liang yang
 这个价位	10	zhe ge jia wei
 这个型号	10	zhe ge xing hao
-这个年龄	10	zhe ge nian ling
+这个年龄	311	zhe ge nian ling
 这个效果	10	zhe ge xiao guo
 这个有点	10	zhe ge you dian
 这应该是	10	zhe ying gai shi
@@ -72644,7 +72644,7 @@
 图片太大	7	tu pian tai da
 地下车库入口	7	di xia che ku ru kou
 地库入口	7	di ku ru kou
-地漏堵了	1600	di lou du le
+地漏堵了	4673	di lou du le
 外屏显示	7	wai ping xian shi
 好出片	7	hao chu pian
 好用的防晒霜	7	hao yong de fang shai shuang
@@ -72745,7 +72745,7 @@
 收不到码怎么办	7	shou bu dao ma zen me ban
 改天聚一下	7	gai tian ju yi xia
 放门口就可以	7	fang men kou jiu ke yi
-敏感肌适用	7	min gan ji shi yong
+敏感肌适用	175	min gan ji shi yong
 数据恢复了吗	7	shu ju hui fu le ma
 数据迁移失败	7	shu ju qian yi shi bai
 数码国补	7	shu ma guo bu
@@ -72916,7 +72916,7 @@
 还有优惠吗	7	hai you you hui ma
 还款提醒	716	huan kuan ti xing
 还款计划表	7	huan kuan ji hua biao
-还款金额	3870	huan kuan jin e
+还款金额	10449	huan kuan jin e
 还没到账吗	7	hai mei dao zhang ma
 还能便宜点吗	7	hai neng pian yi dian ma
 这个视频发给我	7	zhe ge shi pin fa gei wo
@@ -74187,7 +74187,7 @@
 一会儿在家吗	6	yi hui er zai jia ma
 一会儿方便不	6	yi hui er fang bian bu
 一会儿方便吗	6	yi hui er fang bian ma
-一会儿有事吗	6	yi hui er you shi ma
+一会儿有事吗	150	yi hui er you shi ma
 一会儿有安排吗	6	yi hui er you an pai ma
 一会儿有时间吗	6	yi hui er you shi jian ma
 一会儿有时间没	6	yi hui er you shi jian mei
@@ -75442,7 +75442,7 @@
 开票信息发你了	6	kai piao xin xi fa ni le
 开票信息发给我	6	kai piao xin xi fa gei wo
 开票资料发我	6	kai piao zi liao fa wo
-开车慢一点	6	kai che man yi dian
+开车慢一点	150	kai che man yi dian
 当天发货吗	6	dang tian fa huo ma
 忘了看手机	6	wang le kan shou ji
 快到公交站了	6	kuai dao gong jiao zhan le
@@ -76627,7 +76627,7 @@
 航班号发我一下	6	hang ban hao fa wo yi xia
 航班号发我了吗	6	hang ban hao fa wo le ma
 航班号发给你了	6	hang ban hao fa gei ni le
-航班号发给我	6	hang ban hao fa gei wo
+航班号发给我	200	hang ban hao fa gei wo
 航班号发过去了	6	hang ban hao fa guo qu le
 航班号发过来吧	6	hang ban hao fa guo lai ba
 航班号我发你了	6	hang ban hao wo fa ni le
@@ -76744,7 +76744,7 @@
 订单号发你了	6	ding dan hao fa ni le
 订单号发我一下	6	ding dan hao fa wo yi xia
 订单号发给你了	6	ding dan hao fa gei ni le
-订单号发给我	6	ding dan hao fa gei wo
+订单号发给我	200	ding dan hao fa gei wo
 订单号发过来吧	6	ding dan hao fa guo lai ba
 订单号我发你了	6	ding dan hao wo fa ni le
 订单号是多少	6	ding dan hao shi duo shao
@@ -77297,7 +77297,7 @@
 一起运动吧	5	yi qi yun dong ba
 一起逛公园吧	5	yi qi guang gong yuan ba
 一起逛商场吧	5	yi qi guang shang chang ba
-一起逛夜市吧	5	yi qi guang ye shi ba
+一起逛夜市吧	125	yi qi guang ye shi ba
 一起逛街吧	5	yi qi guang jie ba
 一起逛超市吧	5	yi qi guang chao shi ba
 一起遛狗吧	5	yi qi liu gou ba
@@ -77328,7 +77328,7 @@
 上午给你发过去	5	shang wu gei ni fa guo qu
 上午给你回电话	5	shang wu gei ni hui dian hua
 上午给你打电话	5	shang wu gei ni da dian hua
-上午联系你	5	shang wu lian xi ni
+上午联系你	175	shang wu lian xi ni
 上午跟你说	5	shang wu gen ni shuo
 上去了没	5	shang qu le mei
 上地铁了吗	5	shang di tie le ma
@@ -77650,7 +77650,7 @@
 不能提现了	5	bu neng ti xian le
 不能支付了	5	bu neng zhi fu le
 不能改签了	5	bu neng gai qian le
-不能更新了	5	bu neng geng xin le
+不能更新了	175	bu neng geng xin le
 不能登录了	5	bu neng deng lu le
 不能签到了	5	bu neng qian dao le
 不能绑定了	5	bu neng bang ding le
@@ -77856,7 +77856,7 @@
 买了点鸡肉	5	mai le dian ji rou
 买了点鸡腿	5	mai le dian ji tui
 买了点鸡蛋	5	mai le dian ji dan
-买了点黄瓜	5	mai le dian huang gua
+买了点黄瓜	175	mai le dian huang gua
 买了猕猴桃	5	mai le mi hou tao
 买了瓜子	5	mai le gua zi
 买了花生	5	mai le hua sheng
@@ -77895,7 +77895,7 @@
 买点洗衣液吧	5	mai dian xi yi ye ba
 买点牙膏吧	5	mai dian ya gao ba
 买点牛排吧	5	mai dian niu pai ba
-买点牛肉吧	5	mai dian niu rou ba
+买点牛肉吧	125	mai dian niu rou ba
 买点猪肉吧	5	mai dian zhu rou ba
 买点生菜吧	5	mai dian sheng cai ba
 买点番茄吧	5	mai dian fan qie ba
@@ -77925,7 +77925,7 @@
 买点馄饨吧	5	mai dian hun tun ba
 买点香菇吧	5	mai dian xiang gu ba
 买点香菜吧	5	mai dian xiang cai ba
-买点鱼吧	1600	mai dian yu ba
+买点鱼吧	4320	mai dian yu ba
 买点鸡肉吧	5	mai dian ji rou ba
 买点鸡腿吧	5	mai dian ji tui ba
 买点鸡蛋吧	5	mai dian ji dan ba
@@ -78055,7 +78055,7 @@
 今天下午出门吗	5	jin tian xia wu chu men ma
 今天下午加班吗	5	jin tian xia wu jia ban ma
 今天下午发给你	5	jin tian xia wu fa gei ni
-今天下午回你	5	jin tian xia wu hui ni
+今天下午回你	200	jin tian xia wu hui ni
 今天下午回复你	5	jin tian xia wu hui fu ni
 今天下午回家吗	5	jin tian xia wu hui jia ma
 今天下午我找你	5	jin tian xia wu wo zhao ni
@@ -79752,7 +79752,7 @@
 刚下网约车	5	gang xia wang yue che
 刚下轮渡	5	gang xia lun du
 刚下轻轨	5	gang xia qing gui
-刚下高铁	5	gang xia gao tie
+刚下高铁	200	gang xia gao tie
 刚刚在上网课	5	gang gang zai shang wang ke
 刚刚在买菜	5	gang gang zai mai cai
 刚刚在休息	5	gang gang zai xiu xi
@@ -79762,7 +79762,7 @@
 刚刚在加班	5	gang gang zai jia ban
 刚刚在取票	5	gang gang zai qu piao
 刚刚在坐地铁	5	gang gang zai zuo di tie
-刚刚在坐车	5	gang gang zai zuo che
+刚刚在坐车	175	gang gang zai zuo che
 刚刚在打电话	5	gang gang zai da dian hua
 刚刚在打车	5	gang gang zai da che
 刚刚在找车位	5	gang gang zai zhao che wei
@@ -79851,7 +79851,7 @@
 别忘拿工牌	5	bie wang na gong pai
 别忘拿手机	5	bie wang na shou ji
 别忘拿手表	1600	bie wang na shou biao
-别忘拿护照	3000	bie wang na hu zhao
+别忘拿护照	8100	bie wang na hu zhao
 别忘拿数学书	5	bie wang na shu xue shu
 别忘拿水杯	1600	bie wang na shui bei
 别忘拿眼镜	5	bie wang na yan jing
@@ -80715,7 +80715,7 @@
 取餐号多少	5	qu can hao duo shao
 取餐号怎么查	5	qu can hao zen me cha
 取餐号给我一下	5	qu can hao gei wo yi xia
-口罩别忘了	5	kou zhao bie wang le
+口罩别忘了	125	kou zhao bie wang le
 口罩在哪里	5	kou zhao zai na li
 口罩带上了吗	5	kou zhao dai shang le ma
 口罩带上了没	5	kou zhao dai shang le mei
@@ -81020,7 +81020,7 @@
 后天出来玩吗	5	hou tian chu lai wan ma
 后天出门吗	5	hou tian chu men ma
 后天加班吗	122	hou tian jia ban ma
-后天可以吗	5	hou tian ke yi ma
+后天可以吗	175	hou tian ke yi ma
 后天可以的	5	hou tian ke yi de
 后天回家吗	5	hou tian hui jia ma
 后天在学校吗	5	hou tian zai xue xiao ma
@@ -81414,7 +81414,7 @@
 咖啡店碰面	5	ka fei dian peng mian
 咖啡店等一下	5	ka fei dian deng yi xia
 咖啡店等你	5	ka fei dian deng ni
-咖啡店等我	5	ka fei dian deng wo
+咖啡店等我	175	ka fei dian deng wo
 咖啡店见	5	ka fei dian jian
 咖啡店集合	5	ka fei dian ji he
 咖啡机不能用了	5	ka fei ji bu neng yong le
@@ -81571,7 +81571,7 @@
 售后有消息吗	5	shou hou you xiao xi ma
 售后有结果了吗	5	shou hou you jie guo le ma
 售后有问题	1600	shou hou you wen ti
-售后查一下	1600	shou hou cha yi xia
+售后查一下	4320	shou hou cha yi xia
 售后要多久	3000	shou hou yao duo jiu
 售后需要什么	1600	shou hou xu yao shen me
 售后需要多久	5	shou hou xu yao duo jiu
@@ -81606,7 +81606,7 @@
 喝杯冰美式吧	5	he bei bing mei shi ba
 喝杯奶茶吧	5	he bei nai cha ba
 喝杯抹茶拿铁吧	5	he bei mo cha na tie ba
-喝杯拿铁吧	5	he bei na tie ba
+喝杯拿铁吧	175	he bei na tie ba
 喝杯果汁吧	86	he bei guo zhi ba
 喝杯果茶吧	86	he bei guo cha ba
 喝杯柠檬茶吧	5	he bei ning meng cha ba
@@ -81617,7 +81617,7 @@
 喝杯红茶吧	122	he bei hong cha ba
 喝杯绿茶吧	5	he bei lv cha ba
 喝杯美式咖啡吧	5	he bei mei shi ka fei ba
-喝杯酸奶吧	5	he bei suan nai ba
+喝杯酸奶吧	175	he bei suan nai ba
 回到家了吧	5	hui dao jia le ba
 回到家了没	5	hui dao jia le mei
 回头再决定	5	hui tou zai jue ding
@@ -82109,7 +82109,7 @@
 姓名可以改吗	5	xing ming ke yi gai ma
 姓名填什么	5	xing ming tian shen me
 姓名填错了	5	xing ming tian cuo le
-姓名对吗	5	xing ming dui ma
+姓名对吗	200	xing ming dui ma
 姓名怎么修改	5	xing ming zen me xiu gai
 姓名怎么填	5	xing ming zen me tian
 姓名怎么改	5	xing ming zen me gai
@@ -82615,7 +82615,7 @@
 帮我买车票	5	bang wo mai che piao
 帮我买门票	5	bang wo mai men piao
 帮我买面包	5	bang wo mai mian bao
-帮我买鲜花	5	bang wo mai xian hua
+帮我买鲜花	125	bang wo mai xian hua
 帮我传个文件	5	bang wo chuan ge wen jian
 帮我关下卧室灯	5	bang wo guan xia wo shi deng
 帮我关下厨房灯	5	bang wo guan xia chu fang deng
@@ -82698,7 +82698,7 @@
 帮我拿下饭卡	5	bang wo na xia fan ka
 帮我拿下饮料	5	bang wo na xia yin liao
 帮我拿下鲜花	5	bang wo na xia xian hua
-帮我拿个碗	5	bang wo na ge wan
+帮我拿个碗	200	bang wo na ge wan
 帮我提醒一下	5	bang wo ti xing yi xia
 帮我查下人数	5	bang wo cha xia ren shu
 帮我查下价格	5	bang wo cha xia jia ge
@@ -83059,7 +83059,7 @@
 快递有消息吗	5	kuai di you xiao xi ma
 快递有问题	122	kuai di you wen ti
 快递编号不对	5	kuai di bian hao bu dui
-快递编号发我	5	kuai di bian hao fa wo
+快递编号发我	200	kuai di bian hao fa wo
 快递编号发我一下	5	kuai di bian hao fa wo yi xia
 快递编号发给我	5	kuai di bian hao fa gei wo
 快递编号填错了	5	kuai di bian hao tian cuo le
@@ -83103,7 +83103,7 @@
 怎么又腿疼了	5	zen me you tui teng le
 怎么又鼻塞了	5	zen me you bi se le
 怎么合并付款	5	zen me he bing fu kuan
-怎么售后	5	zen me shou hou
+怎么售后	125	zen me shou hou
 怎么审批	1600	zen me shen pi
 怎么开专票	5	zen me kai zhuan piao
 怎么开启同步	5	zen me kai qi tong bu
@@ -83225,7 +83225,7 @@
 想吃点水蜜桃	5	xiang chi dian shui mi tao
 想吃点火龙果	5	xiang chi dian huo long guo
 想吃点猕猴桃	5	xiang chi dian mi hou tao
-想吃点瓜子	5	xiang chi dian gua zi
+想吃点瓜子	175	xiang chi dian gua zi
 想吃点糖果	5	xiang chi dian tang guo
 想吃点芒果	5	xiang chi dian mang guo
 想吃点花生	5	xiang chi dian hua sheng
@@ -83250,7 +83250,7 @@
 想吃粥吗	5	xiang chi zhou ma
 想吃羊肉串吗	5	xiang chi yang rou chuan ma
 想吃肠粉吗	5	xiang chi chang fen ma
-想吃自助餐吗	5	xiang chi zi zhu can ma
+想吃自助餐吗	200	xiang chi zi zhu can ma
 想吃螺蛳粉吗	5	xiang chi luo si fen ma
 想吃酸菜鱼吗	5	xiang chi suan cai yu ma
 想吃酸辣粉吗	5	xiang chi suan la fen ma
@@ -83295,7 +83295,7 @@
 想换个显示器	5	xiang huan ge xian shi qi
 想换个相机	1600	xiang huan ge xiang ji
 想换个硬盘	5	xiang huan ge ying pan
-想换个耳机	5	xiang huan ge er ji
+想换个耳机	175	xiang huan ge er ji
 想换个路由器	5	xiang huan ge lu you qi
 想换个鼠标	5	xiang huan ge shu biao
 成都地铁线路图	5	cheng du di tie xian lu tu
@@ -83662,7 +83662,7 @@
 我刚在排队	5	wo gang zai pai dui
 我刚在收拾东西	5	wo gang zai shou shi dong xi
 我刚在散步	5	wo gang zai san bu
-我刚在洗澡	5	wo gang zai xi zao
+我刚在洗澡	175	wo gang zai xi zao
 我刚在洗衣服	5	wo gang zai xi yi fu
 我刚在看医生	5	wo gang zai kan yi sheng
 我刚在看电影	5	wo gang zai kan dian ying
@@ -83693,7 +83693,7 @@
 我刚过安检呢	5	wo gang guo an jian ne
 我刚送到	5	wo gang song dao
 我刚预约好	5	wo gang yu yue hao
-我到一楼了	5	wo dao yi lou le
+我到一楼了	175	wo dao yi lou le
 我到二楼了	5	wo dao er lou le
 我到便利店了	5	wo dao bian li dian le
 我到公司再回你	5	wo dao gong si zai hui ni
@@ -83945,7 +83945,7 @@
 我可以买菜	5	wo ke yi mai cai
 我可以办事	5	wo ke yi ban shi
 我可以取东西	5	wo ke yi qu dong xi
-我可以取车	5	wo ke yi qu che
+我可以取车	175	wo ke yi qu che
 我可以拿东西	5	wo ke yi na dong xi
 我可以接孩子	5	wo ke yi jie hai zi
 我可以送你	70	wo ke yi song ni
@@ -84087,7 +84087,7 @@
 我坐轮渡	5	wo zuo lun du
 我坐轻轨	5	wo zuo qing gui
 我坐轻轨去	5	wo zuo qing gui qu
-我坐高铁	5	wo zuo gao tie
+我坐高铁	200	wo zuo gao tie
 我坐高铁去	5	wo zuo gao tie qu
 我已经上传好了	5	wo yi jing shang chuan hao le
 我已经下楼了	5	wo yi jing xia lou le
@@ -84187,7 +84187,7 @@
 我想吃串串	5	wo xiang chi chuan chuan
 我想吃冒菜	5	wo xiang chi mao cai
 我想吃寿司	5	wo xiang chi shou si
-我想吃小炒	5	wo xiang chi xiao chao
+我想吃小炒	200	wo xiang chi xiao chao
 我想吃小龙虾	5	wo xiang chi xiao long xia
 我想吃川菜	5	wo xiang chi chuan cai
 我想吃披萨	5	wo xiang chi pi sa
@@ -84326,7 +84326,7 @@
 我明天打卡	5	wo ming tian da ka
 我明天接孩子	5	wo ming tian jie hai zi
 我明天搬家	122	wo ming tian ban jia
-我明天早起	3000	wo ming tian zao qi
+我明天早起	8100	wo ming tian zao qi
 我明天训练	5	wo ming tian xun lian
 我明天赶车	5	wo ming tian gan che
 我明天赶飞机	5	wo ming tian gan fei ji
@@ -84551,7 +84551,7 @@
 我还在上课呢	5	wo hai zai shang ke ne
 我还在买菜呢	5	wo hai zai mai cai ne
 我还在休息呢	5	wo hai zai xiu xi ne
-我还在会议室	5	wo hai zai hui yi shi
+我还在会议室	125	wo hai zai hui yi shi
 我还在候机楼	5	wo hai zai hou ji lou
 我还在做饭呢	5	wo hai zai zuo fan ne
 我还在健身呢	5	wo hai zai jian shen ne
@@ -84661,7 +84661,7 @@
 我需要换货	5	wo xu yao huan huo
 我需要改地址	5	wo xu yao gai di zhi
 我需要改尺寸	5	wo xu yao gai chi cun
-我需要改时间	5	wo xu yao gai shi jian
+我需要改时间	200	wo xu yao gai shi jian
 我需要改颜色	5	wo xu yao gai yan se
 我需要退款	5	wo xu yao tui kuan
 我需要送到家	5	wo xu yao song dao jia
@@ -84869,7 +84869,7 @@
 找不到帽子	5	zhao bu dao mao zi
 找不到平板	5	zhao bu dao ping ban
 找不到手机	5	zhao bu dao shou ji
-找不到手表	5	zhao bu dao shou biao
+找不到手表	125	zhao bu dao shou biao
 找不到护照	5	zhao bu dao hu zhao
 找不到收银台	5	zhao bu dao shou yin tai
 找不到数据线	5	zhao bu dao shu ju xian
@@ -84938,7 +84938,7 @@
 把名片发我	5	ba ming pian fa wo
 把图片发我	5	ba tu pian fa wo
 把地图发我	5	ba di tu fa wo
-把地址发我	5	ba di zhi fa wo
+把地址发我	175	ba di zhi fa wo
 把大门关了	5	ba da men guan le
 把客厅灯关了	5	ba ke ting deng guan le
 把导航发我	1600	ba dao hang fa wo
@@ -85536,7 +85536,7 @@
 方案有变化吗	5	fang an you bian hua ma
 方案有更新吗	5	fang an you geng xin ma
 方案有调整吗	5	fang an you tiao zheng ma
-方案没问题	5	fang an mei wen ti
+方案没问题	200	fang an mei wen ti
 方案确定了吗	5	fang an que ding le ma
 方案给我发一下	5	fang an gei wo fa yi xia
 方案需要修改吗	5	fang an xu yao xiu gai ma
@@ -85989,7 +85989,7 @@
 晚上吃麻辣香锅吗	5	wan shang chi ma la xiang guo ma
 晚上告诉你	1600	wan shang gao su ni
 晚上回你	3000	wan shang hui ni
-晚上回复你	5	wan shang hui fu ni
+晚上回复你	175	wan shang hui fu ni
 晚上在哪里见	5	wan shang zai na li jian
 晚上怎么做	5	wan shang zen me zuo
 晚上怎么办	5	wan shang zen me ban
@@ -86335,7 +86335,7 @@
 来一杯热拿铁	5	lai yi bei re na tie
 来一杯红茶	5	lai yi bei hong cha
 来一杯绿茶	5	lai yi bei lv cha
-来一杯豆浆	5	lai yi bei dou jiang
+来一杯豆浆	175	lai yi bei dou jiang
 来一杯鲜奶	5	lai yi bei xian nai
 杭州地铁线路图	5	hang zhou di tie xian lu tu
 杭州旅游攻略	5	hang zhou lv you gong lve
@@ -86441,8 +86441,8 @@
 桌号在哪看	5	zhuo hao zai na kan
 桌号多少	5	zhuo hao duo shao
 桌号怎么查	1600	zhuo hao zen me cha
-桌号是多少	5	zhuo hao shi duo shao
-桌号给我一下	5	zhuo hao gei wo yi xia
+桌号是多少	200	zhuo hao shi duo shao
+桌号给我一下	200	zhuo hao gei wo yi xia
 检票口在哪边	5	jian piao kou zai na bian
 检票口在哪里	5	jian piao kou zai na li
 检票口怎么去	5	jian piao kou zen me qu
@@ -86645,7 +86645,7 @@
 泰国菜好吃吗	5	tai guo cai hao chi ma
 洋葱多少钱	5	yang cong duo shao qian
 洋葱没有了	5	yang cong mei you le
-洋葱还有吗	5	yang cong hai you ma
+洋葱还有吗	200	yang cong hai you ma
 洋葱还有没有	5	yang cong hai you mei you
 洗发水多少钱	5	xi fa shui duo shao qian
 洗发水没有了	5	xi fa shui mei you le
@@ -86772,7 +86772,7 @@
 火龙果吃不吃	5	huo long guo chi bu chi
 火龙果好吃吗	5	huo long guo hao chi ma
 火龙果甜不甜	5	huo long guo tian bu tian
-灯关一下	1600	deng guan yi xia
+灯关一下	4320	deng guan yi xia
 灯关了吗	5	deng guan le ma
 灯关了没	5	deng guan le mei
 炒面吃不吃	5	chao mian chi bu chi
@@ -86883,7 +86883,7 @@
 燃气费是多少	5	ran qi fei shi duo shao
 牙刷多少钱	5	ya shua duo shao qian
 牙刷没有了	5	ya shua mei you le
-牙刷还有吗	1600	ya shua hai you ma
+牙刷还有吗	4320	ya shua hai you ma
 牙刷还有没有	5	ya shua hai you mei you
 牙膏没有了	5	ya gao mei you le
 牙膏用完了	5	ya gao yong wan le
@@ -87199,7 +87199,7 @@
 电话有误	5	dian hua you wu
 电话确认一下	5	dian hua que ren yi xia
 电费什么时候交	5	dian fei shen me shi hou jiao
-电费是多少	5	dian fei shi duo shao
+电费是多少	175	dian fei shi duo shao
 电风扇不能用了	5	dian feng shan bu neng yong le
 电风扇修好了吗	5	dian feng shan xiu hao le ma
 电风扇坏了	5	dian feng shan huai le
@@ -87366,7 +87366,7 @@
 硬盘怎么换	5	ying pan zen me huan
 硬盘换一个	5	ying pan huan yi ge
 硬盘换了吗	5	ying pan huan le ma
-硬盘能换吗	5	ying pan neng huan ma
+硬盘能换吗	200	ying pan neng huan ma
 硬盘要换吗	5	ying pan yao huan ma
 确定好了再说	5	que ding hao le zai shuo
 确定好了吗	5	que ding hao le ma
@@ -87474,7 +87474,7 @@
 税号怎么修改	5	shui hao zen me xiu gai
 税号怎么填	5	shui hao zen me tian
 税号怎么改	1600	shui hao zen me gai
-税号改一下	5	shui hao gai yi xia
+税号改一下	175	shui hao gai yi xia
 税号有误	5	shui hao you wu
 空气炸锅不能用了	5	kong qi zha guo bu neng yong le
 空气炸锅坏了	5	kong qi zha guo huai le
@@ -87524,7 +87524,7 @@
 笔记本充不上电	5	bi ji ben chong bu shang dian
 笔记本充满了吗	5	bi ji ben chong man le ma
 笔记本充电了吗	5	bi ji ben chong dian le ma
-笔记本坏了	5	bi ji ben huai le
+笔记本坏了	175	bi ji ben huai le
 笔记本多少钱	5	bi ji ben duo shao qian
 笔记本怎么充电	5	bi ji ben zen me chong dian
 笔记本打不开	5	bi ji ben da bu kai
@@ -87545,7 +87545,7 @@
 等一下再说	5	deng yi xia zai shuo
 等一下再问问	5	deng yi xia zai wen wen
 等一下发给你	5	deng yi xia fa gei ni
-等一下告诉你	5	deng yi xia gao su ni
+等一下告诉你	175	deng yi xia gao su ni
 等一下回你	5	deng yi xia hui ni
 等一下回复你	5	deng yi xia hui fu ni
 等一下我找你	5	deng yi xia wo zhao ni
@@ -87568,7 +87568,7 @@
 等一会儿回你	5	deng yi hui er hui ni
 等一会儿回复你	5	deng yi hui er hui fu ni
 等一会儿我给你发	5	deng yi hui er wo gei ni fa
-等下一起去	5	deng xia yi qi qu
+等下一起去	175	deng xia yi qi qu
 等下你方便吗	5	deng xia ni fang bian ma
 等下你有空吗	5	deng xia ni you kong ma
 等下再看	5	deng xia zai kan
@@ -87742,7 +87742,7 @@
 续签成功了	5	xu qian cheng gong le
 续签成功了吗	5	xu qian cheng gong le ma
 续签需要多久	5	xu qian xu yao duo jiu
-续费失败了	5	xu fei shi bai le
+续费失败了	200	xu fei shi bai le
 续费失败怎么办	5	xu fei shi bai zen me ban
 续费怎么弄	5	xu fei zen me nong
 续费成功了	5	xu fei cheng gong le
@@ -87953,7 +87953,7 @@
 能不能开一下门	5	neng bu neng kai yi xia men
 能不能开专票	5	neng bu neng kai zhuan piao
 能不能开发票	5	neng bu neng kai fa piao
-能不能开灯	5	neng bu neng kai deng
+能不能开灯	125	neng bu neng kai deng
 能不能开电视	5	neng bu neng kai dian shi
 能不能开空调	5	neng bu neng kai kong tiao
 能不能开窗	5	neng bu neng kai chuang
@@ -87992,7 +87992,7 @@
 能不能聊一下	5	neng bu neng liao yi xia
 能不能聊一聊	5	neng bu neng liao yi liao
 能不能聚一下	5	neng bu neng ju yi xia
-能不能自提	5	neng bu neng zi ti
+能不能自提	200	neng bu neng zi ti
 能不能见个面	5	neng bu neng jian ge mian
 能不能视频聊天	5	neng bu neng shi pin liao tian
 能不能订个位置	5	neng bu neng ding ge wei zhi
@@ -88149,7 +88149,7 @@
 蓝牙怎么回事	5	lan ya zen me hui shi
 蓝牙怎么开启	5	lan ya zen me kai qi
 蓝牙怎么打开	5	lan ya zen me da kai
-蓝牙怎么用	5	lan ya zen me yong
+蓝牙怎么用	125	lan ya zen me yong
 蓝牙打不开	5	lan ya da bu kai
 蓝牙正常了	5	lan ya zheng chang le
 蓝牙正常吗	5	lan ya zheng chang ma
@@ -88162,7 +88162,7 @@
 蓝莓甜不甜	5	lan mei tian bu tian
 蓝莓还有没有	5	lan mei hai you mei you
 蔬菜多少钱	5	shu cai duo shao qian
-蔬菜还有吗	3000	shu cai hai you ma
+蔬菜还有吗	8100	shu cai hai you ma
 蔬菜还有没有	5	shu cai hai you mei you
 薯片吃不吃	5	shu pian chi bu chi
 蘑菇多少钱	5	mo gu duo shao qian
@@ -88275,7 +88275,7 @@
 衣裳能换吗	5	yi shang neng huan ma
 衣裳还有吗	5	yi shang hai you ma
 补课了吗	5	bu ke le ma
-补课时间	5	bu ke shi jian
+补课时间	175	bu ke shi jian
 表格下载不了	5	biao ge xia zai bu liao
 表格下载好了	5	biao ge xia zai hao le
 表格再发一下	5	biao ge zai fa yi xia
@@ -88345,7 +88345,7 @@
 裤子买小了	5	ku zi mai xiao le
 裤子什么牌子	5	ku zi shen me pai zi
 裤子什么颜色	5	ku zi shen me yan se
-裤子合适吗	5	ku zi he shi ma
+裤子合适吗	175	ku zi he shi ma
 裤子在哪买的	5	ku zi zai na mai de
 裤子多少钱	5	ku zi duo shao qian
 裤子怎么样	5	ku zi zen me yang
@@ -88508,7 +88508,7 @@
 要不要打电话	5	yao bu yao da dian hua
 要不要提醒一下	5	yao bu yao ti xing yi xia
 要不要查一下	5	yao bu yao cha yi xia
-要不要查查	5	yao bu yao cha cha
+要不要查查	175	yao bu yao cha cha
 要不要核实一下	5	yao bu yao he shi yi xia
 要不要核对一下	5	yao bu yao he dui yi xia
 要不要沟通一下	5	yao bu yao gou tong yi xia
@@ -88611,7 +88611,7 @@
 订单号在哪看	5	ding dan hao zai na kan
 订单号填什么	5	ding dan hao tian shen me
 订单号填错了	5	ding dan hao tian cuo le
-订单号多少	5	ding dan hao duo shao
+订单号多少	175	ding dan hao duo shao
 订单号对吗	5	ding dan hao dui ma
 订单号怎么修改	5	ding dan hao zen me xiu gai
 订单号怎么填	5	ding dan hao zen me tian
@@ -88722,7 +88722,7 @@
 记得交暖气费	5	ji de jiao nuan qi fei
 记得交燃气费	5	ji de jiao ran qi fei
 记得交物业费	5	ji de jiao wu ye fei
-记得交网费	5	ji de jiao wang fei
+记得交网费	175	ji de jiao wang fei
 记得交费用	5	ji de jiao fei yong
 记得先买票	5	ji de xian mai piao
 记得先买菜	5	ji de xian mai cai
@@ -88926,7 +88926,7 @@
 语文书忘带了	5	yu wen shu wang dai le
 语文书找不到了	5	yu wen shu zhao bu dao le
 语文书放哪了	5	yu wen shu fang na le
-语文书没带	5	yu wen shu mei dai
+语文书没带	200	yu wen shu mei dai
 语文复习资料	5	yu wen fu xi zi liao
 语文多少分	5	yu wen duo shao fen
 语文怎么学	5	yu wen zen me xue
@@ -89042,7 +89042,7 @@
 账单发我一下	5	zhang dan fa wo yi xia
 账单发我一份	5	zhang dan fa wo yi fen
 账单发给你了	5	zhang dan fa gei ni le
-账单发给我	5	zhang dan fa gei wo
+账单发给我	200	zhang dan fa gei wo
 账单发过来	5	zhang dan fa guo lai
 账单收到啦	5	zhang dan shou dao la
 账单给我发一下	5	zhang dan gei wo fa yi xia
@@ -89130,7 +89130,7 @@
 赶紧还书吧	5	gan jin huan shu ba
 赶紧退票吧	5	gan jin tui piao ba
 赶紧锁门吧	5	gan jin suo men ba
-赶紧预约吧	5	gan jin yu yue ba
+赶紧预约吧	175	gan jin yu yue ba
 赶轮渡	5	gan lun du
 起床了再说	5	qi chuang le zai shuo
 起床了说一声	5	qi chuang le shuo yi sheng
@@ -89158,7 +89158,7 @@
 起床说一声	5	qi chuang shuo yi sheng
 起床跟我说	5	qi chuang gen wo shuo
 超市在哪儿	5	chao shi zai na er
-超市在哪边	5	chao shi zai na bian
+超市在哪边	175	chao shi zai na bian
 超市在哪里	5	chao shi zai na li
 超市怎么去	5	chao shi zen me qu
 超市怎么走	5	chao shi zen me zou
@@ -89247,7 +89247,7 @@
 车票买不到	5	che piao mai bu dao
 车票买了吗	5	che piao mai le ma
 车票买了没	5	che piao mai le mei
-车票买好了	1600	che piao mai hao le
+车票买好了	4320	che piao mai hao le
 车票别忘了	5	che piao bie wang le
 车票多少钱	5	che piao duo shao qian
 车票带上了吗	5	che piao dai shang le ma
@@ -89262,7 +89262,7 @@
 车票订好了	5	che piao ding hao le
 车票订好了没	5	che piao ding hao le mei
 车票还在吗	5	che piao hai zai ma
-车窗关一下	5	che chuang guan yi xia
+车窗关一下	200	che chuang guan yi xia
 车窗关上了吗	5	che chuang guan shang le ma
 车窗关了吗	5	che chuang guan le ma
 车窗关了没	5	che chuang guan le mei
@@ -89395,7 +89395,7 @@
 还有吐司吗	5	hai you tu si ma
 还有咖啡吗	5	hai you ka fei ma
 还有咖啡豆吗	5	hai you ka fei dou ma
-还有啤酒吗	5	hai you pi jiu ma
+还有啤酒吗	175	hai you pi jiu ma
 还有土豆吗	5	hai you tu dou ma
 还有坚果吗	5	hai you jian guo ma
 还有大米吗	5	hai you da mi ma
@@ -89413,7 +89413,7 @@
 还有牙膏吗	5	hai you ya gao ma
 还有牛奶吗	5	hai you niu nai ma
 还有牛排吗	5	hai you niu pai ma
-还有牛肉吗	5	hai you niu rou ma
+还有牛肉吗	175	hai you niu rou ma
 还有玉米吗	5	hai you yu mi ma
 还有生菜吗	5	hai you sheng cai ma
 还有番茄吗	5	hai you fan qie ma
@@ -89647,7 +89647,7 @@
 这条裤子还有吗	5	zhe tiao ku zi hai you ma
 这边下大雨了	5	zhe bian xia da yu le
 这边下大雪了	5	zhe bian xia da xue le
-这边刮风了	5	zhe bian gua feng le
+这边刮风了	200	zhe bian gua feng le
 这边有便利店吗	5	zhe bian you bian li dian ma
 这边有修车店吗	5	zhe bian you xiu che dian ma
 这边有健身房吗	5	zhe bian you jian shen fang ma
@@ -89718,7 +89718,7 @@
 进站记得联系我	5	jin zhan ji de lian xi wo
 进站说一声	5	jin zhan shuo yi sheng
 进站跟我说	5	jin zhan gen wo shuo
-退回原账户	5	tui hui yuan zhang hu
+退回原账户	200	tui hui yuan zhang hu
 退房办好了吗	5	tui fang ban hao le ma
 退房流程	5	tui fang liu cheng
 退房要多久	5	tui fang yao duo jiu
@@ -89746,7 +89746,7 @@
 退货可以吗	5	tui huo ke yi ma
 退货处理好了吗	5	tui huo chu li hao le ma
 退货多久能好	5	tui huo duo jiu neng hao
-退货失败了	5	tui huo shi bai le
+退货失败了	175	tui huo shi bai le
 退货失败怎么办	5	tui huo shi bai zen me ban
 退货怎么弄	5	tui huo zen me nong
 退货怎么申请	5	tui huo zen me shen qing
@@ -89894,7 +89894,7 @@
 钥匙不见了	716	yao shi bu jian le
 钥匙带上了吗	5	yao shi dai shang le ma
 钥匙带上了没	5	yao shi dai shang le mei
-钥匙放在哪	5	yao shi fang zai na
+钥匙放在哪	175	yao shi fang zai na
 钥匙还在吗	716	yao shi hai zai ma
 钱包在哪里	5	qian bao zai na li
 钱包带上了吗	5	qian bao dai shang le ma
@@ -90060,7 +90060,7 @@
 雨伞到哪了	5	yu san dao na le
 雨伞发了吗	5	yu san fa le ma
 雨伞寄了吗	5	yu san ji le ma
-雨伞寄出了	5	yu san ji chu le
+雨伞寄出了	175	yu san ji chu le
 雨伞寄给你了	5	yu san ji gei ni le
 雨伞带上了吗	5	yu san dai shang le ma
 雨伞带上了没	5	yu san dai shang le mei
@@ -90376,7 +90376,7 @@
 饼干吃不吃	5	bing gan chi bu chi
 饼干好吃吗	1480	bing gan hao chi ma
 馄饨吃不吃	5	hun tun chi bu chi
-馄饨好吃吗	5	hun tun hao chi ma
+馄饨好吃吗	175	hun tun hao chi ma
 馄饨没有了	5	hun tun mei you le
 馄饨还有吗	122	hun tun hai you ma
 馄饨还有没有	5	hun tun hai you mei you
@@ -90413,7 +90413,7 @@
 驾照带了吗	5	jia zhao dai le ma
 驾照忘带了	5	jia zhao wang dai le
 驾照放哪里了	5	jia zhao fang na li le
-驾照放在哪	5	jia zhao fang zai na
+驾照放在哪	175	jia zhao fang zai na
 驾照没带	5	jia zhao mei dai
 驾照记得带	5	jia zhao ji de dai
 驾照还在吗	5	jia zhao hai zai ma
@@ -90423,7 +90423,7 @@
 驾驶证放在哪	5	jia shi zheng fang zai na
 驾驶证记得带	1600	jia shi zheng ji de dai
 驾驶证还在吗	5	jia shi zheng hai zai ma
-高铁多少钱	5	gao tie duo shao qian
+高铁多少钱	175	gao tie duo shao qian
 高铁票买不到	5	gao tie piao mai bu dao
 高铁票买了吗	5	gao tie piao mai le ma
 高铁票买了没	5	gao tie piao mai le mei
@@ -90725,7 +90725,7 @@
 再来一杯	4300	zai lai yi bei
 再说一遍	4300	zai shuo yi bian
 几点过来	17500	ji dian guo lai
-出差回来	17500	chu chai hui lai
+出差回来	23000	chu chai hui lai
 出来吃	17500	chu lai chi
 出来走走	2916	chu lai zou zou
 刚看到	7776	gang kan dao
@@ -90741,7 +90741,7 @@
 去游泳	36000	qu you yong
 去走走	17500	qu zou zou
 发朋友圈	3700	fa peng you quan
-取快递	3700	qu kuai di
+取快递	22000	qu kuai di
 变了吗	17500	bian le ma
 只能这样	17500	zhi neng zhe yang
 可以吃	36000	ke yi chi
@@ -90758,7 +90758,7 @@
 喜欢喝	15248	xi huan he
 喝了一杯	716	he le yi bei
 喝杯茶	17500	he bei cha
-喝点什么	4300	he dian shen me
+喝点什么	11610	he dian shen me
 回个电话	3700	hui ge dian hua
 在一起	501000	zai yi qi
 在厨房	36000	zai chu fang
@@ -90828,7 +90828,7 @@
 无缘无故	95000	wu yuan wu gu
 早点睡觉	17500	zao dian shui jiao
 明天几点	2916	ming tian ji dian
-是这个意思	716	shi zhe ge yi si
+是这个意思	1933	shi zhe ge yi si
 晚几分钟	2916	wan ji fen zhong
 晚自习	58000	wan zi xi
 暂时不行	2916	zan shi bu xing
@@ -90921,7 +90921,7 @@
 一切都好	984	yi qie dou hao
 一半	165000	yi ban
 一无所获	25200	yi wu suo huo
-上传失败	3870	shang chuan shi bai
+上传失败	10449	shang chuan shi bai
 上车地点	4050	shang che di dian
 上门安装	4050	shang men an zhuang
 下单成功	757	xia dan cheng gong
@@ -90938,7 +90938,7 @@
 不用着急	4500	bu yong zhao ji
 不行的话	4275	bu xing de hua
 两人份	3870	liang ren fen
-临时停车	636	lin shi ting che
+临时停车	1717	lin shi ting che
 也没有了	4275	ye mei you le
 人工审核	4500	ren gong shen he
 什么电影	9000	shen me dian ying
@@ -90963,10 +90963,10 @@
 保修多久	3000	bao xiu duo jiu
 保存一下	544	bao cun yi xia
 信号不好	548	xin hao bu hao
-做什么好	671	zuo shen me hao
+做什么好	1812	zuo shen me hao
 做饭吧	4500	zuo fan ba
 停水通知	4050	ting shui tong zhi
-停车位置	4050	ting che wei zhi
+停车位置	10935	ting che wei zhi
 催一下	9000	cui yi xia
 充电头	4050	chong dian tou
 先走了	9000	xian zou le
@@ -90977,7 +90977,7 @@
 再联系吧	671	zai lian xi ba
 再试一次	5280	zai shi yi ci
 再试试	9000	zai shi shi
-冷不冷啊	4050	leng bu leng a
+冷不冷啊	10935	leng bu leng a
 刚上地铁	622	gang shang di tie
 刚洗澡了	636	gang xi zao le
 到时候联系	622	dao shi hou lian xi
@@ -90987,7 +90987,7 @@
 加一下	9000	jia yi xia
 加油呀	4500	jia you ya
 动力火车	654	dong li huo che
-午餐吃什么	548	wu can chi shen me
+午餐吃什么	1480	wu can chi shen me
 历史版本	1350	li shi ban ben
 原件退换	513	yuan jian tui huan
 去哪啊	4275	qu na a
@@ -91004,7 +91004,7 @@
 吃过了	4500	chi guo le
 吃饭了吧	1003	chi fan le ba
 同步信息	1431	tong bu xin xi
-同站换乘	4050	tong zhan huan cheng
+同站换乘	10935	tong zhan huan cheng
 含义	24548	han yi
 听不听	4275	ting bu ting
 听歌呢	581	ting ge ne
@@ -91013,7 +91013,7 @@
 回头再看	671	hui tou zai kan
 回消息	36000	hui xiao xi
 图书借还	4050	tu shu jie huan
-在地铁站	4050	zai di tie zhan
+在地铁站	10935	zai di tie zhan
 在干嘛呢	9990	zai gan ma ne
 在干嘛啊	4500	zai gan ma a
 在忙啥	9000	zai mang sha
@@ -91046,9 +91046,9 @@
 完成之后	4500	wan cheng zhi hou
 宝贝	107300	bao bei
 审批进度	3870	shen pi jin du
-家长签字	4050	jia zhang qian zi
+家长签字	10935	jia zhang qian zi
 导航地址	3870	dao hang di zhi
-就好玩了	654	jiu hao wan le
+就好玩了	1766	jiu hao wan le
 就快到了	636	jiu kuai dao le
 屋子	121752	wu zi
 带件外套	3870	dai jian wai tao
@@ -91065,7 +91065,7 @@
 我不是本人	368	wo bu shi ben ren
 我发错了	4050	wo fa cuo le
 我在楼下	4050	wo zai lou xia
-我来安排	636	wo lai an pai
+我来安排	1717	wo lai an pai
 我试过了	4050	wo shi guo le
 打不进来	3870	da bu jin lai
 打包带走	636	da bao dai zou
@@ -91102,7 +91102,7 @@
 正在路上	4500	zheng zai lu shang
 没做完	9000	mei zuo wan
 没关系吧	3870	mei guan xi ba
-没关系啦	671	mei guan xi la
+没关系啦	1812	mei guan xi la
 没意思	36000	mei yi si
 没空调	4275	mei kong tiao
 注意点	36000	zhu yi dian
@@ -91110,7 +91110,7 @@
 消息提醒	3870	xiao xi ti xing
 滑冰	17936	hua bing
 火灾	45980	huo zai
-照顾一下	4500	zhao gu yi xia
+照顾一下	12150	zhao gu yi xia
 燃气费	3870	ran qi fei
 申请退货	1204	shen qing tui huo
 电梯来了	4050	dian ti lai le
@@ -91122,7 +91122,7 @@
 睡个好觉	4500	shui ge hao jiao
 睡醒了吗	4500	shui xing le ma
 确认一下	232	que ren yi xia
-确认收货	4050	que ren shou huo
+确认收货	10935	que ren shou huo
 空间不足	622	kong jian bu zu
 穿上外套	3870	chuan shang wai tao
 符合	73568	fu he
@@ -91130,13 +91130,13 @@
 等地铁	4275	deng di tie
 算数	15276	suan shu
 约好了	9000	yue hao le
-给点建议	4500	gei dian jian yi
+给点建议	12150	gei dian jian yi
 统一	23332	tong yi
 缘故	18544	yuan gu
 网络不好	3000	wang luo bu hao
 老地方见	4050	lao di fang jian
 考完再说	671	kao wan zai shuo
-聊一会儿	4275	liao yi hui er
+聊一会儿	11542	liao yi hui er
 育儿补贴	3870	yu er bu tie
 胡说	66728	hu shuo
 脑子	137800	nao zi
@@ -91162,12 +91162,12 @@
 还不确定	268	hai bu que ding
 还在上班	671	hai zai shang ban
 还在路上	4500	hai zai lu shang
-还有两站	636	hai you liang zhan
+还有两站	1717	hai you liang zhan
 还有多久	36000	hai you duo jiu
 还没做好	4500	hai mei zuo hao
 还要多久	9000	hai yao duo jiu
 退款金额	3870	tui kuan jin e
-退烧止痛	696	tui shao zhi tong
+退烧止痛	1879	tui shao zhi tong
 退货地址	949	tui huo di zhi
 送你一程	671	song ni yi cheng
 那就好呀	173	na jiu hao ya
@@ -91188,7 +91188,7 @@
 上不上班	424	shang bu shang ban
 上学的时候	508	shang xue de shi hou
 上没上班	385	shang mei shang ban
-下次再聊	3000	xia ci zai liao
+下次再聊	8100	xia ci zai liao
 你有事吗	3000	ni you shi ma
 保重身体	24000	bao zhong shen ti
 再来一碗	3000	zai lai yi wan
@@ -91218,7 +91218,7 @@
 没赶上火车	508	mei gan shang huo che
 洗澡去了	1213	xi zao qu le
 玩到几点	1920	wan dao ji dian
-直播带货	385	zhi bo dai huo
+直播带货	2310	zhi bo dai huo
 睡觉的时候	605	shui jiao de shi hou
 等你了	6000	deng ni le
 考试地点	1480	kao shi di dian
@@ -91229,7 +91229,7 @@
 走着瞧	21840	zou zhe qiao
 还挺好的	1800	hai ting hao de
 还没到吗	3000	hai mei dao ma
-这个词	1581	zhe ge ci
+这个词	3557	zhe ge ci
 都没问题	104	dou mei wen ti
 
 # 2026-12-19 日常表达简拼与混拼调序，复核重复按键和九宫格同码首选。
@@ -91258,7 +91258,7 @@
 手头紧	492	shou tou jin
 手机没电	7956	shou ji mei dian
 打球去了	665	da qiu qu le
-挺喜欢的	701	ting xi huan de
+挺喜欢的	1893	ting xi huan de
 晚上好呀	470	wan shang hao ya
 晚点聊	2904	wan dian liao
 晚餐时间	2580	wan can shi jian
@@ -91270,11 +91270,11 @@
 老同事	492	lao tong shi
 联系售后	560	lian xi shou hou
 觉得你	5771	jue de ni
-试试这个	774	shi shi zhe ge
+试试这个	2090	shi shi zhe ge
 请提前预约	665	qing ti qian yu yue
 跟你说一声	650	gen ni shuo yi sheng
 跟你说个事	650	gen ni shuo ge shi
-近段时间	492	jin duan shi jian
+近段时间	1328	jin duan shi jian
 送孩子	15981	song hai zi
 马上就好	701	ma shang jiu hao
 
@@ -91283,3 +91283,157 @@
 你还行吗	150	ni hai xing ma
 我还行	400	wo hai xing
 他还行	400	ta hai xing
+
+# 2026-12-19 日常用语的简拼、混拼排序。核对全拼、错拼、九宫格原首选。
+一些钱	1457	yi xie qian
+一小时内	1270	yi xiao shi nei
+三年了	1503	san nian le
+不存在的	1503	bu cun zai de
+不是这样的	1195	bu shi zhe yang de
+临时加	360	lin shi jia
+买了一台	1270	mai le yi tai
+买雨伞	380	mai yu san
+事实是	1270	shi shi shi
+他决定	1503	ta jue ding
+你一般	5243	ni yi ban
+你不怕	1270	ni bu pa
+停下了	1270	ting xia le
+冻死了	2918	dong si le
+准时到	13868	zhun shi dao
+加需求	450	jia xu qiu
+去睡了	1270	qu shui le
+去野餐	5206	qu ye can
+去银行	1270	qu yin hang
+发红包	13380	fa hong bao
+叫醒我	1503	jiao xing wo
+可爱的	2200	ke ai de
+吃掉了	1503	chi diao le
+和他一起	1503	he ta yi qi
+在洗澡	1796	zai xi zao
+多久到	3121	duo jiu dao
+太可惜	7065	tai ke xi
+太吵了	5291	tai chao le
+定好了	420	ding hao le
+很友好	1884	hen you hao
+很愿意	1270	hen yuan yi
+得第一	1270	de di yi
+您需要	1607	nin xu yao
+我们还有	1270	wo men hai you
+我刚才在	1270	wo gang cai zai
+我得去	1122	wo de qu
+我理解	1270	wo li jie
+换订单	230	huan ding dan
+摔倒了	1503	shuai dao le
+改订单	390	gai ding dan
+改需求	530	gai xu qiu
+最后一班	1270	zui hou yi ban
+有收到	3764	you shou dao
+来帮我	1426	lai bang wo
+来看我	8426	lai kan wo
+桌子下面	6659	zhuo zi xia mian
+真的很想	2048	zhen de hen xiang
+考虑看看	2717	kao lv kan kan
+该换了	4105	gai huan le
+转给他	245	zhuan gei ta
+还没收到	234	hai mei shou dao
+这份工作	2422	zhe fen gong zuo
+那么说	1270	na me shuo
+都能理解	1270	dou neng li jie
+需要买	1391	xu yao mai
+
+# 2026-12-19 常用词调序。并测错拼、正拼、简拼和九宫格同码。
+一艘船	1796	yi sou chuan
+不自在	1668	bu zi zai
+也要去	325	ye yao qu
+交通意外	1445	jiao tong yi wai
+人都会	1796	ren dou hui
+你也不	1270	ni ye bu
+你想的	1618	ni xiang de
+信号枪	2299	xin hao qiang
+写一封	2244	xie yi feng
+和别人	1523	he bie ren
+在花园	16505	zai hua yuan
+坐在这	1607	zuo zai zhe
+学习法语	5612	xue xi fa yu
+它不是	933	ta bu shi
+对他们	1802	dui ta men
+巴士	12126	ba shi
+帮倒忙	3541	bang dao mang
+影响了	1391	ying xiang le
+很多字	6033	hen duo zi
+很想要	1100	hen xiang yao
+必须要做	1077	bi xu yao zuo
+总是说	1503	zong shi shuo
+您今天	1503	nin jin tian
+我失望了	1391	wo shi wang le
+我很少	1391	wo hen shao
+我怀孕了	1270	wo huai yun le
+我有些	1704	wo you xie
+拉丁语	18472	la ding yu
+是哪里	125	shi na li
+是怎样	1968	shi zen yang
+是我们的	1155	shi wo men de
+更多的	22000	geng duo de
+最好的方法	1362	zui hao de fang fa
+有约在先	1650	you yue zai xian
+服务生	8808	fu wu sheng
+本市	3783	ben shi
+架子	8446	jia zi
+某个地方	1270	mou ge di fang
+柳橙汁	8882	liu cheng zhi
+每次去	1270	mei ci qu
+没有一个人	1270	mei you yi ge ren
+清理了	1442	qing li le
+电池没电	1270	dian chi mei dian
+真的不	3500	zhen de bu
+真的想	2272	zhen de xiang
+知道真相	17975	zhi dao zhen xiang
+穿了一件	1531	chuan le yi jian
+经常在	2125	jing chang zai
+经常来	1180	jing chang lai
+能想象	5353	neng xiang xiang
+自己的名字	1929	zi ji de ming zi
+让我们来	1270	rang wo men lai
+赶得及	1755	gan de ji
+还在这	1270	hai zai zhe
+这么认为	1503	zhe me ren wei
+适应了	1523	shi ying le
+都在看	2083	dou zai kan
+都开心	1782	dou kai xin
+都是我的	1884	dou shi wo de
+预报说	5695	yu bao shuo
+黑暗中	1884	hei an zhong
+
+# 整句中容易误选的日常表达，按正拼、错拼、简拼和九宫格对照校准。
+修电脑	15000	xiu dian nao
+寄快递	17000	ji kuai di
+赶车	28080	gan che
+
+# 整句中容易误选的日常表达，按正拼、错拼、简拼和九宫格对照校准。
+同样的	1500	tong yang de
+所需要	1500	suo xu yao
+爆炸了	1500	bao zha le
+
+# 整句中容易误选的日常表达，按正拼、错拼、简拼和九宫格对照校准。
+下次再来	9720	xia ci zai lai
+仅此而已	23000	jin ci er yi
+城市漫步	600	cheng shi man bu
+大声说话	13540	da sheng shuo hua
+孤军奋战	17307	gu jun fen zhan
+孤陋寡闻	19872	gu lou gua wen
+我在公司	9828	wo zai gong si
+我坐地铁	600	wo zuo di tie
+收到请回复	600	shou dao qing hui fu
+方案实施	23000	fang an shi shi
+明天早起	600	ming tian zao qi
+昨晚没睡好	600	zuo wan mei shui hao
+有停车位	3254	you ting che wei
+气温变化	12730	qi wen bian hua
+水深火热	18400	shui shen huo re
+翻箱倒柜	14891	fan xiang dao gui
+花点心思	8168	hua dian xin si
+要多少钱	23000	yao duo shao qian
+说三道四	23000	shuo san dao si
+还可以的	600	hai ke yi de
+邮寄地址	600	you ji di zhi
+餐厅地址	600	can ting di zhi
