@@ -1,0 +1,24 @@
+{
+  "mainVersion": "789f4306",
+  "mainSHA256": "331f1d9b9b3f48586b3971a01eea434e9b57086a64e30b121ddc23f50bea9850",
+  "upstreamRef": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+  "nextWord": {
+    "sha256": "19ffc3453411656f0b12dab066453aa2221fc4e60edfdaa117918e3bde2d3b35",
+    "bytes": 1882190,
+    "entries": 81381,
+    "upstreamRef": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+    "url": "https://dl.ninan.cloud/dict/next_word-19ffc345.tsv"
+  },
+  "resources": {
+    "t9Completions": {
+      "url": "https://dl.ninan.cloud/dict/t9Completions-8bf4119c5514a35e8faf1c54f2b28ff580585d7352486a516e1ce0c960aeb71a.txt",
+      "sha256": "8bf4119c5514a35e8faf1c54f2b28ff580585d7352486a516e1ce0c960aeb71a",
+      "bytes": 3309487,
+      "entries": 44824,
+      "formatVersion": 1,
+      "source": "Ninan T9 v3, Apache-2.0 base + Ninan reviewed phrases and chat words, checked against Chinese dictionary 331f1d9b9b3f48586b3971a01eea434e9b57086a64e30b121ddc23f50bea9850 (GPL-3.0)"
+    }
+  },
+  "t9Keys": 40951,
+  "nextWordPairs": 205392
+}
