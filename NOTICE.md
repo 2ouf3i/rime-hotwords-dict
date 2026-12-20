@@ -1,5 +1,7 @@
 # Data sources and licenses
 
+The [December 20 update](updates/2026-12-20-ranked/README.md) uses the same Chinese sources and licenses as the December 19 releases, including GPL-3.0 rime-ice. Ninan reviewed words, readings and candidate rankings. Zhuyin uses McBopomofo and libtabe with Ninan phrases. Include the [Zhuyin notices](updates/2026-12-20-ranked/NOTICE-Zhuyin.md) with copies.
+
 The [December 19 evening update](updates/2026-12-19-evening/README.md) reuses the sources and license notices of the first December 19 release, including [rime-ice](https://github.com/iDvel/rime-ice/tree/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25) under GPL-3.0. Ninan edited phrase readings and candidate weights.
 
 The [December 19 update](updates/2026-12-19-ranking/README.md) reuses the December 16 and 18 sources, credits and licenses. The Chinese dictionary uses [rime-ice](https://github.com/iDvel/rime-ice/tree/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25) under GPL-3.0. Ninan edited ranking weights, phrase readings and continuation pairs.

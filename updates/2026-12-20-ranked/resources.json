@@ -1,0 +1,24 @@
+{
+  "mainVersion": "5da846e1",
+  "mainSHA256": "2e139cc926e4a3a355d4e99139d85aaa33ef8470582e4e78082a65de760ee0b0",
+  "upstreamRef": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+  "resources": {
+    "t9Completions": {
+      "url": "https://dl.ninan.cloud/dict/t9Completions-15ec56be398429dd8fd743fffac2ea4b3a0a1d49e26bea032558326917797d85.txt",
+      "sha256": "15ec56be398429dd8fd743fffac2ea4b3a0a1d49e26bea032558326917797d85",
+      "bytes": 3312506,
+      "entries": 44824,
+      "formatVersion": 1,
+      "source": "Ninan T9 v3, Apache-2.0 base + Ninan reviewed phrases and chat words, checked against Chinese dictionary 2e139cc926e4a3a355d4e99139d85aaa33ef8470582e4e78082a65de760ee0b0 (GPL-3.0)"
+    },
+    "zhuyin": {
+      "url": "https://dl.ninan.cloud/dict/zhuyin-f2e7163791c5e7f29b96ced11209c361a6157fd0a863f1e8954a9dc067c4f6e9.dict.yaml",
+      "sha256": "f2e7163791c5e7f29b96ced11209c361a6157fd0a863f1e8954a9dc067c4f6e9",
+      "bytes": 6957006,
+      "entries": 173113,
+      "formatVersion": 1,
+      "source": "McBopomofo be6564acad6c (MIT) / libtabe (BSD) + Ninan original phrases"
+    }
+  },
+  "t9Keys": 40951
+}

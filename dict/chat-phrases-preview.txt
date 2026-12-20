@@ -5,7 +5,8 @@
 # 独立格式解析：backend/scripts/inspect-competitor-lexicons.mjs。
 # 读音：Ninan 既有词库切词与 pinyin-pro 分别定音；对方音节仅作核对旁证。
 # 只取完整日常表达；去掉半截话、自指误句、人名、专名和读音有争议的词。
-# 权重由 Ninan 自定：与现有全拼词共享简拼的 507 条用 50，其余 342 条用 2000。
+# 初始权重由 Ninan 自定，507 条用 50，其余 342 条用 2000。
+# 2026-12-20 根据全拼、简拼、整句和九宫格回放调整部分权重。
 # 不采用对方的词频、排名、语言模型、联想表、纠错规则或代码。
 # 写法：词<Tab>权重<Tab>拼音。原始文件、完整导出和筛选过程保留在忽略目录。
 # 私人试验重建：build-pinyin-preview.mjs --baseline <现用快照> --table <此表> --out <忽略目录>。
@@ -147,7 +148,7 @@
 不回来吗	50	bu hui lai ma
 不回去吗	50	bu hui qu ma
 不考试了	50	bu kao shi le
-不上班吧	50	bu shang ban ba
+不上班吧	600	bu shang ban ba
 不上课吗	2000	bu shang ke ma
 不舒服呢	50	bu shu fu ne
 不要回去	50	bu yao hui qu
@@ -167,7 +168,7 @@
 到公司了	50	dao gong si le
 等会过去	50	deng hui guo qu
 等会回来	50	deng hui hui lai
-等下再说	50	deng xia zai shuo
+等下再说	3500	deng xia zai shuo
 等一下哈	50	deng yi xia ha
 地址发我	50	di zhi fa wo
 都不去了	50	dou bu qu le
@@ -175,7 +176,7 @@
 都吃饱了	50	dou chi bao le
 都吃好了	50	dou chi hao le
 都到了吗	50	dou dao le ma
-都等你呢	50	dou deng ni ne
+都等你呢	600	dou deng ni ne
 都发给你	50	dou fa gei ni
 都发给我	2000	dou fa gei wo
 都记住了	50	dou ji zhu le
@@ -194,7 +195,7 @@
 都在路上	50	dou zai lu shang
 都在上班	50	dou zai shang ban
 都在上课	50	dou zai shang ke
-发给你吗	50	fa gei ni ma
+发给你吗	600	fa gei ni ma
 发给我了	50	fa gei wo le
 发给我呢	2000	fa gei wo ne
 刚吃饭了	50	gang chi fan le
@@ -215,10 +216,10 @@
 过去了没	50	guo qu le mei
 还不懂吗	2000	hai bu dong ma
 还不舒服	50	hai bu shu fu
-还吃饭吗	50	hai chi fan ma
+还吃饭吗	600	hai chi fan ma
 还发给我	2000	hai fa gei wo
 还给我发	2000	hai gei wo fa
-还回家吗	50	hai hui jia ma
+还回家吗	600	hai hui jia ma
 还加班吗	50	hai jia ban ma
 还看不懂	50	hai kan bu dong
 还看到了	50	hai kan dao le
@@ -236,24 +237,24 @@
 还上班呢	50	hai shang ban ne
 还上课呢	2000	hai shang ke ne
 还在吃饭	2000	hai zai chi fan
-还在公司	50	hai zai gong si
+还在公司	3500	hai zai gong si
 还在忙吗	50	hai zai mang ma
 还在上课	50	hai zai shang ke
 好不舒服	50	hao bu shu fu
 好的明白	50	hao de ming bai
-好的收到	50	hao de shou dao
+好的收到	4000	hao de shou dao
 回家了吧	50	hui jia le ba
 回家了没	50	hui jia le mei
 回家没有	50	hui jia mei you
 回来没有	50	hui lai mei you
 回去了吧	2000	hui qu le ba
 回去了没	50	hui qu le mei
-加班了吗	50	jia ban le ma
-截图发我	50	jie tu fa wo
+加班了吗	3500	jia ban le ma
+截图发我	600	jie tu fa wo
 今天不去	2000	jin tian bu qu
 今天吃饭	50	jin tian chi fan
 今天到了	50	jin tian dao le
-开会了吗	50	kai hui le ma
+开会了吗	2200	kai hui le ma
 看不懂吗	50	kan bu dong ma
 看完了没	50	kan wan le mei
 看完没有	2000	kan wan mei you
@@ -299,7 +300,7 @@
 你不回去	50	ni bu hui qu
 你不加班	2000	ni bu jia ban
 你不去了	50	ni bu qu le
-你不上班	50	ni bu shang ban
+你不上班	600	ni bu shang ban
 你不睡觉	50	ni bu shui jiao
 你不洗澡	50	ni bu xi zao
 你不下班	2000	ni bu xia ban
@@ -355,7 +356,7 @@
 你上课了	50	ni shang ke le
 你上课呢	2000	ni shang ke ne
 你收到了	50	ni shou dao le
-你睡觉了	50	ni shui jiao le
+你睡觉了	600	ni shui jiao le
 你睡觉吗	2000	ni shui jiao ma
 你睡了没	50	ni shui le mei
 你睡醒了	50	ni shui xing le
@@ -377,7 +378,7 @@
 你要加班	2000	ni yao jia ban
 你要考试	50	ni yao kao shi
 你要上班	50	ni yao shang ban
-你要上课	50	ni yao shang ke
+你要上课	600	ni yao shang ke
 你要睡觉	50	ni yao shui jiao
 你要洗澡	50	ni yao xi zao
 你要下班	2000	ni yao xia ban
@@ -403,7 +404,7 @@
 上班了没	50	shang ban le mei
 上班没有	50	shang ban mei you
 上课了吧	50	shang ke le ba
-收到谢谢	50	shou dao xie xie
+收到谢谢	3500	shou dao xie xie
 睡了没有	50	shui le mei you
 睡醒了没	50	shui xing le mei
 他不回家	50	ta bu hui jia
@@ -458,7 +459,7 @@
 我改好了	50	wo gai hao le
 我刚吃饱	2000	wo gang chi bao
 我刚吃饭	50	wo gang chi fan
-我刚吃完	50	wo gang chi wan
+我刚吃完	600	wo gang chi wan
 我刚出发	50	wo gang chu fa
 我刚出门	2000	wo gang chu men
 我刚过去	50	wo gang guo qu
@@ -482,7 +483,7 @@
 我开会呢	50	wo kai hui ne
 我看完了	50	wo kan wan le
 我考试了	50	wo kao shi le
-我没收到	50	wo mei shou dao
+我没收到	600	wo mei shou dao
 我没问题	2000	wo mei wen ti
 我们吃饭	2000	wo men chi fan
 我们出发	2000	wo men chu fa
@@ -498,7 +499,7 @@
 我上课了	50	wo shang ke le
 我上课呢	2000	wo shang ke ne
 我收到了	50	wo shou dao le
-我睡觉呢	50	wo shui jiao ne
+我睡觉呢	600	wo shui jiao ne
 我睡醒了	50	wo shui xing le
 我洗澡呢	50	wo xi zao ne
 我先不去	50	wo xian bu qu
@@ -677,7 +678,7 @@
 你不上课吗	2000	ni bu shang ke ma
 你不睡觉啊	2000	ni bu shui jiao a
 你不睡觉了	2000	ni bu shui jiao le
-你不用上班	50	ni bu yong shang ban
+你不用上班	600	ni bu yong shang ban
 你吃饭了吧	2000	ni chi fan le ba
 你吃好了吗	2000	ni chi hao le ma
 你吃完了没	50	ni chi wan le mei
@@ -709,13 +710,13 @@
 你回家了没	50	ni hui jia le mei
 你回家没有	2000	ni hui jia mei you
 你今天上班	2000	ni jin tian shang ban
-你看到了吧	50	ni kan dao le ba
+你看到了吧	600	ni kan dao le ba
 你忙完了没	50	ni mang wan le mei
 你们不上课	2000	ni men bu shang ke
 你们吃饭了	2000	ni men chi fan le
 你们到了吗	2000	ni men dao le ma
 你们都走了	2000	ni men dou zou le
-你们回来了	50	ni men hui lai le
+你们回来了	600	ni men hui lai le
 你们回去了	2000	ni men hui qu le
 你们去不去	2000	ni men qu bu qu
 你们走了吗	2000	ni men zou le ma
@@ -799,10 +800,10 @@
 我还在睡觉	2000	wo hai zai shui jiao
 我今天回来	2000	wo jin tian hui lai
 我今天下班	2000	wo jin tian xia ban
-我来不及了	50	wo lai bu ji le
+我来不及了	600	wo lai bu ji le
 我马上到家	2000	wo ma shang dao jia
 我马上回来	50	wo ma shang hui lai
-我们吃饭了	50	wo men chi fan le
+我们吃饭了	600	wo men chi fan le
 我们到家了	2000	wo men dao jia le
 我们都到了	2000	wo men dou dao le
 我们在吃饭	2000	wo men zai chi fan
@@ -810,7 +811,7 @@
 我明天上班	2000	wo ming tian shang ban
 我先不打了	2000	wo xian bu da le
 我先发给你	2000	wo xian fa gei ni
-我先回家了	50	wo xian hui jia le
+我先回家了	600	wo xian hui jia le
 我先起床了	2000	wo xian qi chuang le
 我先上班了	2000	wo xian shang ban le
 我现在出发	2000	wo xian zai chu fa
@@ -833,7 +834,7 @@
 我也起床了	50	wo ye qi chuang le
 我也收到了	2000	wo ye shou dao le
 我也忘记了	2000	wo ye wang ji le
-我也下班了	50	wo ye xia ban le
+我也下班了	600	wo ye xia ban le
 我也写完了	2000	wo ye xie wan le
 我也在吃饭	2000	wo ye zai chi fan
 我也在上班	2000	wo ye zai shang ban
