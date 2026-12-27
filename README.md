@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+See the [December 27 update](updates/2026-12-27-corpus/README.md) for Chinese dictionary 17be16fc, its phrase model, continuations and nine-key index.
+
 See the [December 20 update](updates/2026-12-20-ranked/README.md) for Chinese dictionary 5da846e1, the paired nine-key index and Zhuyin.
 
 See the [December 19 evening update](updates/2026-12-19-evening/README.md) for Chinese dictionary 02098136 and its paired nine-key index.

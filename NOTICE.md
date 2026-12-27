@@ -1,5 +1,7 @@
 # Data sources and licenses
 
+The [December 27 update](updates/2026-12-27-corpus/README.md) keeps the words, readings, credits and licenses of the December 20 release, including GPL-3.0 [rime-ice](https://github.com/iDvel/rime-ice/tree/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25). Candidate weights, the Simplified Chinese phrase model and the continuation table are computed from word counts over LCCC (Wang et al., "A Large-Scale Chinese Short-Text Conversation Dataset", NLPCC 2020, https://github.com/thu-coai/CDial-GPT) and OpenSubtitles 2024 (P. Lison and J. Tiedemann, 2016, "OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles", LREC 2016, via https://opus.nlpl.eu/, subtitles from http://www.opensubtitles.org/). No corpus sentences are included.
+
 The [December 20 update](updates/2026-12-20-ranked/README.md) uses the same Chinese sources and licenses as the December 19 releases, including GPL-3.0 rime-ice. Ninan reviewed words, readings and candidate rankings. Zhuyin uses McBopomofo and libtabe with Ninan phrases. Include the [Zhuyin notices](updates/2026-12-20-ranked/NOTICE-Zhuyin.md) with copies.
 
 The [December 19 evening update](updates/2026-12-19-evening/README.md) reuses the sources and license notices of the first December 19 release, including [rime-ice](https://github.com/iDvel/rime-ice/tree/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25) under GPL-3.0. Ninan edited phrase readings and candidate weights.
