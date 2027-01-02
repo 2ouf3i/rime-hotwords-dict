@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+See the [January 2 corpus update](updates/2027-01-02-qa-corpus/README.md) for Chinese dictionary 358604ec, which recomputes the weights and the phrase model of 7347ac5a with question-and-answer text added to the counts.
+
 See the [January 2 update](updates/2027-01-02-characters/README.md) for Chinese dictionary 7347ac5a, which adds rare characters and recent words to 17be16fc.
 
 See the [December 27 update](updates/2026-12-27-corpus/README.md) for Chinese dictionary 17be16fc, its phrase model, continuations and nine-key index.
