@@ -1,5 +1,7 @@
 # Ninan Rime dictionary data
 
+See the [January 2 update](updates/2027-01-02-characters/README.md) for Chinese dictionary 7347ac5a, which adds rare characters and recent words to 17be16fc.
+
 See the [December 27 update](updates/2026-12-27-corpus/README.md) for Chinese dictionary 17be16fc, its phrase model, continuations and nine-key index.
 
 See the [December 20 update](updates/2026-12-20-ranked/README.md) for Chinese dictionary 5da846e1, the paired nine-key index and Zhuyin.

@@ -1,0 +1,156 @@
+# 往主表里补的新词和要往前提的生僻字。每行：词 TAB 读音（音节用空格隔开，ü 写 v；单字可以不写，照上游大字表）TAB 权重（不写 = 0.39，和表里没数过的新词一样）
+# 由 extras.py 读。表里已经有的词不动；读音里有表里没有的音节会报错。只放真有人打的说法，别往里堆。
+# —— 生僻但常有人要打的字
+囍		20
+槑		20
+嫑		20
+嘦		2
+兲		2
+鱻		2
+羴		2
+尛		2
+氼		2
+巭		2
+挊		2
+勥		2
+忈		2
+厽		2
+# —— 地名、人名
+尔滨	er bin
+潘展乐	pan zhan le
+赵心童	zhao xin tong
+黄雨婷	huang yu ting
+盛李豪	sheng li hao
+覃海洋	qin hai yang
+陈芋汐	chen yu xi
+石宇奇	shi yu qi
+# —— 品牌、产品
+库迪	ku di
+库迪咖啡	ku di ka fei
+幸运咖	xing yun ka
+茉莉奶白	mo li nai bai
+爷爷不泡茶	ye ye bu pao cha
+老铺黄金	lao pu huang jin
+零食很忙	ling shi hen mang
+鸣鸣很忙	ming ming hen mang
+好想来	hao xiang lai
+赵一鸣	zhao yi ming
+萝卜快跑	luo bo kuai pao
+宇树	yu shu
+宇树科技	yu shu ke ji
+智元机器人	zhi yuan ji qi ren
+昇腾	sheng teng
+通义	tong yi
+千问	qian wen
+通义千问	tong yi qian wen
+智谱清言	zhi pu qing yan
+零一万物	ling yi wan wu
+阶跃星辰	jie yue xing chen
+深度求索	shen du qiu suo
+尊界	zun jie
+享界	xiang jie
+智界	zhi jie
+鸿蒙智行	hong meng zhi xing
+方程豹	fang cheng bao
+零跑	ling pao
+阿维塔	a wei ta
+岚图	lan tu
+乐道	le dao
+# —— 影视、游戏
+魔童闹海	mo tong nao hai
+哪吒之魔童闹海	ne zha zhi mo tong nao hai
+无量仙翁	wu liang xian weng
+浪浪山	lang lang shan
+浪浪山小妖怪	lang lang shan xiao yao guai
+南京照相馆	nan jing zhao xiang guan
+长安的荔枝	chang an de li zhi
+鸣潮	ming chao
+崩铁	beng tie
+无限暖暖	wu xian nuan nuan
+燕云十六声	yan yun shi liu sheng
+三角洲行动	san jiao zhou xing dong
+搜打撤	sou da che
+明末渊虚之羽	ming mo yuan xu zhi yu
+黑神话钟馗	hei shen hua zhong kui
+# —— 科技
+具身	ju shen
+具身机器人	ju shen ji qi ren
+灵巧手	ling qiao shou
+文生图	wen sheng tu
+文生视频	wen sheng shi pin
+图生视频	tu sheng shi pin
+世界模型	shi jie mo xing
+推理模型	tui li mo xing
+思维链	si wei lian
+上下文工程	shang xia wen gong cheng
+氛围编程	fen wei bian cheng
+智驾平权	zhi jia ping quan
+智算中心	zhi suan zhong xin
+数据要素	shu ju yao su
+稳定币	wen ding bi
+# —— 说法
+曼波	man bo
+奶龙	nai long
+主包	zhu bao
+老己	lao ji
+人机感	ren ji gan
+窝囊费	wo nang fei
+已读乱回	yi du luan hui
+电子布洛芬	dian zi bu luo fen
+从从容容游刃有余	cong cong rong rong you ren you yu
+匆匆忙忙连滚带爬	cong cong mang mang lian gun dai pa
+哪李贵了	na li gui le
+进淄赶烤	jin zi gan kao
+酱香拿铁	jiang xiang na tie
+南方小土豆	nan fang xiao tu dou
+公主请上车	gong zhu qing shang che
+脆皮大学生	cui pi da xue sheng
+特种兵旅游	te zhong bing lv you
+反向旅游	fan xiang lv you
+县域旅游	xian yu lv you
+全职儿女	quan zhi er nv
+县城婆罗门	xian cheng po luo men
+孔乙己文学	kong yi ji wen xue
+带薪拉屎	dai xin la shi
+蹲族	dun zu
+陆冲	lu chong
+村咖	cun ka
+谷圈	gu quan
+包挂	bao gua
+娃衣	wa yi
+撕拉片	si la pian
+黏土滤镜	nian tu lv jing
+胖改	pang gai
+量贩零食	liang fan ling shi
+硬折扣	ying zhe kou
+# —— 时事
+对等关税	dui deng guan shui
+首发经济	shou fa jing ji
+冰雪经济	bing xue jing ji
+票根经济	piao gen jing ji
+情绪消费	qing xu xiao fei
+悦己消费	yue ji xiao fei
+育儿补贴	yu er bu tie
+反内卷	fan nei juan
+内卷式竞争	nei juan shi jing zheng
+投资于人	tou zi yu ren
+十五五	shi wu wu
+九三阅兵	jiu san yue bing
+米兰冬奥会	mi lan dong ao hui
+美加墨世界杯	mei jia mo shi jie bei
+名古屋亚运会	ming gu wu ya yun hui
+# —— 2026 年的说法（取自年底公开的几份年度流行语 / 热词盘点，2027-01-02）
+夯爆	hang bao
+大笑奶龙	da xiao nai long
+背手负鼠	bei shou fu shu
+我已力竭	wo yi li jie
+奥德赛时期	ao de sai shi qi
+大水理论	da shui li lun
+奶蛙	nai wa
+不舒服文学	bu shu fu wen xue
+锐角人	rui jiao ren
+慌啥子嘛	huang sha zi ma
+大红果	da hong guo
+漫剧	man ju
+刀盾	dao dun
+购物开箱	gou wu kai xiang
